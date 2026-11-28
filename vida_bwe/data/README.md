@@ -6,7 +6,9 @@
 - [`vida_bwe_tweets.json`](vida_bwe_tweets.json) / [`vida_bwe_tweets.csv`](vida_bwe_tweets.csv)：主区分类汇总表（907 篇）
 - [`vida_bwe_featured.json`](vida_bwe_featured.json) / [`vida_bwe_featured.csv`](vida_bwe_featured.csv)：S/A 级精选干货（230 篇）
 - [`vida_bwe_mental_models.json`](vida_bwe_mental_models.json) / [`vida_bwe_mental_models.csv`](vida_bwe_mental_models.csv)：核心原话与导读（6 条）
-- [`vida_bwe_articles_full.json`](vida_bwe_articles_full.json)：深度长文完整全文与要点提要（70 篇，共 59,146 字）
+- [`vida_bwe_articles_full.json`](vida_bwe_articles_full.json)：知乎深度长文完整全文与要点提要（70 篇，共 59,146 字）
+- [`vida_bwe_tg_channel.json`](vida_bwe_tg_channel.json)：Telegram「投机之路」频道独立实盘归档（196 条，含 48 条 K 线战役直连）
+- [`vida_bwe_zhihu_notes.json`](vida_bwe_zhihu_notes.json)：知乎《00后富一代》想法与短答独立归档（342 篇）
 - [`vida_bwe_market_timeline.json`](vida_bwe_market_timeline.json)：真实市场环境与实盘 K 线战役锚点时间轴
 - [`vida_bwe_klines.json`](vida_bwe_klines.json)：交易所与全球股市真实 OHLCV 历史 K 线数据包
 - [`ai_rag_index.json`](ai_rag_index.json)：本地全量 RAG 检索索引

@@ -15,6 +15,8 @@
 - [`data/vida_bwe_tweets.csv`](data/vida_bwe_tweets.csv) / [`.json`](data/vida_bwe_tweets.json)：主区分类全表
 - [`data/vida_bwe_featured.csv`](data/vida_bwe_featured.csv) / [`.json`](data/vida_bwe_featured.json)：S/A 级精选干货表
 - [`data/vida_bwe_mental_models.csv`](data/vida_bwe_mental_models.csv) / [`.json`](data/vida_bwe_mental_models.json)：核心原话与导读
-- [`data/vida_bwe_articles_full.json`](data/vida_bwe_articles_full.json) & [`docs/articles/`](docs/articles/)：深度长文全集（70 篇）
+- [`data/vida_bwe_articles_full.json`](data/vida_bwe_articles_full.json) & [`docs/articles/`](docs/articles/)：知乎深度长文全集（70 篇）
+- [`data/vida_bwe_tg_channel.json`](data/vida_bwe_tg_channel.json)：Telegram「投机之路」频道独立全量实盘归档（196 条）
+- [`data/vida_bwe_zhihu_notes.json`](data/vida_bwe_zhihu_notes.json)：知乎《00后富一代》想法与短答独立归档（342 篇）
 - [`data/vida_bwe_market_timeline.json`](data/vida_bwe_market_timeline.json) & [`data/vida_bwe_klines.json`](data/vida_bwe_klines.json)：真实历史 K 线与市场环境锚点
 - [`data/domains/`](data/domains/)：6 大板块独立切片（JSON + UTF-8-SIG CSV）
