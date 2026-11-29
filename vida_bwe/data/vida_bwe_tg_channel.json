@@ -42,7 +42,33 @@
     ],
     "local_images": [],
     "text": "😅倒是少考虑了个场景，就是Gate交易所会不会把我这交易回滚\n我相信Gate交易所应该不会，任何交易所没有这样的稳定币脱铆之后回滚的先例，Gate应该不想当第一个",
-    "tweetUrl": "https://x.com/Vida_BWE/status/2126582870072279325"
+    "tweetUrl": "https://x.com/Vida_BWE/status/2126582870072279325",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "提示 Gate 回滚尾部风险",
+      "time_cn": "2026-11-28 15:43",
+      "note": "抄底 USD1 后分析唯一尾部风险是交易所是否回滚，随后顺利提现 200 万 U",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:USD1USDT",
+          "code": "binance:spot:USD1USDT",
+          "symbol": "USD1USDT",
+          "label": "USD1USDT（币安现货日线）",
+          "start_s": 1791936000,
+          "end_s": 1795910400,
+          "bar_count": 47,
+          "candle_date": "2026-11-28",
+          "candle_time_s": 1795824000,
+          "speak_price": 0.99904,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-285",
@@ -64,7 +90,51 @@
       "camp-01"
     ],
     "local_images": [],
-    "text": "好了，既然咱们有货了，咱们现在就要开始为自己的 bag 喊单了。我要开始为自己喊单了 要开始传销了 我要赚喊单广告费！\n出问题的是WLFI币价 又不是USD1本身\nUSD1和Binance生态深度绑定，市值也才28亿刀，就算真的出了问题Binance也大概率帮它兜底\n等待一波工作日回锚"
+    "text": "好了，既然咱们有货了，咱们现在就要开始为自己的 bag 喊单了。我要开始为自己喊单了 要开始传销了 我要赚喊单广告费！\n出问题的是WLFI币价 又不是USD1本身\nUSD1和Binance生态深度绑定，市值也才28亿刀，就算真的出了问题Binance也大概率帮它兜底\n等待一波工作日回锚",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "点破 WLFI≠USD1 等回锚",
+      "time_cn": "2026-11-28 15:11",
+      "note": "区分 WLFI 暴跌与 USD1 备兑安全，持仓等待工作日回归锚定",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:USD1USDT",
+          "code": "binance:spot:USD1USDT",
+          "symbol": "USD1USDT",
+          "label": "USD1USDT（币安现货日线）",
+          "start_s": 1791936000,
+          "end_s": 1795910400,
+          "bar_count": 47,
+          "candle_date": "2026-11-28",
+          "candle_time_s": 1795824000,
+          "speak_price": 0.99904,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:binance:futures:WLFIUSDT",
+          "code": "binance:futures:WLFIUSDT",
+          "symbol": "WLFIUSDT",
+          "label": "WLFIUSDT（币安永续日线）",
+          "start_s": 1791936000,
+          "end_s": 1795910400,
+          "bar_count": 47,
+          "candle_date": "2026-11-28",
+          "candle_time_s": 1795824000,
+          "speak_price": 0.01688,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-283",
@@ -88,7 +158,51 @@
     "local_images": [
       "images/tg_photo_62_28-11-2026_15-07-12.jpg"
     ],
-    "text": "感谢大自然的馈赠"
+    "text": "感谢大自然的馈赠",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "Gate 脱锚恐慌盘抄底 USD1",
+      "time_cn": "2026-11-28 15:07",
+      "note": "WLFI 暴跌触发 USD1 周末急砸至 0.94 区间，果断在 Gate 恐慌盘抄底",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:USD1USDT",
+          "code": "binance:spot:USD1USDT",
+          "symbol": "USD1USDT",
+          "label": "USD1USDT（币安现货日线）",
+          "start_s": 1791936000,
+          "end_s": 1795910400,
+          "bar_count": 47,
+          "candle_date": "2026-11-28",
+          "candle_time_s": 1795824000,
+          "speak_price": 0.99904,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:binance:futures:WLFIUSDT",
+          "code": "binance:futures:WLFIUSDT",
+          "symbol": "WLFIUSDT",
+          "label": "WLFIUSDT（币安永续日线）",
+          "start_s": 1791936000,
+          "end_s": 1795910400,
+          "bar_count": 47,
+          "candle_date": "2026-11-28",
+          "candle_time_s": 1795824000,
+          "speak_price": 0.01688,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-282",
@@ -110,7 +224,51 @@
       "camp-01"
     ],
     "local_images": [],
-    "text": "WLFI暴跌 得知自己仓位被adl后\n刚刚顶着负溢价0.997均价卖了自己一大半USD1。嗯 相当于变相做空了点USD1\n\n最终这个稳定币项目这次依然99%概率没事，但现在是周末+深熊，它暴雷的预期会被人炒作\n\n然后又是之前周末稳定币脱锚fud老节目老套路：\n-周末出利空》挤兑〉做市商库存见底\n- 推特timeline上一大堆人找出什么阿猫阿狗新闻说它要跑路\n- 币价因为集体恐慌脱锚到0.9x\n\n然后下周一周二慢慢恢复"
+    "text": "WLFI暴跌 得知自己仓位被adl后\n刚刚顶着负溢价0.997均价卖了自己一大半USD1。嗯 相当于变相做空了点USD1\n\n最终这个稳定币项目这次依然99%概率没事，但现在是周末+深熊，它暴雷的预期会被人炒作\n\n然后又是之前周末稳定币脱锚fud老节目老套路：\n-周末出利空》挤兑〉做市商库存见底\n- 推特timeline上一大堆人找出什么阿猫阿狗新闻说它要跑路\n- 币价因为集体恐慌脱锚到0.9x\n\n然后下周一周二慢慢恢复",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "0.997 先卖大半 USD1 避险",
+      "time_cn": "2026-11-28 14:44",
+      "note": "WLFI 急挫触发 ADL 后先顶着 0.997 负溢价卖出大半 USD1 变相做空防 FUD",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:USD1USDT",
+          "code": "binance:spot:USD1USDT",
+          "symbol": "USD1USDT",
+          "label": "USD1USDT（币安现货日线）",
+          "start_s": 1791936000,
+          "end_s": 1795910400,
+          "bar_count": 47,
+          "candle_date": "2026-11-28",
+          "candle_time_s": 1795824000,
+          "speak_price": 0.99904,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:binance:futures:WLFIUSDT",
+          "code": "binance:futures:WLFIUSDT",
+          "symbol": "WLFIUSDT",
+          "label": "WLFIUSDT（币安永续日线）",
+          "start_s": 1791936000,
+          "end_s": 1795910400,
+          "bar_count": 47,
+          "candle_date": "2026-11-28",
+          "candle_time_s": 1795824000,
+          "speak_price": 0.01688,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-280",
@@ -135,7 +293,33 @@
       "images/tg_photo_60_28-11-2026_08-49-21.jpg",
       "images/tg_photo_61_28-11-2026_08-49-21.jpg"
     ],
-    "text": "想了想还是透露一下，我上次买的那 10 个币，都是有币安合约的 memecoin，且我选币的标准一定是尽可能的主观的选【不会被币安下架合约】的【2024-2025期间曾经表现出色】的全流通meme币（曾经人们的白月光，但TRUMP这种源源不断解锁的不会买）。\n币安合约无法交易的memecoin没有任何价值 币安合约无法交易的memecoin没有任何价值 币安合约无法交易的memecoin没有任何价值\n\n做出这些选择是基于这个逻辑：\n- 目前论加密资产中最惨的资产是什么？其实是 meme coin。如果看 meme coin 和 ETH 的 FDV 占比比例，就可看出 meme coin 现在处于历史上\n（其实也就他妈2023可以刻舟求剑😂）\n一个被低估的区间。\n\n而买有币安合约、且尽可能选不会被币安下架的小市值品种，则相当于买一份下跌空间有限、但上涨空间无限的看涨期权。我分散成10个买也是防止其中几个出现黑天鹅被币安交易所下架->变得一文不值，也是不知道自己买的哪个会归零哪个会起飞，只能买一篮子了。\n\n其实那天之后我自己又额外加仓了一些，目前我的 meme coin 持仓已经占我总资产的 2.5% 左右。对于我这样一个谨慎的人来说，已经可以说我是极度看涨 meme coin 了。这篮子小币我会尽量拿得久一点，只要不出现被币安交易所或其他重要定价所下架这种偏差状况，我就会一直持有到下一轮牛市。\n\n这个判断基于4点：\n\n1. 一切的前提是下一轮加密市场牛市依然存在\n2. 等牛市来了，甭管核心主题是什么，meme coin 一定也是中后期会被轮动到的板块\n3. 我肯定不会想着下一轮“创新高了再卖”，而是等下一轮 meme coin 和主流币的比值再次来到2025牛市 1/3 或者 1/2 的水平，我就会退出。当然到时候会有各种指标（比如 meme coin资金费率、社交媒体情绪等信号）辅助我若见到过热场景会考虑提前退出\n——————————\n风险和利益披露：\n- 以上发言基于我个人利益，我已经披露了我有持仓，我也只配置了我总资产的2.5%，我这个bag全亏完了对我毫无影响是我愿意输掉赌一赌的钱。\n- 你买入一定会给我抬轿子\n- memecoin这种超高风险资产 没有任何托底 我所谓的“其底层价值” 是指其【交易所market access的上市壳价值+上一轮牛市积累的“人民心中的上一轮价值锚点”】，而不代表它真实价值。（😉提前打了这么多声明 应该不会再挨黑子骂了吧？）"
+    "text": "想了想还是透露一下，我上次买的那 10 个币，都是有币安合约的 memecoin，且我选币的标准一定是尽可能的主观的选【不会被币安下架合约】的【2024-2025期间曾经表现出色】的全流通meme币（曾经人们的白月光，但TRUMP这种源源不断解锁的不会买）。\n币安合约无法交易的memecoin没有任何价值 币安合约无法交易的memecoin没有任何价值 币安合约无法交易的memecoin没有任何价值\n\n做出这些选择是基于这个逻辑：\n- 目前论加密资产中最惨的资产是什么？其实是 meme coin。如果看 meme coin 和 ETH 的 FDV 占比比例，就可看出 meme coin 现在处于历史上\n（其实也就他妈2023可以刻舟求剑😂）\n一个被低估的区间。\n\n而买有币安合约、且尽可能选不会被币安下架的小市值品种，则相当于买一份下跌空间有限、但上涨空间无限的看涨期权。我分散成10个买也是防止其中几个出现黑天鹅被币安交易所下架->变得一文不值，也是不知道自己买的哪个会归零哪个会起飞，只能买一篮子了。\n\n其实那天之后我自己又额外加仓了一些，目前我的 meme coin 持仓已经占我总资产的 2.5% 左右。对于我这样一个谨慎的人来说，已经可以说我是极度看涨 meme coin 了。这篮子小币我会尽量拿得久一点，只要不出现被币安交易所或其他重要定价所下架这种偏差状况，我就会一直持有到下一轮牛市。\n\n这个判断基于4点：\n\n1. 一切的前提是下一轮加密市场牛市依然存在\n2. 等牛市来了，甭管核心主题是什么，meme coin 一定也是中后期会被轮动到的板块\n3. 我肯定不会想着下一轮“创新高了再卖”，而是等下一轮 meme coin 和主流币的比值再次来到2025牛市 1/3 或者 1/2 的水平，我就会退出。当然到时候会有各种指标（比如 meme coin资金费率、社交媒体情绪等信号）辅助我若见到过热场景会考虑提前退出\n——————————\n风险和利益披露：\n- 以上发言基于我个人利益，我已经披露了我有持仓，我也只配置了我总资产的2.5%，我这个bag全亏完了对我毫无影响是我愿意输掉赌一赌的钱。\n- 你买入一定会给我抬轿子\n- memecoin这种超高风险资产 没有任何托底 我所谓的“其底层价值” 是指其【交易所market access的上市壳价值+上一轮牛市积累的“人民心中的上一轮价值锚点”】，而不代表它真实价值。（😉提前打了这么多声明 应该不会再挨黑子骂了吧？）",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "2.5% 买 10 只白月光 Meme",
+      "time_cn": "2026-11-28 08:49",
+      "note": "公开 10 只全流通币安合约白月光 Meme 选币逻辑，仓位提至 2.5%",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1789344000,
+          "end_s": 1795910400,
+          "bar_count": 77,
+          "candle_date": "2026-11-28",
+          "candle_time_s": 1795824000,
+          "speak_price": 59340.8,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": 1794614400,
+          "hl_end_s": 1795824000,
+          "hl_label": "深熊急跌窗口",
+          "hl_pct": -7.47
+        }
+      ]
+    }
   },
   {
     "id": "tg-279",
@@ -157,7 +341,33 @@
       "camp-02"
     ],
     "local_images": [],
-    "text": "又打了自己2%的子弹，分散着买了10个币安合约上的小币，但这次买的名单是人们现在很少关注的品类，我愿意拿1-2年等下一轮牛市的梦想仓。之后一周内会TWAP换成现货\n这次没有买任何大币 大币是靠梦想支撑没有底的 小币反而有自己的流动性价值老虎机价值"
+    "text": "又打了自己2%的子弹，分散着买了10个币安合约上的小币，但这次买的名单是人们现在很少关注的品类，我愿意拿1-2年等下一轮牛市的梦想仓。之后一周内会TWAP换成现货\n这次没有买任何大币 大币是靠梦想支撑没有底的 小币反而有自己的流动性价值老虎机价值",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "打 2% 子弹买 10 只小币",
+      "time_cn": "2026-11-25 14:48",
+      "note": "用 2% 资金分散买 10 只币安合约小币，计划 TWAP 转现货长拿 1–2 年",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1789084800,
+          "end_s": 1795910400,
+          "bar_count": 80,
+          "candle_date": "2026-11-25",
+          "candle_time_s": 1795564800,
+          "speak_price": 60429.9,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": 1794355200,
+          "hl_end_s": 1795564800,
+          "hl_label": "深熊下跌窗口",
+          "hl_pct": -18.32
+        }
+      ]
+    }
   },
   {
     "id": "tg-278",
@@ -179,7 +389,51 @@
       "camp-03"
     ],
     "local_images": [],
-    "text": "吸取2025.4那次操作的教训，接下来我要践行我的另一个原则“买到了优质资产的便宜筹码就拿的久点”\n这次我买的各种硬件股会持有几个月-一两年，不会现在早早的就卖掉\n\n现在刻舟求剑就是Agent时代=加密的2021.5.19 最狂暴的2021.10还没有来\n\n等几个月/1年后下一次人们再喊“永远缺硬件 硬件无周期了” 我才会卖"
+    "text": "吸取2025.4那次操作的教训，接下来我要践行我的另一个原则“买到了优质资产的便宜筹码就拿的久点”\n这次我买的各种硬件股会持有几个月-一两年，不会现在早早的就卖掉\n\n现在刻舟求剑就是Agent时代=加密的2021.5.19 最狂暴的2021.10还没有来\n\n等几个月/1年后下一次人们再喊“永远缺硬件 硬件无周期了” 我才会卖",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "硬件股便宜筹码长拿 1–2 年",
+      "time_cn": "2026-11-23 22:47",
+      "note": "吸取 2025.4 卖飞教训，本轮抄底的 SK 海力士等硬件股准备长拿数月至两年",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:000660.KS",
+          "code": "yfinance:equity:000660.KS",
+          "symbol": "000660.KS",
+          "label": "SK 海力士 000660.KS（韩股日线）",
+          "start_s": 1789948800,
+          "end_s": 1795737600,
+          "bar_count": 46,
+          "candle_date": "2026-11-23",
+          "candle_time_s": 1795392000,
+          "speak_price": 1085000.0,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": 1793664000,
+          "hl_end_s": 1795392000,
+          "hl_label": "硬件回调筑底区",
+          "hl_pct": -22.39
+        },
+        {
+          "chart_key": "daily:yfinance:equity:MU",
+          "code": "yfinance:equity:MU",
+          "symbol": "MU",
+          "label": "MU 美光科技（美股日线）",
+          "start_s": 1789948800,
+          "end_s": 1795737600,
+          "bar_count": 49,
+          "candle_date": "2026-11-23",
+          "candle_time_s": 1795392000,
+          "speak_price": 707.7,
+          "post_7d_pct": null,
+          "post_30d_pct": null,
+          "hl_start_s": 1793664000,
+          "hl_end_s": 1795392000,
+          "hl_label": "硬件回调筑底区",
+          "hl_pct": -17.24
+        }
+      ]
+    }
   },
   {
     "id": "tg-277",
@@ -201,7 +455,51 @@
       "camp-02"
     ],
     "local_images": [],
-    "text": "今天又打掉了3%的子弹\n现金还剩87%😂\n对市场已经是极度乐观极度看涨 有一种极度兴奋的感觉\n盯着K线的时候多巴胺分泌旺盛 总是要告诫自己管住自己“慢慢来” 等待更好的击球区打更多子弹\n\n期待市场给更好的机会\n\n我的判断是：这就是一次类似2021.5加密市场的“行业基本面没坏 但市场需要去杠杆”的回调。\n\n之后如果QQQ能再跌5-10%我会把子弹打到20%这样子，跌10-20%那就是30-40%仓位\n\n再乐观我永远不会把我的现金打完的，除非遇到2008/2020/2022那种QQQ高位回调超过40-50%/全球所有资产大折扣才会考虑，杠杆更是这辈子不可能碰一下"
+    "text": "今天又打掉了3%的子弹\n现金还剩87%😂\n对市场已经是极度乐观极度看涨 有一种极度兴奋的感觉\n盯着K线的时候多巴胺分泌旺盛 总是要告诫自己管住自己“慢慢来” 等待更好的击球区打更多子弹\n\n期待市场给更好的机会\n\n我的判断是：这就是一次类似2021.5加密市场的“行业基本面没坏 但市场需要去杠杆”的回调。\n\n之后如果QQQ能再跌5-10%我会把子弹打到20%这样子，跌10-20%那就是30-40%仓位\n\n再乐观我永远不会把我的现金打完的，除非遇到2008/2020/2022那种QQQ高位回调超过40-50%/全球所有资产大折扣才会考虑，杠杆更是这辈子不可能碰一下",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "再打 3% 子弹 · 现金剩 87%",
+      "time_cn": "2026-11-21 05:34",
+      "note": "定性为类似 2021.5 去杠杆回调，再打 3% 子弹并规划 QQQ 续跌加仓梯度",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1789948800,
+          "end_s": 1795910400,
+          "bar_count": 70,
+          "candle_date": "2026-11-20",
+          "candle_time_s": 1795132800,
+          "speak_price": 58915.0,
+          "post_7d_pct": 1.66,
+          "post_30d_pct": null,
+          "hl_start_s": 1793923200,
+          "hl_end_s": 1795132800,
+          "hl_label": "去杠杆回调区",
+          "hl_pct": -22.29
+        },
+        {
+          "chart_key": "daily:yfinance:equity:QQQ",
+          "code": "yfinance:equity:QQQ",
+          "symbol": "QQQ",
+          "label": "QQQ 纳指100（美股日线）",
+          "start_s": 1789948800,
+          "end_s": 1795737600,
+          "bar_count": 49,
+          "candle_date": "2026-11-20",
+          "candle_time_s": 1795132800,
+          "speak_price": 608.45,
+          "post_7d_pct": 6.99,
+          "post_30d_pct": null,
+          "hl_start_s": 1793923200,
+          "hl_end_s": 1795132800,
+          "hl_label": "去杠杆回调区",
+          "hl_pct": -7.26
+        }
+      ]
+    }
   },
   {
     "id": "tg-276",
@@ -219,9 +517,55 @@
     "qualityTier": "B",
     "dryScore": 66,
     "shortNote": "减少播报以维持战略定力",
-    "campIds": [],
+    "campIds": [
+      "camp-02"
+    ],
     "local_images": [],
-    "text": "目前买的挺够了，统计了一下过去的两个星期里的下跌中已经使用了自己大概10%的现金子弹抄底资产和卖近月put\n\n接下来我倾向于减少公布自己交易的频率，，不用每笔交易都给自己播报一下\n\n我的战略本来就和别人非常不一样，整个2026年一直留着85-90%的资产在现金里、也当然错过了之前轰轰烈烈的科技股行情。遇到现在这样的大打折自然是兴奋的很，很容易自己小买点——》写出煽动性的文字——》让读者跟着买+把我自己的操作也写变形了，但我的操作其实只匹配我的大资金大周期战略，目标是未来3年能实现年化20%的增长\n\n下次我会倾向于类似美股机构的13f那样，只遇到市场大事情发生时买完之后再集中公布一次自己买了什么。"
+    "text": "目前买的挺够了，统计了一下过去的两个星期里的下跌中已经使用了自己大概10%的现金子弹抄底资产和卖近月put\n\n接下来我倾向于减少公布自己交易的频率，，不用每笔交易都给自己播报一下\n\n我的战略本来就和别人非常不一样，整个2026年一直留着85-90%的资产在现金里、也当然错过了之前轰轰烈烈的科技股行情。遇到现在这样的大打折自然是兴奋的很，很容易自己小买点——》写出煽动性的文字——》让读者跟着买+把我自己的操作也写变形了，但我的操作其实只匹配我的大资金大周期战略，目标是未来3年能实现年化20%的增长\n\n下次我会倾向于类似美股机构的13f那样，只遇到市场大事情发生时买完之后再集中公布一次自己买了什么。",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "两周下跌打 10% 子弹抄底+卖 PUT",
+      "time_cn": "2026-11-19 04:50",
+      "note": "统计过去两周下跌已动用约 10% 现金子弹抄底资产与卖近月 PUT，整体保留 85–90% 现金",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1789776000,
+          "end_s": 1795910400,
+          "bar_count": 72,
+          "candle_date": "2026-11-18",
+          "candle_time_s": 1794960000,
+          "speak_price": 63036.8,
+          "post_7d_pct": -4.14,
+          "post_30d_pct": null,
+          "hl_start_s": 1793750400,
+          "hl_end_s": 1794960000,
+          "hl_label": "过去两周下跌区间",
+          "hl_pct": -21.66
+        },
+        {
+          "chart_key": "daily:yfinance:equity:QQQ",
+          "code": "yfinance:equity:QQQ",
+          "symbol": "QQQ",
+          "label": "QQQ 纳指100（美股日线）",
+          "start_s": 1789948800,
+          "end_s": 1795737600,
+          "bar_count": 49,
+          "candle_date": "2026-11-18",
+          "candle_time_s": 1794960000,
+          "speak_price": 659.51,
+          "post_7d_pct": -3.88,
+          "post_30d_pct": null,
+          "hl_start_s": 1793750400,
+          "hl_end_s": 1794960000,
+          "hl_label": "过去两周下跌区间",
+          "hl_pct": -4.69
+        }
+      ]
+    }
   },
   {
     "id": "tg-275",
@@ -260,12 +604,56 @@
     "dryScore": 30,
     "shortNote": "",
     "campIds": [
-      "camp-03"
+      "camp-05"
     ],
     "local_images": [
       "images/tg_photo_59_18-11-2026_09-54-01.jpg"
     ],
-    "text": "买入了额外的200万美元的中国创业板指数\n不慌 没啥好怕的 现在就是下手的好时候\n目前总A股持仓有6M了，一大半是创业板指数"
+    "text": "买入了额外的200万美元的中国创业板指数\n不慌 没啥好怕的 现在就是下手的好时候\n目前总A股持仓有6M了，一大半是创业板指数",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "加仓 $2M 创业板 · A股达 $6M",
+      "time_cn": "2026-11-18 09:54",
+      "note": "逆势加仓 200 万美元中国创业板指数，A 股总仓位增至 600 万美元",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:159915.SZ",
+          "code": "yfinance:equity:159915.SZ",
+          "symbol": "159915.SZ",
+          "label": "创业板 ETF 159915.SZ（A股日线）",
+          "start_s": 1788480000,
+          "end_s": 1795737600,
+          "bar_count": 55,
+          "candle_date": "2026-11-18",
+          "candle_time_s": 1794960000,
+          "speak_price": 2.328,
+          "post_7d_pct": -5.54,
+          "post_30d_pct": null,
+          "hl_start_s": 1793750400,
+          "hl_end_s": 1794960000,
+          "hl_label": "近两周 A 股回调区",
+          "hl_pct": -9.1
+        },
+        {
+          "chart_key": "daily:yfinance:equity:510300.SS",
+          "code": "yfinance:equity:510300.SS",
+          "symbol": "510300.SS",
+          "label": "沪深300 ETF 510300.SS（A股日线）",
+          "start_s": 1788480000,
+          "end_s": 1795737600,
+          "bar_count": 55,
+          "candle_date": "2026-11-18",
+          "candle_time_s": 1794960000,
+          "speak_price": 4.058,
+          "post_7d_pct": -2.17,
+          "post_30d_pct": null,
+          "hl_start_s": 1793750400,
+          "hl_end_s": 1794960000,
+          "hl_label": "近两周 A 股回调区",
+          "hl_pct": -2.8
+        }
+      ]
+    }
   },
   {
     "id": "tg-273",
@@ -283,11 +671,35 @@
     "qualityTier": "B",
     "dryScore": 56,
     "shortNote": "",
-    "campIds": [
-      "camp-03"
-    ],
+    "campIds": [],
     "local_images": [],
-    "text": "也买了合计40万U的GRAM币 @1.03均价做长期投资，未来一周内都会换成现货然后去链上质押\n裸持有现货而不质押 或 在交易所里质押都=损失每年10%+的质押利息\n- Durov在被法国刑警找了之后，Telegram的IPO计划预期会搁置数年。在这期间Telegram的财务窗口需要靠GRAM来修补，Durov有很强意愿把GRAM实打实的赋能做好。看他TG频道 @durov 就知道他是真的在办事，Telegram和GRAM的绑定在加强。\n- GRAM目前币价低迷，Telegram官方已经很久没有卖出GRAM币，变相说明目前的币价让他们感到不值得卖\n\n非财务建议，DYOR"
+    "text": "也买了合计40万U的GRAM币 @1.03均价做长期投资，未来一周内都会换成现货然后去链上质押\n裸持有现货而不质押 或 在交易所里质押都=损失每年10%+的质押利息\n- Durov在被法国刑警找了之后，Telegram的IPO计划预期会搁置数年。在这期间Telegram的财务窗口需要靠GRAM来修补，Durov有很强意愿把GRAM实打实的赋能做好。看他TG频道 @durov 就知道他是真的在办事，Telegram和GRAM的绑定在加强。\n- GRAM目前币价低迷，Telegram官方已经很久没有卖出GRAM币，变相说明目前的币价让他们感到不值得卖\n\n非财务建议，DYOR",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "40 万 U @1.03 买 GRAM 质押",
+      "time_cn": "2026-11-18 07:01",
+      "note": "1.03 均价买入 40 万 U GRAM（原 TON 升级迁移）并转链上质押赚 10%+ 年化利息",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:GRAMUSDT",
+          "code": "binance:futures:GRAMUSDT",
+          "symbol": "GRAMUSDT",
+          "label": "GRAMUSDT / 原 TON（币安永续日线）",
+          "start_s": 1788393600,
+          "end_s": 1795910400,
+          "bar_count": 88,
+          "candle_date": "2026-11-17",
+          "candle_time_s": 1794873600,
+          "speak_price": 1.076,
+          "post_7d_pct": -13.38,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-272",
@@ -311,7 +723,33 @@
     "local_images": [
       "images/tg_photo_58_18-11-2026_00-15-34.jpg"
     ],
-    "text": "买入了$1m的SKHYNIX做数月-一两年级别的长期投资，入场价格差不多108万韩元/股，明天韩股开盘了会去换成正股而非持有永续合约（永续资费年化10%+非常不划算）\n\n- 即使按照最悲观的场景算（按照接下来每个季度业绩下降10%，直到降低到2026Q2 一半的业绩水平），它合理估价也有130万韩元 （per claude）\n\n- 咱现在抄的是之前很多人的菊花底 留那么多现金就是等这种时候抄人菊花的 现在终于到了可以逐步出手的时机，还是期待全球各种市场给更多好机会。最近会考虑打出自己5-10%的现金弹药，skhynix这笔就是其中之一。若nasdaq继续下跌5-10%则会打自己20-30%的弹药。\n\n养兵千日用兵一时 到了用兵的时候不会犹豫不会心疼（毕竟已经是比很多人以及各种野鸡估值机构便宜很多的价格买到菊花底）"
+    "text": "买入了$1m的SKHYNIX做数月-一两年级别的长期投资，入场价格差不多108万韩元/股，明天韩股开盘了会去换成正股而非持有永续合约（永续资费年化10%+非常不划算）\n\n- 即使按照最悲观的场景算（按照接下来每个季度业绩下降10%，直到降低到2026Q2 一半的业绩水平），它合理估价也有130万韩元 （per claude）\n\n- 咱现在抄的是之前很多人的菊花底 留那么多现金就是等这种时候抄人菊花的 现在终于到了可以逐步出手的时机，还是期待全球各种市场给更多好机会。最近会考虑打出自己5-10%的现金弹药，skhynix这笔就是其中之一。若nasdaq继续下跌5-10%则会打自己20-30%的弹药。\n\n养兵千日用兵一时 到了用兵的时候不会犹豫不会心疼（毕竟已经是比很多人以及各种野鸡估值机构便宜很多的价格买到菊花底）",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "$1M @108万韩元买 SK 海力士",
+      "time_cn": "2026-11-18 00:15",
+      "note": "108 万韩元建仓 100 万美元 SK 海力士并换正股避开高永续资费",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:000660.KS",
+          "code": "yfinance:equity:000660.KS",
+          "symbol": "000660.KS",
+          "label": "SK 海力士 000660.KS（韩股日线）",
+          "start_s": 1788393600,
+          "end_s": 1795737600,
+          "bar_count": 58,
+          "candle_date": "2026-11-17",
+          "candle_time_s": 1794873600,
+          "speak_price": 1098000.0,
+          "post_7d_pct": 5.46,
+          "post_30d_pct": null,
+          "hl_start_s": 1793664000,
+          "hl_end_s": 1794873600,
+          "hl_label": "海力士回调区",
+          "hl_pct": -21.46
+        }
+      ]
+    }
   },
   {
     "id": "tg-271",
@@ -333,7 +771,33 @@
       "camp-04"
     ],
     "local_images": [],
-    "text": "已退出。最终基本没赚😂\n但最近会卖出更多180天内到期的NVDA 100-110的put"
+    "text": "已退出。最终基本没赚😂\n但最近会卖出更多180天内到期的NVDA 100-110的put",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "NVDA 微盈退出转卖 100–110 PUT",
+      "time_cn": "2026-11-13 23:39",
+      "note": "平掉剩余 NVDA 多仓，转为卖出 180 天到期 100–110 深度虚值 PUT",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:NVDA",
+          "code": "yfinance:equity:NVDA",
+          "symbol": "NVDA",
+          "label": "NVDA 英伟达（美股日线）",
+          "start_s": 1789344000,
+          "end_s": 1795737600,
+          "bar_count": 54,
+          "candle_date": "2026-11-13",
+          "candle_time_s": 1794528000,
+          "speak_price": 162.85,
+          "post_7d_pct": -22.92,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-270",
@@ -355,7 +819,51 @@
       "camp-05"
     ],
     "local_images": [],
-    "text": "中际旭创原价退出了一大半了。哎这笔交易太傻逼了。看是看准了，但当时只是为了缺人民币而买“同板块里的高beta”，把币圈的经验（抄底要买人们信仰强的大盘币）带入了A股，然后被干了。\n真操蛋，下次还是买指数\n后来加的350万人民币的科创板etf都+15%了。"
+    "text": "中际旭创原价退出了一大半了。哎这笔交易太傻逼了。看是看准了，但当时只是为了缺人民币而买“同板块里的高beta”，把币圈的经验（抄底要买人们信仰强的大盘币）带入了A股，然后被干了。\n真操蛋，下次还是买指数\n后来加的350万人民币的科创板etf都+15%了。",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "中际旭创原价退出 · 反思只买指数",
+      "time_cn": "2026-11-12 10:15",
+      "note": "中际旭创原价退大半，对比指数大涨反思 A 股应买宽基而非赌高 Beta 个股",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:300308.SZ",
+          "code": "yfinance:equity:300308.SZ",
+          "symbol": "300308.SZ",
+          "label": "中际旭创 300308.SZ（A股日线）",
+          "start_s": 1788134400,
+          "end_s": 1795737600,
+          "bar_count": 59,
+          "candle_date": "2026-11-12",
+          "candle_time_s": 1794441600,
+          "speak_price": 508.9,
+          "post_7d_pct": -19.75,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:yfinance:equity:159915.SZ",
+          "code": "yfinance:equity:159915.SZ",
+          "symbol": "159915.SZ",
+          "label": "创业板 ETF 159915.SZ（A股日线）",
+          "start_s": 1788134400,
+          "end_s": 1795737600,
+          "bar_count": 59,
+          "candle_date": "2026-11-12",
+          "candle_time_s": 1794441600,
+          "speak_price": 2.524,
+          "post_7d_pct": -8.56,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-269",
@@ -379,7 +887,33 @@
     "local_images": [
       "images/tg_photo_57_12-11-2026_10-12-23.jpg"
     ],
-    "text": "先平了一半@160.3，剩下的一半继续拿拿 赌一波美股开盘反转, 逻辑挺简单：市场已经为【黄仁勋出轨】定价的太厉害了，且不说人家不一定被开除\n主要败笔是我看到手机监控响了到开仓耗时太久，下次考虑自动化这种操作"
+    "text": "先平了一半@160.3，剩下的一半继续拿拿 赌一波美股开盘反转, 逻辑挺简单：市场已经为【黄仁勋出轨】定价的太厉害了，且不说人家不一定被开除\n主要败笔是我看到手机监控响了到开仓耗时太久，下次考虑自动化这种操作",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "NVDA @160.3 先平半仓锁利",
+      "time_cn": "2026-11-12 10:12",
+      "note": "160.3 止盈半仓 NVDA，反思手机手动看警报下单速度太慢",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:NVDA",
+          "code": "yfinance:equity:NVDA",
+          "symbol": "NVDA",
+          "label": "NVDA 英伟达（美股日线）",
+          "start_s": 1789344000,
+          "end_s": 1795737600,
+          "bar_count": 54,
+          "candle_date": "2026-11-11",
+          "candle_time_s": 1794355200,
+          "speak_price": 173.73,
+          "post_7d_pct": -13.11,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-268",
@@ -401,7 +935,33 @@
     "local_images": [
       "images/tg_photo_56_12-11-2026_06-37-56.jpg"
     ],
-    "text": "很烦的是我刚刚看到监控掏出手机操作太晚了，当时币安合约价格最低跌到153"
+    "text": "很烦的是我刚刚看到监控掏出手机操作太晚了，当时币安合约价格最低跌到153",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "复盘 NVDA 急跌最低触 153",
+      "time_cn": "2026-11-12 06:37",
+      "note": "复盘突发传闻砸穿 153 时的盘口入场时机与延迟痛点",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:NVDA",
+          "code": "yfinance:equity:NVDA",
+          "symbol": "NVDA",
+          "label": "NVDA 英伟达（美股日线）",
+          "start_s": 1789344000,
+          "end_s": 1795737600,
+          "bar_count": 54,
+          "candle_date": "2026-11-11",
+          "candle_time_s": 1794355200,
+          "speak_price": 173.73,
+          "post_7d_pct": -13.11,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-267",
@@ -425,7 +985,33 @@
     "local_images": [
       "images/tg_photo_55_12-11-2026_06-32-05.jpg"
     ],
-    "text": "没啥好说的，已long误跟"
+    "text": "没啥好说的，已long误跟",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "突发急跌果断做多 NVDA",
+      "time_cn": "2026-11-12 06:32",
+      "note": "盘外突发传闻砸盘瞬间入场做多 NVDA，明言勿跟单",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:NVDA",
+          "code": "yfinance:equity:NVDA",
+          "symbol": "NVDA",
+          "label": "NVDA 英伟达（美股日线）",
+          "start_s": 1789344000,
+          "end_s": 1795737600,
+          "bar_count": 54,
+          "candle_date": "2026-11-11",
+          "candle_time_s": 1794355200,
+          "speak_price": 173.73,
+          "post_7d_pct": -13.11,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-266",
@@ -447,7 +1033,51 @@
       "camp-06"
     ],
     "local_images": [],
-    "text": "幸好当时平了😂😂😂\n准备看看等这波iv能不能创新高之后再卖。\n\n目前MU已经跌回了7月末的底价、SNDK创新低了\n不过我不太喜欢在“二探”的时候抄底，因为这个时候太多人上车且人们已经被“玩弄”了一次 这次反弹力度会变薄弱。除非给到更急、更“超出市场普遍意料”的折扣"
+    "text": "幸好当时平了😂😂😂\n准备看看等这波iv能不能创新高之后再卖。\n\n目前MU已经跌回了7月末的底价、SNDK创新低了\n不过我不太喜欢在“二探”的时候抄底，因为这个时候太多人上车且人们已经被“玩弄”了一次 这次反弹力度会变薄弱。除非给到更急、更“超出市场普遍意料”的折扣",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "MU 跌回 7 月底价 · 谨慎二探",
+      "time_cn": "2026-11-05 23:28",
+      "note": "庆幸 8 月高点早平 PUT，指出 MU 回踩前低、SNDK 破新低时不宜轻率接二探",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:MU",
+          "code": "yfinance:equity:MU",
+          "symbol": "MU",
+          "label": "MU 美光科技（美股日线）",
+          "start_s": 1784505600,
+          "end_s": 1795737600,
+          "bar_count": 93,
+          "candle_date": "2026-11-05",
+          "candle_time_s": 1793836800,
+          "speak_price": 656.39,
+          "post_7d_pct": 21.64,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:yfinance:equity:SNDK",
+          "code": "yfinance:equity:SNDK",
+          "symbol": "SNDK",
+          "label": "SNDK 闪迪（美股日线）",
+          "start_s": 1784505600,
+          "end_s": 1795046400,
+          "bar_count": 88,
+          "candle_date": "2026-11-05",
+          "candle_time_s": 1793836800,
+          "speak_price": 100.8037,
+          "post_7d_pct": 16.25,
+          "post_30d_pct": null,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-265",
@@ -469,7 +1099,51 @@
       "camp-05"
     ],
     "local_images": [],
-    "text": "非常期待明天A股群众们能继续恐慌抛售，然后就能梭哈了。\n我不怎么炒股，但我知道\n- 街上在血流成河\n- 很多用杠杆的家伙在被迫便宜的卖出他们的筹码\n\n这次总子弹预算的话 $20m左右吧\n我上周五已经买入\n- 中际旭创 @560 500万人民币\n- CQQQ @37.72 100万美元\n- TCEHY @49.05 100万美元\n\n其实最想买的是创业板指数 奈何我人民币太少 所以人民币资金会尽可能用来买个股\n创业板指数历史上也就2015年像最近这样快速暴跌（3个月-55%），目前这轮是四个月-44%，之后很大概率能复刻一波韩国股指7月末到8月份中旬那样的快速反弹行情。\n\n所以我真的希望、真心期待创业板指数明天能再跌个5%，那我会买$10m+，然后又能装逼成功了"
+    "text": "非常期待明天A股群众们能继续恐慌抛售，然后就能梭哈了。\n我不怎么炒股，但我知道\n- 街上在血流成河\n- 很多用杠杆的家伙在被迫便宜的卖出他们的筹码\n\n这次总子弹预算的话 $20m左右吧\n我上周五已经买入\n- 中际旭创 @560 500万人民币\n- CQQQ @37.72 100万美元\n- TCEHY @49.05 100万美元\n\n其实最想买的是创业板指数 奈何我人民币太少 所以人民币资金会尽可能用来买个股\n创业板指数历史上也就2015年像最近这样快速暴跌（3个月-55%），目前这轮是四个月-44%，之后很大概率能复刻一波韩国股指7月末到8月份中旬那样的快速反弹行情。\n\n所以我真的希望、真心期待创业板指数明天能再跌个5%，那我会买$10m+，然后又能装逼成功了",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "$20M 预算抄底 CQQQ / 中际旭创",
+      "time_cn": "2026-11-01 20:04",
+      "note": "公布 2,000 万美元港 A 股抄底预算，已买 CQQQ @37.72、TCEHY @49.05、中际旭创 @560",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:CQQQ",
+          "code": "yfinance:equity:CQQQ",
+          "symbol": "CQQQ",
+          "label": "CQQQ 中国科技 ETF（美股日线）",
+          "start_s": 1783900800,
+          "end_s": 1795737600,
+          "bar_count": 98,
+          "candle_date": "2026-10-30",
+          "candle_time_s": 1793318400,
+          "speak_price": 37.78,
+          "post_7d_pct": 6.38,
+          "post_30d_pct": null,
+          "hl_start_s": 1785456000,
+          "hl_end_s": 1793318400,
+          "hl_label": "近三个月深跌回调区",
+          "hl_pct": -24.89
+        },
+        {
+          "chart_key": "daily:yfinance:equity:300308.SZ",
+          "code": "yfinance:equity:300308.SZ",
+          "symbol": "300308.SZ",
+          "label": "中际旭创 300308.SZ（A股日线）",
+          "start_s": 1783900800,
+          "end_s": 1795737600,
+          "bar_count": 94,
+          "candle_date": "2026-10-30",
+          "candle_time_s": 1793318400,
+          "speak_price": 553.0,
+          "post_7d_pct": -18.99,
+          "post_30d_pct": null,
+          "hl_start_s": 1785456000,
+          "hl_end_s": 1793318400,
+          "hl_label": "近三个月深跌回调区",
+          "hl_pct": -38.69
+        }
+      ]
+    }
   },
   {
     "id": "tg-261",
@@ -578,7 +1252,33 @@
       "camp-07"
     ],
     "local_images": [],
-    "text": "今天还做了一个操作是：退出了我1/3的BTC头寸 @63k（用BTC/USD1永续套保）😂😂😂 确实说是不卖的但现在又要卖了\n\n我只是觉得：\n- BTC当然后面依然有牛市，就和任何金融资产一样有周期，只是它目前的叙事完全被AI给盖过了并且可预见的未来1-2年也看不到新叙事\n- BTC剩余的核心叙事=法币替代/对冲法币贬值，所以下一轮牛市当然得依靠美债出点问题/美元出点问题>驱动“cash is trash这种叙事”，但短时间内似乎看不到出这么大的问题\n- BTC的下一轮牛市的发生必然基于“美债/美元出点问题”，但它们真的出点问题之前必然会有全球资产的重新定价\n\n所以我预期我在1-3年内能以更便宜的价格（预期45-55k）把这个头寸买回来\n\n————————\n我依然保留我2/3的现货因为人生需要这种垫底资产，预防万一"
+    "text": "今天还做了一个操作是：退出了我1/3的BTC头寸 @63k（用BTC/USD1永续套保）😂😂😂 确实说是不卖的但现在又要卖了\n\n我只是觉得：\n- BTC当然后面依然有牛市，就和任何金融资产一样有周期，只是它目前的叙事完全被AI给盖过了并且可预见的未来1-2年也看不到新叙事\n- BTC剩余的核心叙事=法币替代/对冲法币贬值，所以下一轮牛市当然得依靠美债出点问题/美元出点问题>驱动“cash is trash这种叙事”，但短时间内似乎看不到出这么大的问题\n- BTC的下一轮牛市的发生必然基于“美债/美元出点问题”，但它们真的出点问题之前必然会有全球资产的重新定价\n\n所以我预期我在1-3年内能以更便宜的价格（预期45-55k）把这个头寸买回来\n\n————————\n我依然保留我2/3的现货因为人生需要这种垫底资产，预防万一",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "63k对冲退出1/3 BTC头寸",
+      "time_cn": "2026-08-14 02:18",
+      "note": "认为BTC短期缺乏新叙事，通过BTC/USD1永续套保退出1/3头寸，预期未来1-3年能在45-55k区间买回。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1781395200,
+          "end_s": 1789171200,
+          "bar_count": 91,
+          "candle_date": "2026-08-13",
+          "candle_time_s": 1786579200,
+          "speak_price": 63456.7,
+          "post_7d_pct": 15.04,
+          "post_30d_pct": 21.73,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-256",
@@ -600,7 +1300,33 @@
       "camp-06"
     ],
     "local_images": [],
-    "text": "当时卖的期权基本上已经实现80-98%利润了\n今天趁着行情暴涨我大部分已操作平仓"
+    "text": "当时卖的期权基本上已经实现80-98%利润了\n今天趁着行情暴涨我大部分已操作平仓",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "暴涨平仓 MU PUT 锁 80–98%",
+      "time_cn": "2026-08-14 02:02",
+      "note": "7 月 28 日恐慌卖出至 8 月 13 日暴涨平仓（+15.8%），仅两周半锁住 80–98% 权利金利润",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:MU",
+          "code": "yfinance:equity:MU",
+          "symbol": "MU",
+          "label": "MU 美光科技（美股日线）",
+          "start_s": 1780963200,
+          "end_s": 1791763200,
+          "bar_count": 87,
+          "candle_date": "2026-08-13",
+          "candle_time_s": 1786579200,
+          "speak_price": 949.83,
+          "post_7d_pct": 2.58,
+          "post_30d_pct": -2.72,
+          "hl_start_s": 1785196800,
+          "hl_end_s": 1786579200,
+          "hl_label": "两周半持仓收割期",
+          "hl_pct": 15.76
+        }
+      ]
+    }
   },
   {
     "id": "tg-255",
@@ -662,7 +1388,33 @@
       "camp-06"
     ],
     "local_images": [],
-    "text": "后面又加了点，现在手有点颤抖 \n类似10.11那晚打字抖抖的浑身哆嗦的感觉"
+    "text": "后面又加了点，现在手有点颤抖 \n类似10.11那晚打字抖抖的浑身哆嗦的感觉",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "恐慌极值继续加卖 MU PUT",
+      "time_cn": "2026-07-29 00:31",
+      "note": "恐慌盘中继续加码卖出深度虚值 PUT，形容手抖感堪比 10.11 当晚",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:MU",
+          "code": "yfinance:equity:MU",
+          "symbol": "MU",
+          "label": "MU 美光科技（美股日线）",
+          "start_s": 1780012800,
+          "end_s": 1790294400,
+          "bar_count": 83,
+          "candle_date": "2026-07-28",
+          "candle_time_s": 1785196800,
+          "speak_price": 820.53,
+          "post_7d_pct": 8.79,
+          "post_30d_pct": 14.0,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-248",
@@ -687,7 +1439,51 @@
       "images/tg_photo_49_28-07-2026_23-31-06.jpg",
       "images/tg_photo_50_28-07-2026_23-31-07.jpg"
     ],
-    "text": "今天卖了快$7m的PUT 100%现金备兑 其中大部分是一个月后行权\n\n 我不是什么AI专家 也不是什么期权交易员\n但我知道：\n1. 当前的存储板块的下跌至少在情绪面已经接近极限，所有厉害的交易员们都在哀嚎说自己想不到这样的行情会发生&储存股的IV在历史最高百分位。\n2. AI革命依然在继续&需求依然在继续&一个月前人们在喊的基本面并没有改变，相当于同样的商品价格一个月后打了35-50%折扣\n\n至于为什么要卖这种“很难成交的价格”而不是卖贴近目前盘面的价格———这是因为我个人不喜欢风险而喜欢稳定的钱，以一个月后到期的MU 660PUT为例，我现在卖15张=立马收获$4.7万利润，且如果一个月后MU真的跌破660&触发交割，我$1m买到的价格将是超级好的价格"
+    "text": "今天卖了快$7m的PUT 100%现金备兑 其中大部分是一个月后行权\n\n 我不是什么AI专家 也不是什么期权交易员\n但我知道：\n1. 当前的存储板块的下跌至少在情绪面已经接近极限，所有厉害的交易员们都在哀嚎说自己想不到这样的行情会发生&储存股的IV在历史最高百分位。\n2. AI革命依然在继续&需求依然在继续&一个月前人们在喊的基本面并没有改变，相当于同样的商品价格一个月后打了35-50%折扣\n\n至于为什么要卖这种“很难成交的价格”而不是卖贴近目前盘面的价格———这是因为我个人不喜欢风险而喜欢稳定的钱，以一个月后到期的MU 660PUT为例，我现在卖15张=立马收获$4.7万利润，且如果一个月后MU真的跌破660&触发交割，我$1m买到的价格将是超级好的价格",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "高 IV 全额备兑卖 $7M 存储 PUT",
+      "time_cn": "2026-07-28 23:31",
+      "note": "100% 现金备兑卖出约 700 万美元近月存储深度虚值 PUT",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:MU",
+          "code": "yfinance:equity:MU",
+          "symbol": "MU",
+          "label": "MU 美光科技（美股日线）",
+          "start_s": 1780012800,
+          "end_s": 1790294400,
+          "bar_count": 83,
+          "candle_date": "2026-07-28",
+          "candle_time_s": 1785196800,
+          "speak_price": 820.53,
+          "post_7d_pct": 8.79,
+          "post_30d_pct": 14.0,
+          "hl_start_s": 1783468800,
+          "hl_end_s": 1785196800,
+          "hl_label": "存储板块恐慌急跌区",
+          "hl_pct": -13.52
+        },
+        {
+          "chart_key": "daily:yfinance:equity:SNDK",
+          "code": "yfinance:equity:SNDK",
+          "symbol": "SNDK",
+          "label": "SNDK 闪迪（美股日线）",
+          "start_s": 1780012800,
+          "end_s": 1790294400,
+          "bar_count": 83,
+          "candle_date": "2026-07-28",
+          "candle_time_s": 1785196800,
+          "speak_price": 137.0125,
+          "post_7d_pct": 30.25,
+          "post_30d_pct": 35.48,
+          "hl_start_s": 1783468800,
+          "hl_end_s": 1785196800,
+          "hl_label": "存储板块恐慌急跌区",
+          "hl_pct": -36.54
+        }
+      ]
+    }
   },
   {
     "id": "tg-247",
@@ -773,7 +1569,33 @@
     "shortNote": "抄底只买急跌不买钝刀",
     "campIds": [],
     "local_images": [],
-    "text": "又到了一个这样连续下跌的时刻\n我知道很多人在等待我发抄底的信号，等我操作的时候我会发的。\n我依然会执行我的“抄底只买急跌” 原则，现在这样缓慢的钝刀子割肉我是不会买的 得看到比如BTC几分钟内跌3-5%这种大规模清算发生再出手。\n\n蹲不到就不买，反正赚多赚少几个钱无所谓。\n而不亏钱很重要"
+    "text": "又到了一个这样连续下跌的时刻\n我知道很多人在等待我发抄底的信号，等我操作的时候我会发的。\n我依然会执行我的“抄底只买急跌” 原则，现在这样缓慢的钝刀子割肉我是不会买的 得看到比如BTC几分钟内跌3-5%这种大规模清算发生再出手。\n\n蹲不到就不买，反正赚多赚少几个钱无所谓。\n而不亏钱很重要",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "缓慢阴跌不动手 · 只等急跌清算",
+      "time_cn": "2026-06-05 23:44",
+      "note": "重申“抄底只买急跌”纪律，缓慢钝刀子割肉绝不轻易交子弹",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1775433600,
+          "end_s": 1784505600,
+          "bar_count": 106,
+          "candle_date": "2026-06-05",
+          "candle_time_s": 1780617600,
+          "speak_price": 61022.0,
+          "post_7d_pct": 4.14,
+          "post_30d_pct": 4.25,
+          "hl_start_s": 1779408000,
+          "hl_end_s": 1780617600,
+          "hl_label": "连续阴跌区间",
+          "hl_pct": -19.19
+        }
+      ]
+    }
   },
   {
     "id": "tg-238",
@@ -836,7 +1658,33 @@
       "images/tg_photo_44_19-04-2026_23-10-27.jpg",
       "images/tg_photo_45_19-04-2026_23-10-27.jpg"
     ],
-    "text": "我的最新操作是在bitget交易所买了现货-币安交易所空了合约形成对冲。\n\n还是一样赌现货溢价之后会变高（目前现货比合约便宜0.5%）\n\n后续庄家如果真的想继续操盘，那就会把bitget现货价格拉的比合约高一大截，我就可以撸到它。\n\n庄家如果不操盘，留着这个仓位吃吃资费也挺爽"
+    "text": "我的最新操作是在bitget交易所买了现货-币安交易所空了合约形成对冲。\n\n还是一样赌现货溢价之后会变高（目前现货比合约便宜0.5%）\n\n后续庄家如果真的想继续操盘，那就会把bitget现货价格拉的比合约高一大截，我就可以撸到它。\n\n庄家如果不操盘，留着这个仓位吃吃资费也挺爽",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "RAVE现货合约对冲套利",
+      "time_cn": "2026-04-19 23:10",
+      "note": "在Bitget买入现货并在币安做空合约，博弈现货溢价扩大或赚取资金费率。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:RAVEUSDT",
+          "code": "binance:futures:RAVEUSDT",
+          "symbol": "RAVEUSDT",
+          "label": "RAVEUSDT（币安永续日线）",
+          "start_s": 1773532800,
+          "end_s": 1779148800,
+          "bar_count": 66,
+          "candle_date": "2026-04-19",
+          "candle_time_s": 1776556800,
+          "speak_price": 0.638,
+          "post_7d_pct": 42.95,
+          "post_30d_pct": -7.05,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-233",
@@ -860,7 +1708,33 @@
     "local_images": [
       "images/tg_photo_43_19-04-2026_23-08-01.jpg"
     ],
-    "text": "已止损"
+    "text": "已止损",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "RAVE赌博仓位止损",
+      "time_cn": "2026-04-19 23:08",
+      "note": "对RAVE的超高风险赌博操作触发止损。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:RAVEUSDT",
+          "code": "binance:futures:RAVEUSDT",
+          "symbol": "RAVEUSDT",
+          "label": "RAVEUSDT（币安永续日线）",
+          "start_s": 1773532800,
+          "end_s": 1779148800,
+          "bar_count": 66,
+          "candle_date": "2026-04-19",
+          "candle_time_s": 1776556800,
+          "speak_price": 0.638,
+          "post_7d_pct": 42.95,
+          "post_30d_pct": -7.05,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-232",
@@ -884,7 +1758,33 @@
     "local_images": [
       "images/tg_photo_42_19-04-2026_14-25-17.jpg"
     ],
-    "text": "买了点RAVE瞎赌博赌博：\n- 庄家链上钱包们都还没有动\n- ATH跌下来97%，历史上其他庄币都有大反弹\n\n超高风险操作，乱赌博赌博，误跟。\n我只是拿我这几天薅的价差利润来瞎赌博赌博方向\n\n止损我就设置了个X 但是暂时不能发出来 损了我会发"
+    "text": "买了点RAVE瞎赌博赌博：\n- 庄家链上钱包们都还没有动\n- ATH跌下来97%，历史上其他庄币都有大反弹\n\n超高风险操作，乱赌博赌博，误跟。\n我只是拿我这几天薅的价差利润来瞎赌博赌博方向\n\n止损我就设置了个X 但是暂时不能发出来 损了我会发",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "买入RAVE博弈超跌反弹",
+      "time_cn": "2026-04-19 14:25",
+      "note": "利用套利利润买入RAVE现货，博弈庄币在暴跌97%后的反弹。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:RAVEUSDT",
+          "code": "binance:futures:RAVEUSDT",
+          "symbol": "RAVEUSDT",
+          "label": "RAVEUSDT（币安永续日线）",
+          "start_s": 1773532800,
+          "end_s": 1779148800,
+          "bar_count": 66,
+          "candle_date": "2026-04-19",
+          "candle_time_s": 1776556800,
+          "speak_price": 0.638,
+          "post_7d_pct": 42.95,
+          "post_30d_pct": -7.05,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-231",
@@ -924,7 +1824,33 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "操他妈平早了啊"
+    "text": "操他妈平早了啊",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "平仓RAVE套利头寸",
+      "time_cn": "2026-04-18 20:11",
+      "note": "在RAVE现货溢价10%时平仓，感叹平仓过早。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:RAVEUSDT",
+          "code": "binance:futures:RAVEUSDT",
+          "symbol": "RAVEUSDT",
+          "label": "RAVEUSDT（币安永续日线）",
+          "start_s": 1773446400,
+          "end_s": 1779062400,
+          "bar_count": 66,
+          "candle_date": "2026-04-18",
+          "candle_time_s": 1776470400,
+          "speak_price": 2.92572,
+          "post_7d_pct": -68.37,
+          "post_30d_pct": -80.18,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-229",
@@ -946,7 +1872,33 @@
       "camp-08"
     ],
     "local_images": [],
-    "text": "舒服了😌 目前gate现货溢价10% 平了一大半了\n两天付出资金费成本3万U"
+    "text": "舒服了😌 目前gate现货溢价10% 平了一大半了\n两天付出资金费成本3万U",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "RAVE现货溢价10%平仓获利",
+      "time_cn": "2026-04-18 20:00",
+      "note": "RAVE现货出现10%溢价，平掉大部分套利仓位，付出约3万U资金费成本。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:RAVEUSDT",
+          "code": "binance:futures:RAVEUSDT",
+          "symbol": "RAVEUSDT",
+          "label": "RAVEUSDT（币安永续日线）",
+          "start_s": 1773446400,
+          "end_s": 1779062400,
+          "bar_count": 66,
+          "candle_date": "2026-04-18",
+          "candle_time_s": 1776470400,
+          "speak_price": 2.92572,
+          "post_7d_pct": -68.37,
+          "post_30d_pct": -80.18,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-228",
@@ -968,7 +1920,33 @@
       "camp-08"
     ],
     "local_images": [],
-    "text": "目前我还开着gate现货多45000个RAVE，币安合约空45000个RAVE 》 赌现货溢价扩大\n \n rave庄家弃盘》合约溢价=吃资费\nrave庄家继续发力》现货溢价=吃spread\n唯一的风险就是如果庄家跑路跑太快，比如几分钟里砸50%+则交易所可能会adl我的仓位，所以我也写了监控adl队列+自动减仓程序"
+    "text": "目前我还开着gate现货多45000个RAVE，币安合约空45000个RAVE 》 赌现货溢价扩大\n \n rave庄家弃盘》合约溢价=吃资费\nrave庄家继续发力》现货溢价=吃spread\n唯一的风险就是如果庄家跑路跑太快，比如几分钟里砸50%+则交易所可能会adl我的仓位，所以我也写了监控adl队列+自动减仓程序",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "RAVE跨所现货合约对冲套利",
+      "time_cn": "2026-04-16 16:33",
+      "note": "持有RAVE现货多头与币安合约空头，博弈现货溢价扩大或吃资金费，并编写了自动减仓程序应对ADL风险。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:RAVEUSDT",
+          "code": "binance:futures:RAVEUSDT",
+          "symbol": "RAVEUSDT",
+          "label": "RAVEUSDT（币安永续日线）",
+          "start_s": 1773273600,
+          "end_s": 1778889600,
+          "bar_count": 66,
+          "candle_date": "2026-04-16",
+          "candle_time_s": 1776297600,
+          "speak_price": 16.98929,
+          "post_7d_pct": -93.76,
+          "post_30d_pct": -96.46,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-227",
@@ -990,7 +1968,33 @@
       "camp-08"
     ],
     "local_images": [],
-    "text": "最近不活跃那么久，是因为：\n1. 在打游戏&旅游&好好生活 ———— 我意识到我的“美好青春年华”这个不可增值资产只剩几年了，所以在好好的花费它\n2. vibe coding ———— 自己天天用claude code和codex写东西&试东西&全自动化公司审计和资费套利，就是因为现在claude code和codex用的多了，导致我发现业务还有大量多可优化之处，现在天天优化各个地方打补丁&开拓新领域，没有时间写东西\n\n这几天的无风险套利最多的机会就是交易所之间的spread套利了，像：\n- 这几天RAVE作妖，OKX合约经常因为大户爆仓所以比币安合约溢价超过8%以上，这种情况出现了3-4次，自己随便vibe写了个套spread的程序也手动撸了几万U。\n- ARIA前几天暴跌的时候现货相较合约负溢价最大有-5%左右，后面过了几小时就变成正溢价+10%，又撸到1万多U\n\n我撸的都不多，所以也不好意思炫耀，但是通过技术从庄身上无风险撸到利润真的是太上瘾了，“成为市场摩擦者从庄家身上撸钱”有一种无形的爽感"
+    "text": "最近不活跃那么久，是因为：\n1. 在打游戏&旅游&好好生活 ———— 我意识到我的“美好青春年华”这个不可增值资产只剩几年了，所以在好好的花费它\n2. vibe coding ———— 自己天天用claude code和codex写东西&试东西&全自动化公司审计和资费套利，就是因为现在claude code和codex用的多了，导致我发现业务还有大量多可优化之处，现在天天优化各个地方打补丁&开拓新领域，没有时间写东西\n\n这几天的无风险套利最多的机会就是交易所之间的spread套利了，像：\n- 这几天RAVE作妖，OKX合约经常因为大户爆仓所以比币安合约溢价超过8%以上，这种情况出现了3-4次，自己随便vibe写了个套spread的程序也手动撸了几万U。\n- ARIA前几天暴跌的时候现货相较合约负溢价最大有-5%左右，后面过了几小时就变成正溢价+10%，又撸到1万多U\n\n我撸的都不多，所以也不好意思炫耀，但是通过技术从庄身上无风险撸到利润真的是太上瘾了，“成为市场摩擦者从庄家身上撸钱”有一种无形的爽感",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "跨所套利",
+      "time_cn": "2026-04-16 16:32",
+      "note": "利用RAVE在OKX与币安之间的价差进行无风险套利，获利数万U。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:RAVEUSDT",
+          "code": "binance:futures:RAVEUSDT",
+          "symbol": "RAVEUSDT",
+          "label": "RAVEUSDT（币安永续日线）",
+          "start_s": 1771113600,
+          "end_s": 1778889600,
+          "bar_count": 91,
+          "candle_date": "2026-04-16",
+          "candle_time_s": 1776297600,
+          "speak_price": 16.98929,
+          "post_7d_pct": -93.76,
+          "post_30d_pct": -96.46,
+          "hl_start_s": 1776038400,
+          "hl_end_s": 1776297600,
+          "hl_label": "RAVE跨所溢价套利区间",
+          "hl_pct": 111.45
+        }
+      ]
+    }
   },
   {
     "id": "tg-226",
@@ -1058,7 +2062,33 @@
     "local_images": [
       "images/tg_photo_39_05-03-2026_07-40-35.jpg"
     ],
-    "text": "由于PIPPIN资费转负，我已平仓。撸个生活费，感谢庄家的馈赠。\n\n能打赢这个局的要点总结：\n1. 如果我开的仓位很大，并且我还鼓动粉丝们去做空，那么就容易被庄狙击。所以我自己也只开了13万U仓位。并且一直强调不要让其他人上车。\n2. 我自己有足够的影响力+爆了庄家的aster菊花，让它操盘有忌惮，不能一直无限拉盘。\n3. 运气好\n\n这种属于几个月才能逮一次的机会。\n我说过没有edge的做空是世界上很危险很愚蠢的事情，我也依然这么认为。这只是我的一次瞎赌博玩玩，请勿模仿"
+    "text": "由于PIPPIN资费转负，我已平仓。撸个生活费，感谢庄家的馈赠。\n\n能打赢这个局的要点总结：\n1. 如果我开的仓位很大，并且我还鼓动粉丝们去做空，那么就容易被庄狙击。所以我自己也只开了13万U仓位。并且一直强调不要让其他人上车。\n2. 我自己有足够的影响力+爆了庄家的aster菊花，让它操盘有忌惮，不能一直无限拉盘。\n3. 运气好\n\n这种属于几个月才能逮一次的机会。\n我说过没有edge的做空是世界上很危险很愚蠢的事情，我也依然这么认为。这只是我的一次瞎赌博玩玩，请勿模仿",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "空单平仓",
+      "time_cn": "2026-03-05 07:40",
+      "note": "由于PIPPIN资费转负，已平仓13万U空单，获利了结。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:PIPPINUSDT",
+          "code": "binance:futures:PIPPINUSDT",
+          "symbol": "PIPPINUSDT",
+          "label": "PIPPINUSDT（币安永续日线）",
+          "start_s": 1767398400,
+          "end_s": 1775174400,
+          "bar_count": 91,
+          "candle_date": "2026-03-04",
+          "candle_time_s": 1772582400,
+          "speak_price": 0.35305,
+          "post_7d_pct": 2.28,
+          "post_30d_pct": -91.92,
+          "hl_start_s": 1771977600,
+          "hl_end_s": 1772582400,
+          "hl_label": "PIPPIN做空获利了结",
+          "hl_pct": -52.39
+        }
+      ]
+    }
   },
   {
     "id": "tg-221",
@@ -1128,7 +2158,33 @@
       "images/tg_photo_34_27-02-2026_01-15-03.jpg",
       "images/tg_photo_35_27-02-2026_01-15-03.jpg"
     ],
-    "text": "非常危险的一笔交易\n我用很少很少的钱做空了一点PIPPIN瞎几把玩玩，千万别跟。\n\n原因：\n-  Lighter.xyz上开大量OI操纵ARC的那个庄家昨天被lighter官方给干了，导致ARC币价暴跌。而历史上Hyperliquid操纵JELLYJELLY的那个也被干了，证明了这些“perp dex”也是在LP可能受损的情况下有中心化权限去拉闸某个币的。\n\n- 而PIPPIN在我看来是放大版的另一个ARC。目前PIPPIN庄家的操纵主战场目前是在Aster上，至于在Aster上操盘的原因也很简单：币安现在打击操纵市场，所以直接在币安用多账户操纵现在会被封号，而Aster不管，但Aster会搬运币安流动性。所以在Aster开仓操盘=币安去中心化不封号版proxy。\n目前Aster上PIPPIN的持仓是8000万U，是目前Aster上持仓量top4的币，而币安是1亿U。\nsource:\nhttps://www.asterdex.com/zh-TW/trade/pro/futures/PIPPINUSDT\n\n- 犹如ARC之于Lighter，PIPPIN何时收网完全取决于Aster交易所什么时候对它进行制裁，目前Aster已经对PIPPIN加强限制，只允许1x杠杆开仓。所以Aster显然是意识到问题了的。\n\n- 我分享出这笔交易的原因很简单，我想给它火上浇点小油，给它打一颗照明弹照亮夜空，而不是让你们来乱跟单。做空庄币是很危险的事情，越多人做空=给庄送燃料=风险越高，吃瓜看戏就好。我只是拿非常小一点钱来乱玩玩，验证我的thesis\n\n做空庄币是高风险操作，我是瞎几把玩玩，千万别跟。\n做空庄币是高风险操作，我是瞎几把玩玩，千万别跟。\n做空庄币是高风险操作，我是瞎几把玩玩，千万别跟。"
+    "text": "非常危险的一笔交易\n我用很少很少的钱做空了一点PIPPIN瞎几把玩玩，千万别跟。\n\n原因：\n-  Lighter.xyz上开大量OI操纵ARC的那个庄家昨天被lighter官方给干了，导致ARC币价暴跌。而历史上Hyperliquid操纵JELLYJELLY的那个也被干了，证明了这些“perp dex”也是在LP可能受损的情况下有中心化权限去拉闸某个币的。\n\n- 而PIPPIN在我看来是放大版的另一个ARC。目前PIPPIN庄家的操纵主战场目前是在Aster上，至于在Aster上操盘的原因也很简单：币安现在打击操纵市场，所以直接在币安用多账户操纵现在会被封号，而Aster不管，但Aster会搬运币安流动性。所以在Aster开仓操盘=币安去中心化不封号版proxy。\n目前Aster上PIPPIN的持仓是8000万U，是目前Aster上持仓量top4的币，而币安是1亿U。\nsource:\nhttps://www.asterdex.com/zh-TW/trade/pro/futures/PIPPINUSDT\n\n- 犹如ARC之于Lighter，PIPPIN何时收网完全取决于Aster交易所什么时候对它进行制裁，目前Aster已经对PIPPIN加强限制，只允许1x杠杆开仓。所以Aster显然是意识到问题了的。\n\n- 我分享出这笔交易的原因很简单，我想给它火上浇点小油，给它打一颗照明弹照亮夜空，而不是让你们来乱跟单。做空庄币是很危险的事情，越多人做空=给庄送燃料=风险越高，吃瓜看戏就好。我只是拿非常小一点钱来乱玩玩，验证我的thesis\n\n做空庄币是高风险操作，我是瞎几把玩玩，千万别跟。\n做空庄币是高风险操作，我是瞎几把玩玩，千万别跟。\n做空庄币是高风险操作，我是瞎几把玩玩，千万别跟。",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "轻仓做空",
+      "time_cn": "2026-02-27 01:15",
+      "note": "观察到PIPPIN在Aster交易所存在操纵迹象且杠杆受限，使用少量资金尝试性做空。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:PIPPINUSDT",
+          "code": "binance:futures:PIPPINUSDT",
+          "symbol": "PIPPINUSDT",
+          "label": "PIPPINUSDT（币安永续日线）",
+          "start_s": 1766880000,
+          "end_s": 1774656000,
+          "bar_count": 91,
+          "candle_date": "2026-02-26",
+          "candle_time_s": 1772064000,
+          "speak_price": 0.80943,
+          "post_7d_pct": -57.39,
+          "post_30d_pct": -93.09,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-214",
@@ -1150,7 +2206,51 @@
       "camp-10"
     ],
     "local_images": [],
-    "text": "当时看到的时候脑子里蹦出两个想法：\n想法A，啥都不说，就等更便宜的价格再捡大便宜\n想法B，抄了然后说出来。\n\n选择执行B是因为我去和一群英文交易员们聊关于USD1，发现他们都很诧异，他们不知道为什么脱锚了，\n然后我和他们说是因为华人鲸鱼们因为EricTrump删了几条关于WLFI的推文而恐慌抛售。\n他们都很兴高采烈，希望华人鲸鱼多卖一些。\n\n所以我就选择了执行想法B，不想华人们单方面的因为信息差而被猎杀。"
+    "text": "当时看到的时候脑子里蹦出两个想法：\n想法A，啥都不说，就等更便宜的价格再捡大便宜\n想法B，抄了然后说出来。\n\n选择执行B是因为我去和一群英文交易员们聊关于USD1，发现他们都很诧异，他们不知道为什么脱锚了，\n然后我和他们说是因为华人鲸鱼们因为EricTrump删了几条关于WLFI的推文而恐慌抛售。\n他们都很兴高采烈，希望华人鲸鱼多卖一些。\n\n所以我就选择了执行想法B，不想华人们单方面的因为信息差而被猎杀。",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "USD1 脱锚抄底后公开点破恐慌",
+      "time_cn": "2026-02-23 23:09",
+      "note": "USD1 盘中砸针至 0.9802 时抄底并选择公开科普 100% 合规备兑机制，加速回归锚定",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:USD1USDT",
+          "code": "binance:spot:USD1USDT",
+          "symbol": "USD1USDT",
+          "label": "USD1USDT（币安现货日线）",
+          "start_s": 1767484800,
+          "end_s": 1775260800,
+          "bar_count": 91,
+          "candle_date": "2026-02-23",
+          "candle_time_s": 1771804800,
+          "speak_price": 0.9994,
+          "post_7d_pct": 0.07,
+          "post_30d_pct": 0.03,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:binance:futures:WLFIUSDT",
+          "code": "binance:futures:WLFIUSDT",
+          "symbol": "WLFIUSDT",
+          "label": "WLFIUSDT（币安永续日线）",
+          "start_s": 1767484800,
+          "end_s": 1775260800,
+          "bar_count": 91,
+          "candle_date": "2026-02-23",
+          "candle_time_s": 1771804800,
+          "speak_price": 0.1099,
+          "post_7d_pct": -2.73,
+          "post_30d_pct": -7.19,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-212",
@@ -1175,7 +2275,33 @@
       "images/tg_photo_31_23-02-2026_21-47-36.jpg",
       "images/tg_photo_32_23-02-2026_21-47-37.jpg"
     ],
-    "text": "哪来的大傻春砸盘USD1呢？\n- 欧美法系和中国完全不同，就算真的“有事”，那也不是直接抓人冻资产，而是和众多加密案一样的和监管机构拉扯\n- USD1是完全合规的100%抵押资产，又不是算法稳定币\n\n懒得打太多字了，喜欢有人送钱"
+    "text": "哪来的大傻春砸盘USD1呢？\n- 欧美法系和中国完全不同，就算真的“有事”，那也不是直接抓人冻资产，而是和众多加密案一样的和监管机构拉扯\n- USD1是完全合规的100%抵押资产，又不是算法稳定币\n\n懒得打太多字了，喜欢有人送钱",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "看多稳定币",
+      "time_cn": "2026-02-23 21:47",
+      "note": "认为USD1是合规抵押资产，市场砸盘是送钱行为，坚定看好其回归锚定。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:USD1USDT",
+          "code": "binance:spot:USD1USDT",
+          "symbol": "USD1USDT",
+          "label": "USD1USDT（币安现货日线）",
+          "start_s": 1766620800,
+          "end_s": 1774396800,
+          "bar_count": 91,
+          "candle_date": "2026-02-23",
+          "candle_time_s": 1771804800,
+          "speak_price": 0.9994,
+          "post_7d_pct": 0.07,
+          "post_30d_pct": 0.03,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-211",
@@ -1217,7 +2343,33 @@
     "local_images": [
       "images/tg_photo_30_12-02-2026_18-11-02.jpg"
     ],
-    "text": "上文补充：什么时候才算“全球资产绝对便宜的时刻”？\n\n有一个很好的指标就是ishares新兴市场指数，相当于全球股市的“山寨币指数”\nhttps://www.tradingview.com/symbols/AMEX-EEM/\n\n过去的一年时间全球各国股市都涨疯了，EEM突破了2007和2021的水平。所以现在时候再去追，尤其是那些抱着长期投资的心态现在再去买X国股市指数的人真是脑子瓦特了。\n\n图中红色红线代表着危险区域，分别在2007/2018/2021以及当下达成\n\n绿色区域代表价值区，都是历史上的底部区间。\n\n我留着那么多现金就是为了耐心的等待下一次达到绿色区域然后在全球各类资产里疯狂扫货，可能需要等2-4年，但一定会有那一天"
+    "text": "上文补充：什么时候才算“全球资产绝对便宜的时刻”？\n\n有一个很好的指标就是ishares新兴市场指数，相当于全球股市的“山寨币指数”\nhttps://www.tradingview.com/symbols/AMEX-EEM/\n\n过去的一年时间全球各国股市都涨疯了，EEM突破了2007和2021的水平。所以现在时候再去追，尤其是那些抱着长期投资的心态现在再去买X国股市指数的人真是脑子瓦特了。\n\n图中红色红线代表着危险区域，分别在2007/2018/2021以及当下达成\n\n绿色区域代表价值区，都是历史上的底部区间。\n\n我留着那么多现金就是为了耐心的等待下一次达到绿色区域然后在全球各类资产里疯狂扫货，可能需要等2-4年，但一定会有那一天",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "EEM 破 2007/2021 高位警示",
+      "time_cn": "2026-02-12 18:11",
+      "note": "以 iShares 新兴市场 ETF (EEM) 衡量全球资产估值冷热，警示高位切勿盲目追长线",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:EEM",
+          "code": "yfinance:equity:EEM",
+          "symbol": "EEM",
+          "label": "EEM 新兴市场 ETF（美股日线）",
+          "start_s": 1753401600,
+          "end_s": 1776038400,
+          "bar_count": 180,
+          "candle_date": "2026-02-11",
+          "candle_time_s": 1770768000,
+          "speak_price": 61.56,
+          "post_7d_pct": -0.6,
+          "post_30d_pct": -7.73,
+          "hl_start_s": 1755216000,
+          "hl_end_s": 1770768000,
+          "hl_label": "新兴市场大幅上涨区",
+          "hl_pct": 23.27
+        }
+      ]
+    }
   },
   {
     "id": "tg-209",
@@ -1361,7 +2513,33 @@
       "camp-11"
     ],
     "local_images": [],
-    "text": "我其实还持有1万多个HYPE，几天前买的，已经stake了。之所以没告诉你们是因为我建仓成本价是33，感觉短期内有点贵。\n\n但是HYPE最近真的硬爆了，市场跌成这样也依然坚挺，所以现在我可以说了。\n\nHYPE的逻辑挺简单的：欧美群众起义引发的币安替代叙事 / 去中心化CME，之前也谈过了\n\n—————————\n可以预见的是在监管铁拳没有打击Hyperliquid之前，它会一直发展的很好。"
+    "text": "我其实还持有1万多个HYPE，几天前买的，已经stake了。之所以没告诉你们是因为我建仓成本价是33，感觉短期内有点贵。\n\n但是HYPE最近真的硬爆了，市场跌成这样也依然坚挺，所以现在我可以说了。\n\nHYPE的逻辑挺简单的：欧美群众起义引发的币安替代叙事 / 去中心化CME，之前也谈过了\n\n—————————\n可以预见的是在监管铁拳没有打击Hyperliquid之前，它会一直发展的很好。",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "持有1万多个HYPE并质押",
+      "time_cn": "2026-02-06 10:10",
+      "note": "建仓成本33，看好Hyperliquid作为去中心化CME的叙事，市场下跌时表现坚挺。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:HYPEUSDT",
+          "code": "binance:futures:HYPEUSDT",
+          "symbol": "HYPEUSDT",
+          "label": "HYPEUSDT（币安永续日线）",
+          "start_s": 1765152000,
+          "end_s": 1772928000,
+          "bar_count": 91,
+          "candle_date": "2026-02-06",
+          "candle_time_s": 1770336000,
+          "speak_price": 32.377,
+          "post_7d_pct": -2.51,
+          "post_30d_pct": -5.23,
+          "hl_start_s": 1769731200,
+          "hl_end_s": 1770336000,
+          "hl_label": "建仓区间",
+          "hl_pct": 5.73
+        }
+      ]
+    }
   },
   {
     "id": "tg-202",
@@ -1380,10 +2558,36 @@
     "dryScore": 30,
     "shortNote": "",
     "campIds": [
-      "camp-11"
+      "camp-13"
     ],
     "local_images": [],
-    "text": "已完全退出此仓位。\n我打这一波scalping的目标是赚点U降低我的现货持有成本，这样的话我之前抄底的300万美元现货成本已经在59k左右了。\n\n我的现货是不会卖的"
+    "text": "已完全退出此仓位。\n我打这一波scalping的目标是赚点U降低我的现货持有成本，这样的话我之前抄底的300万美元现货成本已经在59k左右了。\n\n我的现货是不会卖的",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "现货成本59k",
+      "time_cn": "2026-02-06 09:13",
+      "note": "退出波段仓位，通过scalping降低现货持有成本，300万美元现货成本约59k且不打算卖出。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:BTCUSDT",
+          "code": "binance:spot:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安现货日线）",
+          "start_s": 1765152000,
+          "end_s": 1772928000,
+          "bar_count": 91,
+          "candle_date": "2026-02-06",
+          "candle_time_s": 1770336000,
+          "speak_price": 70580.26,
+          "post_7d_pct": -2.45,
+          "post_30d_pct": -6.53,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-201",
@@ -1421,9 +2625,55 @@
     "qualityTier": "A",
     "dryScore": 78,
     "shortNote": "2032前BTC 18万与HYPE 100长期推演",
-    "campIds": [],
+    "campIds": [
+      "camp-11"
+    ],
     "local_images": [],
-    "text": "放2个没屌用的不准确的预言（我他妈能预测未来不就取代马斯克成世界首富了吗？）\n\n- BTC 2032年之前会达到18万美元\n- HYPE 2029年之前会达到100美元"
+    "text": "放2个没屌用的不准确的预言（我他妈能预测未来不就取代马斯克成世界首富了吗？）\n\n- BTC 2032年之前会达到18万美元\n- HYPE 2029年之前会达到100美元",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "长期推演 BTC 18万 / HYPE 100",
+      "time_cn": "2026-02-06 09:09",
+      "note": "2026 年 2 月深跌中发布长期周期坐标：2032 前 BTC 18 万、2029 前 HYPE 100",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1763856000,
+          "end_s": 1775520000,
+          "bar_count": 136,
+          "candle_date": "2026-02-06",
+          "candle_time_s": 1770336000,
+          "speak_price": 70544.5,
+          "post_7d_pct": -2.44,
+          "post_30d_pct": -6.54,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:binance:futures:HYPEUSDT",
+          "code": "binance:futures:HYPEUSDT",
+          "symbol": "HYPEUSDT",
+          "label": "HYPEUSDT（币安永续日线）",
+          "start_s": 1763856000,
+          "end_s": 1775520000,
+          "bar_count": 136,
+          "candle_date": "2026-02-06",
+          "candle_time_s": 1770336000,
+          "speak_price": 32.377,
+          "post_7d_pct": -2.51,
+          "post_30d_pct": -5.23,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-185",
@@ -1567,11 +2817,35 @@
     "qualityTier": "B",
     "dryScore": 56,
     "shortNote": "白银对冲与资费套利实战",
-    "campIds": [
-      "camp-11"
-    ],
+    "campIds": [],
     "local_images": [],
-    "text": "已在币安合约上完成对冲，开始吃资费收利息。\n白银并没有我想象中的类似10.11事件时的快速反弹（或者说在cme开盘时段已经出现过但我没把握好），所以我要撤退了。毕竟这是我不熟悉的领域，不敢太恋战。\n最终利润只有刚刚scalping赚的十几万美元"
+    "text": "已在币安合约上完成对冲，开始吃资费收利息。\n白银并没有我想象中的类似10.11事件时的快速反弹（或者说在cme开盘时段已经出现过但我没把握好），所以我要撤退了。毕竟这是我不熟悉的领域，不敢太恋战。\n最终利润只有刚刚scalping赚的十几万美元",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "白银 SLV 快赚十几万 U 撤退",
+      "time_cn": "2026-02-02 22:55",
+      "note": "白银反弹弱于预期且非自身熟悉领域，小赚十几万 U 后迅速对冲撤退",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:SLV",
+          "code": "yfinance:equity:SLV",
+          "symbol": "SLV",
+          "label": "SLV 白银 ETF（美股日线）",
+          "start_s": 1764806400,
+          "end_s": 1773878400,
+          "bar_count": 72,
+          "candle_date": "2026-02-02",
+          "candle_time_s": 1769990400,
+          "speak_price": 72.44,
+          "post_7d_pct": 4.97,
+          "post_30d_pct": 4.0,
+          "hl_start_s": 1769558400,
+          "hl_end_s": 1769990400,
+          "hl_label": "白银急跌异动区",
+          "hl_pct": -31.4
+        }
+      ]
+    }
   },
   {
     "id": "tg-178",
@@ -1611,7 +2885,33 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "再次对冲上了，太踏马舒服。\n剩下的250万美元slv etf拿到美股开盘再看情况"
+    "text": "再次对冲上了，太踏马舒服。\n剩下的250万美元slv etf拿到美股开盘再看情况",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "持 $2.5M SLV 等美股开盘",
+      "time_cn": "2026-02-02 19:33",
+      "note": "对冲落位，剩余 250 万美元 SLV 白银 ETF 观察美股开盘表现",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:SLV",
+          "code": "yfinance:equity:SLV",
+          "symbol": "SLV",
+          "label": "SLV 白银 ETF（美股日线）",
+          "start_s": 1764806400,
+          "end_s": 1773878400,
+          "bar_count": 72,
+          "candle_date": "2026-01-30",
+          "candle_time_s": 1769731200,
+          "speak_price": 75.44,
+          "post_7d_pct": -6.96,
+          "post_30d_pct": 8.13,
+          "hl_start_s": 1769126400,
+          "hl_end_s": 1769731200,
+          "hl_label": "白银暴跌波动区",
+          "hl_pct": -18.8
+        }
+      ]
+    }
   },
   {
     "id": "tg-176",
@@ -1675,7 +2975,33 @@
     "local_images": [
       "images/tg_photo_24_02-02-2026_15-15-06.jpg"
     ],
-    "text": "币安合约上这个套保仓位我先平了，现在相当于裸奔\n\n还是想博一个超跌反弹"
+    "text": "币安合约上这个套保仓位我先平了，现在相当于裸奔\n\n还是想博一个超跌反弹",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "平掉套保裸多博白银超跌反弹",
+      "time_cn": "2026-02-02 15:15",
+      "note": "平掉币安合约套保仓位短线博弈贵金属急跌后的超跌修复",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:SLV",
+          "code": "yfinance:equity:SLV",
+          "symbol": "SLV",
+          "label": "SLV 白银 ETF（美股日线）",
+          "start_s": 1764806400,
+          "end_s": 1773878400,
+          "bar_count": 72,
+          "candle_date": "2026-01-30",
+          "candle_time_s": 1769731200,
+          "speak_price": 75.44,
+          "post_7d_pct": -6.96,
+          "post_30d_pct": 8.13,
+          "hl_start_s": 1769126400,
+          "hl_end_s": 1769731200,
+          "hl_label": "白银闪崩急跌区",
+          "hl_pct": -18.8
+        }
+      ]
+    }
   },
   {
     "id": "tg-169",
@@ -1713,11 +3039,35 @@
     "qualityTier": "C",
     "dryScore": 30,
     "shortNote": "",
-    "campIds": [
-      "camp-11"
-    ],
+    "campIds": [],
     "local_images": [],
-    "text": "😂😂😂2天捡了2次尸了，期待未来6-12个月能捡美股的尸\n来波大的死了拉倒"
+    "text": "😂😂😂2天捡了2次尸了，期待未来6-12个月能捡美股的尸\n来波大的死了拉倒",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "两天两次急跌捡尸 BTC",
+      "time_cn": "2026-02-01 03:12",
+      "note": "2 月初加密连续急跌两天两次出手捡尸，同时耐心等待美股未来大折",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1764633600,
+          "end_s": 1773705600,
+          "bar_count": 106,
+          "candle_date": "2026-01-31",
+          "candle_time_s": 1769817600,
+          "speak_price": 78706.8,
+          "post_7d_pct": -12.01,
+          "post_30d_pct": -12.58,
+          "hl_start_s": 1769385600,
+          "hl_end_s": 1769817600,
+          "hl_label": "月初连续暴跌区",
+          "hl_pct": -10.86
+        }
+      ]
+    }
   },
   {
     "id": "tg-166",
@@ -2039,7 +3389,33 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "清仓了阳光电源 其他仓位都还在\n\n换成的现金就吃利息，不会调仓至任何其他股票，留现金等几年蹲下一次机会"
+    "text": "清仓了阳光电源 其他仓位都还在\n\n换成的现金就吃利息，不会调仓至任何其他股票，留现金等几年蹲下一次机会",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "清仓阳光电源锁利转吃息",
+      "time_cn": "2025-12-01 09:42",
+      "note": "清仓阳光电源，现金转为吃息等待下一轮周期性大折扣",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:300274.SZ",
+          "code": "yfinance:equity:300274.SZ",
+          "symbol": "300274.SZ",
+          "label": "阳光电源 300274.SZ（A股日线）",
+          "start_s": 1756771200,
+          "end_s": 1769731200,
+          "bar_count": 101,
+          "candle_date": "2025-12-01",
+          "candle_time_s": 1764547200,
+          "speak_price": 179.56,
+          "post_7d_pct": 2.63,
+          "post_30d_pct": -4.74,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-134",
@@ -2059,7 +3435,51 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "AI在泡沫中吗？当然在\n泡沫一定会立马破裂吗？不会，历史上多次证明了泡沫可以持续很久\n现在可以以长期投资的角度去买美股的高估值公司吗？不行\n已经有一包portfolio的人舒舒服服的做这班车就行了，什么时候下车看你自己，而没有提前几个月几年建仓而错过行情的人就应该老老实实的等几年等下一次上车机会\nperiod."
+    "text": "AI在泡沫中吗？当然在\n泡沫一定会立马破裂吗？不会，历史上多次证明了泡沫可以持续很久\n现在可以以长期投资的角度去买美股的高估值公司吗？不行\n已经有一包portfolio的人舒舒服服的做这班车就行了，什么时候下车看你自己，而没有提前几个月几年建仓而错过行情的人就应该老老实实的等几年等下一次上车机会\nperiod.",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "AI泡沫论",
+      "time_cn": "2025-11-25 18:10",
+      "note": "认为AI处于泡沫中但不会立即破裂，不建议现在以长期投资角度买入高估值美股公司。",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:QQQ",
+          "code": "yfinance:equity:QQQ",
+          "symbol": "QQQ",
+          "label": "QQQ 纳指100（美股日线）",
+          "start_s": 1758844800,
+          "end_s": 1766534400,
+          "bar_count": 63,
+          "candle_date": "2025-11-24",
+          "candle_time_s": 1763942400,
+          "speak_price": 605.16,
+          "post_7d_pct": 1.98,
+          "post_30d_pct": 3.1,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:yfinance:equity:NVDA",
+          "code": "yfinance:equity:NVDA",
+          "symbol": "NVDA",
+          "label": "NVDA 英伟达（美股日线）",
+          "start_s": 1758844800,
+          "end_s": 1766534400,
+          "bar_count": 63,
+          "candle_date": "2025-11-24",
+          "candle_time_s": 1763942400,
+          "speak_price": 182.55,
+          "post_7d_pct": -1.44,
+          "post_30d_pct": 3.32,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-133",
@@ -2101,7 +3521,33 @@
       "camp-13"
     ],
     "local_images": [],
-    "text": "已退出 @86k\n还是对美股有些恐高 纸手就纸吧"
+    "text": "已退出 @86k\n还是对美股有些恐高 纸手就纸吧",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "BTC 86k 退出",
+      "time_cn": "2025-11-24 23:09",
+      "note": "在86k位置退出了之前在84k增持的BTC仓位，表示对美股恐高，选择落袋为安。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:BTCUSDT",
+          "code": "binance:spot:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安现货日线）",
+          "start_s": 1760054400,
+          "end_s": 1766534400,
+          "bar_count": 76,
+          "candle_date": "2025-11-24",
+          "candle_time_s": 1763942400,
+          "speak_price": 88300.01,
+          "post_7d_pct": -2.28,
+          "post_30d_pct": -0.71,
+          "hl_start_s": 1763683200,
+          "hl_end_s": 1763942400,
+          "hl_label": "短期持有区间",
+          "hl_pct": 3.72
+        }
+      ]
+    }
   },
   {
     "id": "tg-131",
@@ -2123,7 +3569,33 @@
       "camp-13"
     ],
     "local_images": [],
-    "text": "又增持了占我身价0.5%的BTC @84k 作为短期的scalping\n\n我现在是真FOMO\n市场越跌我越FOMO\n太兴奋了"
+    "text": "又增持了占我身价0.5%的BTC @84k 作为短期的scalping\n\n我现在是真FOMO\n市场越跌我越FOMO\n太兴奋了",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "BTC 84k 增持",
+      "time_cn": "2025-11-21 21:47",
+      "note": "在84k位置增持了身价0.5%的BTC作为短期scalping，表现出FOMO情绪。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:BTCUSDT",
+          "code": "binance:spot:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安现货日线）",
+          "start_s": 1759795200,
+          "end_s": 1766275200,
+          "bar_count": 76,
+          "candle_date": "2025-11-21",
+          "candle_time_s": 1763683200,
+          "speak_price": 85129.43,
+          "post_7d_pct": 6.77,
+          "post_30d_pct": 4.15,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-130",
@@ -2163,7 +3635,33 @@
     "shortNote": "逐步定投小市值流动性价值币",
     "campIds": [],
     "local_images": [],
-    "text": "我正在对一些市值特别小且有流动性价值的币进行逐步的DCA，\n刚刚抱怨做市商就是因为我在建仓一个I开头的市值特别小的币而被他们薅了一把羊毛\n刚刚的金融消费占身价的0.2%\n\n市场越跌我就越兴奋\n真的遇到这一个星期内BTC闪崩到77000这样的位子我会直接梭5%的身价配置BTC"
+    "text": "我正在对一些市值特别小且有流动性价值的币进行逐步的DCA，\n刚刚抱怨做市商就是因为我在建仓一个I开头的市值特别小的币而被他们薅了一把羊毛\n刚刚的金融消费占身价的0.2%\n\n市场越跌我就越兴奋\n真的遇到这一个星期内BTC闪崩到77000这样的位子我会直接梭5%的身价配置BTC",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "小币 DCA · 若闪崩 77k 梭 5% BTC",
+      "time_cn": "2025-11-21 21:11",
+      "note": "下跌中逐步 DCA 小市值流动币，并提前预设若 BTC 闪崩至 77k 将动用 5% 身价配置",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1758499200,
+          "end_s": 1766707200,
+          "bar_count": 96,
+          "candle_date": "2025-11-21",
+          "candle_time_s": 1763683200,
+          "speak_price": 85093.5,
+          "post_7d_pct": 6.76,
+          "post_30d_pct": 4.15,
+          "hl_start_s": 1762473600,
+          "hl_end_s": 1763683200,
+          "hl_label": "BTC 两周回撤区",
+          "hl_pct": -17.63
+        }
+      ]
+    }
   },
   {
     "id": "tg-128",
@@ -2183,7 +3681,33 @@
     "shortNote": "市场下跌是捡便宜的黄金期",
     "campIds": [],
     "local_images": [],
-    "text": "加密市场越跌我就越乐观，下跌的市场让我有一种遍地黄金的快感\n山寨币哪怕是一坨屎，屎跌破了其当肥料的价值时也是可以捡便宜的\n\n现在唯一美中不足就是美股可能回调还没到位"
+    "text": "加密市场越跌我就越乐观，下跌的市场让我有一种遍地黄金的快感\n山寨币哪怕是一坨屎，屎跌破了其当肥料的价值时也是可以捡便宜的\n\n现在唯一美中不足就是美股可能回调还没到位",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "美股回调未到位",
+      "time_cn": "2025-11-21 21:08",
+      "note": "认为加密市场下跌是机会，但美股回调可能还没到位。",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:QQQ",
+          "code": "yfinance:equity:QQQ",
+          "symbol": "QQQ",
+          "label": "QQQ 纳指100（美股日线）",
+          "start_s": 1758499200,
+          "end_s": 1766102400,
+          "bar_count": 64,
+          "candle_date": "2025-11-20",
+          "candle_time_s": 1763596800,
+          "speak_price": 585.67,
+          "post_7d_pct": 5.73,
+          "post_30d_pct": 5.73,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-127",
@@ -2245,7 +3769,33 @@
       "camp-13"
     ],
     "local_images": [],
-    "text": "前几天的抄底BTC的操作做的很烂，复盘一下我这次最大的问题就是：\n 我应该设置一个“条件不成立”的止损，比如虽然Supertrend在96k是支撑，但跌到92k时就不成立了》要退出\n\n但是我也很讨厌一些媒体断章取义的报道，我说了我只花了我身价的0.7%抄底，盈亏都是点不痛不痒的钱\n怎么被其他媒体报道出来就是“方程式创始人：已抄底” 》》》 这也说明了自己亲自看信息源的重要性\n\n过去的2个星期时间我的身价回撤大概是1%，主要损失来自现在依然长期持有的4%的crypto配比 + 5%的股票配比。\n我依然持有大量现金（89%身价是现金），下次碰到该买的时候我就会出击。\n我之后出击也都会说我用了多少%的身价，这样更透明，方便你们抄作业"
+    "text": "前几天的抄底BTC的操作做的很烂，复盘一下我这次最大的问题就是：\n 我应该设置一个“条件不成立”的止损，比如虽然Supertrend在96k是支撑，但跌到92k时就不成立了》要退出\n\n但是我也很讨厌一些媒体断章取义的报道，我说了我只花了我身价的0.7%抄底，盈亏都是点不痛不痒的钱\n怎么被其他媒体报道出来就是“方程式创始人：已抄底” 》》》 这也说明了自己亲自看信息源的重要性\n\n过去的2个星期时间我的身价回撤大概是1%，主要损失来自现在依然长期持有的4%的crypto配比 + 5%的股票配比。\n我依然持有大量现金（89%身价是现金），下次碰到该买的时候我就会出击。\n我之后出击也都会说我用了多少%的身价，这样更透明，方便你们抄作业",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "抄底复盘与止损反思",
+      "time_cn": "2025-11-21 05:26",
+      "note": "复盘前几天的BTC抄底操作，认为应在92k设置条件不成立止损，目前持有89%现金。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:BTCUSDT",
+          "code": "binance:spot:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安现货日线）",
+          "start_s": 1758412800,
+          "end_s": 1766188800,
+          "bar_count": 91,
+          "candle_date": "2025-11-20",
+          "candle_time_s": 1763596800,
+          "speak_price": 86637.23,
+          "post_7d_pct": 5.42,
+          "post_30d_pct": 1.99,
+          "hl_start_s": 1762387200,
+          "hl_end_s": 1763596800,
+          "hl_label": "过去两周身价回撤区间",
+          "hl_pct": -14.51
+        }
+      ]
+    }
   },
   {
     "id": "tg-124",
@@ -2290,7 +3840,33 @@
       "images/tg_photo_21_16-11-2025_02-21-23.jpg",
       "images/tg_photo_22_16-11-2025_02-21-23.jpg"
     ],
-    "text": "刚刚增持了一些BTC作为长期投资+增持了某个小市值穆斯林meme币作为几个月的短期投机。今日总消费相当于我身价的0.7%😂属于瞎jb玩玩的操作，输了也亏不了多少，赢了也赚不了什么\n\n我个人现在是比较看多crypto在未来几个月的表现的，因为\n1. 正如我所分析，美股跌也不会跌的太惨烈。crypto跌成这个样有点过度恐慌了\n2. BTC目前处于1周supertrend指标的支撑上，这个指标大概是这轮牛市最有效的支撑\n3. 山寨币市场现在情绪有些过度恐慌，而过度恐慌的时候买胜率较高"
+    "text": "刚刚增持了一些BTC作为长期投资+增持了某个小市值穆斯林meme币作为几个月的短期投机。今日总消费相当于我身价的0.7%😂属于瞎jb玩玩的操作，输了也亏不了多少，赢了也赚不了什么\n\n我个人现在是比较看多crypto在未来几个月的表现的，因为\n1. 正如我所分析，美股跌也不会跌的太惨烈。crypto跌成这个样有点过度恐慌了\n2. BTC目前处于1周supertrend指标的支撑上，这个指标大概是这轮牛市最有效的支撑\n3. 山寨币市场现在情绪有些过度恐慌，而过度恐慌的时候买胜率较高",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "增持BTC长期投资",
+      "time_cn": "2025-11-16 02:21",
+      "note": "增持0.7%身价的BTC作为长期投资，看好未来几个月表现，认为Supertrend周线支撑有效。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:spot:BTCUSDT",
+          "code": "binance:spot:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安现货日线）",
+          "start_s": 1757980800,
+          "end_s": 1765756800,
+          "bar_count": 91,
+          "candle_date": "2025-11-15",
+          "candle_time_s": 1763164800,
+          "speak_price": 95596.24,
+          "post_7d_pct": -11.36,
+          "post_30d_pct": -9.59,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-121",
@@ -2330,7 +3906,33 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "btw，我不觉得当下在发生的这轮美股回调会有多大，在我看来这不是“终结本轮牛市的那最后一枪”，而是牛市中后期的一次小correction（最多 SPY -10%），市场涨的太多自然而然会偶发这样的小颠簸，这样的小颠簸在历史上的主升浪里发生过很多次。\n- 特朗普和我一样是自恋型人格，他视美国股市的表现为他个人的政绩，也不想输掉2026年11月的中期选举，所以市场如果真的跌很多他也会搬出各种工具来救市。\n- 当下没有像2001（加息）/ 2022（加息+俄乌战争）这样的宏观利空因子来驱动引发持久的熊市"
+    "text": "btw，我不觉得当下在发生的这轮美股回调会有多大，在我看来这不是“终结本轮牛市的那最后一枪”，而是牛市中后期的一次小correction（最多 SPY -10%），市场涨的太多自然而然会偶发这样的小颠簸，这样的小颠簸在历史上的主升浪里发生过很多次。\n- 特朗普和我一样是自恋型人格，他视美国股市的表现为他个人的政绩，也不想输掉2026年11月的中期选举，所以市场如果真的跌很多他也会搬出各种工具来救市。\n- 当下没有像2001（加息）/ 2022（加息+俄乌战争）这样的宏观利空因子来驱动引发持久的熊市",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "美股回调判断",
+      "time_cn": "2025-11-15 00:03",
+      "note": "认为当前美股回调是牛市中后期的小修正，最多跌10%，不具备持久熊市的宏观利空。",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:^GSPC",
+          "code": "yfinance:equity:^GSPC",
+          "symbol": "^GSPC",
+          "label": "S&P 500 标普500（美股日线）",
+          "start_s": 1757894400,
+          "end_s": 1765497600,
+          "bar_count": 64,
+          "candle_date": "2025-11-14",
+          "candle_time_s": 1763078400,
+          "speak_price": 6734.1099,
+          "post_7d_pct": -1.95,
+          "post_30d_pct": 1.22,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-118",
@@ -2370,7 +3972,51 @@
     "shortNote": "A股与美股信仰仓的持有逻辑",
     "campIds": [],
     "local_images": [],
-    "text": "我现在并没有完全减掉我的仓位，比如美股我NET和GOOG这两个我有信仰的公司依然不会减仓\n\nA股我持有的沪深300 ETF、还有那一揽子股票，也暂时还没减仓。正如我所说，我期待沪深300创个新高先，再掏掏人民的钱包"
+    "text": "我现在并没有完全减掉我的仓位，比如美股我NET和GOOG这两个我有信仰的公司依然不会减仓\n\nA股我持有的沪深300 ETF、还有那一揽子股票，也暂时还没减仓。正如我所说，我期待沪深300创个新高先，再掏掏人民的钱包",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "保留 GOOG/NET 与沪深300底仓",
+      "time_cn": "2025-11-02 16:29",
+      "note": "大盘只减仓模式下唯独保留谷歌、NET 与 A 股沪深300等核心底仓",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:GOOG",
+          "code": "yfinance:equity:GOOG",
+          "symbol": "GOOG",
+          "label": "GOOG 谷歌（美股日线）",
+          "start_s": 1754265600,
+          "end_s": 1767139200,
+          "bar_count": 105,
+          "candle_date": "2025-10-31",
+          "candle_time_s": 1761868800,
+          "speak_price": 281.82,
+          "post_7d_pct": -0.75,
+          "post_30d_pct": 11.82,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:yfinance:equity:510300.SS",
+          "code": "yfinance:equity:510300.SS",
+          "symbol": "510300.SS",
+          "label": "沪深300 ETF 510300.SS（A股日线）",
+          "start_s": 1754265600,
+          "end_s": 1767139200,
+          "bar_count": 101,
+          "candle_date": "2025-10-31",
+          "candle_time_s": 1761868800,
+          "speak_price": 4.756,
+          "post_7d_pct": 0.82,
+          "post_30d_pct": -1.45,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-116",
@@ -2432,7 +4078,33 @@
     "local_images": [
       "images/tg_photo_20_02-11-2025_16-22-38.jpg"
     ],
-    "text": "美股，或者说全球金融市场\n我现在都进入了只减仓模式\n\n以现金为王\n\n现在全球股市在发生的事情就和2000、2007、2021年一样了。它当然可以继续因为人们的狂热继续涨个10-30%，但我也有绝对的底气我还能在当下这个价格或者更低的价格在几年之后把它们买回来。"
+    "text": "美股，或者说全球金融市场\n我现在都进入了只减仓模式\n\n以现金为王\n\n现在全球股市在发生的事情就和2000、2007、2021年一样了。它当然可以继续因为人们的狂热继续涨个10-30%，但我也有绝对的底气我还能在当下这个价格或者更低的价格在几年之后把它们买回来。",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "开启只减仓模式",
+      "time_cn": "2025-11-02 16:22",
+      "note": "认为全球金融市场进入过热期，开启只减仓模式，现金为王。",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:^GSPC",
+          "code": "yfinance:equity:^GSPC",
+          "symbol": "^GSPC",
+          "label": "S&P 500 标普500（美股日线）",
+          "start_s": 1756857600,
+          "end_s": 1764633600,
+          "bar_count": 64,
+          "candle_date": "2025-10-31",
+          "candle_time_s": 1761868800,
+          "speak_price": 6840.2002,
+          "post_7d_pct": -1.63,
+          "post_30d_pct": -0.4,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-113",
@@ -2452,7 +4124,33 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "我已经退出了我的FORM仓位\n- 显然市场对于meme投机叙事已脱敏\n- Binance没有像我预期的那样投入更多资源培养其嫡系成员（Four.meme、Aster）\n\n我退出了，你赢了，现在可以拉盘了 @ fourmeme"
+    "text": "我已经退出了我的FORM仓位\n- 显然市场对于meme投机叙事已脱敏\n- Binance没有像我预期的那样投入更多资源培养其嫡系成员（Four.meme、Aster）\n\n我退出了，你赢了，现在可以拉盘了 @ fourmeme",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "认赔退出 FORM 仓位",
+      "time_cn": "2025-10-30 02:18",
+      "note": "判断 Meme 叙事脱敏且生态扶持不及预期，果断退出 FORM 仓位",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:FORMUSDT",
+          "code": "binance:futures:FORMUSDT",
+          "symbol": "FORMUSDT",
+          "label": "FORMUSDT（币安永续日线）",
+          "start_s": 1756512000,
+          "end_s": 1765584000,
+          "bar_count": 106,
+          "candle_date": "2025-10-29",
+          "candle_time_s": 1761696000,
+          "speak_price": 0.6168,
+          "post_7d_pct": -19.96,
+          "post_30d_pct": -35.34,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-112",
@@ -2576,7 +4274,33 @@
       "camp-16"
     ],
     "local_images": [],
-    "text": "Aster前段时间在人们集体维权之后又改了分配，额外加了10-20%分配，所以我最终情况：\n投入94万美元，获利23万美元\n这样的话这次理财收益还算是中规中矩吧"
+    "text": "Aster前段时间在人们集体维权之后又改了分配，额外加了10-20%分配，所以我最终情况：\n投入94万美元，获利23万美元\n这样的话这次理财收益还算是中规中矩吧",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "Aster理财结算",
+      "time_cn": "2025-10-14 15:23",
+      "note": "Aster理财最终获利23万美元，收益中规中矩。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:ASTERUSDT",
+          "code": "binance:futures:ASTERUSDT",
+          "symbol": "ASTERUSDT",
+          "label": "ASTERUSDT（币安永续日线）",
+          "start_s": 1758240000,
+          "end_s": 1762992000,
+          "bar_count": 56,
+          "candle_date": "2025-10-14",
+          "candle_time_s": 1760400000,
+          "speak_price": 1.5034,
+          "post_7d_pct": -30.74,
+          "post_30d_pct": -28.81,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-105",
@@ -2596,7 +4320,51 @@
     "shortNote": "保持低成本仓位，静待回调",
     "campIds": [],
     "local_images": [],
-    "text": "我会拿好\n1. 我的币安合约10m meme组合包\n2. 我的FORM\n\n共同特点是：\n1. 我的建仓成本都非常的低，都是他们的绝对底部，所以我很有耐心\n2. 我现在都有很厚的浮盈，就算现在跌30%我也不会伤到本金\n\n除此之外我现在不想持有任何仓位\n\n因为标普连着涨了6个月40%，现在才来个3%的dip，根本就是毛毛雨。现在说接着奏乐接着舞，可能为时尚早。\n\n我在盼望着能不能蹲守到标普500来个10%的correction，然后再看看加密市场是不是又有很多金子可以捡。\n\n等不到呢？那也没关系，正如你们一直了解我的那样，我不需要囤币也能赚钱"
+    "text": "我会拿好\n1. 我的币安合约10m meme组合包\n2. 我的FORM\n\n共同特点是：\n1. 我的建仓成本都非常的低，都是他们的绝对底部，所以我很有耐心\n2. 我现在都有很厚的浮盈，就算现在跌30%我也不会伤到本金\n\n除此之外我现在不想持有任何仓位\n\n因为标普连着涨了6个月40%，现在才来个3%的dip，根本就是毛毛雨。现在说接着奏乐接着舞，可能为时尚早。\n\n我在盼望着能不能蹲守到标普500来个10%的correction，然后再看看加密市场是不是又有很多金子可以捡。\n\n等不到呢？那也没关系，正如你们一直了解我的那样，我不需要囤币也能赚钱",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "仅留低成本 FORM/Meme · 等标普 10% 回调",
+      "time_cn": "2025-10-13 19:46",
+      "note": "标普连涨 6 个月后仅回调 3% 属毛毛雨，除低成本 FORM 与 10m Meme 组合外不持有其他敞口",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:^GSPC",
+          "code": "yfinance:equity:^GSPC",
+          "symbol": "^GSPC",
+          "label": "S&P 500 标普500（美股日线）",
+          "start_s": 1742774400,
+          "end_s": 1764115200,
+          "bar_count": 173,
+          "candle_date": "2025-10-10",
+          "candle_time_s": 1760054400,
+          "speak_price": 6552.5098,
+          "post_7d_pct": 1.7,
+          "post_30d_pct": 4.27,
+          "hl_start_s": 1744329600,
+          "hl_end_s": 1760054400,
+          "hl_label": "近 6 个月区间走势",
+          "hl_pct": 22.17
+        },
+        {
+          "chart_key": "daily:binance:futures:FORMUSDT",
+          "code": "binance:futures:FORMUSDT",
+          "symbol": "FORMUSDT",
+          "label": "FORMUSDT（币安永续日线）",
+          "start_s": 1742860800,
+          "end_s": 1764201600,
+          "bar_count": 248,
+          "candle_date": "2025-10-13",
+          "candle_time_s": 1760313600,
+          "speak_price": 1.0828,
+          "post_7d_pct": -23.65,
+          "post_30d_pct": -58.47,
+          "hl_start_s": 1744761600,
+          "hl_end_s": 1760313600,
+          "hl_label": "近 6 个月区间走势",
+          "hl_pct": -45.03
+        }
+      ]
+    }
   },
   {
     "id": "tg-104",
@@ -2618,7 +4386,33 @@
     "local_images": [
       "images/tg_photo_18_13-10-2025_00-44-52.jpg"
     ],
-    "text": "我还会拿好我的FORM 之前暴跌逾波时期就买好的 感觉被我买到铁底了\n\nhttps://x.com/vida_bwe/status/1976795006825615391\n\nthesis：\n1. 这个项目方在市场崩盘之前就从人民群众手里收割了上亿美元现金（4跌到1的伟大出货），属于择时非常准的项目方了。 他们满手现金有充分的实力和动力未来搞事情。\n\n2. 是币安系BSC meme前哨站核心资产，唯一皇室血统发射台"
+    "text": "我还会拿好我的FORM 之前暴跌逾波时期就买好的 感觉被我买到铁底了\n\nhttps://x.com/vida_bwe/status/1976795006825615391\n\nthesis：\n1. 这个项目方在市场崩盘之前就从人民群众手里收割了上亿美元现金（4跌到1的伟大出货），属于择时非常准的项目方了。 他们满手现金有充分的实力和动力未来搞事情。\n\n2. 是币安系BSC meme前哨站核心资产，唯一皇室血统发射台",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "暴跌后铁底持仓 FORM",
+      "time_cn": "2025-10-13 00:44",
+      "note": "10.11 暴跌余波中低位买到 FORM 铁底，详述项目方护盘与 BSC Meme 龙头逻辑",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:FORMUSDT",
+          "code": "binance:futures:FORMUSDT",
+          "symbol": "FORMUSDT",
+          "label": "FORMUSDT（币安永续日线）",
+          "start_s": 1755043200,
+          "end_s": 1764115200,
+          "bar_count": 106,
+          "candle_date": "2025-10-12",
+          "candle_time_s": 1760227200,
+          "speak_price": 0.9937,
+          "post_7d_pct": -18.19,
+          "post_30d_pct": -55.98,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-103",
@@ -2640,7 +4434,33 @@
       "camp-15"
     ],
     "local_images": [],
-    "text": "sol也跑完了\n赚个超跌反弹舒舒服服"
+    "text": "sol也跑完了\n赚个超跌反弹舒舒服服",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "SOL平仓",
+      "time_cn": "2025-10-12 22:49",
+      "note": "SOL超跌反弹利润了结，不愿在当前环境下格局。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:SOLUSDT",
+          "code": "binance:futures:SOLUSDT",
+          "symbol": "SOLUSDT",
+          "label": "SOLUSDT（币安永续日线）",
+          "start_s": 1756339200,
+          "end_s": 1762819200,
+          "bar_count": 76,
+          "candle_date": "2025-10-12",
+          "candle_time_s": 1760227200,
+          "speak_price": 196.88,
+          "post_7d_pct": -4.62,
+          "post_30d_pct": -21.53,
+          "hl_start_s": 1760140800,
+          "hl_end_s": 1760227200,
+          "hl_label": "超跌反弹区间",
+          "hl_pct": 11.09
+        }
+      ]
+    }
   },
   {
     "id": "tg-102",
@@ -2662,7 +4482,51 @@
       "camp-15"
     ],
     "local_images": [],
-    "text": "xpl跑了，sol跑了一半\n就是为了赚个昨晚二探-》反弹的钱 确定性不强的交易不想格局\n\n在当前市场环境下我现在更愿意长期持有昨天买的那包10m fdv的合约meme，持有几个月都没事，因为他们有明确的保底价值很抗跌，而大币没有明确的底"
+    "text": "xpl跑了，sol跑了一半\n就是为了赚个昨晚二探-》反弹的钱 确定性不强的交易不想格局\n\n在当前市场环境下我现在更愿意长期持有昨天买的那包10m fdv的合约meme，持有几个月都没事，因为他们有明确的保底价值很抗跌，而大币没有明确的底",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "减仓/平仓",
+      "time_cn": "2025-10-12 21:12",
+      "note": "XPL全平，SOL平一半，赚取二探反弹的确定性利润。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:XPLUSDT",
+          "code": "binance:futures:XPLUSDT",
+          "symbol": "XPLUSDT",
+          "label": "XPLUSDT（币安永续日线）",
+          "start_s": 1756339200,
+          "end_s": 1762819200,
+          "bar_count": 76,
+          "candle_date": "2025-10-12",
+          "candle_time_s": 1760227200,
+          "speak_price": 0.4511,
+          "post_7d_pct": -8.45,
+          "post_30d_pct": -41.72,
+          "hl_start_s": 1760140800,
+          "hl_end_s": 1760227200,
+          "hl_label": "二探反弹",
+          "hl_pct": 13.94
+        },
+        {
+          "chart_key": "daily:binance:futures:SOLUSDT",
+          "code": "binance:futures:SOLUSDT",
+          "symbol": "SOLUSDT",
+          "label": "SOLUSDT（币安永续日线）",
+          "start_s": 1756339200,
+          "end_s": 1762819200,
+          "bar_count": 76,
+          "candle_date": "2025-10-12",
+          "candle_time_s": 1760227200,
+          "speak_price": 196.88,
+          "post_7d_pct": -4.62,
+          "post_30d_pct": -21.53,
+          "hl_start_s": 1760140800,
+          "hl_end_s": 1760227200,
+          "hl_label": "二探反弹",
+          "hl_pct": 11.09
+        }
+      ]
+    }
   },
   {
     "id": "tg-101",
@@ -2702,7 +4566,51 @@
     "shortNote": "加密市场过度定价了美股跌幅",
     "campIds": [],
     "local_images": [],
-    "text": "加密市场现在平均跌了30%\nprice in的是周一开盘标普500跌5%这种变态跌幅\n\n但是如果周一标普500并没有跌想象中那么多，那么情绪就会快速修复。"
+    "text": "加密市场现在平均跌了30%\nprice in的是周一开盘标普500跌5%这种变态跌幅\n\n但是如果周一标普500并没有跌想象中那么多，那么情绪就会快速修复。",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "加密已定价标普跌 5% · 博情绪修复",
+      "time_cn": "2025-10-12 05:49",
+      "note": "指出加密已大跌 30% 提前定价周一标普跌 5%，若美股开盘未如此悲观则情绪快速修复",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1755820800,
+          "end_s": 1763164800,
+          "bar_count": 86,
+          "candle_date": "2025-10-11",
+          "candle_time_s": 1760140800,
+          "speak_price": 110579.1,
+          "post_7d_pct": -3.13,
+          "post_30d_pct": -4.17,
+          "hl_start_s": 1759708800,
+          "hl_end_s": 1760140800,
+          "hl_label": "10.11 恐慌定价区",
+          "hl_pct": -11.27
+        },
+        {
+          "chart_key": "daily:yfinance:equity:^GSPC",
+          "code": "yfinance:equity:^GSPC",
+          "symbol": "^GSPC",
+          "label": "S&P 500 标普500（美股日线）",
+          "start_s": 1755820800,
+          "end_s": 1763078400,
+          "bar_count": 60,
+          "candle_date": "2025-10-10",
+          "candle_time_s": 1760054400,
+          "speak_price": 6552.5098,
+          "post_7d_pct": 1.7,
+          "post_30d_pct": 4.27,
+          "hl_start_s": 1759449600,
+          "hl_end_s": 1760054400,
+          "hl_label": "10.11 恐慌定价区",
+          "hl_pct": -2.43
+        }
+      ]
+    }
   },
   {
     "id": "tg-99",
@@ -2724,7 +4632,51 @@
       "camp-15"
     ],
     "local_images": [],
-    "text": "又一次做多了400万U SOL @175.8、50万U XPL @0.395\n\n相当于我1/10的子弹。这个仓位就没有任何确定性了，只是想赌博赌博\n\n我押注的是：\n市场会在周一美股开盘后快速修复\n\n就像之前每一次周末发生的利空那样"
+    "text": "又一次做多了400万U SOL @175.8、50万U XPL @0.395\n\n相当于我1/10的子弹。这个仓位就没有任何确定性了，只是想赌博赌博\n\n我押注的是：\n市场会在周一美股开盘后快速修复\n\n就像之前每一次周末发生的利空那样",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "做多SOL/XPL",
+      "time_cn": "2025-10-12 05:40",
+      "note": "动用1/10子弹做多SOL和XPL，押注周一美股开盘后市场修复。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:SOLUSDT",
+          "code": "binance:futures:SOLUSDT",
+          "symbol": "SOLUSDT",
+          "label": "SOLUSDT（币安永续日线）",
+          "start_s": 1756252800,
+          "end_s": 1762732800,
+          "bar_count": 76,
+          "candle_date": "2025-10-11",
+          "candle_time_s": 1760140800,
+          "speak_price": 177.22,
+          "post_7d_pct": 5.78,
+          "post_30d_pct": -5.63,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:binance:futures:XPLUSDT",
+          "code": "binance:futures:XPLUSDT",
+          "symbol": "XPLUSDT",
+          "label": "XPLUSDT（币安永续日线）",
+          "start_s": 1756252800,
+          "end_s": 1762732800,
+          "bar_count": 76,
+          "candle_date": "2025-10-11",
+          "candle_time_s": 1760140800,
+          "speak_price": 0.3959,
+          "post_7d_pct": 4.8,
+          "post_30d_pct": -21.62,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-98",
@@ -2868,7 +4820,33 @@
     "shortNote": "标普500无回调上涨的隐忧",
     "campIds": [],
     "local_images": [],
-    "text": "sp500无回调的连着上涨了6个月》上涨了40%\n所有人都在车上 所有人都想着什么时候到顶\nboom, 一个较大的利空发生了\n\n猜猜会发生什么？"
+    "text": "sp500无回调的连着上涨了6个月》上涨了40%\n所有人都在车上 所有人都想着什么时候到顶\nboom, 一个较大的利空发生了\n\n猜猜会发生什么？",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "标普500见顶预警",
+      "time_cn": "2025-10-11 04:54",
+      "note": "Vida 认为标普500在无回调上涨6个月后，若发生利空将面临巨大风险。",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:^GSPC",
+          "code": "yfinance:equity:^GSPC",
+          "symbol": "^GSPC",
+          "label": "S&P 500 标普500（美股日线）",
+          "start_s": 1742774400,
+          "end_s": 1762473600,
+          "bar_count": 160,
+          "candle_date": "2025-10-10",
+          "candle_time_s": 1760054400,
+          "speak_price": 6552.5098,
+          "post_7d_pct": 1.7,
+          "post_30d_pct": 4.27,
+          "hl_start_s": 1744329600,
+          "hl_end_s": 1760054400,
+          "hl_label": "无回调上涨6个月",
+          "hl_pct": 22.17
+        }
+      ]
+    }
   },
   {
     "id": "tg-87",
@@ -2890,7 +4868,33 @@
     "local_images": [
       "images/tg_photo_15_10-10-2025_23-30-10.jpg"
     ],
-    "text": "我的Aster最终情况：\n投入94万U，回报大约100万U\n\n之所以我没亏钱是因为：\n1. 我在均价2套保了一部分\n2. 我有跑一组alpha套利组，一组100号集群刷量。套利组整体赚钱连吃带拿，100号集群整体亏钱。\n\n我会选择套利组claim Aster，100号集群退费。"
+    "text": "我的Aster最终情况：\n投入94万U，回报大约100万U\n\n之所以我没亏钱是因为：\n1. 我在均价2套保了一部分\n2. 我有跑一组alpha套利组，一组100号集群刷量。套利组整体赚钱连吃带拿，100号集群整体亏钱。\n\n我会选择套利组claim Aster，100号集群退费。",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "Aster项目结算",
+      "time_cn": "2025-10-10 23:30",
+      "note": "Vida 总结了 Aster 项目的最终投入产出，通过套保和套利组实现了微利。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:ASTERUSDT",
+          "code": "binance:futures:ASTERUSDT",
+          "symbol": "ASTERUSDT",
+          "label": "ASTERUSDT（币安永续日线）",
+          "start_s": 1758240000,
+          "end_s": 1762646400,
+          "bar_count": 52,
+          "candle_date": "2025-10-10",
+          "candle_time_s": 1760054400,
+          "speak_price": 1.3238,
+          "post_7d_pct": -12.55,
+          "post_30d_pct": -16.79,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-88",
@@ -2928,9 +4932,37 @@
     "qualityTier": "C",
     "dryScore": 43,
     "shortNote": "",
-    "campIds": [],
+    "campIds": [
+      "camp-15"
+    ],
     "local_images": [],
-    "text": "我还100%对冲了我的SOL现货\n我之前持有SOL就是看中它的meme链、西方年轻人更认可的属性\n\n但现在来看SOL的meme链护城河似乎没那么强，已经被BNB抢去了。"
+    "text": "我还100%对冲了我的SOL现货\n我之前持有SOL就是看中它的meme链、西方年轻人更认可的属性\n\n但现在来看SOL的meme链护城河似乎没那么强，已经被BNB抢去了。",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "100%对冲SOL现货",
+      "time_cn": "2025-10-08 16:05",
+      "note": "Vida 认为 SOL 的 meme 链护城河被 BNB 抢夺，因此对持有的 SOL 现货进行了 100% 对冲。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:SOLUSDT",
+          "code": "binance:futures:SOLUSDT",
+          "symbol": "SOLUSDT",
+          "label": "SOLUSDT（币安永续日线）",
+          "start_s": 1755993600,
+          "end_s": 1762473600,
+          "bar_count": 76,
+          "candle_date": "2025-10-08",
+          "candle_time_s": 1759881600,
+          "speak_price": 228.95,
+          "post_7d_pct": -15.38,
+          "post_30d_pct": -29.36,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-84",
@@ -2952,7 +4984,51 @@
       "camp-18"
     ],
     "local_images": [],
-    "text": "卖出了我80%的AMD头寸、100%的BABA、明天计划把之前建仓的日本股票100%抛售\n\n这波大减仓相当于减去了我一半的总股票exposure，因为我比较有信心我能在未来1-2年内以比现在更低的价格买回来。\n\n现在还比较重毫无减仓的仓位是$NET、$GOOG这两个我愿意长期持有，短期波动没事的公司\n\n另外我的A股仓位暂时还不打算减仓，因为中国股市饥渴太久，好不容易来次牛市，群众们理论上会比其他更疯狂一些。我想以更高的价格掏他们的钱包。（至少沪深300回21年前高吧）"
+    "text": "卖出了我80%的AMD头寸、100%的BABA、明天计划把之前建仓的日本股票100%抛售\n\n这波大减仓相当于减去了我一半的总股票exposure，因为我比较有信心我能在未来1-2年内以比现在更低的价格买回来。\n\n现在还比较重毫无减仓的仓位是$NET、$GOOG这两个我愿意长期持有，短期波动没事的公司\n\n另外我的A股仓位暂时还不打算减仓，因为中国股市饥渴太久，好不容易来次牛市，群众们理论上会比其他更疯狂一些。我想以更高的价格掏他们的钱包。（至少沪深300回21年前高吧）",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "清 80% AMD / 100% BABA 与日股",
+      "time_cn": "2025-10-08 03:51",
+      "note": "10.11 前夜大幅削减一半股票敞口，清仓 80% AMD 与 100% BABA",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:AMD",
+          "code": "yfinance:equity:AMD",
+          "symbol": "AMD",
+          "label": "AMD（美股日线）",
+          "start_s": 1753315200,
+          "end_s": 1764892800,
+          "bar_count": 95,
+          "candle_date": "2025-10-07",
+          "candle_time_s": 1759795200,
+          "speak_price": 211.51,
+          "post_7d_pct": 3.11,
+          "post_30d_pct": 12.38,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:yfinance:equity:BABA",
+          "code": "yfinance:equity:BABA",
+          "symbol": "BABA",
+          "label": "BABA 阿里巴巴（美股日线）",
+          "start_s": 1753315200,
+          "end_s": 1764892800,
+          "bar_count": 95,
+          "candle_date": "2025-10-07",
+          "candle_time_s": 1759795200,
+          "speak_price": 181.33,
+          "post_7d_pct": -10.19,
+          "post_30d_pct": -7.57,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-82",
@@ -2974,7 +5050,33 @@
       "camp-16"
     ],
     "local_images": [],
-    "text": "已把紧急我的farm程序停机\n按照Aster目前新规则，只能拿到一半的空投\n\n我目前为止刷了90万U手续费进去，\n我的这次投机预计会+-10万U 收益/损失\n\n等过几天告知具体分配量就能知道结果\n\nhttps://t.me/BWEnews/15268"
+    "text": "已把紧急我的farm程序停机\n按照Aster目前新规则，只能拿到一半的空投\n\n我目前为止刷了90万U手续费进去，\n我的这次投机预计会+-10万U 收益/损失\n\n等过几天告知具体分配量就能知道结果\n\nhttps://t.me/BWEnews/15268",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "停止Aster刷量程序",
+      "time_cn": "2025-10-05 21:49",
+      "note": "因 Aster 规则变动，Vida 紧急停机了刷量程序，预计投机损益在 10 万 U 左右。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:ASTERUSDT",
+          "code": "binance:futures:ASTERUSDT",
+          "symbol": "ASTERUSDT",
+          "label": "ASTERUSDT（币安永续日线）",
+          "start_s": 1758240000,
+          "end_s": 1762214400,
+          "bar_count": 47,
+          "candle_date": "2025-10-05",
+          "candle_time_s": 1759622400,
+          "speak_price": 1.8712,
+          "post_7d_pct": -20.69,
+          "post_30d_pct": -47.93,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-81",
@@ -2998,7 +5100,33 @@
     "local_images": [
       "images/tg_photo_14_28-09-2025_18-03-57.jpg"
     ],
-    "text": "还有一个潜在的风险就是ASTER如果之后币价崩盘，那么预期的收益率会骤降。\n\n我预期我能拿140万美元的ASTER空投的情况下，对冲了40万美元的币。\n\n没有全对冲，毕竟1有女巫风险拿不到币 2有币价不受控暴涨风险"
+    "text": "还有一个潜在的风险就是ASTER如果之后币价崩盘，那么预期的收益率会骤降。\n\n我预期我能拿140万美元的ASTER空投的情况下，对冲了40万美元的币。\n\n没有全对冲，毕竟1有女巫风险拿不到币 2有币价不受控暴涨风险",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "Aster部分对冲",
+      "time_cn": "2025-09-28 18:03",
+      "note": "Vida 预期获得 140 万美元空投，并对冲了其中 40 万美元的币以规避崩盘风险。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:ASTERUSDT",
+          "code": "binance:futures:ASTERUSDT",
+          "symbol": "ASTERUSDT",
+          "label": "ASTERUSDT（币安永续日线）",
+          "start_s": 1758240000,
+          "end_s": 1761609600,
+          "bar_count": 40,
+          "candle_date": "2025-09-28",
+          "candle_time_s": 1759017600,
+          "speak_price": 1.8567,
+          "post_7d_pct": 0.78,
+          "post_30d_pct": -42.19,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-80",
@@ -3080,7 +5208,33 @@
       "camp-16"
     ],
     "local_images": [],
-    "text": "最近最确定的机会就是在Aster上刷量，我在这上面计划烧70万美元手续费\n无论采用何种算法，按照当前币价，回报率都至少有2倍。\n唯一的风险就是被官方查女巫，所以我现在用1号1ip，用了上百个号在BTCUSDT上随机对刷\n这要是还女巫，那么Aster官方就惹怒了人民群众的汪洋大海》口碑直接烂了。\n\n当然，现在还不能提前庆祝。我也不会在推特上发\n等到空投实打实拿到手，再开香槟"
+    "text": "最近最确定的机会就是在Aster上刷量，我在这上面计划烧70万美元手续费\n无论采用何种算法，按照当前币价，回报率都至少有2倍。\n唯一的风险就是被官方查女巫，所以我现在用1号1ip，用了上百个号在BTCUSDT上随机对刷\n这要是还女巫，那么Aster官方就惹怒了人民群众的汪洋大海》口碑直接烂了。\n\n当然，现在还不能提前庆祝。我也不会在推特上发\n等到空投实打实拿到手，再开香槟",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "百号烧 70 万 U 手续费刷 Aster",
+      "time_cn": "2025-09-28 15:25",
+      "note": "计划投入 70 万美元手续费以 1 号 1 IP 百号集群对刷 Aster，测算当前币价回报率 ≥2x",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:ASTERUSDT",
+          "code": "binance:futures:ASTERUSDT",
+          "symbol": "ASTERUSDT",
+          "label": "ASTERUSDT（币安永续日线）",
+          "start_s": 1758240000,
+          "end_s": 1763337600,
+          "bar_count": 60,
+          "candle_date": "2025-09-28",
+          "candle_time_s": 1759017600,
+          "speak_price": 1.8567,
+          "post_7d_pct": 0.78,
+          "post_30d_pct": -42.19,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-76",
@@ -3430,7 +5584,51 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "说说我对crypto市场的看法，\n现在聪明交易员们的的一致性观点是\n\"这轮ETH行情已经有见顶征兆\" / “这轮ETH上涨行情由币股带动，那么下轮熊市也必然是币股持仓带来抛压”\n所以当下的一个原则就是不应该再去抱着投资的角度去投资任何大币因为当前没有性价比\n\n- 我虽然不看多，但是我不会做空。我只是不会去参与这种鱼尾行情。因为我即使不在市场里做方向，也能源源不断的赚钱\n- 我当前依然保持着我的加密现货头寸（BTC，SOL）暂时不套保\n- 我昨天在0.42对冲了我的80%的WLFI额度\n\n可以说我现在开启了“只减仓 / 只以U本位套利”模式\n\n没有人能够准确的预测那个“大顶价格”，不做对于价格的预测\n时候到了自然会有很多场内外指标（coinbase app排名/meme币资费/交易所借U利率/google trend/链上交易bot手续费/链上gas fee）发出警告"
+    "text": "说说我对crypto市场的看法，\n现在聪明交易员们的的一致性观点是\n\"这轮ETH行情已经有见顶征兆\" / “这轮ETH上涨行情由币股带动，那么下轮熊市也必然是币股持仓带来抛压”\n所以当下的一个原则就是不应该再去抱着投资的角度去投资任何大币因为当前没有性价比\n\n- 我虽然不看多，但是我不会做空。我只是不会去参与这种鱼尾行情。因为我即使不在市场里做方向，也能源源不断的赚钱\n- 我当前依然保持着我的加密现货头寸（BTC，SOL）暂时不套保\n- 我昨天在0.42对冲了我的80%的WLFI额度\n\n可以说我现在开启了“只减仓 / 只以U本位套利”模式\n\n没有人能够准确的预测那个“大顶价格”，不做对于价格的预测\n时候到了自然会有很多场内外指标（coinbase app排名/meme币资费/交易所借U利率/google trend/链上交易bot手续费/链上gas fee）发出警告",
+    "kline": {
+      "stance": "bear",
+      "pin_label": "ETH 见顶征兆 · 切只减仓/套利",
+      "time_cn": "2025-08-24 16:47",
+      "note": "判断牛市进度达 80% 且 ETH 由币股推动进入鱼尾，全面转向只减仓与无风险套利",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:ETHUSDT",
+          "code": "binance:futures:ETHUSDT",
+          "symbol": "ETHUSDT",
+          "label": "ETHUSDT（币安永续日线）",
+          "start_s": 1749513600,
+          "end_s": 1761177600,
+          "bar_count": 136,
+          "candle_date": "2025-08-24",
+          "candle_time_s": 1755993600,
+          "speak_price": 4778.32,
+          "post_7d_pct": -8.14,
+          "post_30d_pct": -12.89,
+          "hl_start_s": 1753401600,
+          "hl_end_s": 1755993600,
+          "hl_label": "ETH 近 30 日冲高鱼尾",
+          "hl_pct": 28.31
+        },
+        {
+          "chart_key": "daily:binance:futures:BTCUSDT",
+          "code": "binance:futures:BTCUSDT",
+          "symbol": "BTCUSDT",
+          "label": "BTCUSDT（币安永续日线）",
+          "start_s": 1749513600,
+          "end_s": 1761177600,
+          "bar_count": 136,
+          "candle_date": "2025-08-24",
+          "candle_time_s": 1755993600,
+          "speak_price": 113446.3,
+          "post_7d_pct": -4.62,
+          "post_30d_pct": -1.32,
+          "hl_start_s": 1753401600,
+          "hl_end_s": 1755993600,
+          "hl_label": "BTC 近 30 日高位震荡",
+          "hl_pct": -3.52
+        }
+      ]
+    }
   },
   {
     "id": "tg-58",
@@ -3570,7 +5768,33 @@
     "shortNote": "A股牛市预期与套现计划",
     "campIds": [],
     "local_images": [],
-    "text": "A股牛市终于也要来了，和比特币、美股、日本股市一样：要涨的原因是没有任何能下跌的理由\n\n我预测12个月内就能看见中国全民疯狂fomo的样子了\n\n到时候会把我的bag甩卖给他们"
+    "text": "A股牛市终于也要来了，和比特币、美股、日本股市一样：要涨的原因是没有任何能下跌的理由\n\n我预测12个月内就能看见中国全民疯狂fomo的样子了\n\n到时候会把我的bag甩卖给他们",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "预判 A 股牛市启动",
+      "time_cn": "2025-07-23 08:44",
+      "note": "预判 12 个月内 A 股迎来全面 FOMO 牛市，布局等待派发",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:510300.SS",
+          "code": "yfinance:equity:510300.SS",
+          "symbol": "510300.SS",
+          "label": "沪深300 ETF 510300.SS（A股日线）",
+          "start_s": 1746748800,
+          "end_s": 1761004800,
+          "bar_count": 111,
+          "candle_date": "2025-07-22",
+          "candle_time_s": 1753142400,
+          "speak_price": 4.201,
+          "post_7d_pct": 0.81,
+          "post_30d_pct": 4.21,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-46",
@@ -3592,7 +5816,33 @@
     "local_images": [
       "images/tg_photo_8_03-07-2025_22-17-44.jpg"
     ],
-    "text": "美股今天创新高，但是美元指数今年跌了12%创下1973以来最大跌幅，对于很多欧元/日元本位的投资者来说他们其实没赚多少本币"
+    "text": "美股今天创新高，但是美元指数今年跌了12%创下1973以来最大跌幅，对于很多欧元/日元本位的投资者来说他们其实没赚多少本币",
+    "kline": {
+      "stance": "warn",
+      "pin_label": "美股新高与美元走弱",
+      "time_cn": "2025-07-03 22:17",
+      "note": "观察到美股创新高但美元指数大幅下跌，导致非美货币本位投资者收益受限。",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:^GSPC",
+          "code": "yfinance:equity:^GSPC",
+          "symbol": "^GSPC",
+          "label": "S&P 500 标普500（美股日线）",
+          "start_s": 1746403200,
+          "end_s": 1754006400,
+          "bar_count": 62,
+          "candle_date": "2025-07-03",
+          "candle_time_s": 1751500800,
+          "speak_price": 6279.3501,
+          "post_7d_pct": 0.02,
+          "post_30d_pct": 0.81,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-45",
@@ -3612,7 +5862,33 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "最近美股的操作：\n把我之前持有的BIL（1-3月短债ETF）全换成了BOXX或者IB01 etf\n\nBOXX和IB01都是和BIL类似的短债低风险型ETF，他们都是不进行任何分红而是不断的再投资的ETF。\n\n不分红的好处自己问问AI吧，我就不解释了"
+    "text": "最近美股的操作：\n把我之前持有的BIL（1-3月短债ETF）全换成了BOXX或者IB01 etf\n\nBOXX和IB01都是和BIL类似的短债低风险型ETF，他们都是不进行任何分红而是不断的再投资的ETF。\n\n不分红的好处自己问问AI吧，我就不解释了",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "短债ETF调仓",
+      "time_cn": "2025-07-01 22:27",
+      "note": "实盘操作：将BIL换成BOXX，利用其不分红再投资的特性优化税务或收益。",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:BOXX",
+          "code": "yfinance:equity:BOXX",
+          "symbol": "BOXX",
+          "label": "BOXX 零分红短债 ETF（美股日线）",
+          "start_s": 1746144000,
+          "end_s": 1753920000,
+          "bar_count": 62,
+          "candle_date": "2025-07-01",
+          "candle_time_s": 1751328000,
+          "speak_price": 112.65,
+          "post_7d_pct": 0.1,
+          "post_30d_pct": 0.35,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-43",
@@ -3652,7 +5928,51 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "中国股市我卖出了我的沪深300一半的仓位，调仓且平均的分配至了：\n宝钢股份 阳光电源 宁德时代 比亚迪 \n\n理由：沪深300里有太多我不喜欢的僵尸企业，比如贵州茅台五粮液\n\n我没有任何精力去微操作A股，买了都是准备3-5年放着不动的。我宁可选择高分红的或者是“国之重器”类的"
+    "text": "中国股市我卖出了我的沪深300一半的仓位，调仓且平均的分配至了：\n宝钢股份 阳光电源 宁德时代 比亚迪 \n\n理由：沪深300里有太多我不喜欢的僵尸企业，比如贵州茅台五粮液\n\n我没有任何精力去微操作A股，买了都是准备3-5年放着不动的。我宁可选择高分红的或者是“国之重器”类的",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "减半沪深300换仓阳光电源等4股",
+      "time_cn": "2025-06-25 04:28",
+      "note": "减半沪深 300 仓位，等权调仓至宝钢、阳光电源、宁德时代、比亚迪做 3–5 年长持",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:510300.SS",
+          "code": "yfinance:equity:510300.SS",
+          "symbol": "510300.SS",
+          "label": "沪深300 ETF 510300.SS（A股日线）",
+          "start_s": 1744243200,
+          "end_s": 1758499200,
+          "bar_count": 114,
+          "candle_date": "2025-06-24",
+          "candle_time_s": 1750723200,
+          "speak_price": 3.936,
+          "post_7d_pct": 1.32,
+          "post_30d_pct": 7.34,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        },
+        {
+          "chart_key": "daily:yfinance:equity:300274.SZ",
+          "code": "yfinance:equity:300274.SZ",
+          "symbol": "300274.SZ",
+          "label": "阳光电源 300274.SZ（A股日线）",
+          "start_s": 1744243200,
+          "end_s": 1758499200,
+          "bar_count": 114,
+          "candle_date": "2025-06-24",
+          "candle_time_s": 1750723200,
+          "speak_price": 65.23,
+          "post_7d_pct": 5.3,
+          "post_30d_pct": 17.09,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-41",
@@ -3672,7 +5992,33 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "#人生保险仓\n\n我把之前卖掉的长债仓位又买回来了1/3,但是这次我没买TLT，而是选择的是10年后到期的0利息美国国债。\n原因：\n1. 这就和买比特币/黄金一样，是一个N年都不用动的仓位。相当于人生保险。你的资产表里没有它，你的抗黑天鹅能力就弱\n2. 0分红10年期债券是一个票面价值不断升值的债券，不卖出你就不会实现利润。而TLT则是每年给你发分红。区别是这可以卡目前的一个系统bug。\n3. 这次我选择2035到期的0分红10年期债券，相较之前TLT波动会小很多，并且仓位不大。拿着它我的心态会更稳定。"
+    "text": "#人生保险仓\n\n我把之前卖掉的长债仓位又买回来了1/3,但是这次我没买TLT，而是选择的是10年后到期的0利息美国国债。\n原因：\n1. 这就和买比特币/黄金一样，是一个N年都不用动的仓位。相当于人生保险。你的资产表里没有它，你的抗黑天鹅能力就弱\n2. 0分红10年期债券是一个票面价值不断升值的债券，不卖出你就不会实现利润。而TLT则是每年给你发分红。区别是这可以卡目前的一个系统bug。\n3. 这次我选择2035到期的0分红10年期债券，相较之前TLT波动会小很多，并且仓位不大。拿着它我的心态会更稳定。",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "#人生保险仓 买回 1/3 美国长债",
+      "time_cn": "2025-06-25 04:03",
+      "note": "买回 1/3 长期美债作黑天鹅人生保险仓（选用 10 年期零息美债避分红税）",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:TLT",
+          "code": "yfinance:equity:TLT",
+          "symbol": "TLT",
+          "label": "TLT 美国长债 ETF（美股日线）",
+          "start_s": 1744243200,
+          "end_s": 1758499200,
+          "bar_count": 113,
+          "candle_date": "2025-06-24",
+          "candle_time_s": 1750723200,
+          "speak_price": 87.4,
+          "post_7d_pct": 0.85,
+          "post_30d_pct": -1.73,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-40",
@@ -3696,7 +6042,33 @@
     "local_images": [
       "images/tg_photo_7_24-06-2025_21-37-28.jpg"
     ],
-    "text": "建仓了一些GOOG作为长期投资\n原因：\n- Google公司目前pe18倍，相较竞争对手MSFT、AMZN不贵\n- 市场给GOOG低估值是因为觉得Google会在AI时代被蚕食份额，但实际上Google的ai业务很强、其特有的TPU在ai领域性能媲美Nvidia，Google在云计算领域也是佼佼者。Google搜索最近也推出了gemini辅助功能（终于是慢吞吞的反应过来了）"
+    "text": "建仓了一些GOOG作为长期投资\n原因：\n- Google公司目前pe18倍，相较竞争对手MSFT、AMZN不贵\n- 市场给GOOG低估值是因为觉得Google会在AI时代被蚕食份额，但实际上Google的ai业务很强、其特有的TPU在ai领域性能媲美Nvidia，Google在云计算领域也是佼佼者。Google搜索最近也推出了gemini辅助功能（终于是慢吞吞的反应过来了）",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "建仓GOOG长期投资",
+      "time_cn": "2025-06-24 21:37",
+      "note": "Vida认为Google估值被低估，PE仅18倍，且AI业务与TPU硬件实力被市场忽视，故建仓作为长期投资。",
+      "charts": [
+        {
+          "chart_key": "daily:yfinance:equity:GOOG",
+          "code": "yfinance:equity:GOOG",
+          "symbol": "GOOG",
+          "label": "GOOG 谷歌（美股日线）",
+          "start_s": 1745539200,
+          "end_s": 1753315200,
+          "bar_count": 62,
+          "candle_date": "2025-06-24",
+          "candle_time_s": 1750723200,
+          "speak_price": 167.74,
+          "post_7d_pct": 5.47,
+          "post_30d_pct": 15.18,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-39",
@@ -3858,7 +6230,33 @@
     "shortNote": "逆向思维：在绝望中买入",
     "campIds": [],
     "local_images": [],
-    "text": "挺搞笑的是推特timeline上多出了很多开始夸ETH的内容，早干啥去了呢？\n\n大道至简：市场开始喊“VC和项目方全都不赚钱了”、“要完蛋了”，市场参与者开始卖儿卖女的时候，切换成“仅做多模式”，专注于买便宜货\n\n市场开始说“人类文明进入新的伟大进程”、“年末100万刀不是梦”、“meme是信息时代最伟大的发明”的时候切换成只卖出及无风险套利模式\n\n我会用一生践行这个理论"
+    "text": "挺搞笑的是推特timeline上多出了很多开始夸ETH的内容，早干啥去了呢？\n\n大道至简：市场开始喊“VC和项目方全都不赚钱了”、“要完蛋了”，市场参与者开始卖儿卖女的时候，切换成“仅做多模式”，专注于买便宜货\n\n市场开始说“人类文明进入新的伟大进程”、“年末100万刀不是梦”、“meme是信息时代最伟大的发明”的时候切换成只卖出及无风险套利模式\n\n我会用一生践行这个理论",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "切换至仅做多模式",
+      "time_cn": "2025-05-12 01:33",
+      "note": "当市场情绪极度悲观、参与者开始卖儿卖女时，Vida执行‘仅做多模式’专注于买入便宜货。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:ETHUSDT",
+          "code": "binance:futures:ETHUSDT",
+          "symbol": "ETHUSDT",
+          "label": "ETHUSDT（币安永续日线）",
+          "start_s": 1741737600,
+          "end_s": 1749513600,
+          "bar_count": 91,
+          "candle_date": "2025-05-11",
+          "candle_time_s": 1746921600,
+          "speak_price": 2513.48,
+          "post_7d_pct": -0.66,
+          "post_30d_pct": 12.03,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-23",
@@ -3920,7 +6318,33 @@
       "camp-19"
     ],
     "local_images": [],
-    "text": "过去的2个月我买到了好多个有庄家操纵的小市值meme的最底部最底部的价格，BROCCOLIF3B（7m）,MOODENG（24m）,NEIROETH（10m）,KOMA（11m） 之前都买了至少1%的流通量，但很可惜，大部分都是翻了个倍就跑了\n（唯独KOMA目前我依然持有，我没有公布退出那就是没退出）\n\n我总结出的经验是：不要因为“觉得涨得太多了”就从一笔这样的交易里退出\n还是要用一个长期周期的趋势指标比如Supertrend 4h/8h/12h来进行退出\n\n为什么我开始在推特上公开发我这些小市值交易呢？1当然是为了给行情煽风点火，给我自己的bag抬轿子。2是因为我想做记录，有公众监督的情况下我不太会因为在这种交易上害怕而跑路\n\n这种买超级便宜货的机会可能几个月才有一次，市场是有反身性的，在方法被公开之后，下次人们都知道要找这样便宜的货买，所以之后这样的机会也会变少。"
+    "text": "过去的2个月我买到了好多个有庄家操纵的小市值meme的最底部最底部的价格，BROCCOLIF3B（7m）,MOODENG（24m）,NEIROETH（10m）,KOMA（11m） 之前都买了至少1%的流通量，但很可惜，大部分都是翻了个倍就跑了\n（唯独KOMA目前我依然持有，我没有公布退出那就是没退出）\n\n我总结出的经验是：不要因为“觉得涨得太多了”就从一笔这样的交易里退出\n还是要用一个长期周期的趋势指标比如Supertrend 4h/8h/12h来进行退出\n\n为什么我开始在推特上公开发我这些小市值交易呢？1当然是为了给行情煽风点火，给我自己的bag抬轿子。2是因为我想做记录，有公众监督的情况下我不太会因为在这种交易上害怕而跑路\n\n这种买超级便宜货的机会可能几个月才有一次，市场是有反身性的，在方法被公开之后，下次人们都知道要找这样便宜的货买，所以之后这样的机会也会变少。",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "底部长拿 KOMA · Supertrend 退场",
+      "time_cn": "2025-05-09 23:15",
+      "note": "复盘两个月抄底 BROCCOLIF3B/MOODENG/NEIROETH/KOMA 底部筹码（唯独 KOMA 仍持有），总结改用 Supertrend 退场",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:KOMAUSDT",
+          "code": "binance:futures:KOMAUSDT",
+          "symbol": "KOMAUSDT",
+          "label": "KOMAUSDT（币安永续日线）",
+          "start_s": 1739664000,
+          "end_s": 1750636800,
+          "bar_count": 128,
+          "candle_date": "2025-05-09",
+          "candle_time_s": 1746748800,
+          "speak_price": 0.0351,
+          "post_7d_pct": -28.55,
+          "post_30d_pct": -41.77,
+          "hl_start_s": 1741564800,
+          "hl_end_s": 1746748800,
+          "hl_label": "过去两个月抄底区间",
+          "hl_pct": 8.03
+        }
+      ]
+    }
   },
   {
     "id": "tg-20",
@@ -3940,7 +6364,33 @@
     "shortNote": "",
     "campIds": [],
     "local_images": [],
-    "text": "BR是真感觉要启动了，所以我给它扇扇风 https://x.com/Vida_BWE/status/1918674771975545333"
+    "text": "BR是真感觉要启动了，所以我给它扇扇风 https://x.com/Vida_BWE/status/1918674771975545333",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "BR启动信号",
+      "time_cn": "2025-05-03 22:46",
+      "note": "Vida判断BR即将启动，并在社交媒体发帖‘扇风’以吸引流动性抬轿子。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BRUSDT",
+          "code": "binance:futures:BRUSDT",
+          "symbol": "BRUSDT",
+          "label": "BRUSDT（币安永续日线）",
+          "start_s": 1742515200,
+          "end_s": 1748822400,
+          "bar_count": 74,
+          "candle_date": "2025-05-03",
+          "candle_time_s": 1746230400,
+          "speak_price": 0.06925,
+          "post_7d_pct": -6.44,
+          "post_30d_pct": -30.34,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-19",
@@ -4004,7 +6454,33 @@
     "local_images": [
       "images/tg_photo_4_03-05-2025_22-24-24.jpg"
     ],
-    "text": "有一些交易所的internal trading desk会偷偷的跟单我这种超高胜率账户（同时也有做市商在运行“尝试跟单知情者”的探测orderbook和order flow的策略），刚刚在BR上测试了一下，用2%滑点买入，我把价格驱动上涨了11%"
+    "text": "有一些交易所的internal trading desk会偷偷的跟单我这种超高胜率账户（同时也有做市商在运行“尝试跟单知情者”的探测orderbook和order flow的策略），刚刚在BR上测试了一下，用2%滑点买入，我把价格驱动上涨了11%",
+    "kline": {
+      "stance": "bull",
+      "pin_label": "BR高滑点买入测试",
+      "time_cn": "2025-05-03 22:24",
+      "note": "Vida在BR上使用2%滑点买入进行测试，成功驱动价格上涨11%，验证做市商跟单策略。",
+      "charts": [
+        {
+          "chart_key": "daily:binance:futures:BRUSDT",
+          "code": "binance:futures:BRUSDT",
+          "symbol": "BRUSDT",
+          "label": "BRUSDT（币安永续日线）",
+          "start_s": 1742515200,
+          "end_s": 1748822400,
+          "bar_count": 74,
+          "candle_date": "2025-05-03",
+          "candle_time_s": 1746230400,
+          "speak_price": 0.06925,
+          "post_7d_pct": -6.44,
+          "post_30d_pct": -30.34,
+          "hl_start_s": null,
+          "hl_end_s": null,
+          "hl_label": "",
+          "hl_pct": null
+        }
+      ]
+    }
   },
   {
     "id": "tg-16",

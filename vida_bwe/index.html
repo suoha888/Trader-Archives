@@ -562,7 +562,7 @@
     .platform-banner-sub { font-size: 13px; color: var(--text-secondary); margin-top: 4px; }
     .platform-section-tg { border-top: 4px solid #2563EB; }
     .platform-section-zh { border-top: 4px solid #059669; }
-    .tg-camp-pill { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 700; color: #92400E; background: #FEF3C7; border: 1px solid #F59E0B; border-radius: 999px; padding: 2px 9px; cursor: pointer; transition: all .15s; }
+    .tg-camp-pill { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 700; color: #92400E; background: #FEF3C7; border: 1px solid #F59E0B; border-radius: 999px; padding: 2px 9px; cursor: pointer; transition: all .15s; white-space: nowrap; flex-shrink: 0; }
     .tg-camp-pill:hover { background: #FDE68A; color: #78350F; }
 
     /* Real K-Line & Market Context Replay Studio (#kline-zone) */
@@ -606,6 +606,28 @@
     .kl-camp-env { font-size: 13px; color: var(--text-secondary); line-height: 1.65; margin-bottom: 10px; background: #FAF8F3; border-radius: 8px; padding: 9px 12px; }
     .kl-camp-imgs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
     .kl-camp-imgs img { height: 76px; width: auto; max-width: 150px; object-fit: cover; border-radius: 8px; border: 1px solid var(--border-light); cursor: zoom-in; }
+    .kl-asset-tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+    .kl-asset-tab { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; font-weight: 700; padding: 3.5px 10px; border-radius: 999px; border: 1px solid var(--border-light); background: #FAF8F3; color: var(--text-secondary); cursor: pointer; transition: all .15s; }
+    .kl-asset-tab:hover { border-color: var(--accent-gold); color: var(--accent-hover); background: #FFFBEB; }
+    .kl-asset-tab.active { background: var(--accent); color: #FFFFFF; border-color: var(--accent); }
+    .kl-hl-badge { font-family: 'JetBrains Mono', monospace; font-size: 11.2px; font-weight: 700; padding: 2px 8px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
+    .kl-hl-dn { background: #FEF2F2; color: #991B1B; border-color: #FECACA; }
+    .kl-hl-up { background: #ECFDF5; color: #166534; border-color: #86EFAC; }
+
+    /* Inline Interactive Daily K-Line Card inside Telegram Zone (#tg-zone) */
+    .tg-kl-box { margin-top: 12px; padding: 13px 15px; background: linear-gradient(180deg, #FFFDF8 0%, #FFFFFF 100%); border: 1px solid #FDE68A; border-left: 3.5px solid var(--accent); border-radius: 12px; }
+    .tg-kl-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; margin-bottom: 7px; }
+    .tg-kl-head-left { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .tg-kl-title { font-weight: 800; font-size: 12.8px; color: var(--text-main); }
+    .tg-kl-stance { font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+    .tg-kl-stance-bull { background: #ECFDF5; color: #166534; border: 1px solid #86EFAC; }
+    .tg-kl-stance-bear { background: #FEF2F2; color: #991B1B; border: 1px solid #FECACA; }
+    .tg-kl-stance-warn { background: #FFFBEB; color: #92400E; border: 1px solid #FCD34D; }
+    .tg-kl-time { font-family: 'JetBrains Mono', monospace; font-size: 11.2px; color: var(--text-muted); }
+    .tg-kl-note { font-size: 12.4px; color: var(--text-secondary); line-height: 1.55; margin-bottom: 8px; padding: 5px 9px; background: #FAF8F3; border-radius: 7px; }
+    .tg-kl-metrics { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-top: 7px; font-size: 11.6px; color: var(--text-secondary); }
+    .tg-kl-metrics-vals { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-family: 'JetBrains Mono', monospace; }
+    .tg-kl-loading { padding: 18px; text-align: center; font-size: 12px; color: var(--text-muted); background: #FAF8F3; border-radius: 8px; border: 1px dashed var(--border-light); }
 
     @media (max-width: 1024px) {
       .layout { flex-direction: column; }
@@ -617,7 +639,7 @@
     @media (max-width: 768px) {
       .main { padding: 16px 14px 80px; }
       .hero, .topic-card, .archive-section, .articles-section, .early-section, .kline-section { padding: 18px 14px; }
-      .kl-macro-card, .kl-camp-card { padding: 14px 12px; }
+      .kl-macro-card, .kl-camp-card, .tg-kl-box { padding: 12px 11px; }
       .archive-top-row { flex-direction: column; align-items: stretch; }
       .archive-search, .topic-select, .int-toggle-btn { width: 100%; min-width: 0; max-width: 100%; }
       .volume-header, .section-head { flex-direction: column; align-items: flex-start; gap: 8px; }
@@ -829,8 +851,8 @@
 
       <section class="kline-section" id="kline-zone">
         <div class="section-head" style="margin-top:0;">
-          <h2>📈 实盘操作 &amp; 真实 K 线市场环境复盘台</h2>
-          <span style="font-size:13px; color:var(--text-muted);">100% 真实币安合约/现货与美韩中股市历史 K 线 · 20 个大周期锚点 + 20 场实战战役</span>
+          <h2>📈 实盘操作 &amp; 真实日线 K 线市场环境复盘台</h2>
+          <span style="font-size:13px; color:var(--text-muted);">100% 真实币安与美/韩/A股日线 K 线 · 20 个大周期锚点 + 20 场日线大框架战役</span>
         </div>
         <div id="klMacroMount"><div style="padding:18px;text-align:center;color:var(--text-muted);font-size:13px;">正在加载真实历史 K 线数据...</div></div>
         <div id="klCampAnchor" style="margin-top:24px;">
@@ -844,9 +866,9 @@
             </div>
             <div class="filter-pills-row" id="klCatPills">
               <button type="button" class="filter-pill active" data-kl-cat="all">全部战役 (20)</button>
-              <button type="button" class="filter-pill" data-kl-cat="alt_event">山寨与极端事件 (11)</button>
+              <button type="button" class="filter-pill" data-kl-cat="alt_event">山寨与极端事件 (12)</button>
               <button type="button" class="filter-pill" data-kl-cat="equity_opt">全球股市与期权 (5)</button>
-              <button type="button" class="filter-pill" data-kl-cat="btc_macro">BTC 与大周期择时 (4)</button>
+              <button type="button" class="filter-pill" data-kl-cat="btc_macro">BTC 与大周期择时 (3)</button>
             </div>
           </div>
           <div class="kl-camp-grid" id="klCampMount"></div>
@@ -857,20 +879,20 @@
       <section class="archive-section platform-section-tg" id="tg-zone">
   <div class="section-head" style="margin-top:0;">
     <div>
-      <h2>✈️ Telegram「投机之路」频道独立实盘专区（196 条原声 · 149 篇精选）</h2>
-      <div style="font-size:13px; color:var(--text-muted); margin-top:4px;">完整独立收录 2025-04-26 至 2026-11-28 频道实盘操作、套利复盘与心得（与 X 和知乎物理分开）；点击卡片右上角「📈 看对应 K 线」可直接跳回上方 K 线复盘台</div>
+      <h2>✈️ Telegram「投机之路」频道独立实盘专区（196 条原声 · 80 条内嵌真实日线 K 线）</h2>
+      <div style="font-size:13px; color:var(--text-muted); margin-top:4px;">完整独立收录 2025-04-26 至 2026-11-28 频道实盘操作、套利复盘与心得（与 X 和知乎物理分开）；凡涉及实战交易、择时与仓位调整均已在卡片内直接嵌入对应标的真实日线 K 线，直观标示发声时间与行情大框架</div>
     </div>
     <a href="data/vida_bwe_tg_channel.json" class="vol-gh-link" download>⬇ 下载 TG 频道完整 JSON</a>
   </div>
   <div class="archive-controls">
     <div class="archive-top-row">
-      <input type="text" id="tgSearchInput" class="archive-search" placeholder="🔍 独立检索 TG 频道：WLFI / USD1 / PIPPIN / RAVE / MU / 海力士 / 创业板 / 10.11 / 85%现金 / 套保...">
+      <input type="text" id="tgSearchInput" class="archive-search" placeholder="🔍 独立检索 TG 频道：BTC / QQQ / WLFI / USD1 / MU / 海力士 / GRAM / 创业板 / 10%子弹 / 套保...">
       <button type="button" class="sort-btn active" data-pf-sort="date">时间最新</button>
       <button type="button" class="sort-btn" data-pf-sort="oldest">最早溯源</button>
       <button type="button" class="sort-btn" data-pf-sort="score">干货优先</button>
     </div>
     <div class="filter-pills-row">
-      <button type="button" class="filter-pill active" data-pf-filter="all">全部频道原声 (196)</button><button type="button" class="filter-pill" data-pf-filter="curated">⭐ 精选干货 (149)</button><button type="button" class="filter-pill" data-pf-filter="with_kline">📈 附 K 线战役 (48)</button><button type="button" class="filter-pill" data-pf-filter="with_images">🖼 含实盘截图 (51)</button><button type="button" class="filter-pill" data-pf-filter="vol-1">01 新闻交易、低延迟系统与量化套利 (25)</button><button type="button" class="filter-pill" data-pf-filter="vol-2">02 极端行情捕捉与重大战役复盘 (9)</button><button type="button" class="filter-pill" data-pf-filter="vol-3">03 小市值山寨定价法与资产配置 (26)</button><button type="button" class="filter-pill" data-pf-filter="vol-4">04 宏观周期、全球股市与加密格局 (32)</button><button type="button" class="filter-pill" data-pf-filter="vol-5">05 AI 原住民实战与超级个体商业 (10)</button><button type="button" class="filter-pill" data-pf-filter="vol-6">06 防御之道、资产安全与强者心态 (47)</button>
+      <button type="button" class="filter-pill active" data-pf-filter="all">全部频道原声 (196)</button><button type="button" class="filter-pill" data-pf-filter="with_kline">📈 附真实日线 K 线 (80)</button><button type="button" class="filter-pill" data-pf-filter="curated">⭐ 精选干货 (149)</button><button type="button" class="filter-pill" data-pf-filter="with_images">🖼 含实盘截图 (51)</button><button type="button" class="filter-pill" data-pf-filter="vol-1">01 新闻交易、低延迟系统与量化套利 (25)</button><button type="button" class="filter-pill" data-pf-filter="vol-2">02 极端行情捕捉与重大战役复盘 (9)</button><button type="button" class="filter-pill" data-pf-filter="vol-3">03 小市值山寨定价法与资产配置 (26)</button><button type="button" class="filter-pill" data-pf-filter="vol-4">04 宏观周期、全球股市与加密格局 (32)</button><button type="button" class="filter-pill" data-pf-filter="vol-5">05 AI 原住民实战与超级个体商业 (10)</button><button type="button" class="filter-pill" data-pf-filter="vol-6">06 防御之道、资产安全与强者心态 (47)</button>
     </div>
   </div>
   <div class="archive-status" id="tgStatus">正在加载 Telegram 频道记录...</div>
@@ -12322,8 +12344,9 @@
       }
     }
 
-    // Optional Real K-Line & Market Context Replay Studio (Zero-CDN Pure Native Canvas)
+    // Optional Real K-Line & Market Context Replay Studio (Zero-CDN Pure Native Canvas, v2 Daily Engine)
     let taKlinePack = null;
+    let taKlinePackPromise = null;
     let taTimelineData = null;
     let klMacroRange = 'all';
     let klMacroPinIdx = 0;
@@ -12331,6 +12354,37 @@
     let klCampQuery = '';
     let klCampPage = 1;
     const KL_CAMP_PAGE_SIZE = 5;
+    const klResizeDrawers = new Set();
+
+    function ensureKlinePack() {
+      if (taKlinePack) return Promise.resolve(taKlinePack);
+      if (!KOL_META.klinesJsonUrl) return Promise.resolve(null);
+      if (!taKlinePackPromise) {
+        taKlinePackPromise = fetch(KOL_META.klinesJsonUrl)
+          .then(r => r.ok ? r.json() : null)
+          .then(kl => { if (kl) taKlinePack = kl; return kl; })
+          .catch(() => null);
+      }
+      return taKlinePackPromise;
+    }
+
+    function taSliceCandles(chartKey, startS, endS) {
+      if (!taKlinePack || !chartKey || !taKlinePack[chartKey]) return [];
+      const arr = taKlinePack[chartKey].c || [];
+      if (!arr.length) return [];
+      if (startS === null || startS === undefined || endS === null || endS === undefined) return arr;
+      const s0 = Number(startS), s1 = Number(endS);
+      const out = arr.filter(c => Number(c[0]) >= s0 && Number(c[0]) <= s1);
+      return out.length >= 2 ? out : arr;
+    }
+
+    let klResizeTimer = null;
+    window.addEventListener('resize', () => {
+      if (klResizeTimer) clearTimeout(klResizeTimer);
+      klResizeTimer = setTimeout(() => {
+        klResizeDrawers.forEach(fn => { try { fn(); } catch (_) {} });
+      }, 160);
+    });
 
     function klFmtPrice(v) {
       if (v === null || v === undefined || Number.isNaN(Number(v))) return '--';
@@ -12364,7 +12418,7 @@
       return res;
     }
 
-    function klAttachInteractiveCanvas(canvas, ohlcBar, candles, pins, getActiveIdx, onPickPin, maFastN, maSlowN, withTime) {
+    function klAttachInteractiveCanvas(canvas, ohlcBar, candles, pins, getActiveIdx, onPickPin, maFastN, maSlowN, withTime, highlightRange) {
       if (!canvas || !candles || !candles.length) return;
       const maFast = klComputeMA(candles, maFastN);
       const maSlow = klComputeMA(candles, maSlowN);
@@ -12404,9 +12458,13 @@
       };
 
       const draw = () => {
-        if (!canvas.isConnected) return;
-        const cssW = Math.max(260, Math.floor(canvas.clientWidth || canvas.parentElement.clientWidth - 4 || 680));
-        const cssH = canvas.getAttribute('data-macro') === '1' ? (window.innerWidth <= 640 ? 240 : 300) : (window.innerWidth <= 640 ? 205 : 245);
+        if (!canvas.isConnected) { klResizeDrawers.delete(draw); return; }
+        const cssW = Math.max(250, Math.floor(canvas.clientWidth || canvas.parentElement.clientWidth - 4 || 640));
+        const isMacro = canvas.getAttribute('data-macro') === '1';
+        const isInline = canvas.getAttribute('data-inline') === '1';
+        const cssH = isMacro
+          ? (window.innerWidth <= 640 ? 240 : 300)
+          : (isInline ? (window.innerWidth <= 640 ? 185 : 215) : (window.innerWidth <= 640 ? 205 : 245));
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
         canvas.width = Math.round(cssW * dpr);
         canvas.height = Math.round(cssH * dpr);
@@ -12417,22 +12475,64 @@
         ctx.fillStyle = '#FFFFFF';
         ctx.fillRect(0, 0, cssW, cssH);
 
-        const padL = 8, padR = cssW < 430 ? 54 : 64, padT = 18, padB = 22;
+        const padL = 8, padR = cssW < 430 ? 54 : 66, padT = 22, padB = 22;
         const plotW = Math.max(80, cssW - padL - padR);
-        const plotH = Math.max(80, cssH - padT - padB);
+        const plotH = Math.max(70, cssH - padT - padB);
         let pMin = Infinity, pMax = -Infinity;
         for (const c of candles) {
           if (c[3] < pMin) pMin = c[3];
           if (c[2] > pMax) pMax = c[2];
         }
         if (!Number.isFinite(pMin) || !Number.isFinite(pMax) || pMax <= pMin) { pMin = 0; pMax = 1; }
-        const margin = (pMax - pMin) * 0.08;
+        const margin = (pMax - pMin) * 0.10;
         pMin = Math.max(0, pMin - margin);
         pMax = pMax + margin;
 
         const xOf = (i) => padL + (candles.length <= 1 ? plotW / 2 : (i + 0.5) * (plotW / candles.length));
         const yOf = (p) => padT + ((pMax - p) / (pMax - pMin)) * plotH;
         geom = { padL, padR, padT, padB, plotW, plotH, xOf, yOf };
+        const step = plotW / Math.max(1, candles.length);
+
+        // Shaded Highlight Band (e.g., "过去两周下跌区间 -21.7%")
+        if (highlightRange && highlightRange.start_s && highlightRange.end_s) {
+          const i0 = findIdx(Number(highlightRange.start_s));
+          const i1 = findIdx(Number(highlightRange.end_s));
+          if (i1 > i0) {
+            const bx0 = Math.max(padL, xOf(i0) - step * 0.45);
+            const bx1 = Math.min(padL + plotW, xOf(i1) + step * 0.45);
+            const isNeg = Number(highlightRange.pct || 0) < 0;
+            ctx.save();
+            ctx.fillStyle = isNeg ? 'rgba(220, 38, 38, 0.085)' : 'rgba(21, 128, 61, 0.085)';
+            ctx.fillRect(bx0, padT, bx1 - bx0, plotH);
+            ctx.setLineDash([3, 3]);
+            ctx.strokeStyle = isNeg ? 'rgba(185, 28, 28, 0.38)' : 'rgba(21, 128, 61, 0.38)';
+            ctx.lineWidth = 1;
+            ctx.beginPath();
+            ctx.moveTo(bx0, padT); ctx.lineTo(bx0, padT + plotH);
+            ctx.moveTo(bx1, padT); ctx.lineTo(bx1, padT + plotH);
+            ctx.stroke();
+            ctx.setLineDash([]);
+            if (highlightRange.label) {
+              const pctTxt = (highlightRange.pct !== null && highlightRange.pct !== undefined) ? (' ' + klFmtPct(highlightRange.pct)) : '';
+              const badgeTxt = `${highlightRange.label}${pctTxt}`;
+              ctx.font = 'bold 10.5px Plus Jakarta Sans, sans-serif';
+              const tw = ctx.measureText(badgeTxt).width + 12;
+              const bh = 17;
+              const bx = Math.max(padL + 3, Math.min(padL + plotW - tw - 3, (bx0 + bx1) / 2 - tw / 2));
+              const by = 3;
+              ctx.fillStyle = isNeg ? '#FEF2F2' : '#ECFDF5';
+              ctx.strokeStyle = isNeg ? '#FCA5A5' : '#86EFAC';
+              ctx.lineWidth = 1;
+              ctx.beginPath();
+              ctx.roundRect ? ctx.roundRect(bx, by, tw, bh, 4) : ctx.rect(bx, by, tw, bh);
+              ctx.fill(); ctx.stroke();
+              ctx.fillStyle = isNeg ? '#991B1B' : '#166534';
+              ctx.textAlign = 'center';
+              ctx.fillText(badgeTxt, bx + tw / 2, by + 12.2);
+            }
+            ctx.restore();
+          }
+        }
 
         // Horizontal grid & right axis
         ctx.strokeStyle = '#F0EAE0';
@@ -12447,7 +12547,7 @@
           ctx.fillText(klFmtPrice(val), padL + plotW + 5, y + 3.5);
         }
 
-        // X date ticks (show MM-DD HH:MM for short intraday campaigns)
+        // X date ticks
         ctx.textAlign = 'center';
         const tickCount = cssW < 460 ? 3 : 5;
         const spanSec = candles.length > 1 ? (candles[candles.length - 1][0] - candles[0][0]) : 0;
@@ -12459,11 +12559,9 @@
           ctx.fillText(lbl, Math.max(padL + 36, Math.min(padL + plotW - 36, x)), cssH - 6);
         }
 
-        // Candles (or crisp OHLC line for very dense 2000+ daily macro view)
-        const step = plotW / Math.max(1, candles.length);
-        const barW = Math.max(1.2, Math.min(8, step * 0.68));
+        // Candles (or crisp area + close line for ultra-dense 2000+ daily macro view)
+        const barW = Math.max(1.6, Math.min(8.5, step * 0.68));
         if (candles.length > 420) {
-          // Area + close line for ultra-clean 6-year overview
           ctx.beginPath();
           candles.forEach((c, i) => {
             const x = xOf(i), y = yOf(c[4]);
@@ -12490,7 +12588,7 @@
             ctx.fillStyle = up ? '#16A34A' : '#DC2626';
             ctx.lineWidth = 1;
             ctx.beginPath(); ctx.moveTo(x, yH); ctx.lineTo(x, yL); ctx.stroke();
-            const top = Math.min(yO, yC), h = Math.max(1.4, Math.abs(yC - yO));
+            const top = Math.min(yO, yC), h = Math.max(1.5, Math.abs(yC - yO));
             ctx.fillRect(x - barW / 2, top, barW, h);
           }
         }
@@ -12511,7 +12609,7 @@
         drawLine(maFast, '#D97706');
         drawLine(maSlow, '#2563EB');
 
-        // Pins
+        // Operation Pins
         const activeIdx = getActiveIdx();
         pinIdxList.forEach(p => {
           const isAct = p.i === activeIdx;
@@ -12525,10 +12623,29 @@
           ctx.beginPath(); ctx.moveTo(x, padT); ctx.lineTo(x, padT + plotH); ctx.stroke();
           ctx.setLineDash([]);
           ctx.fillStyle = col;
-          ctx.beginPath(); ctx.arc(x, y, isAct ? 6 : 4, 0, Math.PI * 2); ctx.fill();
+          ctx.beginPath(); ctx.arc(x, y, isAct ? 5.8 : 4, 0, Math.PI * 2); ctx.fill();
           ctx.strokeStyle = '#FFFFFF';
           ctx.lineWidth = isAct ? 2 : 1.2;
           ctx.stroke();
+
+          // Subtle callout tag on active single-pin inline cards
+          if (isInline && isAct && pinIdxList.length === 1) {
+            const dTag = '📍 ' + klFmtCnTime(candles[p.idx][0], false);
+            ctx.font = 'bold 10px JetBrains Mono, monospace';
+            const tw = ctx.measureText(dTag).width + 10;
+            const bh = 16;
+            const tx = Math.max(padL + 3, Math.min(padL + plotW - tw - 3, x - tw / 2));
+            const ty = (y - padT > 30) ? (y - bh - 9) : Math.min(padT + plotH - bh - 4, y + 10);
+            ctx.fillStyle = '#FFFFFF';
+            ctx.strokeStyle = col;
+            ctx.lineWidth = 1.1;
+            ctx.beginPath();
+            ctx.roundRect ? ctx.roundRect(tx, ty, tw, bh, 4) : ctx.rect(tx, ty, tw, bh);
+            ctx.fill(); ctx.stroke();
+            ctx.fillStyle = col;
+            ctx.textAlign = 'center';
+            ctx.fillText(dTag, tx + tw / 2, ty + 11.4);
+          }
           ctx.restore();
         });
 
@@ -12564,6 +12681,7 @@
         if (bestD <= Math.max(8, Math.floor(candles.length * 0.04))) onPickPin(bestPin.i);
       };
 
+      klResizeDrawers.add(draw);
       updateOhlc(null);
       draw();
       return draw;
@@ -12621,7 +12739,7 @@
           </div>
           <canvas class="kl-canvas" id="klMacroCanvas" data-macro="1"></canvas>
           <div class="kl-caption">
-            <span>数据来源：币安官方 BTCUSDT 真实日线（UTC+8）· 点击图上钉子或下方节点切换原话与后市验证</span>
+            <span>数据来源：币安官方 BTCUSDT 真实日线（按交易日精确对齐）· 点击图上钉子或下方节点切换原话与后市验证</span>
             <span>共 ${bars.length.toLocaleString()} 根真实日 K 线 · ${pins.length} 个大周期锚点</span>
           </div>
           <div class="kl-pins-scroll">
@@ -12631,7 +12749,8 @@
             <div class="kl-pin-meta">
               <span class="tw-src-badge">${escHtml(cur.source)}</span>
               <strong>${escHtml(cur.time_cn)} (UTC+8)</strong>
-              <span>当刻 BTC：<strong>$${escHtml(klFmtPrice(cur.btc_price))}</strong></span>
+              ${cur.candle_date ? `<span>对应交易日 <strong>${escHtml(cur.candle_date)}</strong></span>` : ''}
+              <span>当日收盘 BTC：<strong>$${escHtml(klFmtPrice(cur.btc_price))}</strong></span>
               ${retChip('后 7 日', cur.post_7d_pct)}
               ${retChip('后 30 日', cur.post_30d_pct)}
               ${retChip('后 90 日', cur.post_90d_pct)}
@@ -12651,11 +12770,29 @@
         pins,
         () => klMacroPinIdx,
         (i) => { klMacroPinIdx = i; renderMacroBtcSection(); },
-        30, 120, false
+        30, 120, false, null
       );
     }
 
     const klCampActivePin = {};
+    const klCampActiveTab = {};
+    function getCampTabs(c) {
+      if (Array.isArray(c.charts) && c.charts.length) return c.charts;
+      return [{
+        chart_key: c.chart_key,
+        symbol: c.symbol,
+        label: c.asset_label,
+        start_s: c.start_s,
+        end_s: c.end_s,
+        bar_count: c.bar_count,
+        hl_start_s: null,
+        hl_end_s: null,
+        hl_label: '',
+        hl_pct: null,
+        pin_stats: null
+      }];
+    }
+
     function renderKlineCampaigns(highlightId) {
       const box = document.getElementById('klCampMount');
       if (!box || !taTimelineData || !taKlinePack) return;
@@ -12664,7 +12801,8 @@
       const filtered = allCamps.filter(c => {
         if (klCampCat !== 'all' && c.category !== klCampCat) return false;
         if (!q) return true;
-        const hay = `${c.id} ${c.title} ${c.symbol} ${c.asset_label} ${c.market_env} ${c.source_tag} ${(c.pins||[]).map(p=>p.label+' '+p.desc+' '+p.quote).join(' ')}`.toLowerCase();
+        const tabHay = getCampTabs(c).map(t => `${t.symbol || ''} ${t.label || ''}`).join(' ');
+        const hay = `${c.id} ${c.title} ${c.symbol} ${c.asset_label} ${tabHay} ${c.market_env} ${c.source_tag} ${(c.pins||[]).map(p=>p.label+' '+p.desc+' '+p.quote).join(' ')}`.toLowerCase();
         return hay.includes(q);
       });
 
@@ -12674,18 +12812,29 @@
       const slice = filtered.slice(start, start + KL_CAMP_PAGE_SIZE);
 
       const stEl = document.getElementById('klCampStatus');
-      if (stEl) stEl.textContent = `共匹配 ${filtered.length} 场真实 K 线实盘战役（第 ${klCampPage} / ${totalPages} 页）`;
+      if (stEl) stEl.textContent = `共匹配 ${filtered.length} 场真实日线实盘战役（第 ${klCampPage} / ${totalPages} 页）`;
 
       const dotCls = st => st === 'bull' ? 'kl-dot-bull' : (st === 'bear' ? 'kl-dot-bear' : 'kl-dot-warn');
       box.innerHTML = slice.length ? slice.map(c => {
+        const tabs = getCampTabs(c);
+        const tIdx = Math.min(Math.max(0, klCampActiveTab[c.id] || 0), tabs.length - 1);
+        const tab = tabs[tIdx];
         const pins = c.pins || [];
         const pIdx = Math.min(Math.max(0, klCampActivePin[c.id] || 0), Math.max(0, pins.length - 1));
         const cur = pins[pIdx] || {};
+        const pStat = (tab.pin_stats && tab.pin_stats[pIdx]) ? tab.pin_stats[pIdx] : cur;
         const btcCtx = c.btc_at_start ? `当时 BTC：$${klFmtPrice(c.btc_at_start)}${c.btc_7d_chg_before !== null && c.btc_7d_chg_before !== undefined ? `（前 7 日 ${klFmtPct(c.btc_7d_chg_before)}）` : ''}` : '';
-        const p24 = (cur.post_24h_pct !== null && cur.post_24h_pct !== undefined)
-          ? `<span>后 24h <strong class="${cur.post_24h_pct>=0?'kl-ret-up':'kl-ret-dn'}">${escHtml(klFmtPct(cur.post_24h_pct))}</strong></span>` : '';
-        const p7 = (cur.post_7d_pct !== null && cur.post_7d_pct !== undefined)
-          ? `<span>后 7d <strong class="${cur.post_7d_pct>=0?'kl-ret-up':'kl-ret-dn'}">${escHtml(klFmtPct(cur.post_7d_pct))}</strong></span>` : '';
+        const p24 = (pStat.post_24h_pct !== null && pStat.post_24h_pct !== undefined)
+          ? `<span>后 24h <strong class="${pStat.post_24h_pct>=0?'kl-ret-up':'kl-ret-dn'}">${escHtml(klFmtPct(pStat.post_24h_pct))}</strong></span>` : '';
+        const p7 = (pStat.post_7d_pct !== null && pStat.post_7d_pct !== undefined)
+          ? `<span>后 7d <strong class="${pStat.post_7d_pct>=0?'kl-ret-up':'kl-ret-dn'}">${escHtml(klFmtPct(pStat.post_7d_pct))}</strong></span>` : '';
+        const p30 = (pStat.post_30d_pct !== null && pStat.post_30d_pct !== undefined)
+          ? `<span>后 30d <strong class="${pStat.post_30d_pct>=0?'kl-ret-up':'kl-ret-dn'}">${escHtml(klFmtPct(pStat.post_30d_pct))}</strong></span>` : '';
+        const hlBadge = (tab.hl_start_s && tab.hl_label)
+          ? `<span class="kl-hl-badge ${Number(tab.hl_pct||0)<0?'kl-hl-dn':'kl-hl-up'}">${escHtml(tab.hl_label)}${tab.hl_pct!==null&&tab.hl_pct!==undefined?' '+escHtml(klFmtPct(tab.hl_pct)):''}</span>` : '';
+        const tabsHtml = tabs.length > 1
+          ? `<div class="kl-asset-tabs">${tabs.map((tb, ti) => `<button type="button" class="kl-asset-tab${ti===tIdx?' active':''}" data-kl-camp-tab="${escHtml(c.id)}" data-kl-tab-idx="${ti}">${escHtml(tb.symbol)}</button>`).join('')}${hlBadge}</div>`
+          : (hlBadge ? `<div class="kl-asset-tabs">${hlBadge}</div>` : '');
         const imgsHtml = (c.images && c.images.length)
           ? `<div class="kl-camp-imgs">${c.images.map(im => `<img src="${escHtml(im)}" alt="实盘原图" loading="lazy" data-modal-src="${escHtml(im)}">`).join('')}</div>`
           : '';
@@ -12703,21 +12852,27 @@
           </div>
           <h3 class="kl-camp-title">${escHtml(c.title)}</h3>
           <div class="kl-camp-env"><strong>🌍 市场环境与复盘背景：</strong>${escHtml(c.market_env)}${btcCtx ? ` · <span style="font-family:'JetBrains Mono',monospace;color:var(--accent-hover);">${escHtml(btcCtx)}</span>` : ''}</div>
+          ${tabsHtml}
           <div class="kl-ohlc-bar" id="kl-ohlc-${escHtml(c.id)}"></div>
           <canvas class="kl-canvas" id="kl-canvas-${escHtml(c.id)}"></canvas>
           <div class="kl-caption">
-            <span>${escHtml(c.asset_label)} · 真实历史 K 线（UTC+8）· MA7 琥珀 / MA25 蓝</span>
-            <span>共 ${c.bar_count} 根真实 ${escHtml(c.interval)} K 线</span>
+            <span>${escHtml(tab.label || c.asset_label)} · 真实日线大框架 · MA7 琥珀 / MA25 蓝</span>
+            <span>共 ${tab.bar_count || c.bar_count} 根真实 ${escHtml(c.interval || '1d')} K 线</span>
           </div>
           <div class="kl-pins-scroll">
-            ${pins.map((p, idx) => `<button type="button" class="kl-pin-btn${idx===pIdx?' active':''}" data-kl-camp="${escHtml(c.id)}" data-kl-pin="${idx}"><i class="kl-pin-dot ${dotCls(p.stance)}"></i>[${escHtml(p.time_cn)}] ${escHtml(p.label)}${p.speak_price!==null&&p.speak_price!==undefined?' · '+escHtml(klFmtPrice(p.speak_price)):''}</button>`).join('')}
+            ${pins.map((p, idx) => {
+              const ps = (tab.pin_stats && tab.pin_stats[idx]) ? tab.pin_stats[idx] : p;
+              const pxStr = (ps.speak_price !== null && ps.speak_price !== undefined) ? (' · ' + escHtml(klFmtPrice(ps.speak_price))) : '';
+              return `<button type="button" class="kl-pin-btn${idx===pIdx?' active':''}" data-kl-camp="${escHtml(c.id)}" data-kl-pin="${idx}"><i class="kl-pin-dot ${dotCls(p.stance)}"></i>[${escHtml(p.time_cn)}] ${escHtml(p.label)}${pxStr}</button>`;
+            }).join('')}
           </div>
           <div class="kl-pin-detail">
             <div class="kl-pin-meta">
               <span class="tw-src-badge">${escHtml(cur.source || c.source_tag)}</span>
               <strong>${escHtml(cur.time_cn || '')} (UTC+8)</strong>
-              <span>当刻价：<strong>${escHtml(klFmtPrice(cur.speak_price))}</strong></span>
-              ${p24} ${p7} ${origL}
+              ${pStat.candle_date ? `<span>对应交易日 <strong>${escHtml(pStat.candle_date)}</strong></span>` : ''}
+              <span>${escHtml(tab.symbol || '')} 当日收：<strong>${escHtml(klFmtPrice(pStat.speak_price))}</strong></span>
+              ${p24} ${p7} ${p30} ${origL}
             </div>
             <div class="kl-pin-title">${escHtml(cur.label || '')} — ${escHtml(cur.desc || '')}</div>
             <div class="kl-pin-quote">${escHtml(cur.quote || '')}</div>
@@ -12728,17 +12883,27 @@
 
       // Render canvases for visible campaigns
       slice.forEach(c => {
-        const chart = taKlinePack[c.chart_key];
-        if (!chart || !chart.c || !chart.c.length) return;
-        const withT = (c.interval !== '1d');
+        const tabs = getCampTabs(c);
+        const tIdx = Math.min(Math.max(0, klCampActiveTab[c.id] || 0), tabs.length - 1);
+        const tab = tabs[tIdx];
+        const bars = taSliceCandles(tab.chart_key, tab.start_s, tab.end_s);
+        if (!bars.length) return;
+        const mappedPins = (c.pins || []).map((p, idx) => {
+          const ps = (tab.pin_stats && tab.pin_stats[idx]) ? tab.pin_stats[idx] : p;
+          return Object.assign({}, p, { candle_time_s: ps.candle_time_s || p.candle_time_s });
+        });
+        const hlRange = (tab.hl_start_s && tab.hl_end_s)
+          ? { start_s: tab.hl_start_s, end_s: tab.hl_end_s, label: tab.hl_label || '', pct: tab.hl_pct }
+          : null;
+        const withT = ((c.interval || '1d') !== '1d');
         klAttachInteractiveCanvas(
           document.getElementById('kl-canvas-' + c.id),
           document.getElementById('kl-ohlc-' + c.id),
-          chart.c,
-          c.pins || [],
+          bars,
+          mappedPins,
           () => klCampActivePin[c.id] || 0,
           (i) => { klCampActivePin[c.id] = i; renderKlineCampaigns(); },
-          7, 25, withT
+          7, 25, withT, hlRange
         );
       });
 
@@ -12781,6 +12946,13 @@
         if (rBtn) { klMacroRange = rBtn.getAttribute('data-kl-range'); klMacroPinIdx = 0; renderMacroBtcSection(); return; }
         const mpBtn = t.closest('[data-kl-macro-pin]');
         if (mpBtn) { klMacroPinIdx = parseInt(mpBtn.getAttribute('data-kl-macro-pin'), 10) || 0; renderMacroBtcSection(); return; }
+        const tabBtn = t.closest('[data-kl-camp-tab]');
+        if (tabBtn) {
+          const cid = tabBtn.getAttribute('data-kl-camp-tab');
+          klCampActiveTab[cid] = parseInt(tabBtn.getAttribute('data-kl-tab-idx'), 10) || 0;
+          renderKlineCampaigns();
+          return;
+        }
         const cpBtn = t.closest('[data-kl-camp]');
         if (cpBtn) {
           const cid = cpBtn.getAttribute('data-kl-camp');
@@ -12811,7 +12983,7 @@
       }
       Promise.all([
         fetch(KOL_META.marketTimelineUrl).then(r => r.ok ? r.json() : null),
-        fetch(KOL_META.klinesJsonUrl).then(r => r.ok ? r.json() : null)
+        ensureKlinePack()
       ]).then(([tl, kl]) => {
         if (!tl || !kl) return;
         taTimelineData = tl;
@@ -12822,7 +12994,7 @@
     })();
 
     // Optional Standalone Telegram Channel Zone (#tg-zone) & Zhihu Notes Zone (#zhihu-notes-zone)
-    const FALLBACK_TG_POSTS = [{"id": "tg-287", "date": "2026-11-28 17:10", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": [], "local_images": ["images/tg_photo_63_28-11-2026_17-10-11.jpg"], "text": "这个频道里的应该大部分都是老粉丝了，感谢老粉丝们支持，此频道里单独一份红包。感谢粉丝的厚爱，我知道没有你们 这笔交易可能做不完结。\n\nhttps://x.com/Vida_BWE/status/2126601540333089209"}, {"id": "tg-286", "date": "2026-11-28 15:43", "sourceLabel": "TG 投机之路 · X 同步", "isCurated": true, "volumeId": "vol-2", "volumeName": "极端行情捕捉与重大战役复盘", "domainId": "02_black_swan_and_event_battles", "topicId": "t-04", "topicCode": "2.1", "topicTitle": "10.11 连环爆仓、异常大单与脱锚抄底实录", "roleOrder": 3, "roleLabel": "复盘教训", "qualityTier": "B", "dryScore": 63, "shortNote": "交易所回滚风险评估", "campIds": ["camp-01"], "local_images": [], "text": "😅倒是少考虑了个场景，就是Gate交易所会不会把我这交易回滚\n我相信Gate交易所应该不会，任何交易所没有这样的稳定币脱铆之后回滚的先例，Gate应该不想当第一个", "tweetUrl": "https://x.com/Vida_BWE/status/2126582870072279325"}, {"id": "tg-285", "date": "2026-11-28 15:11", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-2", "volumeName": "极端行情捕捉与重大战役复盘", "domainId": "02_black_swan_and_event_battles", "topicId": "t-04", "topicCode": "2.1", "topicTitle": "10.11 连环爆仓、异常大单与脱锚抄底实录", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 58, "shortNote": "为自己的USD1持仓喊单", "campIds": ["camp-01"], "local_images": [], "text": "好了，既然咱们有货了，咱们现在就要开始为自己的 bag 喊单了。我要开始为自己喊单了 要开始传销了 我要赚喊单广告费！\n出问题的是WLFI币价 又不是USD1本身\nUSD1和Binance生态深度绑定，市值也才28亿刀，就算真的出了问题Binance也大概率帮它兜底\n等待一波工作日回锚"}, {"id": "tg-283", "date": "2026-11-28 15:07", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-01"], "local_images": ["images/tg_photo_62_28-11-2026_15-07-12.jpg"], "text": "感谢大自然的馈赠"}, {"id": "tg-282", "date": "2026-11-28 14:44", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-2", "volumeName": "极端行情捕捉与重大战役复盘", "domainId": "02_black_swan_and_event_battles", "topicId": "t-04", "topicCode": "2.1", "topicTitle": "10.11 连环爆仓、异常大单与脱锚抄底实录", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 68, "shortNote": "USD1脱锚FUD应对实录", "campIds": ["camp-01"], "local_images": [], "text": "WLFI暴跌 得知自己仓位被adl后\n刚刚顶着负溢价0.997均价卖了自己一大半USD1。嗯 相当于变相做空了点USD1\n\n最终这个稳定币项目这次依然99%概率没事，但现在是周末+深熊，它暴雷的预期会被人炒作\n\n然后又是之前周末稳定币脱锚fud老节目老套路：\n-周末出利空》挤兑〉做市商库存见底\n- 推特timeline上一大堆人找出什么阿猫阿狗新闻说它要跑路\n- 币价因为集体恐慌脱锚到0.9x\n\n然后下周一周二慢慢恢复"}, {"id": "tg-280", "date": "2026-11-28 08:49", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-06", "topicCode": "3.1", "topicTitle": "小市值山寨“壳价值”公式与高赔率博弈", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 65, "shortNote": "", "campIds": ["camp-02"], "local_images": ["images/tg_photo_60_28-11-2026_08-49-21.jpg", "images/tg_photo_61_28-11-2026_08-49-21.jpg"], "text": "想了想还是透露一下，我上次买的那 10 个币，都是有币安合约的 memecoin，且我选币的标准一定是尽可能的主观的选【不会被币安下架合约】的【2024-2025期间曾经表现出色】的全流通meme币（曾经人们的白月光，但TRUMP这种源源不断解锁的不会买）。\n币安合约无法交易的memecoin没有任何价值 币安合约无法交易的memecoin没有任何价值 币安合约无法交易的memecoin没有任何价值\n\n做出这些选择是基于这个逻辑：\n- 目前论加密资产中最惨的资产是什么？其实是 meme coin。如果看 meme coin 和 ETH 的 FDV 占比比例，就可看出 meme coin 现在处于历史上\n（其实也就他妈2023可以刻舟求剑😂）\n一个被低估的区间。\n\n而买有币安合约、且尽可能选不会被币安下架的小市值品种，则相当于买一份下跌空间有限、但上涨空间无限的看涨期权。我分散成10个买也是防止其中几个出现黑天鹅被币安交易所下架-\u003e变得一文不值，也是不知道自己买的哪个会归零哪个会起飞，只能买一篮子了。\n\n其实那天之后我自己又额外加仓了一些，目前我的 meme coin 持仓已经占我总资产的 2.5% 左右。对于我这样一个谨慎的人来说，已经可以说我是极度看涨 meme coin 了。这篮子小币我会尽量拿得久一点，只要不出现被币安交易所或其他重要定价所下架这种偏差状况，我就会一直持有到下一轮牛市。\n\n这个判断基于4点：\n\n1. 一切的前提是下一轮加密市场牛市依然存在\n2. 等牛市来了，甭管核心主题是什么，meme coin 一定也是中后期会被轮动到的板块\n3. 我肯定不会想着下一轮“创新高了再卖”，而是等下一轮 meme coin 和主流币的比值再次来到2025牛市 1/3 或者 1/2 的水平，我就会退出。当然到时候会有各种指标（比如 meme coin资金费率、社交媒体情绪等信号）辅助我若见到过热场景会考虑提前退出\n——————————\n风险和利益披露：\n- 以上发言基于我个人利益，我已经披露了我有持仓，我也只配置了我总资产的2.5%，我这个bag全亏完了对我毫无影响是我愿意输掉赌一赌的钱。\n- 你买入一定会给我抬轿子\n- memecoin这种超高风险资产 没有任何托底 我所谓的“其底层价值” 是指其【交易所market access的上市壳价值+上一轮牛市积累的“人民心中的上一轮价值锚点”】，而不代表它真实价值。（😉提前打了这么多声明 应该不会再挨黑子骂了吧？）"}, {"id": "tg-279", "date": "2026-11-25 14:48", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-06", "topicCode": "3.1", "topicTitle": "小市值山寨“壳价值”公式与高赔率博弈", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 55, "shortNote": "币安合约小币梦想篮子", "campIds": ["camp-02"], "local_images": [], "text": "又打了自己2%的子弹，分散着买了10个币安合约上的小币，但这次买的名单是人们现在很少关注的品类，我愿意拿1-2年等下一轮牛市的梦想仓。之后一周内会TWAP换成现货\n这次没有买任何大币 大币是靠梦想支撑没有底的 小币反而有自己的流动性价值老虎机价值"}, {"id": "tg-278", "date": "2026-11-23 22:47", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "C", "dryScore": 39, "shortNote": "", "campIds": ["camp-03"], "local_images": [], "text": "吸取2025.4那次操作的教训，接下来我要践行我的另一个原则“买到了优质资产的便宜筹码就拿的久点”\n这次我买的各种硬件股会持有几个月-一两年，不会现在早早的就卖掉\n\n现在刻舟求剑就是Agent时代=加密的2021.5.19 最狂暴的2021.10还没有来\n\n等几个月/1年后下一次人们再喊“永远缺硬件 硬件无周期了” 我才会卖"}, {"id": "tg-277", "date": "2026-11-21 05:34", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "B", "dryScore": 62, "shortNote": "去杠杆回调中的子弹分配", "campIds": ["camp-02"], "local_images": [], "text": "今天又打掉了3%的子弹\n现金还剩87%😂\n对市场已经是极度乐观极度看涨 有一种极度兴奋的感觉\n盯着K线的时候多巴胺分泌旺盛 总是要告诫自己管住自己“慢慢来” 等待更好的击球区打更多子弹\n\n期待市场给更好的机会\n\n我的判断是：这就是一次类似2021.5加密市场的“行业基本面没坏 但市场需要去杠杆”的回调。\n\n之后如果QQQ能再跌5-10%我会把子弹打到20%这样子，跌10-20%那就是30-40%仓位\n\n再乐观我永远不会把我的现金打完的，除非遇到2008/2020/2022那种QQQ高位回调超过40-50%/全球所有资产大折扣才会考虑，杠杆更是这辈子不可能碰一下"}, {"id": "tg-276", "date": "2026-11-19 04:50", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "B", "dryScore": 66, "shortNote": "减少播报以维持战略定力", "campIds": [], "local_images": [], "text": "目前买的挺够了，统计了一下过去的两个星期里的下跌中已经使用了自己大概10%的现金子弹抄底资产和卖近月put\n\n接下来我倾向于减少公布自己交易的频率，，不用每笔交易都给自己播报一下\n\n我的战略本来就和别人非常不一样，整个2026年一直留着85-90%的资产在现金里、也当然错过了之前轰轰烈烈的科技股行情。遇到现在这样的大打折自然是兴奋的很，很容易自己小买点——》写出煽动性的文字——》让读者跟着买+把我自己的操作也写变形了，但我的操作其实只匹配我的大资金大周期战略，目标是未来3年能实现年化20%的增长\n\n下次我会倾向于类似美股机构的13f那样，只遇到市场大事情发生时买完之后再集中公布一次自己买了什么。"}, {"id": "tg-275", "date": "2026-11-19 01:48", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "topicId": "t-13", "topicCode": "6.1", "topicTitle": "芒格防御之道、防做局出金与资产安全", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "C", "dryScore": 45, "shortNote": "", "campIds": [], "local_images": [], "text": "https://x.com/0xcg2100/status/2122953654692892709\n\n哎感觉“冷钱包”真tm是个伪命题，供应链攻击太严重了，不如自己用一部iphone14+的专机设备 保持更新最新ios系统+最主流的钱包托管了。\n\n“钢板刻助记词”、“专门一张纸记助记词”也是一个安全伪命题，人家一眼就看出你这是助记词了，物理防御能力为0"}, {"id": "tg-274", "date": "2026-11-18 09:54", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-03"], "local_images": ["images/tg_photo_59_18-11-2026_09-54-01.jpg"], "text": "买入了额外的200万美元的中国创业板指数\n不慌 没啥好怕的 现在就是下手的好时候\n目前总A股持仓有6M了，一大半是创业板指数"}, {"id": "tg-273", "date": "2026-11-18 07:01", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-07", "topicCode": "3.2", "topicTitle": "大资金组合配置、对冲套保与周期择时", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 56, "shortNote": "", "campIds": ["camp-03"], "local_images": [], "text": "也买了合计40万U的GRAM币 @1.03均价做长期投资，未来一周内都会换成现货然后去链上质押\n裸持有现货而不质押 或 在交易所里质押都=损失每年10%+的质押利息\n- Durov在被法国刑警找了之后，Telegram的IPO计划预期会搁置数年。在这期间Telegram的财务窗口需要靠GRAM来修补，Durov有很强意愿把GRAM实打实的赋能做好。看他TG频道 @durov 就知道他是真的在办事，Telegram和GRAM的绑定在加强。\n- GRAM目前币价低迷，Telegram官方已经很久没有卖出GRAM币，变相说明目前的币价让他们感到不值得卖\n\n非财务建议，DYOR"}, {"id": "tg-272", "date": "2026-11-18 00:15", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "A", "dryScore": 73, "shortNote": "抄底SK海力士长期投资", "campIds": ["camp-03"], "local_images": ["images/tg_photo_58_18-11-2026_00-15-34.jpg"], "text": "买入了$1m的SKHYNIX做数月-一两年级别的长期投资，入场价格差不多108万韩元/股，明天韩股开盘了会去换成正股而非持有永续合约（永续资费年化10%+非常不划算）\n\n- 即使按照最悲观的场景算（按照接下来每个季度业绩下降10%，直到降低到2026Q2 一半的业绩水平），它合理估价也有130万韩元 （per claude）\n\n- 咱现在抄的是之前很多人的菊花底 留那么多现金就是等这种时候抄人菊花的 现在终于到了可以逐步出手的时机，还是期待全球各种市场给更多好机会。最近会考虑打出自己5-10%的现金弹药，skhynix这笔就是其中之一。若nasdaq继续下跌5-10%则会打自己20-30%的弹药。\n\n养兵千日用兵一时 到了用兵的时候不会犹豫不会心疼（毕竟已经是比很多人以及各种野鸡估值机构便宜很多的价格买到菊花底）"}, {"id": "tg-271", "date": "2026-11-13 23:39", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-04"], "local_images": [], "text": "已退出。最终基本没赚😂\n但最近会卖出更多180天内到期的NVDA 100-110的put"}, {"id": "tg-270", "date": "2026-11-12 10:15", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 3, "roleLabel": "复盘教训", "qualityTier": "B", "dryScore": 51, "shortNote": "", "campIds": ["camp-05"], "local_images": [], "text": "中际旭创原价退出了一大半了。哎这笔交易太傻逼了。看是看准了，但当时只是为了缺人民币而买“同板块里的高beta”，把币圈的经验（抄底要买人们信仰强的大盘币）带入了A股，然后被干了。\n真操蛋，下次还是买指数\n后来加的350万人民币的科创板etf都+15%了。"}, {"id": "tg-269", "date": "2026-11-12 10:12", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-1", "volumeName": "新闻交易、低延迟系统与量化套利", "domainId": "01_news_trading_and_quant_arb", "topicId": "t-01", "topicCode": "1.1", "topicTitle": "全自动新闻交易与毫秒延迟对抗", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 59, "shortNote": "英伟达突发消息手动快打", "campIds": ["camp-04"], "local_images": ["images/tg_photo_57_12-11-2026_10-12-23.jpg"], "text": "先平了一半@160.3，剩下的一半继续拿拿 赌一波美股开盘反转, 逻辑挺简单：市场已经为【黄仁勋出轨】定价的太厉害了，且不说人家不一定被开除\n主要败笔是我看到手机监控响了到开仓耗时太久，下次考虑自动化这种操作"}, {"id": "tg-268", "date": "2026-11-12 06:37", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": [], "local_images": ["images/tg_photo_56_12-11-2026_06-37-56.jpg"], "text": "很烦的是我刚刚看到监控掏出手机操作太晚了，当时币安合约价格最低跌到153"}, {"id": "tg-267", "date": "2026-11-12 06:32", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-04"], "local_images": ["images/tg_photo_55_12-11-2026_06-32-05.jpg"], "text": "没啥好说的，已long误跟"}, {"id": "tg-266", "date": "2026-11-05 23:28", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-08", "topicCode": "3.3", "topicTitle": "Deribit 与美股期权卖 PUT 稳健现金流", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 60, "shortNote": "MU二探抄底与IV观察", "campIds": ["camp-06"], "local_images": [], "text": "幸好当时平了😂😂😂\n准备看看等这波iv能不能创新高之后再卖。\n\n目前MU已经跌回了7月末的底价、SNDK创新低了\n不过我不太喜欢在“二探”的时候抄底，因为这个时候太多人上车且人们已经被“玩弄”了一次 这次反弹力度会变薄弱。除非给到更急、更“超出市场普遍意料”的折扣"}, {"id": "tg-265", "date": "2026-11-01 20:04", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 55, "shortNote": "", "campIds": ["camp-05"], "local_images": [], "text": "非常期待明天A股群众们能继续恐慌抛售，然后就能梭哈了。\n我不怎么炒股，但我知道\n- 街上在血流成河\n- 很多用杠杆的家伙在被迫便宜的卖出他们的筹码\n\n这次总子弹预算的话 $20m左右吧\n我上周五已经买入\n- 中际旭创 @560 500万人民币\n- CQQQ @37.72 100万美元\n- TCEHY @49.05 100万美元\n\n其实最想买的是创业板指数 奈何我人民币太少 所以人民币资金会尽可能用来买个股\n创业板指数历史上也就2015年像最近这样快速暴跌（3个月-55%），目前这轮是四个月-44%，之后很大概率能复刻一波韩国股指7月末到8月份中旬那样的快速反弹行情。\n\n所以我真的希望、真心期待创业板指数明天能再跌个5%，那我会买$10m+，然后又能装逼成功了"}, {"id": "tg-261", "date": "2026-10-29 04:23", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": [], "local_images": ["images/tg_photo_52_29-10-2026_04-23-50.jpg", "images/tg_photo_53_29-10-2026_04-23-51.jpg"], "text": "（实盘截图记录）"}, {"id": "tg-263", "date": "2026-10-29 04:23", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-5", "volumeName": "AI 原住民实战与超级个体商业", "domainId": "05_ai_native_and_solo_business", "topicId": "t-11", "topicCode": "5.1", "topicTitle": "AI 原住民实战、Token 自由与多模型分工", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "dryScore": 51, "shortNote": "配置去审查本地模型", "campIds": [], "local_images": ["images/tg_photo_54_29-10-2026_04-23-51.jpg"], "text": "靠 在飞机上错过了自己设置的监控\n等有网络了 下完单发现发货日期已经排到27年了\n\n但Anyway，对我来说肯定要买的\n自己可控的隐私机器+去审查模型破甲Harness是新时代数字领主的cyber重甲骑兵，few understands."}, {"id": "tg-259", "date": "2026-09-28 20:31", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "topicId": "t-13", "topicCode": "6.1", "topicTitle": "芒格防御之道、防做局出金与资产安全", "roleOrder": 3, "roleLabel": "复盘教训", "qualityTier": "A", "dryScore": 78, "shortNote": "Bitget危机后的安全反思", "campIds": [], "local_images": [], "text": "之前在Bitget里放了$5m的资金 是各种小市值山寨币为主 主要是业务原因拿来跨所套小币资费的\n\n前几天看到Bitget被盗的时候我全程在监控紧张的一身冷汗，盯着Arkham一笔笔千万美元的黑客流出，就像看着死神在点名一样的即视感。同时也只能和几个朋友一起盯着然后祈祷“千万别tm盗小币 千万别tm盗太多”\n\n然后第一时间的操作是把跨所套利的大部分山寨币仓位给折价平了换成U，因为我知道第二天亚洲其他做市商起床看到新闻之后一定也会做一样的操作（所以这就是为什么头一天像BTW这种代币折价最多有4-5%）\n\n真太庆幸黑客盗的都是主流币而不是山寨币，也庆幸被盗的规模是在可控的范围内，今天Bitget恢复提现了 终于是松一大口气。\n\nBitget当时限制提现、现在有序恢复提现的处理挺好的，因为一下子全开放确实不知道会不会被黑客再爆菊花，给这次危机处置点个赞 感谢🙏\n\n——————\n这件事情改变了我的财富观，\n1. 要增加self custody的配置。现在这个AI时代 黑客们渗透太高效了 目前攻防的天平更偏向黑客方 所以这种黑天鹅可能轮到任何一个交易所/协议。如果是我自己钱包被盗 我可以承认我技不如人一笑了之 算黑客牛逼。但如果是坐公交车翻车了 我会很难受。\n2. 花吧 该花就花吧。这次有一种“500万美元失而复得的过山车感觉”，因为我平时消费买东西都很节俭（指我对买到的东西的价值很敏感），但就在交易所被盗的那头几小时我的心里经历的恐惧感就像是“500万美元倒海里了”。所以现在一切平定后，现在我突然有一种想消费的欲望，买吧买吧，花吧花吧，生不带来死不带去"}, {"id": "tg-258", "date": "2026-08-28 23:45", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-5", "volumeName": "AI 原住民实战与超级个体商业", "domainId": "05_ai_native_and_solo_business", "topicId": "t-11", "topicCode": "5.1", "topicTitle": "AI 原住民实战、Token 自由与多模型分工", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "dryScore": 61, "shortNote": "", "campIds": [], "local_images": ["images/tg_photo_51_28-08-2026_23-45-47.jpg"], "text": "Mac Studio发售第二天才下的单，本来想等512GB版本发售后再入手，但看到256GB的发货排期都在越来越延后，于是乎直接下单了。\n\n对这个世界上大部分人来说本地跑一个模型的确没有啥用，但是这个世界上的公共可用模型们随着各个政府监管收紧在变得 \n1. 它无法给出“低道德但有效”的方案 2. 你没有真正的隐私\n\n- 什么样叫“低道德但有效方案”：比如你驾照分被扣完了，照理说你得去重新学习，但低道德有效方案是去找当地的卖分黄牛帮你直接抵扣这些分数，但claude,gpt,grok不会教你/拒绝帮你找\n\n- chatgpt,claude,grok这些AI都没有真正给与你“律师保密特权”，你寻求非道德但有效方案的聊天内容必然触发安全围栏\u003e被缓存好几年\n\n————————\n但如果你没有闲钱，更理性的做法是租聘，你并不需要一台这样的mac才能跑很好的本地模型。\n完全可以需要问ai一些东西的时候去vast.ai上临时租一台机器，即开即用，几十美元租一天"}, {"id": "tg-257", "date": "2026-08-14 02:18", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-07", "topicCode": "3.2", "topicTitle": "大资金组合配置、对冲套保与周期择时", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 62, "shortNote": "", "campIds": ["camp-07"], "local_images": [], "text": "今天还做了一个操作是：退出了我1/3的BTC头寸 @63k（用BTC/USD1永续套保）😂😂😂 确实说是不卖的但现在又要卖了\n\n我只是觉得：\n- BTC当然后面依然有牛市，就和任何金融资产一样有周期，只是它目前的叙事完全被AI给盖过了并且可预见的未来1-2年也看不到新叙事\n- BTC剩余的核心叙事=法币替代/对冲法币贬值，所以下一轮牛市当然得依靠美债出点问题/美元出点问题\u003e驱动“cash is trash这种叙事”，但短时间内似乎看不到出这么大的问题\n- BTC的下一轮牛市的发生必然基于“美债/美元出点问题”，但它们真的出点问题之前必然会有全球资产的重新定价\n\n所以我预期我在1-3年内能以更便宜的价格（预期45-55k）把这个头寸买回来\n\n————————\n我依然保留我2/3的现货因为人生需要这种垫底资产，预防万一"}, {"id": "tg-256", "date": "2026-08-14 02:02", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-06"], "local_images": [], "text": "当时卖的期权基本上已经实现80-98%利润了\n今天趁着行情暴涨我大部分已操作平仓"}, {"id": "tg-255", "date": "2026-08-01 10:49", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": [], "local_images": [], "text": "本来打了挺多字想骂一骂 但想了想咱不能惹大清 所以还是算了\n\nhttps://x.com/morris_lt/status/2083367314809143648"}, {"id": "tg-254", "date": "2026-07-31 13:50", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "A", "dryScore": 77, "shortNote": "年少得志后的财富守成", "campIds": [], "local_images": [], "text": "为啥我的人生基本上没回撤呢？\n- 我2025年末就已经实现了以前20岁的自己给30岁的自己指定的财务目标\n\n- 随着加密市场的萎靡、市场的成熟，我的印钞机停滞了、失去了往日那样牛市里每个月赚几M-十几M的持续造血能力，所以说实话现阶段多赚$10m对我来说没有任何吸引力（人生目标都实现了 再多加点多巴胺刺激也有限），而亏损$1m对我来说很心疼（亏的都是我有限的不可再生资源）。\n我现在的“心疼阈值”大概是10万美元，手动主观交易单笔如果亏损超过这个数额我就会心疼。\n\n- 我的75%+的财富都来自2021-2025加密市场蛮荒时代的信息优势、低延迟优势，15%来自发生一年几次的黑天鹅事件时的出手抄底，剩余10%才是投资和长线主观交易。\n我在没有主场信息优势的情况下做主观交易和普通人无异，所以做我不熟悉的领域的时候我只会拿我可以接受亏损的蚂蚁仓去测试着赌博玩，亏了拉倒。\n\n- 我虽然执着于维持财富数字，但财富观依然是按照现实物价计算的，比如我亏10万美元我会觉得“我亏了一块金劳”、赚50万元美元我觉得我“赚了一辆兰博”，我的大脑不允许我做太危险的交易。\n\n- 我有一种特有的执念 “既然你们都说年少发财容易飘 年少得志不得善终” 那哥就要让世人看看什么是刘銮雄式的“年少得志然后爽一辈子”"}, {"id": "tg-250", "date": "2026-07-29 00:31", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-06"], "local_images": [], "text": "后面又加了点，现在手有点颤抖 \n类似10.11那晚打字抖抖的浑身哆嗦的感觉"}];
+    const FALLBACK_TG_POSTS = [{"id": "tg-287", "date": "2026-11-28 17:10", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": [], "local_images": ["images/tg_photo_63_28-11-2026_17-10-11.jpg"], "text": "这个频道里的应该大部分都是老粉丝了，感谢老粉丝们支持，此频道里单独一份红包。感谢粉丝的厚爱，我知道没有你们 这笔交易可能做不完结。\n\nhttps://x.com/Vida_BWE/status/2126601540333089209"}, {"id": "tg-286", "date": "2026-11-28 15:43", "sourceLabel": "TG 投机之路 · X 同步", "isCurated": true, "volumeId": "vol-2", "volumeName": "极端行情捕捉与重大战役复盘", "domainId": "02_black_swan_and_event_battles", "topicId": "t-04", "topicCode": "2.1", "topicTitle": "10.11 连环爆仓、异常大单与脱锚抄底实录", "roleOrder": 3, "roleLabel": "复盘教训", "qualityTier": "B", "dryScore": 63, "shortNote": "交易所回滚风险评估", "campIds": ["camp-01"], "local_images": [], "text": "😅倒是少考虑了个场景，就是Gate交易所会不会把我这交易回滚\n我相信Gate交易所应该不会，任何交易所没有这样的稳定币脱铆之后回滚的先例，Gate应该不想当第一个", "tweetUrl": "https://x.com/Vida_BWE/status/2126582870072279325", "kline": {"stance": "warn", "pin_label": "提示 Gate 回滚尾部风险", "time_cn": "2026-11-28 15:43", "note": "抄底 USD1 后分析唯一尾部风险是交易所是否回滚，随后顺利提现 200 万 U", "charts": [{"chart_key": "daily:binance:spot:USD1USDT", "code": "binance:spot:USD1USDT", "symbol": "USD1USDT", "label": "USD1USDT（币安现货日线）", "start_s": 1791936000, "end_s": 1795910400, "bar_count": 47, "candle_date": "2026-11-28", "candle_time_s": 1795824000, "speak_price": 0.99904, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-285", "date": "2026-11-28 15:11", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-2", "volumeName": "极端行情捕捉与重大战役复盘", "domainId": "02_black_swan_and_event_battles", "topicId": "t-04", "topicCode": "2.1", "topicTitle": "10.11 连环爆仓、异常大单与脱锚抄底实录", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 58, "shortNote": "为自己的USD1持仓喊单", "campIds": ["camp-01"], "local_images": [], "text": "好了，既然咱们有货了，咱们现在就要开始为自己的 bag 喊单了。我要开始为自己喊单了 要开始传销了 我要赚喊单广告费！\n出问题的是WLFI币价 又不是USD1本身\nUSD1和Binance生态深度绑定，市值也才28亿刀，就算真的出了问题Binance也大概率帮它兜底\n等待一波工作日回锚", "kline": {"stance": "bull", "pin_label": "点破 WLFI≠USD1 等回锚", "time_cn": "2026-11-28 15:11", "note": "区分 WLFI 暴跌与 USD1 备兑安全，持仓等待工作日回归锚定", "charts": [{"chart_key": "daily:binance:spot:USD1USDT", "code": "binance:spot:USD1USDT", "symbol": "USD1USDT", "label": "USD1USDT（币安现货日线）", "start_s": 1791936000, "end_s": 1795910400, "bar_count": 47, "candle_date": "2026-11-28", "candle_time_s": 1795824000, "speak_price": 0.99904, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}, {"chart_key": "daily:binance:futures:WLFIUSDT", "code": "binance:futures:WLFIUSDT", "symbol": "WLFIUSDT", "label": "WLFIUSDT（币安永续日线）", "start_s": 1791936000, "end_s": 1795910400, "bar_count": 47, "candle_date": "2026-11-28", "candle_time_s": 1795824000, "speak_price": 0.01688, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-283", "date": "2026-11-28 15:07", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-01"], "local_images": ["images/tg_photo_62_28-11-2026_15-07-12.jpg"], "text": "感谢大自然的馈赠", "kline": {"stance": "bull", "pin_label": "Gate 脱锚恐慌盘抄底 USD1", "time_cn": "2026-11-28 15:07", "note": "WLFI 暴跌触发 USD1 周末急砸至 0.94 区间，果断在 Gate 恐慌盘抄底", "charts": [{"chart_key": "daily:binance:spot:USD1USDT", "code": "binance:spot:USD1USDT", "symbol": "USD1USDT", "label": "USD1USDT（币安现货日线）", "start_s": 1791936000, "end_s": 1795910400, "bar_count": 47, "candle_date": "2026-11-28", "candle_time_s": 1795824000, "speak_price": 0.99904, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}, {"chart_key": "daily:binance:futures:WLFIUSDT", "code": "binance:futures:WLFIUSDT", "symbol": "WLFIUSDT", "label": "WLFIUSDT（币安永续日线）", "start_s": 1791936000, "end_s": 1795910400, "bar_count": 47, "candle_date": "2026-11-28", "candle_time_s": 1795824000, "speak_price": 0.01688, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-282", "date": "2026-11-28 14:44", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-2", "volumeName": "极端行情捕捉与重大战役复盘", "domainId": "02_black_swan_and_event_battles", "topicId": "t-04", "topicCode": "2.1", "topicTitle": "10.11 连环爆仓、异常大单与脱锚抄底实录", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 68, "shortNote": "USD1脱锚FUD应对实录", "campIds": ["camp-01"], "local_images": [], "text": "WLFI暴跌 得知自己仓位被adl后\n刚刚顶着负溢价0.997均价卖了自己一大半USD1。嗯 相当于变相做空了点USD1\n\n最终这个稳定币项目这次依然99%概率没事，但现在是周末+深熊，它暴雷的预期会被人炒作\n\n然后又是之前周末稳定币脱锚fud老节目老套路：\n-周末出利空》挤兑〉做市商库存见底\n- 推特timeline上一大堆人找出什么阿猫阿狗新闻说它要跑路\n- 币价因为集体恐慌脱锚到0.9x\n\n然后下周一周二慢慢恢复", "kline": {"stance": "bear", "pin_label": "0.997 先卖大半 USD1 避险", "time_cn": "2026-11-28 14:44", "note": "WLFI 急挫触发 ADL 后先顶着 0.997 负溢价卖出大半 USD1 变相做空防 FUD", "charts": [{"chart_key": "daily:binance:spot:USD1USDT", "code": "binance:spot:USD1USDT", "symbol": "USD1USDT", "label": "USD1USDT（币安现货日线）", "start_s": 1791936000, "end_s": 1795910400, "bar_count": 47, "candle_date": "2026-11-28", "candle_time_s": 1795824000, "speak_price": 0.99904, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}, {"chart_key": "daily:binance:futures:WLFIUSDT", "code": "binance:futures:WLFIUSDT", "symbol": "WLFIUSDT", "label": "WLFIUSDT（币安永续日线）", "start_s": 1791936000, "end_s": 1795910400, "bar_count": 47, "candle_date": "2026-11-28", "candle_time_s": 1795824000, "speak_price": 0.01688, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-280", "date": "2026-11-28 08:49", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-06", "topicCode": "3.1", "topicTitle": "小市值山寨“壳价值”公式与高赔率博弈", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 65, "shortNote": "", "campIds": ["camp-02"], "local_images": ["images/tg_photo_60_28-11-2026_08-49-21.jpg", "images/tg_photo_61_28-11-2026_08-49-21.jpg"], "text": "想了想还是透露一下，我上次买的那 10 个币，都是有币安合约的 memecoin，且我选币的标准一定是尽可能的主观的选【不会被币安下架合约】的【2024-2025期间曾经表现出色】的全流通meme币（曾经人们的白月光，但TRUMP这种源源不断解锁的不会买）。\n币安合约无法交易的memecoin没有任何价值 币安合约无法交易的memecoin没有任何价值 币安合约无法交易的memecoin没有任何价值\n\n做出这些选择是基于这个逻辑：\n- 目前论加密资产中最惨的资产是什么？其实是 meme coin。如果看 meme coin 和 ETH 的 FDV 占比比例，就可看出 meme coin 现在处于历史上\n（其实也就他妈2023可以刻舟求剑😂）\n一个被低估的区间。\n\n而买有币安合约、且尽可能选不会被币安下架的小市值品种，则相当于买一份下跌空间有限、但上涨空间无限的看涨期权。我分散成10个买也是防止其中几个出现黑天鹅被币安交易所下架-\u003e变得一文不值，也是不知道自己买的哪个会归零哪个会起飞，只能买一篮子了。\n\n其实那天之后我自己又额外加仓了一些，目前我的 meme coin 持仓已经占我总资产的 2.5% 左右。对于我这样一个谨慎的人来说，已经可以说我是极度看涨 meme coin 了。这篮子小币我会尽量拿得久一点，只要不出现被币安交易所或其他重要定价所下架这种偏差状况，我就会一直持有到下一轮牛市。\n\n这个判断基于4点：\n\n1. 一切的前提是下一轮加密市场牛市依然存在\n2. 等牛市来了，甭管核心主题是什么，meme coin 一定也是中后期会被轮动到的板块\n3. 我肯定不会想着下一轮“创新高了再卖”，而是等下一轮 meme coin 和主流币的比值再次来到2025牛市 1/3 或者 1/2 的水平，我就会退出。当然到时候会有各种指标（比如 meme coin资金费率、社交媒体情绪等信号）辅助我若见到过热场景会考虑提前退出\n——————————\n风险和利益披露：\n- 以上发言基于我个人利益，我已经披露了我有持仓，我也只配置了我总资产的2.5%，我这个bag全亏完了对我毫无影响是我愿意输掉赌一赌的钱。\n- 你买入一定会给我抬轿子\n- memecoin这种超高风险资产 没有任何托底 我所谓的“其底层价值” 是指其【交易所market access的上市壳价值+上一轮牛市积累的“人民心中的上一轮价值锚点”】，而不代表它真实价值。（😉提前打了这么多声明 应该不会再挨黑子骂了吧？）", "kline": {"stance": "bull", "pin_label": "2.5% 买 10 只白月光 Meme", "time_cn": "2026-11-28 08:49", "note": "公开 10 只全流通币安合约白月光 Meme 选币逻辑，仓位提至 2.5%", "charts": [{"chart_key": "daily:binance:futures:BTCUSDT", "code": "binance:futures:BTCUSDT", "symbol": "BTCUSDT", "label": "BTCUSDT（币安永续日线）", "start_s": 1789344000, "end_s": 1795910400, "bar_count": 77, "candle_date": "2026-11-28", "candle_time_s": 1795824000, "speak_price": 59340.8, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": 1794614400, "hl_end_s": 1795824000, "hl_label": "深熊急跌窗口", "hl_pct": -7.47}]}}, {"id": "tg-279", "date": "2026-11-25 14:48", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-06", "topicCode": "3.1", "topicTitle": "小市值山寨“壳价值”公式与高赔率博弈", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 55, "shortNote": "币安合约小币梦想篮子", "campIds": ["camp-02"], "local_images": [], "text": "又打了自己2%的子弹，分散着买了10个币安合约上的小币，但这次买的名单是人们现在很少关注的品类，我愿意拿1-2年等下一轮牛市的梦想仓。之后一周内会TWAP换成现货\n这次没有买任何大币 大币是靠梦想支撑没有底的 小币反而有自己的流动性价值老虎机价值", "kline": {"stance": "bull", "pin_label": "打 2% 子弹买 10 只小币", "time_cn": "2026-11-25 14:48", "note": "用 2% 资金分散买 10 只币安合约小币，计划 TWAP 转现货长拿 1–2 年", "charts": [{"chart_key": "daily:binance:futures:BTCUSDT", "code": "binance:futures:BTCUSDT", "symbol": "BTCUSDT", "label": "BTCUSDT（币安永续日线）", "start_s": 1789084800, "end_s": 1795910400, "bar_count": 80, "candle_date": "2026-11-25", "candle_time_s": 1795564800, "speak_price": 60429.9, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": 1794355200, "hl_end_s": 1795564800, "hl_label": "深熊下跌窗口", "hl_pct": -18.32}]}}, {"id": "tg-278", "date": "2026-11-23 22:47", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "C", "dryScore": 39, "shortNote": "", "campIds": ["camp-03"], "local_images": [], "text": "吸取2025.4那次操作的教训，接下来我要践行我的另一个原则“买到了优质资产的便宜筹码就拿的久点”\n这次我买的各种硬件股会持有几个月-一两年，不会现在早早的就卖掉\n\n现在刻舟求剑就是Agent时代=加密的2021.5.19 最狂暴的2021.10还没有来\n\n等几个月/1年后下一次人们再喊“永远缺硬件 硬件无周期了” 我才会卖", "kline": {"stance": "bull", "pin_label": "硬件股便宜筹码长拿 1–2 年", "time_cn": "2026-11-23 22:47", "note": "吸取 2025.4 卖飞教训，本轮抄底的 SK 海力士等硬件股准备长拿数月至两年", "charts": [{"chart_key": "daily:yfinance:equity:000660.KS", "code": "yfinance:equity:000660.KS", "symbol": "000660.KS", "label": "SK 海力士 000660.KS（韩股日线）", "start_s": 1789948800, "end_s": 1795737600, "bar_count": 46, "candle_date": "2026-11-23", "candle_time_s": 1795392000, "speak_price": 1085000.0, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": 1793664000, "hl_end_s": 1795392000, "hl_label": "硬件回调筑底区", "hl_pct": -22.39}, {"chart_key": "daily:yfinance:equity:MU", "code": "yfinance:equity:MU", "symbol": "MU", "label": "MU 美光科技（美股日线）", "start_s": 1789948800, "end_s": 1795737600, "bar_count": 49, "candle_date": "2026-11-23", "candle_time_s": 1795392000, "speak_price": 707.7, "post_7d_pct": null, "post_30d_pct": null, "hl_start_s": 1793664000, "hl_end_s": 1795392000, "hl_label": "硬件回调筑底区", "hl_pct": -17.24}]}}, {"id": "tg-277", "date": "2026-11-21 05:34", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "B", "dryScore": 62, "shortNote": "去杠杆回调中的子弹分配", "campIds": ["camp-02"], "local_images": [], "text": "今天又打掉了3%的子弹\n现金还剩87%😂\n对市场已经是极度乐观极度看涨 有一种极度兴奋的感觉\n盯着K线的时候多巴胺分泌旺盛 总是要告诫自己管住自己“慢慢来” 等待更好的击球区打更多子弹\n\n期待市场给更好的机会\n\n我的判断是：这就是一次类似2021.5加密市场的“行业基本面没坏 但市场需要去杠杆”的回调。\n\n之后如果QQQ能再跌5-10%我会把子弹打到20%这样子，跌10-20%那就是30-40%仓位\n\n再乐观我永远不会把我的现金打完的，除非遇到2008/2020/2022那种QQQ高位回调超过40-50%/全球所有资产大折扣才会考虑，杠杆更是这辈子不可能碰一下", "kline": {"stance": "bull", "pin_label": "再打 3% 子弹 · 现金剩 87%", "time_cn": "2026-11-21 05:34", "note": "定性为类似 2021.5 去杠杆回调，再打 3% 子弹并规划 QQQ 续跌加仓梯度", "charts": [{"chart_key": "daily:binance:futures:BTCUSDT", "code": "binance:futures:BTCUSDT", "symbol": "BTCUSDT", "label": "BTCUSDT（币安永续日线）", "start_s": 1789948800, "end_s": 1795910400, "bar_count": 70, "candle_date": "2026-11-20", "candle_time_s": 1795132800, "speak_price": 58915.0, "post_7d_pct": 1.66, "post_30d_pct": null, "hl_start_s": 1793923200, "hl_end_s": 1795132800, "hl_label": "去杠杆回调区", "hl_pct": -22.29}, {"chart_key": "daily:yfinance:equity:QQQ", "code": "yfinance:equity:QQQ", "symbol": "QQQ", "label": "QQQ 纳指100（美股日线）", "start_s": 1789948800, "end_s": 1795737600, "bar_count": 49, "candle_date": "2026-11-20", "candle_time_s": 1795132800, "speak_price": 608.45, "post_7d_pct": 6.99, "post_30d_pct": null, "hl_start_s": 1793923200, "hl_end_s": 1795132800, "hl_label": "去杠杆回调区", "hl_pct": -7.26}]}}, {"id": "tg-276", "date": "2026-11-19 04:50", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "B", "dryScore": 66, "shortNote": "减少播报以维持战略定力", "campIds": ["camp-02"], "local_images": [], "text": "目前买的挺够了，统计了一下过去的两个星期里的下跌中已经使用了自己大概10%的现金子弹抄底资产和卖近月put\n\n接下来我倾向于减少公布自己交易的频率，，不用每笔交易都给自己播报一下\n\n我的战略本来就和别人非常不一样，整个2026年一直留着85-90%的资产在现金里、也当然错过了之前轰轰烈烈的科技股行情。遇到现在这样的大打折自然是兴奋的很，很容易自己小买点——》写出煽动性的文字——》让读者跟着买+把我自己的操作也写变形了，但我的操作其实只匹配我的大资金大周期战略，目标是未来3年能实现年化20%的增长\n\n下次我会倾向于类似美股机构的13f那样，只遇到市场大事情发生时买完之后再集中公布一次自己买了什么。", "kline": {"stance": "bull", "pin_label": "两周下跌打 10% 子弹抄底+卖 PUT", "time_cn": "2026-11-19 04:50", "note": "统计过去两周下跌已动用约 10% 现金子弹抄底资产与卖近月 PUT，整体保留 85–90% 现金", "charts": [{"chart_key": "daily:binance:futures:BTCUSDT", "code": "binance:futures:BTCUSDT", "symbol": "BTCUSDT", "label": "BTCUSDT（币安永续日线）", "start_s": 1789776000, "end_s": 1795910400, "bar_count": 72, "candle_date": "2026-11-18", "candle_time_s": 1794960000, "speak_price": 63036.8, "post_7d_pct": -4.14, "post_30d_pct": null, "hl_start_s": 1793750400, "hl_end_s": 1794960000, "hl_label": "过去两周下跌区间", "hl_pct": -21.66}, {"chart_key": "daily:yfinance:equity:QQQ", "code": "yfinance:equity:QQQ", "symbol": "QQQ", "label": "QQQ 纳指100（美股日线）", "start_s": 1789948800, "end_s": 1795737600, "bar_count": 49, "candle_date": "2026-11-18", "candle_time_s": 1794960000, "speak_price": 659.51, "post_7d_pct": -3.88, "post_30d_pct": null, "hl_start_s": 1793750400, "hl_end_s": 1794960000, "hl_label": "过去两周下跌区间", "hl_pct": -4.69}]}}, {"id": "tg-275", "date": "2026-11-19 01:48", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "topicId": "t-13", "topicCode": "6.1", "topicTitle": "芒格防御之道、防做局出金与资产安全", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "C", "dryScore": 45, "shortNote": "", "campIds": [], "local_images": [], "text": "https://x.com/0xcg2100/status/2122953654692892709\n\n哎感觉“冷钱包”真tm是个伪命题，供应链攻击太严重了，不如自己用一部iphone14+的专机设备 保持更新最新ios系统+最主流的钱包托管了。\n\n“钢板刻助记词”、“专门一张纸记助记词”也是一个安全伪命题，人家一眼就看出你这是助记词了，物理防御能力为0"}, {"id": "tg-274", "date": "2026-11-18 09:54", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-05"], "local_images": ["images/tg_photo_59_18-11-2026_09-54-01.jpg"], "text": "买入了额外的200万美元的中国创业板指数\n不慌 没啥好怕的 现在就是下手的好时候\n目前总A股持仓有6M了，一大半是创业板指数", "kline": {"stance": "bull", "pin_label": "加仓 $2M 创业板 · A股达 $6M", "time_cn": "2026-11-18 09:54", "note": "逆势加仓 200 万美元中国创业板指数，A 股总仓位增至 600 万美元", "charts": [{"chart_key": "daily:yfinance:equity:159915.SZ", "code": "yfinance:equity:159915.SZ", "symbol": "159915.SZ", "label": "创业板 ETF 159915.SZ（A股日线）", "start_s": 1788480000, "end_s": 1795737600, "bar_count": 55, "candle_date": "2026-11-18", "candle_time_s": 1794960000, "speak_price": 2.328, "post_7d_pct": -5.54, "post_30d_pct": null, "hl_start_s": 1793750400, "hl_end_s": 1794960000, "hl_label": "近两周 A 股回调区", "hl_pct": -9.1}, {"chart_key": "daily:yfinance:equity:510300.SS", "code": "yfinance:equity:510300.SS", "symbol": "510300.SS", "label": "沪深300 ETF 510300.SS（A股日线）", "start_s": 1788480000, "end_s": 1795737600, "bar_count": 55, "candle_date": "2026-11-18", "candle_time_s": 1794960000, "speak_price": 4.058, "post_7d_pct": -2.17, "post_30d_pct": null, "hl_start_s": 1793750400, "hl_end_s": 1794960000, "hl_label": "近两周 A 股回调区", "hl_pct": -2.8}]}}, {"id": "tg-273", "date": "2026-11-18 07:01", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-07", "topicCode": "3.2", "topicTitle": "大资金组合配置、对冲套保与周期择时", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 56, "shortNote": "", "campIds": [], "local_images": [], "text": "也买了合计40万U的GRAM币 @1.03均价做长期投资，未来一周内都会换成现货然后去链上质押\n裸持有现货而不质押 或 在交易所里质押都=损失每年10%+的质押利息\n- Durov在被法国刑警找了之后，Telegram的IPO计划预期会搁置数年。在这期间Telegram的财务窗口需要靠GRAM来修补，Durov有很强意愿把GRAM实打实的赋能做好。看他TG频道 @durov 就知道他是真的在办事，Telegram和GRAM的绑定在加强。\n- GRAM目前币价低迷，Telegram官方已经很久没有卖出GRAM币，变相说明目前的币价让他们感到不值得卖\n\n非财务建议，DYOR", "kline": {"stance": "bull", "pin_label": "40 万 U @1.03 买 GRAM 质押", "time_cn": "2026-11-18 07:01", "note": "1.03 均价买入 40 万 U GRAM（原 TON 升级迁移）并转链上质押赚 10%+ 年化利息", "charts": [{"chart_key": "daily:binance:futures:GRAMUSDT", "code": "binance:futures:GRAMUSDT", "symbol": "GRAMUSDT", "label": "GRAMUSDT / 原 TON（币安永续日线）", "start_s": 1788393600, "end_s": 1795910400, "bar_count": 88, "candle_date": "2026-11-17", "candle_time_s": 1794873600, "speak_price": 1.076, "post_7d_pct": -13.38, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-272", "date": "2026-11-18 00:15", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "A", "dryScore": 73, "shortNote": "抄底SK海力士长期投资", "campIds": ["camp-03"], "local_images": ["images/tg_photo_58_18-11-2026_00-15-34.jpg"], "text": "买入了$1m的SKHYNIX做数月-一两年级别的长期投资，入场价格差不多108万韩元/股，明天韩股开盘了会去换成正股而非持有永续合约（永续资费年化10%+非常不划算）\n\n- 即使按照最悲观的场景算（按照接下来每个季度业绩下降10%，直到降低到2026Q2 一半的业绩水平），它合理估价也有130万韩元 （per claude）\n\n- 咱现在抄的是之前很多人的菊花底 留那么多现金就是等这种时候抄人菊花的 现在终于到了可以逐步出手的时机，还是期待全球各种市场给更多好机会。最近会考虑打出自己5-10%的现金弹药，skhynix这笔就是其中之一。若nasdaq继续下跌5-10%则会打自己20-30%的弹药。\n\n养兵千日用兵一时 到了用兵的时候不会犹豫不会心疼（毕竟已经是比很多人以及各种野鸡估值机构便宜很多的价格买到菊花底）", "kline": {"stance": "bull", "pin_label": "$1M @108万韩元买 SK 海力士", "time_cn": "2026-11-18 00:15", "note": "108 万韩元建仓 100 万美元 SK 海力士并换正股避开高永续资费", "charts": [{"chart_key": "daily:yfinance:equity:000660.KS", "code": "yfinance:equity:000660.KS", "symbol": "000660.KS", "label": "SK 海力士 000660.KS（韩股日线）", "start_s": 1788393600, "end_s": 1795737600, "bar_count": 58, "candle_date": "2026-11-17", "candle_time_s": 1794873600, "speak_price": 1098000.0, "post_7d_pct": 5.46, "post_30d_pct": null, "hl_start_s": 1793664000, "hl_end_s": 1794873600, "hl_label": "海力士回调区", "hl_pct": -21.46}]}}, {"id": "tg-271", "date": "2026-11-13 23:39", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-04"], "local_images": [], "text": "已退出。最终基本没赚😂\n但最近会卖出更多180天内到期的NVDA 100-110的put", "kline": {"stance": "warn", "pin_label": "NVDA 微盈退出转卖 100–110 PUT", "time_cn": "2026-11-13 23:39", "note": "平掉剩余 NVDA 多仓，转为卖出 180 天到期 100–110 深度虚值 PUT", "charts": [{"chart_key": "daily:yfinance:equity:NVDA", "code": "yfinance:equity:NVDA", "symbol": "NVDA", "label": "NVDA 英伟达（美股日线）", "start_s": 1789344000, "end_s": 1795737600, "bar_count": 54, "candle_date": "2026-11-13", "candle_time_s": 1794528000, "speak_price": 162.85, "post_7d_pct": -22.92, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-270", "date": "2026-11-12 10:15", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 3, "roleLabel": "复盘教训", "qualityTier": "B", "dryScore": 51, "shortNote": "", "campIds": ["camp-05"], "local_images": [], "text": "中际旭创原价退出了一大半了。哎这笔交易太傻逼了。看是看准了，但当时只是为了缺人民币而买“同板块里的高beta”，把币圈的经验（抄底要买人们信仰强的大盘币）带入了A股，然后被干了。\n真操蛋，下次还是买指数\n后来加的350万人民币的科创板etf都+15%了。", "kline": {"stance": "warn", "pin_label": "中际旭创原价退出 · 反思只买指数", "time_cn": "2026-11-12 10:15", "note": "中际旭创原价退大半，对比指数大涨反思 A 股应买宽基而非赌高 Beta 个股", "charts": [{"chart_key": "daily:yfinance:equity:300308.SZ", "code": "yfinance:equity:300308.SZ", "symbol": "300308.SZ", "label": "中际旭创 300308.SZ（A股日线）", "start_s": 1788134400, "end_s": 1795737600, "bar_count": 59, "candle_date": "2026-11-12", "candle_time_s": 1794441600, "speak_price": 508.9, "post_7d_pct": -19.75, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}, {"chart_key": "daily:yfinance:equity:159915.SZ", "code": "yfinance:equity:159915.SZ", "symbol": "159915.SZ", "label": "创业板 ETF 159915.SZ（A股日线）", "start_s": 1788134400, "end_s": 1795737600, "bar_count": 59, "candle_date": "2026-11-12", "candle_time_s": 1794441600, "speak_price": 2.524, "post_7d_pct": -8.56, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-269", "date": "2026-11-12 10:12", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-1", "volumeName": "新闻交易、低延迟系统与量化套利", "domainId": "01_news_trading_and_quant_arb", "topicId": "t-01", "topicCode": "1.1", "topicTitle": "全自动新闻交易与毫秒延迟对抗", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 59, "shortNote": "英伟达突发消息手动快打", "campIds": ["camp-04"], "local_images": ["images/tg_photo_57_12-11-2026_10-12-23.jpg"], "text": "先平了一半@160.3，剩下的一半继续拿拿 赌一波美股开盘反转, 逻辑挺简单：市场已经为【黄仁勋出轨】定价的太厉害了，且不说人家不一定被开除\n主要败笔是我看到手机监控响了到开仓耗时太久，下次考虑自动化这种操作", "kline": {"stance": "bear", "pin_label": "NVDA @160.3 先平半仓锁利", "time_cn": "2026-11-12 10:12", "note": "160.3 止盈半仓 NVDA，反思手机手动看警报下单速度太慢", "charts": [{"chart_key": "daily:yfinance:equity:NVDA", "code": "yfinance:equity:NVDA", "symbol": "NVDA", "label": "NVDA 英伟达（美股日线）", "start_s": 1789344000, "end_s": 1795737600, "bar_count": 54, "candle_date": "2026-11-11", "candle_time_s": 1794355200, "speak_price": 173.73, "post_7d_pct": -13.11, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-268", "date": "2026-11-12 06:37", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": [], "local_images": ["images/tg_photo_56_12-11-2026_06-37-56.jpg"], "text": "很烦的是我刚刚看到监控掏出手机操作太晚了，当时币安合约价格最低跌到153", "kline": {"stance": "bull", "pin_label": "复盘 NVDA 急跌最低触 153", "time_cn": "2026-11-12 06:37", "note": "复盘突发传闻砸穿 153 时的盘口入场时机与延迟痛点", "charts": [{"chart_key": "daily:yfinance:equity:NVDA", "code": "yfinance:equity:NVDA", "symbol": "NVDA", "label": "NVDA 英伟达（美股日线）", "start_s": 1789344000, "end_s": 1795737600, "bar_count": 54, "candle_date": "2026-11-11", "candle_time_s": 1794355200, "speak_price": 173.73, "post_7d_pct": -13.11, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-267", "date": "2026-11-12 06:32", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-04"], "local_images": ["images/tg_photo_55_12-11-2026_06-32-05.jpg"], "text": "没啥好说的，已long误跟", "kline": {"stance": "bull", "pin_label": "突发急跌果断做多 NVDA", "time_cn": "2026-11-12 06:32", "note": "盘外突发传闻砸盘瞬间入场做多 NVDA，明言勿跟单", "charts": [{"chart_key": "daily:yfinance:equity:NVDA", "code": "yfinance:equity:NVDA", "symbol": "NVDA", "label": "NVDA 英伟达（美股日线）", "start_s": 1789344000, "end_s": 1795737600, "bar_count": 54, "candle_date": "2026-11-11", "candle_time_s": 1794355200, "speak_price": 173.73, "post_7d_pct": -13.11, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-266", "date": "2026-11-05 23:28", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-08", "topicCode": "3.3", "topicTitle": "Deribit 与美股期权卖 PUT 稳健现金流", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 60, "shortNote": "MU二探抄底与IV观察", "campIds": ["camp-06"], "local_images": [], "text": "幸好当时平了😂😂😂\n准备看看等这波iv能不能创新高之后再卖。\n\n目前MU已经跌回了7月末的底价、SNDK创新低了\n不过我不太喜欢在“二探”的时候抄底，因为这个时候太多人上车且人们已经被“玩弄”了一次 这次反弹力度会变薄弱。除非给到更急、更“超出市场普遍意料”的折扣", "kline": {"stance": "warn", "pin_label": "MU 跌回 7 月底价 · 谨慎二探", "time_cn": "2026-11-05 23:28", "note": "庆幸 8 月高点早平 PUT，指出 MU 回踩前低、SNDK 破新低时不宜轻率接二探", "charts": [{"chart_key": "daily:yfinance:equity:MU", "code": "yfinance:equity:MU", "symbol": "MU", "label": "MU 美光科技（美股日线）", "start_s": 1784505600, "end_s": 1795737600, "bar_count": 93, "candle_date": "2026-11-05", "candle_time_s": 1793836800, "speak_price": 656.39, "post_7d_pct": 21.64, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}, {"chart_key": "daily:yfinance:equity:SNDK", "code": "yfinance:equity:SNDK", "symbol": "SNDK", "label": "SNDK 闪迪（美股日线）", "start_s": 1784505600, "end_s": 1795046400, "bar_count": 88, "candle_date": "2026-11-05", "candle_time_s": 1793836800, "speak_price": 100.8037, "post_7d_pct": 16.25, "post_30d_pct": null, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-265", "date": "2026-11-01 20:04", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 55, "shortNote": "", "campIds": ["camp-05"], "local_images": [], "text": "非常期待明天A股群众们能继续恐慌抛售，然后就能梭哈了。\n我不怎么炒股，但我知道\n- 街上在血流成河\n- 很多用杠杆的家伙在被迫便宜的卖出他们的筹码\n\n这次总子弹预算的话 $20m左右吧\n我上周五已经买入\n- 中际旭创 @560 500万人民币\n- CQQQ @37.72 100万美元\n- TCEHY @49.05 100万美元\n\n其实最想买的是创业板指数 奈何我人民币太少 所以人民币资金会尽可能用来买个股\n创业板指数历史上也就2015年像最近这样快速暴跌（3个月-55%），目前这轮是四个月-44%，之后很大概率能复刻一波韩国股指7月末到8月份中旬那样的快速反弹行情。\n\n所以我真的希望、真心期待创业板指数明天能再跌个5%，那我会买$10m+，然后又能装逼成功了", "kline": {"stance": "bull", "pin_label": "$20M 预算抄底 CQQQ / 中际旭创", "time_cn": "2026-11-01 20:04", "note": "公布 2,000 万美元港 A 股抄底预算，已买 CQQQ @37.72、TCEHY @49.05、中际旭创 @560", "charts": [{"chart_key": "daily:yfinance:equity:CQQQ", "code": "yfinance:equity:CQQQ", "symbol": "CQQQ", "label": "CQQQ 中国科技 ETF（美股日线）", "start_s": 1783900800, "end_s": 1795737600, "bar_count": 98, "candle_date": "2026-10-30", "candle_time_s": 1793318400, "speak_price": 37.78, "post_7d_pct": 6.38, "post_30d_pct": null, "hl_start_s": 1785456000, "hl_end_s": 1793318400, "hl_label": "近三个月深跌回调区", "hl_pct": -24.89}, {"chart_key": "daily:yfinance:equity:300308.SZ", "code": "yfinance:equity:300308.SZ", "symbol": "300308.SZ", "label": "中际旭创 300308.SZ（A股日线）", "start_s": 1783900800, "end_s": 1795737600, "bar_count": 94, "candle_date": "2026-10-30", "candle_time_s": 1793318400, "speak_price": 553.0, "post_7d_pct": -18.99, "post_30d_pct": null, "hl_start_s": 1785456000, "hl_end_s": 1793318400, "hl_label": "近三个月深跌回调区", "hl_pct": -38.69}]}}, {"id": "tg-261", "date": "2026-10-29 04:23", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": [], "local_images": ["images/tg_photo_52_29-10-2026_04-23-50.jpg", "images/tg_photo_53_29-10-2026_04-23-51.jpg"], "text": "（实盘截图记录）"}, {"id": "tg-263", "date": "2026-10-29 04:23", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-5", "volumeName": "AI 原住民实战与超级个体商业", "domainId": "05_ai_native_and_solo_business", "topicId": "t-11", "topicCode": "5.1", "topicTitle": "AI 原住民实战、Token 自由与多模型分工", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "dryScore": 51, "shortNote": "配置去审查本地模型", "campIds": [], "local_images": ["images/tg_photo_54_29-10-2026_04-23-51.jpg"], "text": "靠 在飞机上错过了自己设置的监控\n等有网络了 下完单发现发货日期已经排到27年了\n\n但Anyway，对我来说肯定要买的\n自己可控的隐私机器+去审查模型破甲Harness是新时代数字领主的cyber重甲骑兵，few understands."}, {"id": "tg-259", "date": "2026-09-28 20:31", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "topicId": "t-13", "topicCode": "6.1", "topicTitle": "芒格防御之道、防做局出金与资产安全", "roleOrder": 3, "roleLabel": "复盘教训", "qualityTier": "A", "dryScore": 78, "shortNote": "Bitget危机后的安全反思", "campIds": [], "local_images": [], "text": "之前在Bitget里放了$5m的资金 是各种小市值山寨币为主 主要是业务原因拿来跨所套小币资费的\n\n前几天看到Bitget被盗的时候我全程在监控紧张的一身冷汗，盯着Arkham一笔笔千万美元的黑客流出，就像看着死神在点名一样的即视感。同时也只能和几个朋友一起盯着然后祈祷“千万别tm盗小币 千万别tm盗太多”\n\n然后第一时间的操作是把跨所套利的大部分山寨币仓位给折价平了换成U，因为我知道第二天亚洲其他做市商起床看到新闻之后一定也会做一样的操作（所以这就是为什么头一天像BTW这种代币折价最多有4-5%）\n\n真太庆幸黑客盗的都是主流币而不是山寨币，也庆幸被盗的规模是在可控的范围内，今天Bitget恢复提现了 终于是松一大口气。\n\nBitget当时限制提现、现在有序恢复提现的处理挺好的，因为一下子全开放确实不知道会不会被黑客再爆菊花，给这次危机处置点个赞 感谢🙏\n\n——————\n这件事情改变了我的财富观，\n1. 要增加self custody的配置。现在这个AI时代 黑客们渗透太高效了 目前攻防的天平更偏向黑客方 所以这种黑天鹅可能轮到任何一个交易所/协议。如果是我自己钱包被盗 我可以承认我技不如人一笑了之 算黑客牛逼。但如果是坐公交车翻车了 我会很难受。\n2. 花吧 该花就花吧。这次有一种“500万美元失而复得的过山车感觉”，因为我平时消费买东西都很节俭（指我对买到的东西的价值很敏感），但就在交易所被盗的那头几小时我的心里经历的恐惧感就像是“500万美元倒海里了”。所以现在一切平定后，现在我突然有一种想消费的欲望，买吧买吧，花吧花吧，生不带来死不带去"}, {"id": "tg-258", "date": "2026-08-28 23:45", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-5", "volumeName": "AI 原住民实战与超级个体商业", "domainId": "05_ai_native_and_solo_business", "topicId": "t-11", "topicCode": "5.1", "topicTitle": "AI 原住民实战、Token 自由与多模型分工", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "dryScore": 61, "shortNote": "", "campIds": [], "local_images": ["images/tg_photo_51_28-08-2026_23-45-47.jpg"], "text": "Mac Studio发售第二天才下的单，本来想等512GB版本发售后再入手，但看到256GB的发货排期都在越来越延后，于是乎直接下单了。\n\n对这个世界上大部分人来说本地跑一个模型的确没有啥用，但是这个世界上的公共可用模型们随着各个政府监管收紧在变得 \n1. 它无法给出“低道德但有效”的方案 2. 你没有真正的隐私\n\n- 什么样叫“低道德但有效方案”：比如你驾照分被扣完了，照理说你得去重新学习，但低道德有效方案是去找当地的卖分黄牛帮你直接抵扣这些分数，但claude,gpt,grok不会教你/拒绝帮你找\n\n- chatgpt,claude,grok这些AI都没有真正给与你“律师保密特权”，你寻求非道德但有效方案的聊天内容必然触发安全围栏\u003e被缓存好几年\n\n————————\n但如果你没有闲钱，更理性的做法是租聘，你并不需要一台这样的mac才能跑很好的本地模型。\n完全可以需要问ai一些东西的时候去vast.ai上临时租一台机器，即开即用，几十美元租一天"}, {"id": "tg-257", "date": "2026-08-14 02:18", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "topicId": "t-07", "topicCode": "3.2", "topicTitle": "大资金组合配置、对冲套保与周期择时", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "B", "dryScore": 62, "shortNote": "", "campIds": ["camp-07"], "local_images": [], "text": "今天还做了一个操作是：退出了我1/3的BTC头寸 @63k（用BTC/USD1永续套保）😂😂😂 确实说是不卖的但现在又要卖了\n\n我只是觉得：\n- BTC当然后面依然有牛市，就和任何金融资产一样有周期，只是它目前的叙事完全被AI给盖过了并且可预见的未来1-2年也看不到新叙事\n- BTC剩余的核心叙事=法币替代/对冲法币贬值，所以下一轮牛市当然得依靠美债出点问题/美元出点问题\u003e驱动“cash is trash这种叙事”，但短时间内似乎看不到出这么大的问题\n- BTC的下一轮牛市的发生必然基于“美债/美元出点问题”，但它们真的出点问题之前必然会有全球资产的重新定价\n\n所以我预期我在1-3年内能以更便宜的价格（预期45-55k）把这个头寸买回来\n\n————————\n我依然保留我2/3的现货因为人生需要这种垫底资产，预防万一", "kline": {"stance": "bear", "pin_label": "63k对冲退出1/3 BTC头寸", "time_cn": "2026-08-14 02:18", "note": "认为BTC短期缺乏新叙事，通过BTC/USD1永续套保退出1/3头寸，预期未来1-3年能在45-55k区间买回。", "charts": [{"chart_key": "daily:binance:futures:BTCUSDT", "code": "binance:futures:BTCUSDT", "symbol": "BTCUSDT", "label": "BTCUSDT（币安永续日线）", "start_s": 1781395200, "end_s": 1789171200, "bar_count": 91, "candle_date": "2026-08-13", "candle_time_s": 1786579200, "speak_price": 63456.7, "post_7d_pct": 15.04, "post_30d_pct": 21.73, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}, {"id": "tg-256", "date": "2026-08-14 02:02", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-06"], "local_images": [], "text": "当时卖的期权基本上已经实现80-98%利润了\n今天趁着行情暴涨我大部分已操作平仓", "kline": {"stance": "bear", "pin_label": "暴涨平仓 MU PUT 锁 80–98%", "time_cn": "2026-08-14 02:02", "note": "7 月 28 日恐慌卖出至 8 月 13 日暴涨平仓（+15.8%），仅两周半锁住 80–98% 权利金利润", "charts": [{"chart_key": "daily:yfinance:equity:MU", "code": "yfinance:equity:MU", "symbol": "MU", "label": "MU 美光科技（美股日线）", "start_s": 1780963200, "end_s": 1791763200, "bar_count": 87, "candle_date": "2026-08-13", "candle_time_s": 1786579200, "speak_price": 949.83, "post_7d_pct": 2.58, "post_30d_pct": -2.72, "hl_start_s": 1785196800, "hl_end_s": 1786579200, "hl_label": "两周半持仓收割期", "hl_pct": 15.76}]}}, {"id": "tg-255", "date": "2026-08-01 10:49", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": [], "local_images": [], "text": "本来打了挺多字想骂一骂 但想了想咱不能惹大清 所以还是算了\n\nhttps://x.com/morris_lt/status/2083367314809143648"}, {"id": "tg-254", "date": "2026-07-31 13:50", "sourceLabel": "TG 投机之路", "isCurated": true, "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "A", "dryScore": 77, "shortNote": "年少得志后的财富守成", "campIds": [], "local_images": [], "text": "为啥我的人生基本上没回撤呢？\n- 我2025年末就已经实现了以前20岁的自己给30岁的自己指定的财务目标\n\n- 随着加密市场的萎靡、市场的成熟，我的印钞机停滞了、失去了往日那样牛市里每个月赚几M-十几M的持续造血能力，所以说实话现阶段多赚$10m对我来说没有任何吸引力（人生目标都实现了 再多加点多巴胺刺激也有限），而亏损$1m对我来说很心疼（亏的都是我有限的不可再生资源）。\n我现在的“心疼阈值”大概是10万美元，手动主观交易单笔如果亏损超过这个数额我就会心疼。\n\n- 我的75%+的财富都来自2021-2025加密市场蛮荒时代的信息优势、低延迟优势，15%来自发生一年几次的黑天鹅事件时的出手抄底，剩余10%才是投资和长线主观交易。\n我在没有主场信息优势的情况下做主观交易和普通人无异，所以做我不熟悉的领域的时候我只会拿我可以接受亏损的蚂蚁仓去测试着赌博玩，亏了拉倒。\n\n- 我虽然执着于维持财富数字，但财富观依然是按照现实物价计算的，比如我亏10万美元我会觉得“我亏了一块金劳”、赚50万元美元我觉得我“赚了一辆兰博”，我的大脑不允许我做太危险的交易。\n\n- 我有一种特有的执念 “既然你们都说年少发财容易飘 年少得志不得善终” 那哥就要让世人看看什么是刘銮雄式的“年少得志然后爽一辈子”"}, {"id": "tg-250", "date": "2026-07-29 00:31", "sourceLabel": "TG 投机之路", "isCurated": false, "volumeId": "", "volumeName": "频道日常快讯", "domainId": "", "topicId": "", "topicCode": "", "topicTitle": "频道原声记录", "roleOrder": 4, "roleLabel": "频道记录", "qualityTier": "C", "dryScore": 30, "shortNote": "", "campIds": ["camp-06"], "local_images": [], "text": "后面又加了点，现在手有点颤抖 \n类似10.11那晚打字抖抖的浑身哆嗦的感觉", "kline": {"stance": "bull", "pin_label": "恐慌极值继续加卖 MU PUT", "time_cn": "2026-07-29 00:31", "note": "恐慌盘中继续加码卖出深度虚值 PUT，形容手抖感堪比 10.11 当晚", "charts": [{"chart_key": "daily:yfinance:equity:MU", "code": "yfinance:equity:MU", "symbol": "MU", "label": "MU 美光科技（美股日线）", "start_s": 1780012800, "end_s": 1790294400, "bar_count": 83, "candle_date": "2026-07-28", "candle_time_s": 1785196800, "speak_price": 820.53, "post_7d_pct": 8.79, "post_30d_pct": 14.0, "hl_start_s": null, "hl_end_s": null, "hl_label": "", "hl_pct": null}]}}];
     const FALLBACK_ZHIHU_NOTES = [{"id": "zh-51", "date": "2025-02-11 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-13", "topicCode": "6.1", "topicTitle": "芒格防御之道、防做局出金与资产安全", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 61, "dryScore": 61, "shortNote": "调戏电诈，反向做局的乐趣", "favoriteCount": 142, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": ["images/zhihu_img_045.jpeg"], "tweetUrl": "https://www.zhihu.com/answer/98478827586", "text": "【知乎问答：你身边有被“做局”的人吗？】\n我好希望遇到对我做局的人\n因为我当暴发户那么久了，也很高调。互联网和现实生活中都有很多人知道我是亿万富翁，我怎么就没遇到那些传说中的“引诱我去参加赌博”或者是“引诱我去参投什么什么项目”或者是“针对性的金融诈骗”\n我是一个很调皮的人，平时我遇到对我发的电诈信息我都会调戏一下，所以我也想遇到做局的人，然后可以调戏调戏他们玩\n\n样本：调戏电诈", "sourceLabel": "知乎回答"}, {"id": "zh-140", "date": "2025-02-10 12:00", "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "domainName": "宏观周期、全球股市与加密格局", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "A", "qualityScore": 74, "dryScore": 74, "shortNote": "低利率环境下将闲置现金逐步置换为A股资产", "favoriteCount": 330, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1872126755470450688", "text": "我还会把我的rmb现金换成A股 | 我还会把我的300个w的rmb现金换成A股，\n之后A股总仓位会达到1000w。\n因为：\n- 本身我现在大部分时候呆国外，本身现在就用不到rmb了，而现在货币基金类的产品利率太低了\n- C最近聪明起来了，最近半年明显能感觉到更对外开放，更鲜明的支持经济发展、开放友好地拥抱西方世界，而非R化了。（这里感谢R开头的国家提供一个活生的样本）\n- 以沪深300市盈率/十年国债利率这个指标来看，股票处于极度低估的区域。\n我预计未来几年C也会维持低利率，而会有越来越多的C人也像我一样因为“现金没地方放”而选择买入股票，这也是宏观调控降息的结果。\n对于生活在C的普通人来说，理财渠道只有：现金/债券、A股、房地产。现在债券和地产都是悲观预期，那么也只有股票可以乐观一下、可以放点钱了。", "sourceLabel": "知乎想法"}, {"id": "zh-153", "date": "2025-02-10 12:00", "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "domainName": "宏观周期、全球股市与加密格局", "topicId": "t-10", "topicCode": "4.2", "topicTitle": "加密投机本质、VC 币出清与交易所格局", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "S", "qualityScore": 86, "dryScore": 86, "shortNote": "流动性充裕下加密市场投机热潮仍将持续存在", "favoriteCount": 274, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1872134488642953216", "text": "对于Crypto市场短期（半年）的预测 | 我认为当下市场就类似2024.5-2024.10那段整理期，原理也很简单，就是之前涨太多了车太重了所以要跌。\n很多人担心“这轮加密牛市结束了”但我并不这么认为，因为只要宏观流动性充裕（美股维持强健），那么加密市场起伏的投机热鱿鱼游戏永不眠。\n我预测过了几个月之后还会有一波新的行情，到时候剧本又会是突然来了一个XXX的重磅利好消息驱动市场短时间暴涨点燃情绪。我都能猜到各种币圈群里的人又要开始刷“牛回速归”了。我依然维持本轮牛市（2023-2025）BTC会达到12万美元的预测。\n但是很多人期待的全面普涨山寨季依然不会到来，现在新资产那么泛滥注定了市场只能有限的集中炒作某一个叙事热点。下一场次的鱿鱼游戏又会是什么叙事？我无法预测。\n———————————————\n加密市场真正的类似2022年的那种韭菜喊苦喊累的残暴大熊市会在2025年末-2026年中期等到美股老大哥先发生major correction的时候到来。", "sourceLabel": "知乎想法"}, {"id": "zh-155", "date": "2025-02-10 12:00", "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "domainName": "宏观周期、全球股市与加密格局", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "S", "qualityScore": 88, "dryScore": 88, "shortNote": "布局美债，等待2026衰退抄底", "favoriteCount": 248, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1872107929546674176", "text": "接下来我会考虑购入更多的1-2年美国短债 | 接下来半年时间我会考虑购入更多的1-2年美国短债。\n我目前的所有预设都是在尝试安全可控的择时交易2026年美国发生经济衰退（不是粉子以为的那个衰退而是连续2个季度GDP增速下滑）\n预期影响：这将会在衰退迹象发生后的几个月之后促使美联储降息拯救美国经济，会驱动短债利率下降债券价值上升而在衰退初现到美联储终于开始降息救经济这当中会有一段时间的市场恐慌期，预期会造成类似2018、2022的全球金融市场大回调。（预计在2026年中旬-下旬发生）\n然后我会在这个期间把我的美债短债卖掉来抄底便宜资产（标普500 纳指 各种AI类的优质公司 还有各种币），在我看来现在他们都太贵我是不会买的至于我的30年长债仓位，我可以考虑在没看到长期利率下降到3%之前不卖出，因为我的入场均价有4.8%的利率实在太香。买了就算不做利率投机也可以作为一份人生保险。《———你在中国找不到年化利率近5%而且爆雷概率无限接近0%的产品（除非WW3）\n顺便炫耀一下我现在的900万刀ibkr账户，前几天NET大暴涨+入金让它创新高了", "sourceLabel": "知乎想法"}, {"id": "zh-143", "date": "2025-02-03 12:00", "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "domainName": "宏观周期、全球股市与加密格局", "topicId": "t-09", "topicCode": "4.1", "topicTitle": "美港 A 股估值回调与宏观周期推演", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "A", "qualityScore": 78, "dryScore": 78, "shortNote": "大咖预测2026年全球金融市场面临滞胀考验", "favoriteCount": 316, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1869598386489024513", "text": "刚GCR又在自己小群分享了一些观点 | - 他在12月份比较悲观是因为当时人们把特朗普上台后一切可能的利好都充分定价完了，而有一些期望完全不切实际（比如设立一个让美联储以BTC为储备且让美国政府源不断的买入BTC这种硬储备体系）。\n给不懂的人科普，软储备=美联储将之前以及未来罚没的BTC作为储备不再出售（很可能实现），硬储备=美联储不但不卖以前的，而且还要买入新的BTC（不大可能实现）。\n- 他认为当前crypto市场大部分山寨币已经跌了90%的情况下，现在不是投降的好时候。股票市场开盘后加密市场产生反弹他不会感到意外。意味着他当下并不看空加密市场\n- 他认为2026年中期美国会出现经济衰退。但是他不认为是通货紧缩，而是类似2022的滞胀（经济增长放缓+通胀保持）。\n———注意这段是长期预测长期预测长期预测———\n- 他认为美国政府在未来意识到经济出现状况后会在某个时刻采取大规模干预措施刺激经济来应对危机，人们手里会有太多钱没地方去，然后我们将会进入类似2021年的投机赌博黄金时代。\n这个时间节点大概是2030年。\n———注意这段是长期预测长期预测长期预测———\nGCR说话一直都很隐晦，很多理解也要看个人。\n不过比较明确的是他认为2026年的全球金融市场不会很好\n我希望我未来的粉丝能2年之后来挖坟，看GCR这次预测是否正确。", "sourceLabel": "知乎想法"}, {"id": "zh-149", "date": "2025-02-03 12:00", "volumeId": "vol-2", "volumeName": "极端行情捕捉与重大战役复盘", "domainId": "02_black_swan_and_event_battles", "domainName": "极端行情捕捉与重大战役复盘", "topicId": "t-04", "topicCode": "2.1", "topicTitle": "10.11 连环爆仓、异常大单与脱锚抄底实录", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "A", "qualityScore": 79, "dryScore": 79, "shortNote": "暴跌时抄底FDUSD的避险逻辑", "favoriteCount": 295, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1869721034296549376", "text": "市场暴跌时100%安全能抄底的资产 | 就是FDUSD\n每次市场大跌时很多人需要换USDT补保证金+做市商撤单跑路降风险，所以FDUSD经常产生不合理的价差。\n我今天还有400万USDT放在现货账户里的子弹，在当时暴跌的时候都抄底了FDUSD成本价0.9931赚点零花钱。\n你问我为啥不当时都拿来抄底币？因为我胆子小，插针之后我在合约账户里开了550万刀仓位，再加仓现货的话心理上承受不住拿着1000万刀的赌博仓位的感觉。", "sourceLabel": "知乎想法"}, {"id": "zh-133", "date": "2025-02-02 12:00", "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "domainName": "小市值山寨定价法与资产配置", "topicId": "t-07", "topicCode": "3.2", "topicTitle": "大资金组合配置、对冲套保与周期择时", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "S", "qualityScore": 85, "dryScore": 85, "shortNote": "2025年战略：防守与耐心等待", "favoriteCount": 379, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1869283957998243840", "text": "2025对我来说是防守的一年 | 我将贯彻今年的财富管理战略是：防守、保守。\n所以今年的财富增长计划只定20%\n以美债和其他现金类资产为主，准备好在2025年下半年或者2026上半年开始迎接2018、2022式的major correction，然后在那时把现金类资产调仓换成便宜的价格公道的优质资产（纳指、标普、比特币）。\n我的保守型战略当然可能会错，错了也无所谓，最多只是财富增长率慢点，收的利息也可以确保也不会跑输通胀。\n我执行保守策略的前提是：\n1. 我可以通过在加密市场的自营交易业务给自己创造源不断的现金流，所以我不需要靠投资也能赚钱，我很有耐心\n2. 对我现在的体量来说只要确保不摔大跤，稳定增值就行了。我可以接受慢变富，反正我年轻的很，也富有的很。我的优势就是可以比别人多复利那么多年，所以我要追求的是稳定的复利，而非激进的策略。\n————————————\n说人话：美股（纳指+标普）和比特币我现在都觉得贵，满手现金但不想现在上车，不如等上车机会。", "sourceLabel": "知乎想法"}, {"id": "zh-117", "date": "2025-01-22 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-13", "topicCode": "6.1", "topicTitle": "芒格防御之道、防做局出金与资产安全", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "S", "qualityScore": 91, "dryScore": 91, "shortNote": "投机家的自我修养：远离梭哈", "favoriteCount": 824, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1865298417711988737", "text": "又想到一些想成功的投机家需要做到的事 | 1. 远离悲观负能量的人。首先悲观的人之所以悲欢多半是因为他们的人生很失败，而跟这种人呆在一起你会被他吸走你的正能量也会把他的愤世嫉俗带给你。你和悲观的人说任何一个商机，他首先想到的会是“这个事情会因为XXX而失败”。\n2. 远离消费主义，永远只花你赚的百分之X。把大部分金钱用于开发新的商机或者新的投资。\n3. 远离赌博。这个赌博不光是那种在赌场的赌，还有就是不要脑子一根筋的就梭哈XXX资产或者梭哈XXX商机。我不知道为什么很多人有“贷款创业”、“梭哈杠杆投资”的习惯，不管是谁给你灌输的这个扭曲思想，你现在记住：你这个行为就和拿一把装了5发子弹的六发左轮手枪对自己开枪一样。不要做这种让你错一次就能直接输几年人生的傻事情。\n之后我要写一篇文章做一个我的科学投机思想合订本，我要做00后投机套利家的启蒙者。希望十几年后会有很多粉丝取得成功，然后在你被媒体访谈的时候说到“那时候给我启发最大的是一个叫00后富一代的人”，那我看到了会很开心会炫耀", "sourceLabel": "知乎想法"}, {"id": "zh-119", "date": "2025-01-18 12:00", "volumeId": "vol-1", "volumeName": "新闻交易、低延迟系统与量化套利", "domainId": "01_news_trading_and_quant_arb", "domainName": "新闻交易、低延迟系统与量化套利", "topicId": "t-01", "topicCode": "1.1", "topicTitle": "全自动新闻交易与毫秒延迟对抗", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "S", "qualityScore": 93, "dryScore": 93, "shortNote": "TRUMP热点：获取廉价筹码的逻辑", "favoriteCount": 716, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1863978711478579201", "text": "Trump meme上很多人发财了 | 早期介入TRUMP获取廉价筹码的信息精英们\n要么是和0xsun一样监控着Moonshot上新\n要么是监控着0xsun等聪明钱包地址的操作\n要么是看到方程式新闻的报道（有一个粉丝私信我说靠方程式新闻这波A8了）\n要么是监控着Sol链上meme价格异动\n我自己一觉醒来都已经市值100亿刀了晚了，就肯定是不会买的，只要是我无法获取廉价筹码的机会我就不会参与。\n——————————————————\n其实对于信息精英们来说在crypto赚钱就是那么容易：努力+技术，监控着各种信息，第一时间识别散户们100%会接盘的机会，买入，等价格涨上去之后抛售给散户们，把他们的钱收割到自己的口袋。\n各种乱七八糟的量化策略都不如这么简单的事情好使，很多高学历高技术的量化团队因为太孤傲看不上这种机会反而他们赚不了这种钱。所以给了草莽英雄们成为信息精英的机会。\n我不会现在买\n并且如果你现在还想着去买，那么你就是人民群众的一员。要想办法获取早期的廉价筹码，这次错过了就下次努力，而不是涨了几十倍之后你再去接盘。\n———————————————\n最后恭喜今天发财的人，你们的成功来自勤奋、智慧、认知、勇气，你们值得今天的胜利", "sourceLabel": "知乎想法"}, {"id": "zh-129", "date": "2025-01-12 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 58, "dryScore": 58, "shortNote": "", "favoriteCount": 400, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1861771262755467264", "text": "看得我实在是火大 | 我搞不懂为什么这种40岁以上的老中就喜欢酸呢？\n遇到很多很多个40岁以上的家伙要么看衰 要么酸 悲观的要死\n我偏就是要屡创新高好打你们的脸\n我和40岁以上悲观老中势不两立\n人生哪来那么多奇葩悲观看法，马斯克扎克伯格雷军哪个不是年少有为，且到现在也在创新高。\n悲观的人建议直接把我取关了别来恶心我了，自己去信那个狗屁“伟大不可不尊敬的命运”吧一些搞趋势搞玄学的交易员喜欢挂在嘴边说“要敬畏市场”\n我就从来不敬畏市场，因为我选择开外挂找alpha收割其他玩家，市场拿我咋地了吗？我实盘PnL和收益率都吊打把“敬畏市场”挂在嘴边的那帮交易员。\n我也从来没敬畏过命运。本来命运大部分时候就是靠你自己改变的，就算失败了也不能拿命运当借口而应该怪你自己不够努力不够聪明。\n那帮悲观的中年人多半是被社会给毒打了，然后就开始产生想法相信自己就是XX命所以这辈子就这样躺平了", "sourceLabel": "知乎想法"}, {"id": "zh-139", "date": "2025-01-10 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-13", "topicCode": "6.1", "topicTitle": "芒格防御之道、防做局出金与资产安全", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 71, "dryScore": 71, "shortNote": "追求自由，海外社交的避坑指南", "favoriteCount": 335, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1861016601723289601", "text": "关于泰国 | 我个人是一个崇尚无限的个人自由主义（海盗主义）的信仰者\n意味着我不喜欢被人管着 我喜欢无限的自由\n泰国和迪拜能给到我这种自由的感觉，未来几年我也主要在这两地发展。新加坡则让我感到被管束的感觉，我不是很喜欢。\n泰国安全吗？我住的地方房租4万人民币一个月，安保也是顶级的，很安全。泰国99%的人民是很和善很友好的，比我在其他地方遇到的都友好。\n其实你会发现在海外针对中国人的各种绑架、诈骗、抢劫，十有八九是中国人干的。包括这次被运到缅北的王星，也是被中国人口贩子忽悠。所以我在泰国不和任何华人进行线下社交，只和圈子里认识的老外们聚。", "sourceLabel": "知乎想法"}, {"id": "zh-154", "date": "2025-01-08 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 60, "dryScore": 60, "shortNote": "", "favoriteCount": 268, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1860130133534445568", "text": "为什么我不在推特上炫耀 | 我很少在推特上像我在知乎上这样炫耀，有这些原因：\n1. 要是让加密市场的群众看到我赚的钱来自他们，会经常引起很大的舆论。最终就会有很多人抱怨“不公平”，导致制度的改革。\n2. 我的欧美竞争对手们都关注着我的推特，如果我经常炫耀则会引起他们的嫉妒和不甘心，会更加和我卷\n3. 我现在的体量在X上只是小鲸鱼，被那些A10、A11中、大鲸鱼们看到我只是得了一点成就得瑟样子其实挺尴尬。但是我在知乎上就是大鲸鱼了", "sourceLabel": "知乎想法"}, {"id": "zh-168", "date": "2025-01-07 12:00", "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "domainName": "宏观周期、全球股市与加密格局", "topicId": "t-10", "topicCode": "4.2", "topicTitle": "加密投机本质、VC 币出清与交易所格局", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "A", "qualityScore": 79, "dryScore": 79, "shortNote": "加密市场的本质是信息博弈", "favoriteCount": 199, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1859989995340845056", "text": "crypto市场最大的魅力 | 这里特指山寨币市场：\n就是没有监管 没什么规则\n不公平 但 又公平\n不公平在人民群众在这个市场亏钱的速度是非常快的\n公平在这个市场的很多信息都是公开的 只要聪明+努力就能获取。在这个市场聪明且努力的人，即使出生寒微也能成为信息精英。\n在信息链顶端的精英们可以最大化的收割在信息链底层的群众\n是的，偶尔会有几个群众因为买到XXX币而暴富\n但是大部分的钱都是被掌握信息和廉价筹码的精英们赚走的。因为这是一个国际化的市场，所以不会有哪个国家的民众说“这不公平，我们要让这个市场更公平”然后引来铁拳监管不公平创造巨额利润，不公平创造贫富差距，不公平让掌握信息者更有机会取得财务上的成功。", "sourceLabel": "知乎想法"}, {"id": "zh-124", "date": "2025-01-06 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "S", "qualityScore": 85, "dryScore": 85, "shortNote": "成功的套利者都是反消费主义的", "favoriteCount": 535, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1859600729163038720", "text": "成功的套利者都是反消费主义的 | 拥有《花现在的钱=花未来潜在的利润，所以我现在要节约》的套利者普遍都做得很成功，有这种思维的人干套利类型的生意非常适合。\n或者反过来说，在套利领域做的出色的人，都有节约思维。倒不是说要抠门成什么样，但是我们绝不花自己收入超过1/10的钱。我们把大部分资本留下来购入更多生息资产。\n我到现在每个月也就花20-30万，算是低调的一逼了。前几天在迪拜跨年想去一个餐厅吃饭，要4万人民币两个人，我都不舍得订。直到那天晚些时候，PEPE交易上又赚了60万人民币，我才舍得去预定。\n- 我的消费观念是我花钱不能超过我赚的钱的5-10%\n- 如果要买大物件，比如一块新手表，则需要先大赚一笔才能心安理得的买其实想过的比普通人好就这么简单的事情：节约钱》买入生息资产〉赚更多的钱》购入更多生息资产。古代的富农、地主，也大都是这么省出来的。", "sourceLabel": "知乎想法"}, {"id": "zh-122", "date": "2025-01-04 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 62, "dryScore": 62, "shortNote": "推荐华人顶级交易员：憨巴龙王", "favoriteCount": 565, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1858677159528370176", "text": "最强华人交易员 | 我心目中最强且还爱输出内容的华人交易员是：憨巴龙王\n- 爱输出干货 而且 比我谦虚低调多了\n- 身价超10亿人民币\n-最近在BIO上赚了10m USD\n- 有超级强大的市场嗅觉\n是一个强大到让我佩服的五体投地的顶级交易员\n建议关注他并开启小铃铛", "sourceLabel": "知乎想法"}, {"id": "zh-29", "date": "2025-01-03 12:00", "volumeId": "vol-1", "volumeName": "新闻交易、低延迟系统与量化套利", "domainId": "01_news_trading_and_quant_arb", "domainName": "新闻交易、低延迟系统与量化套利", "topicId": "t-01", "topicCode": "1.1", "topicTitle": "全自动新闻交易与毫秒延迟对抗", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "A", "qualityScore": 75, "dryScore": 75, "shortNote": "Meme快打的商业思维", "favoriteCount": 357, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/answer/70841615472", "text": "【知乎问答：如何评价「马斯克改网名引爆 Meme 币市场」？】\n没有商业思维的人只会抱怨“马斯克操纵市场”、“马斯克玩弄人民群众”\n有商业思维的人会思考：人民群众那么喜欢买和马斯克有关的概念，那我怎么样在下一次马斯克改名或者发好玩的meme的时候，31在第一时间（1分钟内）发现并去发行一个meme币或者第一时间去交易已有的meme币。然后抛售给后知后觉买进来的韭菜，把那群笨的家伙的钱收割到自己的口袋里", "sourceLabel": "知乎回答"}, {"id": "zh-171", "date": "2025-01-02 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "C", "qualityScore": 45, "dryScore": 45, "shortNote": "", "favoriteCount": 195, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1858291392192864256", "text": "好多时候我有炫耀的欲望 | 炫耀大多数情况是-ev的\n但是我就是爱炫耀的性格，在我看来名和利要双收才行，而且我最近半年赚了很多钱之后更是有一种想疯狂炫富的感觉。\n所以我选择写出来一个东西之后，收获足够多的被崇拜的感觉之后，再删掉", "sourceLabel": "知乎想法"}, {"id": "zh-174", "date": "2024-12-31 12:00", "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "domainName": "小市值山寨定价法与资产配置", "topicId": "t-06", "topicCode": "3.1", "topicTitle": "小市值山寨“壳价值”公式与高赔率博弈", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "A", "qualityScore": 73, "dryScore": 73, "shortNote": "资产增发与分流导致山寨币很难迎来全面普涨", "favoriteCount": 188, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1857372828493549569", "text": "单独写个想法回复这个粉丝 | 很多人期待的“山寨普涨”很可能已经不会再出现了因为如果你回头看：\n1. 过去两年里市场增发了巨量新资产吸血，市场没有足够的流动性支持全面普涨，而是一直是概念轮动行情\n2. 散户们现在没那么喜欢在CEX赌博，很多都跑去链上dex赌博，意味着很多那些cex上的老币不像上轮周期那样被人视作稀缺的掌上明珠\n3. 如果你回头看 各种山寨币其实已经涨了很多。对于VC、内幕者、空投农民、狙击手、早期holder等有能力获取低价筹码的人来说已经历过了赚到让人高潮的疯牛市了。", "sourceLabel": "知乎想法"}, {"id": "zh-120", "date": "2024-12-27 12:00", "volumeId": "vol-5", "volumeName": "AI 原住民实战与超级个体商业", "domainId": "05_ai_native_and_solo_business", "domainName": "AI 原住民实战与超级个体商业", "topicId": "t-11", "topicCode": "5.1", "topicTitle": "AI 原住民实战、Token 自由与多模型分工", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "B", "qualityScore": 70, "dryScore": 70, "shortNote": "", "favoriteCount": 685, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1856089413123186688", "text": "关于AI | 我还是建议所有我的读者尽早的让AI充满你的生活\n开一个Chatgpt、Claude的订阅依然是这个时代最值的投资\n我准备回国了给我的亲朋好友全都免费弄上Chatgpt plus或Claude的订阅，尤其是家族里的年轻人和小辈如果我是一个数理好的年轻人且我是以金钱为目的而读书，那我一定选和人工智能有关的专业。\n数学不好的人，也应该用AI辅助你的生活，想办法用AI优化你的现有工作/业务。\n使用AI这一方面真别偷懒，未来10年的主旋律就是AI。\n什么样的人一看就成不了气:\n“你应该用Chatgpt”\n“可是翻wall违法”这点小事都怕 只能老实的被限制在那一亩三分地了", "sourceLabel": "知乎想法"}, {"id": "zh-150", "date": "2024-12-23 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 63, "dryScore": 63, "shortNote": "迪拜：对交易员最友好的地区", "favoriteCount": 293, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1854520296922558465", "text": "迪拜的时差 | 迪拜大概是对crypto和美股交易人群最友好的地区了，免税且来这边之后作息就很正常，终于能体验早上8点起床晚上12点睡觉的感觉。我计划买个小别墅，明年搬迁到这里生活几年。\n按照我现在的财力完全可以选择新加坡的家族办公室方案然后定居在新加坡，但是新加坡买车太贵了点地方也小，我想趁年轻多体验体验超跑，所以选择先住在迪拜，等过几年再考虑去新加坡。", "sourceLabel": "知乎想法"}, {"id": "zh-130", "date": "2024-12-21 12:00", "volumeId": "vol-1", "volumeName": "新闻交易、低延迟系统与量化套利", "domainId": "01_news_trading_and_quant_arb", "domainName": "新闻交易、低延迟系统与量化套利", "topicId": "t-03", "topicCode": "1.3", "topicTitle": "交易所撮合机制、做市商与风控博弈", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "S", "qualityScore": 97, "dryScore": 97, "shortNote": "寻找去中心化交易所与自营做市机制中的漏洞", "favoriteCount": 392, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1853867858330800128", "text": "如果我是一名野生quant | 如果我是一名技术高超的单兵quant\n我现在一定会去挖掘Hyperliquid上的套利机会（漏洞），懂的人知道我在说什么并且肯定会闷声发大财，这种自己做市的交易所一定会有某个机制可以薅钱。\n- 2022年FTX的otc desk取的是10秒内市场平均价格来报价，所以只要价格发生大幅波动就有延迟价差可以套利\n- 2022年FTX出现过强平引擎的漏洞，可以通过两个账户同时多空开仓，赚到强平补贴基金的钱\n- 2023年Mexc出现过资金费率结算漏洞，在一个币资金费率异常高的时候去开100倍杠杆做多空，等资金费率一结算，仓位会爆掉，但是收到的资金费率能高于爆仓成本\n- 2023年Mexc和某所都在搞超低费率和高超反佣的活动，可以通过做市策略刷量薅maker补贴这样的漏洞很多，我现在公布的也都是已经失效了的策略，依然有效的策略当然是闷声发大财。\nHyperliquid自己做市和用户对赌 但是它必须假装自己是一个去中心化交易所，所以你赚钱他也不会冻结你的账户，找到这样的漏洞狠赚就完事了。", "sourceLabel": "知乎想法"}, {"id": "zh-151", "date": "2024-12-19 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 66, "dryScore": 66, "shortNote": "我的慈善观：资助高潜力投机者", "favoriteCount": 280, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1853119333062012928", "text": "我不会怎么做慈善 | 与其做慈善 直接给困难群众捐钱捐物 我更喜欢：\n- 资助我觉得有高潜力的投机思维发达的投机者，比如这个07年生的投机家 @Piger 他16岁 投机倒把的天赋点和我当年类似\n- 给Wikipedia和一些我喜欢用的开源软件开发者捐款\n- 基本上我上手的任何AI程序我不怎么用我也会开年费会员 以此资助他们的研发", "sourceLabel": "知乎想法"}, {"id": "zh-131", "date": "2024-12-04 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 53, "dryScore": 53, "shortNote": "", "favoriteCount": 390, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1847624812962381824", "text": "我现在已经没那么爱炫富 | 最近几个月我的财富提升了好几个档次，并且也被各路媒体争先恐后的报道了。\n收获的名气太多太大，吸引来的仇恨值也挺高，很多老人是看不惯一个00后的成就把他们吊打的，会给他们威胁和焦虑感。所以我暂时不会去争取更多的名，也不想发布我的财务状况报告。\n闷声发大财，等过个半年一年的这轮牛市结束之后再考虑是否炫耀自己的成果吧", "sourceLabel": "知乎想法"}, {"id": "zh-136", "date": "2024-11-19 12:00", "volumeId": "vol-3", "volumeName": "小市值山寨定价法与资产配置", "domainId": "03_small_cap_pricing_and_portfolio", "domainName": "小市值山寨定价法与资产配置", "topicId": "t-07", "topicCode": "3.2", "topicTitle": "大资金组合配置、对冲套保与周期择时", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "A", "qualityScore": 72, "dryScore": 72, "shortNote": "牛市别被长期持有洗脑，记得变现", "favoriteCount": 359, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1842303079984263168", "text": "加密市场的每一轮牛市 | 都会被捧出来一个因为长期持有XXX币而暴富的神话，然后这个神话人物会给新入场的人们灌输：你也要长期持有 你才能变得富有 的观念等到这一轮饕餮盛宴结束，就是这一群新入场的人们买单。\n我不是说市场见顶，市场没有任何指标显示见顶，我对加密市场的后市依然保持乐观，这一轮美国叙事还能炒作半年是没问题的。\n我只是想提醒很多人，如果你在过去几个月或者未来几个月趁着大好行情赚了大钱，记得及时变现一部分，不要变成一年之后喊的苦哈的买单人。", "sourceLabel": "知乎想法"}, {"id": "zh-156", "date": "2024-11-11 12:00", "volumeId": "vol-1", "volumeName": "新闻交易、低延迟系统与量化套利", "domainId": "01_news_trading_and_quant_arb", "domainName": "新闻交易、低延迟系统与量化套利", "topicId": "t-02", "topicCode": "1.2", "topicTitle": "资金费率、跨所价差与确定性套利", "roleOrder": 2, "roleLabel": "实盘案例", "qualityTier": "S", "qualityScore": 87, "dryScore": 87, "shortNote": "利用统一账户持仓山寨币现货做空合约吃费率", "favoriteCount": 246, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1839128187851915264", "text": "我是如何管理我的加密闲钱的 | 我有大概700万刀的闲钱，少部分在Kraken和Bitfinex理财，其他大部分都在币安用来搞资金费率套利币安正常情况下是无法用meme币当保证金的，但是使用统一保证金账户的模式，则可以用PEPE这种meme币的现货当保证金，来做空合约。1:1对冲达成资金费率套利的目的。\n- 会爆仓吗？PEPE作为保证金其抵押率为80%，除非PEPE合约的标记价格比PEPE现货高4倍，否则不会爆仓。能出这种情况除非币安暴雷\n- 看着亏很多？那是因为我用的PEPE现货作为抵押物，做空合约，你看到的亏损只是合约亏损按照现在的市场火爆行情 我每天光靠我总计750万刀的资金费率套利仓位就可以赚接近1万美元 不过这种好行情不怎么可持续就对了。\n之后等次季交割合约利率apy超过20%时，我会从永续合约套利调仓至交割合约套利。", "sourceLabel": "知乎想法"}, {"id": "zh-127", "date": "2024-11-05 12:00", "volumeId": "vol-5", "volumeName": "AI 原住民实战与超级个体商业", "domainId": "05_ai_native_and_solo_business", "domainName": "AI 原住民实战与超级个体商业", "topicId": "t-11", "topicCode": "5.1", "topicTitle": "AI 原住民实战、Token 自由与多模型分工", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "A", "qualityScore": 78, "dryScore": 78, "shortNote": "AI技术是未来5年的暴利风口", "favoriteCount": 476, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1837050438362480640", "text": "越来越多的后起之秀出现了 | 这个世界依然留有大量大量大量巨量的机会 留给：掌握AI技术的年轻人。可预见的未来5-10年 AI技术相关人才依然会疯狂赚钱 赚全世界的钱。\n掌握AI之人将在各个领域赚走本该属于其他人的利润，就和当年电商抢实体店的利润一样残暴。要是我现在身价只有7-8位数 那一定会涉足AI方面的生意的 or 用ai优化现有的生意。\n可以预见5年之后我现在的新闻交易领域也会被AI完全取代，但是低延迟交易领域则不行，因为低延迟交易比拼的不是谁算得快，而是拼资源拼各种秘密的优化edge。", "sourceLabel": "知乎想法"}, {"id": "zh-205", "date": "2024-11-01 12:00", "volumeId": "vol-1", "volumeName": "新闻交易、低延迟系统与量化套利", "domainId": "01_news_trading_and_quant_arb", "domainName": "新闻交易、低延迟系统与量化套利", "topicId": "t-03", "topicCode": "1.3", "topicTitle": "交易所撮合机制、做市商与风控博弈", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 61, "dryScore": 61, "shortNote": "", "favoriteCount": 111, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/pin/1835767081381019648", "text": "第五次收到币安风控部门发的调查通知 | 冷知识：币安有一个负责价格监测的风控部门，专门监测异常交易行为。只要你下一个超大单+把价格拉上去超过X%他们后台就会收到自动警报。\n这是我第五次收到这样的通知，又又一次怀疑我操纵市场，但是实际上我是基于公开新闻进入的交易，而且在TROY上只获利了2万U。", "sourceLabel": "知乎想法"}, {"id": "zh-39", "date": "2024-10-31 12:00", "volumeId": "vol-4", "volumeName": "宏观周期、全球股市与加密格局", "domainId": "04_macro_equities_and_crypto_structure", "domainName": "宏观周期、全球股市与加密格局", "topicId": "t-10", "topicCode": "4.2", "topicTitle": "加密投机本质、VC 币出清与交易所格局", "roleOrder": 1, "roleLabel": "核心原则", "qualityTier": "A", "qualityScore": 76, "dryScore": 76, "shortNote": "量化与散户的共生关系", "favoriteCount": 246, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/answer/19837122058", "text": "【知乎问答：量化交易会将散户赶尽杀绝吗？】\n不会。\n1. 量化交易赚的钱很多来自于散户的赌博，而人民群众对于赌博的生理需求永远存在。即使一个市场一个细分领域被量化搞坏了没有赚钱效应了，散户会找到新的可赌博的市场/标的。只要有人赌博，那卖银的、出老千的和开赌场人就会赚。\n2. 世界/国家有起落的经济周期（债务周期），在债务上升阶段 人民群众口袋里钱变多了之后 赌博需求也会同步提升 自然而然会把更多钱投入金融市场 原本被量化搞坏了的市场/标的 也会因为有新钱的流入 再一次有赚钱效应", "sourceLabel": "知乎回答"}, {"id": "zh-26", "date": "2024-10-28 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 60, "dryScore": 60, "shortNote": "", "favoriteCount": 401, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/answer/16381735675", "text": "【知乎问答：出国给你最大的感受是什么？】\n这就像：你有一个爱管着你的妈，什么事都要管、控、严，而且爱搞“枪打出头鸟”、“木秀于林风必摧之”。被她管着的时候是挺烦，你离开了她之后，她管不到你了，你会感到她挺好的。\n偶尔节假日回去看她可以，长期接触还是受不了的\n可以理解她的管，因为她管所以她把家里搞的井有条有秩序，但是别来管我这名游子就行。\n上述这段话，深入一下来表述：你有一个妈 她让家里所有孩子都必须强制做家务 所以家里被收拾的干净 整齐。后来你成为了一名在外漂泊的游子 偶尔回一下家 看到家里干净整洁 还是挺开心的 因为不用你去做家务", "sourceLabel": "知乎回答"}, {"id": "zh-33", "date": "2024-10-28 12:00", "volumeId": "vol-6", "volumeName": "防御之道、资产安全与强者心态", "domainId": "06_defense_security_and_mindset", "domainName": "防御之道、资产安全与强者心态", "topicId": "t-14", "topicCode": "6.2", "topicTitle": "慕强自驱、信息流洁癖与财富守成心得", "roleOrder": 4, "roleLabel": "日常记录", "qualityTier": "B", "qualityScore": 50, "dryScore": 50, "shortNote": "", "favoriteCount": 302, "retweetCount": 0, "replyCount": 0, "viewCount": 0, "local_images": [], "tweetUrl": "https://www.zhihu.com/answer/17011387434", "text": "【知乎问答：你怎么看待“木秀于林，风必摧之”这句话？】\n文化糟粕。\n什么枪打出头鸟、什么木秀于林风必摧之，都是很奇怪的。凭什么做得好了就得低调，不低调了你就想来摧毁人类文明的推进就是靠那一个出头秀木 而不是守着自己一亩三分地的稳定盘", "sourceLabel": "知乎回答"}];
 
     function initPlatformFeedZone(cfg) {
@@ -12834,6 +13006,87 @@
       let queryVal = '';
       let page = 1;
       const PAGE_SZ = 15;
+      const activeChartTab = {};
+      let lastRenderedSlice = [];
+
+      function buildInlineKlineHtml(t) {
+        if (!cfg.enableInlineKline || !t.kline || !Array.isArray(t.kline.charts) || !t.kline.charts.length) return '';
+        const k = t.kline;
+        const tid = String(t.id);
+        const tIdx = Math.min(Math.max(0, activeChartTab[tid] || 0), k.charts.length - 1);
+        const tab = k.charts[tIdx];
+        const stCls = k.stance === 'bull' ? 'tg-kl-stance-bull' : (k.stance === 'bear' ? 'tg-kl-stance-bear' : 'tg-kl-stance-warn');
+        const stTxt = k.stance === 'bull' ? '📈 抄底 / 看多' : (k.stance === 'bear' ? '📉 减仓 / 逃顶' : '⚠️ 风控 / 复盘');
+        const tabsHtml = k.charts.length > 1
+          ? `<div class="kl-asset-tabs" style="margin-bottom:6px;">${k.charts.map((ch, ci) => `<button type="button" class="kl-asset-tab${ci===tIdx?' active':''}" data-tg-kl-id="${escHtml(tid)}" data-tg-kl-tab="${ci}">${escHtml(ch.symbol)}</button>`).join('')}</div>`
+          : '';
+        const noteHtml = k.note ? `<div class="tg-kl-note">${escHtml(k.note)}</div>` : '';
+        const hlChip = (tab.hl_start_s && tab.hl_label)
+          ? `<span class="kl-hl-badge ${Number(tab.hl_pct||0)<0?'kl-hl-dn':'kl-hl-up'}">${escHtml(tab.hl_label)}${tab.hl_pct!==null&&tab.hl_pct!==undefined?' '+escHtml(klFmtPct(tab.hl_pct)):''}</span>` : '';
+        const p7 = (tab.post_7d_pct !== null && tab.post_7d_pct !== undefined)
+          ? `<span>后 7d <strong class="${tab.post_7d_pct>=0?'kl-ret-up':'kl-ret-dn'}">${escHtml(klFmtPct(tab.post_7d_pct))}</strong></span>` : '';
+        const p30 = (tab.post_30d_pct !== null && tab.post_30d_pct !== undefined)
+          ? `<span>后 30d <strong class="${tab.post_30d_pct>=0?'kl-ret-up':'kl-ret-dn'}">${escHtml(klFmtPct(tab.post_30d_pct))}</strong></span>` : '';
+        return `<div class="tg-kl-box" id="tg-kl-box-${escHtml(tid)}">
+          <div class="tg-kl-head">
+            <div class="tg-kl-head-left">
+              <span class="tg-kl-stance ${stCls}">${stTxt}</span>
+              <span class="tg-kl-title">${escHtml(tab.label || tab.symbol)}</span>
+            </div>
+            <span class="tg-kl-time">📍 发声 ${escHtml(k.time_cn || t.date)} · 交易日 ${escHtml(tab.candle_date || '')}</span>
+          </div>
+          ${tabsHtml}
+          ${noteHtml}
+          <div class="kl-ohlc-bar" id="tg-kl-ohlc-${escHtml(tid)}">正在加载真实日线 OHLC...</div>
+          <canvas class="kl-canvas" id="tg-kl-canvas-${escHtml(tid)}" data-inline="1"></canvas>
+          <div class="tg-kl-metrics">
+            <div class="tg-kl-metrics-vals">
+              <span>当日收 <strong>${escHtml(klFmtPrice(tab.speak_price))}</strong></span>
+              ${hlChip}
+              ${p7}
+              ${p30}
+            </div>
+            <span style="font-size:11.2px;color:var(--text-muted);">共 ${tab.bar_count || 0} 根真实日线 · MA7 琥珀 / MA25 蓝</span>
+          </div>
+        </div>`;
+      }
+
+      function paintOneInlineKline(t) {
+        if (!cfg.enableInlineKline || !taKlinePack || !t || !t.kline || !Array.isArray(t.kline.charts) || !t.kline.charts.length) return;
+        const tid = String(t.id);
+        const canvas = document.getElementById('tg-kl-canvas-' + tid);
+        const ohlc = document.getElementById('tg-kl-ohlc-' + tid);
+        if (!canvas) return;
+        const k = t.kline;
+        const tIdx = Math.min(Math.max(0, activeChartTab[tid] || 0), k.charts.length - 1);
+        const tab = k.charts[tIdx];
+        const bars = taSliceCandles(tab.chart_key, tab.start_s, tab.end_s);
+        if (!bars.length) return;
+        const hlRange = (tab.hl_start_s && tab.hl_end_s)
+          ? { start_s: tab.hl_start_s, end_s: tab.hl_end_s, label: tab.hl_label || '', pct: tab.hl_pct }
+          : null;
+        klAttachInteractiveCanvas(
+          canvas,
+          ohlc,
+          bars,
+          [{ candle_time_s: tab.candle_time_s, stance: k.stance || 'warn', label: k.pin_label || '操作节点' }],
+          () => 0,
+          null,
+          7, 25, false, hlRange
+        );
+      }
+
+      function paintVisibleInlineKlines(slice) {
+        if (!cfg.enableInlineKline || !slice || !slice.length) return;
+        if (taKlinePack) {
+          slice.forEach(paintOneInlineKline);
+        } else {
+          ensureKlinePack().then(kl => {
+            if (!kl) return;
+            lastRenderedSlice.forEach(paintOneInlineKline);
+          });
+        }
+      }
 
       function renderItemCard(t) {
         const imgs = (t.local_images || []).map(p =>
@@ -12846,7 +13099,7 @@
         const sCls = sl.includes('同步') ? 'tw-src-sync' : (sl.includes('TG') ? 'tw-src-tg' : (sl.includes('知乎') ? 'tw-src-zh' : ''));
         const srcHtml = sl ? `<span class="tw-src-badge ${sCls}">${escHtml(sl)}</span>` : '';
         const campBtns = (t.campIds || []).map(cid =>
-          `<button type="button" class="tg-camp-pill" onclick="scrollToTopic('#${escHtml(cid)}')">📈 看对应 K 线 (#${escHtml(cid)})</button>`
+          `<button type="button" class="tg-camp-pill" onclick="scrollToTopic('#${escHtml(cid)}')">📈 专题战役 (#${escHtml(cid)})</button>`
         ).join(' ');
         const origUrl = safeHttpUrl(t.tweetUrl);
         const rightAction = campBtns || (origUrl !== '#'
@@ -12861,7 +13114,8 @@
           ? `<span class="tw-domain-chip">${escHtml(((t.topicCode ? t.topicCode + ' ' : '') + t.topicTitle).trim())}</span>`
           : '';
         const favHtml = Number(t.favoriteCount || 0) > 0 ? `<span>♥ ${Number(t.favoriteCount).toLocaleString()}</span>` : '';
-        return `<div class="tweet-card">
+        const inlineKlineHtml = buildInlineKlineHtml(t);
+        return `<div class="tweet-card" data-pf-id="${escHtml(t.id)}">
           <div class="tw-header">
             <div class="tw-author-group">
               <img src="${escHtml(KOL_META.avatar)}" alt="${escHtml(KOL_META.handle)}" class="tw-avatar" loading="lazy">
@@ -12878,6 +13132,7 @@
             <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end;">${rightAction}</div>
           </div>
           <div class="tw-body">${formattedText}</div>
+          ${inlineKlineHtml}
           ${mediaHtml}
           <div class="tw-footer">
             ${favHtml}
@@ -12890,7 +13145,7 @@
         let list = items;
         if (filterVal === 'curated') list = list.filter(x => x.isCurated);
         else if (filterVal === 'featured') list = list.filter(x => x.qualityTier === 'S' || x.qualityTier === 'A');
-        else if (filterVal === 'with_kline') list = list.filter(x => Array.isArray(x.campIds) && x.campIds.length > 0);
+        else if (filterVal === 'with_kline') list = list.filter(x => (x.kline && Array.isArray(x.kline.charts) && x.kline.charts.length > 0) || (Array.isArray(x.campIds) && x.campIds.length > 0));
         else if (filterVal === 'with_images') list = list.filter(x => Array.isArray(x.local_images) && x.local_images.length > 0);
         else if (filterVal === 'zh_pin') list = list.filter(x => x.sourceLabel === '知乎想法');
         else if (filterVal === 'zh_ans') list = list.filter(x => x.sourceLabel === '知乎回答');
@@ -12898,12 +13153,16 @@
 
         if (queryVal) {
           const q = queryVal.toLowerCase();
-          list = list.filter(x =>
-            (x.text || '').toLowerCase().includes(q)
-            || (x.shortNote || '').toLowerCase().includes(q)
-            || (x.topicTitle || '').toLowerCase().includes(q)
-            || (x.date || '').toLowerCase().includes(q)
-          );
+          list = list.filter(x => {
+            const klHay = (x.kline && Array.isArray(x.kline.charts))
+              ? x.kline.charts.map(ch => `${ch.symbol || ''} ${ch.label || ''}`).join(' ')
+              : '';
+            return (x.text || '').toLowerCase().includes(q)
+              || (x.shortNote || '').toLowerCase().includes(q)
+              || (x.topicTitle || '').toLowerCase().includes(q)
+              || (x.date || '').toLowerCase().includes(q)
+              || klHay.toLowerCase().includes(q);
+          });
         }
         list = list.slice();
         if (sortVal === 'oldest') list.sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')));
@@ -12915,6 +13174,7 @@
         const totalPages = Math.max(1, Math.ceil(total / PAGE_SZ));
         if (page > totalPages) page = totalPages;
         const slice = list.slice((page - 1) * PAGE_SZ, page * PAGE_SZ);
+        lastRenderedSlice = slice;
         const stEl = document.getElementById(cfg.statusId);
         const resEl = document.getElementById(cfg.resultsId);
         const pgEl = document.getElementById(cfg.pagId);
@@ -12923,6 +13183,7 @@
           resEl.innerHTML = slice.length
             ? slice.map(renderItemCard).join('')
             : '<div style="padding:24px;text-align:center;color:var(--text-muted);">未找到匹配内容，换个关键词或重置筛选试试。</div>';
+          paintVisibleInlineKlines(slice);
         }
         if (pgEl) {
           pgEl.innerHTML = totalPages > 1 ? `
@@ -12936,6 +13197,18 @@
       zone.addEventListener('click', (e) => {
         const t = e.target && e.target.closest ? e.target : null;
         if (!t) return;
+        const klTabBtn = t.closest('[data-tg-kl-tab]');
+        if (klTabBtn && cfg.enableInlineKline) {
+          const tid = klTabBtn.getAttribute('data-tg-kl-id');
+          activeChartTab[tid] = parseInt(klTabBtn.getAttribute('data-tg-kl-tab'), 10) || 0;
+          const item = lastRenderedSlice.find(x => String(x.id) === tid) || items.find(x => String(x.id) === tid);
+          const boxEl = document.getElementById('tg-kl-box-' + tid);
+          if (item && boxEl) {
+            boxEl.outerHTML = buildInlineKlineHtml(item);
+            paintOneInlineKline(item);
+          }
+          return;
+        }
         const fBtn = t.closest('[data-pf-filter]');
         if (fBtn) {
           filterVal = fBtn.getAttribute('data-pf-filter') || 'all';
@@ -12984,7 +13257,8 @@
       defaultFilter: 'all',
       defaultBadge: 'TG 投机之路',
       handleLabel: 'Telegram 投机之路频道',
-      unitLabel: '频道实盘记录'
+      unitLabel: '频道实盘记录',
+      enableInlineKline: true
     });
     initPlatformFeedZone({
       zoneId: 'zhihu-notes-zone',
