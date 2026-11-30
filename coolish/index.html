@@ -133,6 +133,28 @@
       margin-bottom: 7px;
     }
     .toc-special:hover { background: #FEF3C7; text-decoration: none; }
+    .toc-special.toc-trades-entry {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: #FFFFFF;
+      background: linear-gradient(135deg, #B45309 0%, #D97706 100%);
+      border-color: #B45309;
+      box-shadow: 0 2px 8px rgba(180, 83, 9, 0.18);
+    }
+    .toc-special.toc-trades-entry:hover {
+      background: linear-gradient(135deg, #92400E 0%, #B45309 100%);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+    .toc-live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #34D399;
+      box-shadow: 0 0 0 2px rgba(52, 211, 153, 0.35);
+      flex-shrink: 0;
+    }
 
     .toc-group { margin-bottom: 8px; }
     .toc-vol-btn {
@@ -388,6 +410,24 @@
       color: var(--text-main); text-decoration: none; transition: all .15s;
     }
     .src-chip:hover { background: #FEF3C7; border-color: #F59E0B; color: var(--accent-hover); text-decoration: none; }
+    .src-chip.src-chip-primary {
+      background: linear-gradient(135deg, #B45309 0%, #D97706 100%);
+      border-color: #B45309;
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(180, 83, 9, 0.2);
+    }
+    .src-chip.src-chip-primary:hover {
+      background: linear-gradient(135deg, #92400E 0%, #B45309 100%);
+      border-color: #92400E;
+      color: #FFFFFF;
+    }
+    .ev-link.ev-link-primary {
+      background: #FFFBEB;
+      border-color: #F59E0B;
+      color: var(--accent-hover);
+      font-weight: 700;
+    }
+    .ev-link.ev-link-primary:hover { background: #FEF3C7; text-decoration: none; }
 
     /* Long Articles Zone */
     .articles-section {
@@ -550,6 +590,7 @@
       </div>
       <a href="#core-quotes" class="toc-special">💬 paulwei 6 条核心原话与模型</a>
       <a href="#archive-browser" class="toc-special">🗂 全量 X 推文检索 (1,909 条)</a>
+      <a href="trades/" class="toc-special toc-trades-entry"><span class="toc-live-dot"></span><span>📈 实盘 K 线与 1,401 笔仓位复盘 →</span></a>
       
 
       <div class="toc-nav-row">
@@ -621,6 +662,8 @@
         </div>
         <div class="source-links-strip">
           <span class="src-bar-label">官方主页与专区直达：</span>
+          <a href="trades/" class="src-chip src-chip-primary"><span class="toc-live-dot"></span>📈 实盘 K 线与实时持仓 →</a>
+          <a href="trades/#/stats" class="src-chip">📊 6 年零误差盈亏统计 →</a>
           <a href="https://x.com/coolish" target="_blank" rel="noopener noreferrer" class="src-chip">𝕏 X 主页 @coolish ↗</a>
           <a href="#core-quotes" class="src-chip">💬 核心原话 (6 条) ↓</a>
           <a href="#archive-browser" class="src-chip">🗂 全量推文检索 (1,909 条) ↓</a>
@@ -645,7 +688,7 @@
   <p class="model-thesis">拒绝事后诸葛亮式的记忆美化，用真实成交明细和净敞口曲线还原盘口决策现场。</p>
   <ul class="model-rules"><li>保留完整订单与净敞口时间轴用于客观复盘</li><li>敢于用只读 API 和长期低回撤曲线检验系统</li><li>把私有交易数据沉淀为专属 AI 复盘上下文</li></ul>
   <div class="model-footer">
-    <div class="model-ev"><a href="https://x.com/coolish/status/2045420631295242340" target="_blank" rel="noopener noreferrer" class="ev-link">原推 ↗</a><a href="https://x.com/coolish/status/1995742733324222738" target="_blank" rel="noopener noreferrer" class="ev-link">原推 ↗</a></div>
+    <div class="model-ev"><a href="trades/" class="ev-link ev-link-primary">📈 打开实盘 K 线与 1,401 笔仓位 →</a><a href="https://x.com/coolish/status/2045420631295242340" target="_blank" rel="noopener noreferrer" class="ev-link">原推 ↗</a><a href="https://x.com/coolish/status/1995742733324222738" target="_blank" rel="noopener noreferrer" class="ev-link">原推 ↗</a></div>
   </div>
 </article><article class="model-card">
   <div class="model-top">
