@@ -465,57 +465,65 @@ function mkMarker(t, isClose, ms) {
     cls: (b ? 'b' : 's') + (isClose ? ' hollow' : '') + (solo ? ' wide' : ''),
     // 单笔回溯时直接写「买 @价 / 卖 @价」，不用 B9 / S9 这种需要对照的简写
     text: solo ? (b ? '买 @' : '卖 @') + fmtPx(p) : (b ? 'B' : 'S') + t.id,
-    w: solo ? 96 : CW,
+    w: solo ? 108 : CW,
+    h: solo ? 20 : CH,
     t: t, isClose: isClose,
     key: t.inst + (isClose ? '|c' : '|o') + t.id + '|' + ms,
   };
 }
 
-/* 自绘标记：位置跟随 K 线，重叠时向外叠层 */
+/* 自绘标记：位置跟随 K 线，重叠时向外叠层；贴近左右边缘时把胶囊向内夹紧而非丢弃 */
 function renderMarkers() {
   for (const [key, inst] of [['btc', 'BTC-USDT-SWAP'], ['eth', 'ETH-USDT-SWAP']]) {
     const box = $('mk-' + key);
     const c = charts[key], s = series[key];
     if (!box || !c || !s) continue;
     const W = box.clientWidth, H = box.clientHeight;
+    if (W <= 0 || H <= 0) continue;
     const items = [];
     for (const m of markers[inst]) {
       let x = null, y = null;
       try { x = c.timeScale().timeToCoordinate(m.time); } catch (e) {}
       const mw = m.w || CW;
-      if (x == null || !isFinite(x) || x < mw / 2 || x > W - mw / 2) continue;
+      const mh = m.h || CH;
+      if (x == null || !isFinite(x) || x < -2 || x > W + 2) continue;
       try { y = s.priceToCoordinate(m.above ? m.hi : m.lo); } catch (e) {}
       if (y == null || !isFinite(y)) continue;
-      items.push({ x: x, y: y, above: m.above, cls: m.cls, text: m.text, key: m.key,
-                   time: m.time, w: mw });
+      const half = Math.min(mw / 2, Math.max(8, W / 2 - 4));
+      const cx = Math.max(half + 4, Math.min(W - half - 4, x));
+      const ax = Math.max(-half + 8, Math.min(half - 8, x - cx));
+      const cy = Math.max(4, Math.min(H - 4, y));
+      items.push({ x: cx, ax: ax, y: cy, above: m.above, cls: m.cls, text: m.text, key: m.key,
+                   time: m.time, w: mw, h: mh });
     }
-    // above 与 below 共用一个 placed 列表：K 线振幅小于 CH+10 时两侧会互相撞。
-    // top 一律是芯片的「视觉顶边」：above 的底边贴 K 线上方 5px，below 的顶边贴下方 5px。
-    const maxTop = Math.max(1, H - CH - 1);
+    // above 与 below 共用一个 placed 列表：K 线振幅小于 mh+10 时两侧会互相撞。
+    // top 一律是芯片的「视觉顶边」：above 的底边贴 K 线上方 6px，below 的顶边贴下方 6px。
     const placed = [];
     const order = items.slice().sort((a, b) =>
       (a.above === b.above ? a.x - b.x : (a.above ? -1 : 1)));
     for (const it of order) {
+      const mh = it.h;
+      const maxTop = Math.max(2, H - mh - 2);
       const cands = [];
       for (let k = 0; k < 7; k++) {
-        const off = k * (CH + 3);
-        cands.push(it.above ? it.y - 5 - off - CH : it.y + 5 + off);
+        const off = k * (mh + 3);
+        cands.push(it.above ? it.y - 6 - off - mh : it.y + 6 + off);
       }
       // 兜底：自然位置都放不下时，从容器边界往里排（保证完整可见且互不重叠）
-      if (it.above) { for (let t = 1; t <= maxTop; t += CH + 3) cands.push(t); }
-      else { for (let t = maxTop; t >= 1; t -= CH + 3) cands.push(t); }
+      if (it.above) { for (let t = 2; t <= maxTop; t += mh + 3) cands.push(t); }
+      else { for (let t = maxTop; t >= 2; t -= mh + 3) cands.push(t); }
       let best = null;
       for (const top of cands) {
-        if (top < 1 || top > maxTop) continue;
+        if (top < 2 || top > maxTop) continue;
         const l = it.x - it.w / 2, r = it.x + it.w / 2;
-        const hit = placed.some((p) => !(r <= p.l || l >= p.r || top + CH <= p.t || top >= p.b));
+        const hit = placed.some((p) => !(r <= p.l || l >= p.r || top + mh <= p.t || top >= p.b));
         if (!hit) { best = top; break; }
       }
       if (best === null) {
-        best = Math.max(1, Math.min(maxTop, it.above ? it.y - 5 - CH : it.y + 5));
+        best = Math.max(2, Math.min(maxTop, it.above ? it.y - 6 - mh : it.y + 6));
       }
       it.top = best;
-      placed.push({ l: it.x - it.w / 2, r: it.x + it.w / 2, t: best, b: best + CH });
+      placed.push({ l: it.x - it.w / 2, r: it.x + it.w / 2, t: best, b: best + mh });
     }
     let h = '';
     for (const it of items) {
@@ -523,7 +531,7 @@ function renderMarkers() {
       seenMk.add(it.key);
       h += '<div class="mk ' + it.cls + (it.above ? ' above' : ' below') + (isNew ? ' pop' : '') +
            '" data-t="' + it.time + '" style="left:' + it.x.toFixed(1) + 'px;top:' + it.top.toFixed(1) +
-           'px">' + it.text + '</div>';
+           'px;--ax:' + it.ax.toFixed(1) + 'px">' + it.text + '</div>';
     }
     box.innerHTML = h;
   }
@@ -567,13 +575,13 @@ function renderPosLabels() {
   }
 }
 
-/* 当前回放时刻竖线（仅全景模式；实时播放时 K 线本身就在逐根推进） */
+/* 当前回放时刻竖线（仅全景模式；单笔静止查看时隐藏以免压在开仓柱上） */
 function renderNowLine() {
   for (const key of ['btc', 'eth']) {
     const box = $('nw-' + key), c = charts[key];
     if (!box || !c) continue;
     let el = box.querySelector('.nowline');
-    if (view !== 'all') { if (el) el.remove(); continue; }
+    if (view !== 'all' || (focusT && !playing)) { if (el) el.remove(); continue; }
     let x = null;
     try { x = c.timeScale().timeToCoordinate(toSec(timeline[idx])); } catch (e) {}
     if (x == null || !isFinite(x)) { if (el) el.remove(); continue; }
@@ -623,13 +631,19 @@ function render() {
       }) });
     }
   }
-  // 单笔回溯：只画这一笔的成本线（不带浮动盈亏标签）
+  // 单笔回溯：同时画开仓价实线与平仓价虚线，价差一目了然
   if (focusT) {
     const s = focusT.inst === 'BTC-USDT-SWAP' ? series.btc : series.eth;
     priceLines.push({ series: s, line: s.createPriceLine({
       price: focusT.open_px, color: focusT.side === 'short' ? '#D9383A' : '#0A8F5B',
-      lineWidth: 2, lineStyle: 0, axisLabelVisible: true, title: '',
+      lineWidth: 2, lineStyle: 0, axisLabelVisible: true, title: '开仓',
     }) });
+    if (focusT.close_px != null) {
+      priceLines.push({ series: s, line: s.createPriceLine({
+        price: focusT.close_px, color: focusT.realized >= 0 ? '#0A8F5B' : '#D9383A',
+        lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '平仓',
+      }) });
+    }
   }
 
   curActives = actives;
@@ -760,12 +774,15 @@ function applyView() {
     if (!c) continue;
     try {
       if (view === 'all') {
-        c.timeScale().applyOptions({ rightOffset: 0 });
         if (focus) {
-          c.timeScale().setVisibleRange({
-            from: toSec(timeline[focus.zoomFrom]), to: toSec(timeline[focus.zoomTo]),
+          c.timeScale().applyOptions({ rightOffset: 4 });
+          // 逻辑坐标范围可为贴近时间轴末端的交易（如 12-05 平仓单）保留右侧呼吸空间
+          const extraR = focus.zoomTo >= timeline.length - 1 ? 6 : 2;
+          c.timeScale().setVisibleLogicalRange({
+            from: focus.zoomFrom, to: focus.zoomTo + extraR,
           });
         } else {
+          c.timeScale().applyOptions({ rightOffset: 0 });
           c.timeScale().fitContent();
         }
       } else {
@@ -814,7 +831,8 @@ function recomputeFocus() {
   const t = focusT;
   const a = idxOfMs(snap(t.open_ts));
   const b = t.close_ts != null ? idxOfMs(snap(t.close_ts)) : timeline.length - 1;
-  const pad = Math.max(8, Math.round((b - a) * 0.35));
+  // 短单至少留出左右各 24 根上下文，避免屏幕里只剩十几根粗柱子
+  const pad = Math.max(24, Math.round((b - a) * 0.38));
   focus = {
     id: t.id,
     zoomFrom: Math.max(0, a - pad),
@@ -825,44 +843,52 @@ function recomputeFocus() {
   range = { from: focus.playFrom, to: focus.playTo };
 }
 
-/* 单笔回溯：只留这一笔的图与信息，其他内容暂时隐藏 */
+/* 单笔回溯：只留这一笔的图与上方独立摘要栏，永不遮挡 K 线 */
 function applySolo() {
   const L = document.querySelector('.left');
   const R = document.querySelector('.right');
+  const barEl = $('solobar');
   if (!L || !R) return;
   const t = focusT;
-  // 状态类用 solomode：.solo 已被摘要卡占用，同名会互相污染
   L.classList.toggle('solomode', !!t);
   R.classList.toggle('solomode', !!t);
   if (t) L.dataset.solo = t.inst === 'BTC-USDT-SWAP' ? 'btc' : 'eth';
   else delete L.dataset.solo;
 
-  for (const key of ['btc', 'eth']) {
-    const el = $('solo-' + key);
-    if (!el) continue;
-    if (!t || (t.inst === 'BTC-USDT-SWAP') !== (key === 'btc')) {
-      el.hidden = true; el.innerHTML = ''; continue;
+  if (barEl) {
+    if (!t) {
+      barEl.hidden = true;
+      barEl.innerHTML = '';
+    } else {
+      const ob = orderSide(t, false) === 'B';
+      const cb = t.close_ts != null ? orderSide(t, true) === 'B' : null;
+      barEl.hidden = false;
+      barEl.innerHTML =
+        '<div class="solo-id">' +
+          '<span class="coin">' + logoHtml(t.inst) + '</span>' +
+          '<b>#' + t.id + '</b>' +
+          '<span>' + t.inst.replace('-USDT-SWAP', 'USDT') + '</span>' +
+          '<span class="side ' + t.side + '">' + (t.side === 'short' ? '做空' : '做多') + '</span>' +
+          '<span class="lev">' + t.lev + '</span>' +
+          '<span class="qty">' + (t.qty ? t.qty.toLocaleString() + ' 张' : '数量未披露') + '</span>' +
+          '<span class="conf ' + t.close_conf + '">' + (CONF[t.close_conf] || t.close_conf) + '</span>' +
+        '</div>' +
+        '<div class="solo-pts">' +
+          '<span class="solo-pt"><span class="k">' + (ob ? '买开' : '卖开') + '</span>' +
+            '<span class="v">' + fmtMD(t.open_ts) + ' @ ' + fmtPx(t.open_px) + '</span></span>' +
+          (t.close_ts != null
+            ? '<span class="solo-pt"><span class="k">' + (cb ? '买平' : '卖平') + '</span>' +
+              '<span class="v">' + fmtMD(t.close_ts) + ' @ ' + fmtPx(t.close_px) + '</span></span>'
+            : '<span class="solo-pt"><span class="k">平仓</span><span class="v">待考</span></span>') +
+        '</div>' +
+        '<div class="solo-pnl ' + (t.realized >= 0 ? 'up' : 'down') + '">' +
+          '<span class="k">盈利</span><b>' + fmtUSD(t.realized) + '</b>' +
+          '<span class="p">' + fmtPct(roiOf(t)) + '</span>' +
+        '</div>' +
+        '<button class="solo-x" id="solo-close" title="返回全景双图">✕ 返回全景</button>';
+      const closeBtn = $('solo-close');
+      if (closeBtn) closeBtn.onclick = () => { clearFocus(); buildSeekMarks(); render(); applyView(); };
     }
-    // 开仓/平仓分别是买还是卖 —— 空头是「卖开仓、买平仓」，多头反之
-    const ob = orderSide(t, false) === 'B';
-    const cb = t.close_ts != null ? orderSide(t, true) === 'B' : null;
-    el.hidden = false;
-    el.innerHTML =
-      '<div class="solo-h"><b>#' + t.id + '</b>' +
-        t.inst.replace('-USDT-SWAP', 'USDT 永续') +
-        '<span class="side ' + t.side + '">' + (t.side === 'short' ? '做空' : '做多') + '</span>' +
-        '<span class="lev">' + t.lev + '</span>' +
-        '<span class="qty">' + (t.qty ? t.qty.toLocaleString() + ' 张' : '数量未披露') + '</span>' +
-      '</div>' +
-      '<div class="solo-row"><span class="k">' + (ob ? '买点' : '卖点') + '（开仓）</span>' +
-        '<span class="v">' + fmtT(t.open_ts) + ' @ ' + fmtPx(t.open_px) + '</span></div>' +
-      (t.close_ts != null
-        ? '<div class="solo-row"><span class="k">' + (cb ? '买点' : '卖点') + '（平仓）</span>' +
-          '<span class="v">' + fmtT(t.close_ts) + ' @ ' + fmtPx(t.close_px) + '</span></div>'
-        : '<div class="solo-row"><span class="k">卖点（平仓）</span><span class="v">待考</span></div>') +
-      '<div class="solo-total ' + (t.realized >= 0 ? 'up' : 'down') + '">' +
-        '<span class="k">总盈利</span><b>' + fmtUSD(t.realized) + '</b>' +
-        '<span class="p">' + fmtPct(roiOf(t)) + '</span></div>';
   }
   fitCharts();      // 隐藏/恢复图表后尺寸会变，必须重新量一次
 }
@@ -886,6 +912,14 @@ function clearFocus() {
 
 function jumpToTrade(t) {
   stop();
+  // 若当前处于「实时播放」模式，点击单笔交易需切回「全景」以加载完整持仓 K 线与平仓点
+  if (view !== 'all') {
+    view = 'all';
+    document.querySelectorAll('.viewbtn').forEach((x) =>
+      x.classList.toggle('on', x.dataset.view === 'all'));
+    dataKey = '';
+    seenMk.clear();
+  }
   focusT = t;
   recomputeFocus();
   idx = focus.playFrom;
@@ -894,6 +928,13 @@ function jumpToTrade(t) {
   updateFocusChip();
   render();
   applyView();
+  // 下一帧再校准一次叠加层坐标，避免刚展开单图高度时的 1 帧偏移
+  requestAnimationFrame(() => { fitCharts(); applyView(); renderMarkers(); renderNowLine(); });
+  // 窄屏端交易列表在图表下方，点选后自动滚动回单笔信息栏与 K 线图
+  if (window.innerWidth <= 1180) {
+    const sb = $('solobar');
+    if (sb) sb.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 }
 
 /* ---------- 播放 ---------- */
