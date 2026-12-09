@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>老恶魔「第七次出发」15 笔交易 K 线复盘 — Trader-Archives</title>
+<meta name="description" content="老恶魔「第七次出发」币coin 公开实盘 15 笔已平仓交易真实 OKX K 线复盘：$26,179 起步，38 天累计收益 $19,116,769，提现 $15,000,000，胜率 93.33%。">
+<link rel="icon" type="image/png" sizes="192x192" href="../../images/favicon.png?v=suoha">
+<link rel="shortcut icon" href="../../favicon.ico?v=suoha">
+<link rel="apple-touch-icon" sizes="180x180" href="../../images/apple-touch-icon.png?v=suoha">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <img class="logo" src="assets/avatar.jpg" alt="老恶魔头像">
+    <div class="brand-txt">
+      <h1>老恶魔「第七次出发」实盘复盘</h1>
+      <p>币coin 公开实盘 · 15 笔已平仓 · 2026-10-30 → 12-05（交易 36 天）· 账户入驻 38 天 · 真实 OKX K 线</p>
+    </div>
+  </div>
+  <div class="topstats">
+    <div class="ts"><label>初始资金</label><b id="t-init">$26,179</b></div>
+    <div class="ts"><label>累计收益</label><b id="t-cum" class="up">$19,116,769</b></div>
+    <div class="ts"><label>累计提现</label><b id="t-wd">$15,000,000</b></div>
+    <div class="ts"><label>总收益率</label><b id="t-roi" class="up">73,023%</b></div>
+    <div class="ts"><label>胜率</label><b id="t-wr">93.33%</b></div>
+  </div>
+  <div class="authorbox">
+    <a class="navpill" href="../" title="返回《老恶魔谈合约》全文阅读页">← 老恶魔档案</a>
+    <a class="navpill" href="../../" title="返回 Trader-Archives 总站">总站</a>
+    <span class="author-label">作者：</span>
+    <a class="author" href="https://x.com/SUOHA_AI" target="_blank" rel="noopener noreferrer"
+       title="网站作者 X：@SUOHA_AI">
+      <img class="author-av" src="assets/author.jpg" alt="@SUOHA_AI">
+      <span class="author-txt">@SUOHA_AI</span>
+    </a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <button id="btn-play" class="btn primary">▶ 播放</button>
+  <button id="btn-reset" class="btn" title="回到起点并取消聚焦">↺ 重置</button>
+  <span class="vsep"></span>
+  <div class="grp"><label>周期</label>
+    <div class="seg" id="seg-bar">
+      <button class="barbtn" data-bar="15m">15分</button>
+      <button class="barbtn" data-bar="30m">30分</button>
+      <button class="barbtn on" data-bar="1H">1小时</button>
+      <button class="barbtn" data-bar="4H">4小时</button>
+    </div>
+  </div>
+  <div class="grp"><label>速度</label>
+    <select id="sel-speed">
+      <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+      <option value="4" selected>4</option><option value="5">5</option><option value="6">6</option>
+      <option value="7">7</option><option value="8">8</option><option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+  <span class="vsep"></span>
+  <div class="grp"><label>视野</label>
+    <div class="seg view" id="seg-view">
+      <button class="viewbtn on" data-view="all">▦ 全景</button>
+      <button class="viewbtn" data-view="play">▶ 实时播放</button>
+    </div>
+  </div>
+  <span class="vsep"></span>
+  <label class="snd" title="买卖 / 盈亏音效"><input type="checkbox" id="chk-sound" checked> 🔊 音效</label>
+  <div class="focus" id="focus" hidden>
+    <span id="focus-txt">聚焦</span><button id="focus-x" title="取消聚焦">✕</button>
+  </div>
+  <div class="clock" id="clock">2026-10-29 00:00</div>
+</div>
+
+<main class="layout">
+  <!-- ===== 左：K 线 ===== -->
+  <section class="left">
+    <div class="legend">
+      <span class="lg"><i class="chip b">B</i>买入 · 开多/平空</span>
+      <span class="lg"><i class="chip s">S</i>卖出 · 开空/平多</span>
+      <span class="lg"><i class="chip b hollow">B</i>空心 = 平仓</span>
+      <span class="lg"><i class="ln"></i>成本均价线</span>
+      <span class="lg"><i class="tagp">浮盈</i>持仓浮盈标签</span>
+      <span class="lg">悬停 K 线看买卖点详情</span>
+      <span class="modehint" id="modehint"></span>
+      <button class="mini" id="btn-fit" title="恢复全览">⤢ 全览</button>
+    </div>
+
+    <div class="densebar" id="dense" hidden></div>
+
+    <div class="chartbox grow btc">
+      <div class="chart-head">
+        <span class="coin" id="coin-btc"></span>
+        <span class="sym">BTC-USDT-SWAP</span>
+        <span class="bar-tag" id="bar-label">1H</span>
+        <span class="pos-badge" id="btc-badge">空仓</span>
+        <span class="px"><small>最新</small><span id="btc-px">—</span></span>
+      </div>
+      <div class="chartwrap">
+        <div id="chart-btc" class="chart"></div>
+        <div class="ov" id="ov-btc">
+          <div class="lv" id="nw-btc"></div>
+          <div class="lv" id="pl-btc"></div>
+          <div class="lv" id="mk-btc"></div>
+        </div>
+        <div class="tip" id="tip-btc"></div>
+        <div class="wm">X：@SUOHA_AI</div>
+        <div class="solo" id="solo-btc" hidden></div>
+      </div>
+    </div>
+
+    <div class="chartbox grow eth">
+      <div class="chart-head">
+        <span class="coin" id="coin-eth"></span>
+        <span class="sym">ETH-USDT-SWAP</span>
+        <span class="bar-tag" id="bar-label2">1H</span>
+        <span class="pos-badge" id="eth-badge">空仓</span>
+        <span class="px"><small>最新</small><span id="eth-px">—</span></span>
+      </div>
+      <div class="chartwrap">
+        <div id="chart-eth" class="chart"></div>
+        <div class="ov" id="ov-eth">
+          <div class="lv" id="nw-eth"></div>
+          <div class="lv" id="pl-eth"></div>
+          <div class="lv" id="mk-eth"></div>
+        </div>
+        <div class="tip" id="tip-eth"></div>
+        <div class="wm">X：@SUOHA_AI</div>
+        <div class="solo" id="solo-eth" hidden></div>
+      </div>
+    </div>
+
+    <div class="seek">
+      <input type="range" id="seek" min="0" max="100" value="0">
+      <div class="seek-marks" id="seek-marks"></div>
+    </div>
+
+    <!-- ===== 账户面板：显眼数字 + 权益曲线 ===== -->
+    <div class="acct">
+      <div class="acct-head">
+        <span class="sym">账户权益走势</span>
+        <span class="acct-tag">未扣提现</span>
+        <span class="acct-warn" id="acct-warn" hidden></span>
+        <span class="acct-sub" id="acct-sub">峰值 — · 最大回撤 —</span>
+        <span class="live" id="live-dot">●</span>
+        <span class="acct-time" id="p-time">—</span>
+      </div>
+      <div class="acct-body">
+        <div class="acct-nums">
+          <div class="big">
+            <label>账户权益</label>
+            <b id="p-equity">$26,179</b>
+          </div>
+          <div class="rows">
+            <div class="kv"><label>累计已实现</label><b id="p-realized" class="up">$0</b></div>
+            <div class="kv"><label>浮动盈亏</label><b id="p-upnl">$0</b></div>
+            <div class="kv"><label>累计提现</label><b id="p-wd">$0</b></div>
+            <div class="kv"><label>已平仓</label><b id="p-count">0 / 15</b></div>
+            <div class="kv"><label>胜率</label><b id="p-wr">—</b></div>
+          </div>
+          <div class="prog"><div class="prog-bar"><i id="p-prog"></i></div></div>
+          <div class="prog-note" id="p-note"></div>
+        </div>
+        <div class="acct-curve"><div id="chart-eq" class="chart"></div>
+          <div class="wm wm-eq">X：@SUOHA_AI</div></div>
+      </div>
+    </div>
+
+    <div class="flash" id="flash"></div>
+  </section>
+
+  <!-- ===== 右：持仓 + 交易 ===== -->
+  <aside class="right">
+    <div class="panel pos">
+      <div class="panel-title">当前持仓<span class="hint" id="pos-count">0 个在场</span></div>
+      <div id="pos-empty" class="pos-empty">空仓</div>
+      <div id="pos-body" style="display:none"><div id="pos-list"></div></div>
+    </div>
+
+    <div class="panel grow">
+      <div class="panel-title">15 笔交易<span class="hint">点击放大该段</span></div>
+      <div class="trades" id="trades"></div>
+    </div>
+  </aside>
+</main>
+
+<footer class="note">
+  <b>数据说明</b>
+  <span>K 线：OKX 公开 API，四周期共 13,260 根</span>
+  <span>时间：北京时间 UTC+8</span>
+  <span>开/平仓均价为<b>仓位级均价</b>（多腿），非单笔成交价</span>
+  <span>平仓时间：<i class="tag exact">精确</i>6 · <i class="tag rep">有据</i>3 · <i class="tag inf">推断</i>4 · <i class="tag inf">同小时</i>2</span>
+  <span>收益率按已实现收益÷保证金重算（币coin 展示值见悬停）</span>
+  <span>15 笔加总 $19,075,400 vs 官方累计收益 $19,116,769（差 0.216%）</span>
+</footer>
+
+<script src="assets/lib/lightweight-charts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

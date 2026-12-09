@@ -1,0 +1,1209 @@
+/* 老恶魔「第七次出发」15 笔交易 K 线复盘
+ * 数据：data/klines.json（OKX 15m/30m/1H/4H 公开 K 线）、data/trades.json
+ * 时间：存储 UTC 毫秒；界面统一按 UTC+8 展示
+ *
+ * 两种视野（工具栏「视野」切换，二者互斥）：
+ *   all  = 全景      全部 K 线一次给全，15 笔的 B/S 买卖点全部标出，
+ *                    当前时刻用竖线标出；可拖动/滚轮缩放、切换周期。
+ *   play = 实时播放  只给已回放的 K 线，K 线一根根冒出来，
+ *                    买卖点随时间出现，视图自动跟随最新一根。
+ */
+(function () {
+'use strict';
+
+const TZ = 8 * 3600 * 1000;
+const $ = (id) => document.getElementById(id);
+const BARS = { '15m': 900000, '30m': 1800000, '1H': 3600000, '4H': 14400000 };
+const WINDOW = { '15m': 320, '30m': 240, '1H': 150, '4H': 90 };
+const CONF = { exact: '精确', reported: '有据', inferred: '推断', inferred_same_hour: '同小时' };
+const CH = 15, CW = 26;            // 图上 B/S 标记的尺寸（碰撞避让用）
+const MIN_BAR_PX = 0.5;            // lightweight-charts 的 K 线最小间距，无法突破
+const NEAR_PX = 18;               // 悬停时就近吸附标记的最大像素距离
+
+/* 币种 LOGO：内联 SVG，不依赖网络/图片文件 */
+const LOGO = {
+  'BTC-USDT-SWAP': '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#F7931A"/><path fill="#fff" d="M46.103 27.444c.637-4.258-2.605-6.547-7.038-8.074l1.438-5.768-3.511-.875-1.4 5.616c-.923-.23-1.871-.447-2.813-.662l1.41-5.653-3.509-.875-1.439 5.766c-.764-.174-1.514-.346-2.242-.527l.004-.018-4.572-1.143-.882 3.547s2.463.565 2.441.607c1.361.34 1.608 1.241 1.568 1.956l-1.568 6.289c.094.023.216.05.35.082-.113-.028-.234-.06-.35-.082l-2.2 8.821c-.166.412-.588 1.031-1.536.635.034.02-2.441-.609-2.441-.609l-1.668 3.853 4.317 1.076c.803.2 1.591.412 2.369.612l-1.453 5.831 3.507.875 1.439-5.765c.962.26 1.898.5 2.814.726l-1.432 5.735 3.511.875 1.452-5.822c5.987 1.132 10.489.675 12.385-4.739 1.528-4.358-.077-6.875-3.226-8.515 2.294-.527 4.022-2.028 4.483-5.14zM38.079 38.69c-1.085 4.354-8.406 2.002-10.785 1.398l1.928-7.729c2.379.594 9.977 1.762 8.857 6.331zm1.158-10.909c-.988 3.96-7.086 1.951-9.065 1.457l1.748-7.01c1.979.494 8.327 1.415 7.317 5.553z"/></svg>',
+  'ETH-USDT-SWAP': '<svg viewBox="0 0 256 417" aria-hidden="true"><polygon fill="#627EEA" points="127.9611 0 125.1661 9.5 125.1661 285.168 127.9611 287.958 255.9231 212.32"/><polygon fill="#627EEA" opacity=".6" points="127.962 0 0 212.32 127.962 287.959 127.962 154.158"/><polygon fill="#627EEA" points="127.9611 312.1866 126.3861 314.1066 126.3861 412.3056 127.9611 416.9066 255.9991 236.5866"/><polygon fill="#627EEA" opacity=".6" points="127.962 416.9052 0 236.5852 127.962 312.1862 127.962 416.9052"/><polygon fill="#454A75" points="127.9611 287.958 255.9211 212.32 127.9611 154.158"/><polygon fill="#8A92B2" points="0 212.32 127.9611 287.958 127.9611 154.158"/><polygon fill="#454A75" points="127.9611 312.1866 255.9991 236.5866 127.9611 287.958"/><polygon fill="#8A92B2" points="0 236.5866 127.9611 312.1866 127.9611 287.958"/></svg>',
+};
+const logoHtml = (inst) => LOGO[inst] || '';
+
+const fmtUSD = (v, d = 0) => {
+  if (v === null || v === undefined || isNaN(v)) return '—';
+  const s = Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+  return (v < 0 ? '-' : '') + '$' + s;
+};
+const fmtPx = (v) => v == null ? '—' : v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const fmtPct = (v) => (v == null || isNaN(v)) ? '—' : (v >= 0 ? '+' : '') + v.toFixed(2) + '%';
+const pad2 = (n) => String(n).padStart(2, '0');
+const fmtT = (ms) => {
+  const d = new Date(ms + TZ);
+  return d.getUTCFullYear() + '-' + pad2(d.getUTCMonth() + 1) + '-' + pad2(d.getUTCDate()) +
+         ' ' + pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes());
+};
+const fmtMD = (ms) => {
+  const d = new Date(ms + TZ);
+  return pad2(d.getUTCMonth() + 1) + '-' + pad2(d.getUTCDate()) + ' ' +
+         pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes());
+};
+
+let K = null, T = null;
+let LWC = {};                       // 预转好的 lightweight-charts 数据：LWC[bar][inst]
+let charts = {}, series = {}, priceLines = [];
+let bar = '1H';
+let timeline = [];                  // 当前周期的全部 K 线时间戳
+let idx = 0;
+let playing = false, timer = null, speed = 4;
+let view = 'all';                   // all = 全景 | play = 实时播放
+let range = null;                   // 聚焦某一笔时的回放区间
+let focusT = null, focus = null;    // 被聚焦的那一笔 + 换算到当前周期的下标
+let soundOn = true, actx = null;
+let curActives = [];
+let markers = { 'BTC-USDT-SWAP': [], 'ETH-USDT-SWAP': [] };
+let dataKey = '';
+let eqSeries = null;                // { n, lock[], up[], eq[], closes[] } 逐根 K 线的权益
+let eqRange = { max: 1, min: 0 };    // 全序列范围，Y 轴固定不随回放跳动
+let anchorMs = null;                // 用户真正停在的时刻（换周期时不被粗周期截断）
+const fired = new Set();            // 已响过的音效事件
+const seenMk = new Set();           // 已出场过的图上标记（只对新出现的做弹出动画）
+
+/* ---------- 音效（Web Audio 合成，无外部文件）---------- */
+function beep(freq, dur, type, gain, delay) {
+  if (!soundOn) return;
+  try {
+    if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+    if (actx.state === 'suspended') actx.resume();
+    const t0 = actx.currentTime + (delay || 0);
+    const o = actx.createOscillator(), g = actx.createGain();
+    o.type = type || 'sine';
+    o.frequency.value = freq;
+    g.gain.setValueAtTime(gain || 0.12, t0);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    o.connect(g); g.connect(actx.destination);
+    o.start(t0); o.stop(t0 + dur);
+  } catch (e) { /* 浏览器不支持或未授权时静默 */ }
+}
+const SFX = {
+  buy:  () => { beep(660, 0.09, 'sine', 0.13); beep(880, 0.14, 'sine', 0.13, 0.07); },
+  sell: () => { beep(660, 0.09, 'sine', 0.13); beep(440, 0.14, 'sine', 0.13, 0.07); },
+  win:  () => { beep(523, 0.08, 'triangle', 0.14); beep(659, 0.08, 'triangle', 0.14, 0.08);
+                beep(784, 0.18, 'triangle', 0.14, 0.16); },
+  lose: () => { beep(392, 0.12, 'sawtooth', 0.07); beep(294, 0.24, 'sawtooth', 0.07, 0.12); },
+};
+
+/* 开仓/平仓对应的交易所式 B(买)/S(卖)：开多=买 开空=卖 平多=卖 平空=买 */
+function orderSide(t, isClose) {
+  const buy = isClose ? t.side === 'short' : t.side === 'long';
+  return buy ? 'B' : 'S';
+}
+
+const snap = (ms) => Math.floor(ms / BARS[bar]) * BARS[bar];
+
+/* 图表时间轴强制按 UTC+8。
+ * 库的刻度边界按 UTC 算（与浏览器时区无关），所以把时间戳整体 +8h，
+ * 让「UTC 墙钟」= 北京时间；formatter 直接按 UTC 读就是北京时间，不能再 +TZ。
+ * （早先版本不平移，导致日期标签落在北京时间 08:00、00:00 从不是刻度。） */
+const TZ_SHIFT = TZ / 1000;
+const toSec = (ms) => Math.floor(ms / 1000) + TZ_SHIFT;
+const fromSec = (s) => (s - TZ_SHIFT) * 1000;
+// TickMarkType 是数字枚举：0=年 1=月 2=日 3=时 4=时秒（同时兼容字符串写法）
+const TICK = {
+  0: 'Year', 1: 'Month', 2: 'DayOfMonth', 3: 'Time', 4: 'TimeWithSeconds',
+  Year: 'Year', Month: 'Month', DayOfMonth: 'DayOfMonth', Time: 'Time', TimeWithSeconds: 'TimeWithSeconds',
+};
+const tickLabel = (t, type) => {
+  const d = new Date(t * 1000);          // t 已平移，按 UTC 读即北京时间
+  const k = TICK[type];
+  if (k === 'Year') return String(d.getUTCFullYear());
+  if (k === 'Month') return (d.getUTCMonth() + 1) + '月';
+  if (k === 'DayOfMonth') return String(d.getUTCDate());
+  const hm = pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes());
+  return k === 'TimeWithSeconds' ? hm + ':' + pad2(d.getUTCSeconds()) : hm;
+};
+
+/* ---------- 图表 ---------- */
+function mkChart(el) {
+  return LightweightCharts.createChart(el, {
+    width: el.clientWidth || 900,
+    height: el.clientHeight || 260,
+    layout: { background: { type: 'solid', color: '#FFFFFF' }, textColor: '#5C5234', fontSize: 11 },
+    grid: { vertLines: { color: '#F8F1D2' }, horzLines: { color: '#F8F1D2' } },
+    rightPriceScale: { borderColor: '#EFE2B4', minimumWidth: 70, scaleMargins: { top: 0.13, bottom: 0.13 } },
+    timeScale: {
+      borderColor: '#EFE2B4', timeVisible: true, secondsVisible: false, rightOffset: 0,
+      tickMarkFormatter: tickLabel,
+    },
+    localization: {
+      timeFormatter: (t) => fmtT(fromSec(t)),
+      priceFormatter: (p) => fmtPx(p),
+    },
+    crosshair: { mode: LightweightCharts.CrosshairMode.Normal },
+  });
+}
+
+/* 叠加层只覆盖绘图区：扣掉右侧价格轴与底部时间轴 */
+function syncOverlay() {
+  for (const key of ['btc', 'eth']) {
+    const c = charts[key], box = $('ov-' + key);
+    if (!c || !box) continue;
+    let pw = 58, th = 24;
+    try { pw = c.priceScale('right').width() || 58; } catch (e) {}
+    try { th = c.timeScale().height() || 24; } catch (e) {}
+    box.style.right = pw + 'px';
+    box.style.bottom = th + 'px';
+  }
+}
+
+function fitCharts() {
+  for (const key of ['btc', 'eth']) {
+    const el = $('chart-' + key);
+    if (!el || !charts[key]) continue;
+    const w = el.clientWidth, h = el.clientHeight;
+    if (w > 0 && h > 0) { try { charts[key].resize(w, h); } catch (e) {} }
+  }
+  syncOverlay();
+}
+
+function initCharts() {
+  charts.btc = mkChart($('chart-btc'));
+  charts.eth = mkChart($('chart-eth'));
+  const cs = {
+    upColor: '#0A8F5B', downColor: '#D9383A', borderVisible: false,
+    wickUpColor: '#0A8F5B', wickDownColor: '#D9383A',
+  };
+  series.btc = charts.btc.addCandlestickSeries(cs);
+  series.eth = charts.eth.addCandlestickSeries(cs);
+}
+
+/* 预转换每个周期/标的的数据，避免回放时逐帧构造对象 */
+function prepLWC() {
+  LWC = {};
+  for (const b in BARS) {
+    LWC[b] = {};
+    for (const inst in K.klines[b]) {
+      LWC[b][inst] = K.klines[b][inst].map((k) => ({
+        time: toSec(k[0]), open: k[1], high: k[2], low: k[3], close: k[4],
+      }));
+    }
+  }
+}
+
+function setBar(b) {
+  bar = b;
+  const set = new Set();
+  for (const k of K.klines[bar]['BTC-USDT-SWAP']) set.add(k[0]);
+  timeline = Array.from(set).sort((x, y) => x - y);
+  idx = Math.min(idx, timeline.length - 1);
+  dataKey = '';
+  seenMk.clear();
+  fired.clear();
+  buildEquitySeries();
+}
+
+/* 逐根 K 线推算账户权益（未扣提现）= 初始 + 累计已实现 + 浮动盈亏。
+ * 刻意不扣提现：币coin 快照里的「累计提现」是时点累计值而非提现事件，
+ * 提现发生在哪一刻无从得知，硬扣会让权益在 11-23 跌成负数。 */
+function buildEquitySeries() {
+  const n = timeline.length;
+  const lock = new Array(n), up = new Array(n), eq = new Array(n);
+  const info = T.trades.map((t) => ({
+    t: t,
+    o: idxOfMs(snap(t.open_ts)),
+    c: t.close_ts != null ? idxOfMs(snap(t.close_ts)) : -1,
+  }));
+  const init = T.meta.init_capital;
+  for (let i = 0; i < n; i++) {
+    const ms = timeline[i];
+    let r = 0, u = 0;
+    for (const it of info) {
+      if (it.o > i) continue;
+      if (it.c >= 0 && it.c <= i) { r += it.t.realized; continue; }
+      if (!it.t.qty) continue;
+      const c = candleAt(it.t.inst, ms);
+      const mark = c ? c[4] : it.t.open_px;
+      u += (it.t.side === 'short' ? (it.t.open_px - mark) : (mark - it.t.open_px)) * it.t.qty;
+    }
+    lock[i] = init + r;
+    up[i] = u;
+    eq[i] = init + r + u;
+  }
+  // 已落袋阶梯：只在平仓处跳变（同一根 K 线上多笔平仓合并）
+  const closes = [];
+  let acc = init, lastI = -1;
+  for (const it of info.filter((x) => x.c >= 0).sort((a, b) => a.c - b.c)) {
+    acc += it.t.realized;
+    if (it.c === lastI) closes[closes.length - 1].v = acc;
+    else { closes.push({ i: it.c, v: acc }); lastI = it.c; }
+  }
+  let mx = -Infinity, mn = Infinity;
+  for (let i = 0; i < n; i++) { if (eq[i] > mx) mx = eq[i]; if (eq[i] < mn) mn = eq[i]; }
+  eqSeries = { n: n, lock: lock, up: up, eq: eq, closes: closes };
+  eqRange = { max: mx, min: Math.min(mn, 0) };
+}
+
+/* 已揭示区间内的峰值与最大回撤（回撤只在正值段算，避免负值把百分比算爆） */
+function eqStats(m) {
+  let peak = -Infinity, peakAt = 0, mdd = 0, ddAt = 0, ddFrom = 0, ddPeak = 0;
+  for (let i = 0; i < m; i++) {
+    const v = eqSeries.eq[i];
+    if (v > peak) { peak = v; peakAt = i; }
+    if (v > 0 && peak > 0) {
+      const dd = (v - peak) / peak;
+      if (dd < mdd) { mdd = dd; ddAt = i; ddFrom = peakAt; ddPeak = peak; }
+    }
+  }
+  return { peak: peak, peakAt: peakAt, mdd: mdd, ddAt: ddAt, ddFrom: ddFrom, ddPeak: ddPeak };
+}
+
+/* 已揭示区间内权益为负的根数（模型未计强平/追加保证金，负值属模型假象） */
+function countNeg(m) {
+  if (!eqSeries) return 0;
+  let n = 0;
+  for (let i = 0; i < m; i++) if (eqSeries.eq[i] < 0) n++;
+  return n;
+}
+
+function eqMin(m) {
+  let mn = Infinity;
+  for (let i = 0; i < m; i++) if (eqSeries.eq[i] < mn) mn = eqSeries.eq[i];
+  return mn;
+}
+
+/* 收益率按本页显示的已实现收益重算，保证屏幕上「收益 / 收益率」自洽 */
+function roiOf(t) {
+  if (!t.qty) return null;
+  const lev = parseFloat(t.lev) || 1;
+  const margin = t.open_px * t.qty / lev;
+  return margin > 0 ? t.realized / margin * 100 : null;
+}
+
+function candleAt(inst, ms) {
+  const arr = K.klines[bar][inst];
+  const step = BARS[bar];
+  let lo = 0, hi = arr.length - 1;
+  while (lo <= hi) {
+    const m = (lo + hi) >> 1;
+    if (arr[m][0] + step <= ms) lo = m + 1;
+    else if (arr[m][0] > ms) hi = m - 1;
+    else return arr[m];
+  }
+  return null;
+}
+
+function countUpTo(inst, ms) {
+  const arr = K.klines[bar][inst];
+  let lo = 0, hi = arr.length - 1, ans = 0;
+  while (lo <= hi) {
+    const m = (lo + hi) >> 1;
+    if (arr[m][0] <= ms) { ans = m + 1; lo = m + 1; } else hi = m - 1;
+  }
+  return ans;
+}
+
+function clearPriceLines() {
+  for (const pl of priceLines) { try { pl.series.removePriceLine(pl.line); } catch (e) {} }
+  priceLines = [];
+}
+
+/* 只在数据真的变了才 setData（全景模式下数据恒定，回放时不再重复提交） */
+function setChartData(curMs) {
+  const key = view + '|' + bar + '|' + (view === 'all' ? 'full' : idx);
+  if (key === dataKey) return;
+  dataKey = key;
+  const fb = LWC[bar]['BTC-USDT-SWAP'], fe = LWC[bar]['ETH-USDT-SWAP'];
+  if (view === 'all') {
+    series.btc.setData(fb);
+    series.eth.setData(fe);
+  } else {
+    series.btc.setData(fb.slice(0, countUpTo('BTC-USDT-SWAP', curMs)));
+    series.eth.setData(fe.slice(0, countUpTo('ETH-USDT-SWAP', curMs)));
+  }
+}
+
+/* 账户权益曲线（SVG 自绘，避开 lightweight-charts Area 序列的边界报错）
+ * 三层：已落袋阶梯（初始+累计已实现） + 浮动盈亏色带 + 权益总线 */
+function drawEquity() {
+  const box = $('chart-eq');
+  const W = box.clientWidth, H = box.clientHeight;
+  if (!W || !H || !eqSeries) return;
+  const n = eqSeries.n;
+  const m = Math.min(idx + 1, n);
+  const pad = { l: 8, r: 78, t: 26, b: 20 };
+  const x0 = pad.l, x1 = W - pad.r, y0 = pad.t, y1 = H - pad.b;
+  if (m < 2) {
+    box.innerHTML = '<div class="eq-empty">回放到第一笔开仓后显示账户权益曲线</div>';
+    return;
+  }
+  const vmax = eqRange.max, vmin = eqRange.min;
+  const X = (i) => x0 + (n <= 1 ? 0 : i / (n - 1)) * (x1 - x0);
+  const Y = (v) => y1 - (v - vmin) / ((vmax - vmin) || 1) * (y1 - y0);
+  const zeroY = Y(Math.max(0, vmin));
+  const f1 = (v) => v.toFixed(1);
+
+  // 采样点最多 260 个，避免高倍速回放时每秒拼几十 KB 的 SVG
+  const stepI = Math.max(1, Math.ceil(m / 260));
+  const ids = [];
+  for (let i = 0; i < m; i += stepI) ids.push(i);
+  if (ids[ids.length - 1] !== m - 1) ids.push(m - 1);
+
+  let upD = '', dnD = '';
+  for (let k = 0; k < ids.length - 1; k++) {
+    const a = ids[k], b = ids[k + 1];
+    const quad = 'M' + f1(X(a)) + ' ' + f1(Y(eqSeries.lock[a])) +
+                 'L' + f1(X(b)) + ' ' + f1(Y(eqSeries.lock[b])) +
+                 'L' + f1(X(b)) + ' ' + f1(Y(eqSeries.eq[b])) +
+                 'L' + f1(X(a)) + ' ' + f1(Y(eqSeries.eq[a])) + 'Z';
+    if (eqSeries.up[a] >= 0) upD += quad; else dnD += quad;
+  }
+
+  let lockD = 'M' + f1(X(0)) + ' ' + f1(Y(eqSeries.lock[0]));
+  let prev = eqSeries.lock[0];
+  for (const c of eqSeries.closes) {
+    if (c.i > idx) break;
+    lockD += 'L' + f1(X(c.i)) + ' ' + f1(Y(prev)) + 'L' + f1(X(c.i)) + ' ' + f1(Y(c.v));
+    prev = c.v;
+  }
+  lockD += 'L' + f1(X(m - 1)) + ' ' + f1(Y(prev));
+  const lockArea = 'M' + f1(X(0)) + ' ' + f1(zeroY) + 'L' + lockD.slice(1) +
+                   'L' + f1(X(m - 1)) + ' ' + f1(zeroY) + 'Z';
+
+  let eqD = '';
+  for (let k = 0; k < ids.length; k++) {
+    const i = ids[k];
+    eqD += (k ? 'L' : 'M') + f1(X(i)) + ' ' + f1(Y(eqSeries.eq[i]));
+  }
+
+  const st = eqStats(m);
+  let svg = '<svg width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '">';
+
+  const ly = 12;
+  svg += '<line x1="' + x0 + '" y1="' + ly + '" x2="' + (x0 + 14) + '" y2="' + ly +
+         '" stroke="#1F1B10" stroke-width="2"/>';
+  svg += '<text x="' + (x0 + 18) + '" y="' + (ly + 3.5) + '" font-size="10" fill="#5C5234">账户权益</text>';
+  svg += '<line x1="' + (x0 + 74) + '" y1="' + ly + '" x2="' + (x0 + 88) + '" y2="' + ly +
+         '" stroke="#E8A200" stroke-width="1.6" stroke-dasharray="4 3"/>';
+  svg += '<text x="' + (x0 + 92) + '" y="' + (ly + 3.5) + '" font-size="10" fill="#5C5234">已落袋</text>';
+  svg += '<rect x="' + (x0 + 136) + '" y="' + (ly - 4) + '" width="9" height="8" fill="rgba(10,143,91,.5)"/>';
+  svg += '<rect x="' + (x0 + 147) + '" y="' + (ly - 4) + '" width="9" height="8" fill="rgba(217,56,58,.5)"/>';
+  svg += '<text x="' + (x0 + 160) + '" y="' + (ly + 3.5) + '" font-size="10" fill="#5C5234">浮动盈亏</text>';
+
+  for (const tv of [vmax, (vmax + vmin) / 2, Math.max(0, vmin)]) {
+    svg += '<line x1="' + x0 + '" y1="' + f1(Y(tv)) + '" x2="' + x1 + '" y2="' + f1(Y(tv)) +
+           '" stroke="#F3EBC8" stroke-width="1"/>';
+    svg += '<text x="' + (x1 + 6) + '" y="' + f1(Y(tv) + 3.5) + '" font-size="10.5" fill="#5C5234">' +
+           fmtUSD(tv) + '</text>';
+  }
+
+  svg += '<path d="' + lockArea + '" fill="rgba(255,216,77,.34)"/>';
+  if (upD) svg += '<path d="' + upD + '" fill="rgba(10,143,91,.32)"/>';
+  if (dnD) svg += '<path d="' + dnD + '" fill="rgba(217,56,58,.32)"/>';
+  svg += '<path d="' + lockD + '" fill="none" stroke="#E8A200" stroke-width="1.6" stroke-dasharray="4 3"/>';
+  svg += '<path d="' + eqD + '" fill="none" stroke="#1F1B10" stroke-width="2"/>';
+
+  let pkX = null, pkY = null;
+  if (st.peakAt < m) {
+    const px = X(st.peakAt), py = Y(st.peak);
+    pkX = Math.min(px + 6, x1 - 96);
+    pkY = Math.max(py - 6, y0 + 10);
+    svg += '<circle cx="' + f1(px) + '" cy="' + f1(py) + '" r="3.5" fill="#E8A200" stroke="#fff" stroke-width="1.5"/>';
+    svg += '<text x="' + f1(pkX) + '" y="' + f1(pkY) +
+           '" font-size="10.5" font-weight="700" fill="#8A6A00">峰值 ' + fmtUSD(st.peak) + '</text>';
+  }
+  if (st.mdd < -0.02 && st.ddAt < m) {
+    const dx = X(st.ddAt), dy = Y(eqSeries.eq[st.ddAt]);
+    let lx = Math.min(dx + 6, x1 - 90);
+    let ly = Math.min(dy + 13, y1 - 2);
+    // 与峰值标签避让：横向太近且纵向太近时，把回撤标签往下挪
+    if (pkX !== null && Math.abs(lx - pkX) < 120 && Math.abs(ly - pkY) < 16) {
+      ly = Math.min(ly + 16, y1 - 2);
+    }
+    svg += '<circle cx="' + f1(dx) + '" cy="' + f1(dy) + '" r="3" fill="#D9383A" stroke="#fff" stroke-width="1.2"/>';
+    svg += '<text x="' + f1(lx) + '" y="' + f1(ly) +
+           '" font-size="10.5" font-weight="700" fill="#B62B2D">回撤 ' + fmtPct(st.mdd * 100) + '</text>';
+  }
+
+  const cx = X(idx), cy = Y(eqSeries.eq[idx]);
+  svg += '<line x1="' + f1(cx) + '" y1="' + y0 + '" x2="' + f1(cx) + '" y2="' + y1 +
+         '" stroke="#1F1B10" stroke-width="1" stroke-dasharray="3 3"/>';
+  svg += '<circle cx="' + f1(cx) + '" cy="' + f1(cy) + '" r="4.5" fill="#1F1B10" stroke="#fff" stroke-width="1.6"/>';
+
+  svg += '<text x="' + x0 + '" y="' + (H - 5) + '" font-size="10" fill="#9A8F6E">' +
+         fmtMD(timeline[0]) + '</text>';
+  svg += '<text x="' + (x1 - 74) + '" y="' + (H - 5) + '" font-size="10" fill="#9A8F6E">' +
+         fmtMD(timeline[n - 1]) + '</text>';
+  svg += '</svg>';
+  box.innerHTML = svg;
+}
+
+/* ---------- 图上 B/S 标记 ---------- */
+function buildMarkers(curMs) {
+  markers = { 'BTC-USDT-SWAP': [], 'ETH-USDT-SWAP': [] };
+  // 单笔回溯：只标这一笔的买点与卖点（两个都标，不随时间隐藏）
+  if (focusT) {
+    const t = focusT;
+    markers[t.inst].push(mkMarker(t, false, snap(t.open_ts)));
+    if (t.close_ts != null) markers[t.inst].push(mkMarker(t, true, snap(t.close_ts)));
+    return;
+  }
+  const reveal = view === 'play';       // 实时播放才按时间逐个揭示；全景一次全标
+  for (const t of T.trades) {
+    const oc = snap(t.open_ts), cc = t.close_ts != null ? snap(t.close_ts) : null;
+    if (!reveal || oc <= curMs) markers[t.inst].push(mkMarker(t, false, oc));
+    if (cc != null && (!reveal || cc <= curMs)) markers[t.inst].push(mkMarker(t, true, cc));
+  }
+}
+
+function mkMarker(t, isClose, ms) {
+  const b = orderSide(t, isClose) === 'B';
+  const c = candleAt(t.inst, ms);
+  const p = isClose ? t.close_px : t.open_px;
+  const solo = !!focusT;
+  return {
+    time: toSec(ms),
+    hi: c ? c[2] : p,
+    lo: c ? c[3] : p,
+    above: !b,                                   // B 画在 K 线下方，S 画在上方
+    cls: (b ? 'b' : 's') + (isClose ? ' hollow' : '') + (solo ? ' wide' : ''),
+    // 单笔回溯时直接写「买 @价 / 卖 @价」，不用 B9 / S9 这种需要对照的简写
+    text: solo ? (b ? '买 @' : '卖 @') + fmtPx(p) : (b ? 'B' : 'S') + t.id,
+    w: solo ? 96 : CW,
+    t: t, isClose: isClose,
+    key: t.inst + (isClose ? '|c' : '|o') + t.id + '|' + ms,
+  };
+}
+
+/* 自绘标记：位置跟随 K 线，重叠时向外叠层 */
+function renderMarkers() {
+  for (const [key, inst] of [['btc', 'BTC-USDT-SWAP'], ['eth', 'ETH-USDT-SWAP']]) {
+    const box = $('mk-' + key);
+    const c = charts[key], s = series[key];
+    if (!box || !c || !s) continue;
+    const W = box.clientWidth, H = box.clientHeight;
+    const items = [];
+    for (const m of markers[inst]) {
+      let x = null, y = null;
+      try { x = c.timeScale().timeToCoordinate(m.time); } catch (e) {}
+      const mw = m.w || CW;
+      if (x == null || !isFinite(x) || x < mw / 2 || x > W - mw / 2) continue;
+      try { y = s.priceToCoordinate(m.above ? m.hi : m.lo); } catch (e) {}
+      if (y == null || !isFinite(y)) continue;
+      items.push({ x: x, y: y, above: m.above, cls: m.cls, text: m.text, key: m.key,
+                   time: m.time, w: mw });
+    }
+    // above 与 below 共用一个 placed 列表：K 线振幅小于 CH+10 时两侧会互相撞。
+    // top 一律是芯片的「视觉顶边」：above 的底边贴 K 线上方 5px，below 的顶边贴下方 5px。
+    const maxTop = Math.max(1, H - CH - 1);
+    const placed = [];
+    const order = items.slice().sort((a, b) =>
+      (a.above === b.above ? a.x - b.x : (a.above ? -1 : 1)));
+    for (const it of order) {
+      const cands = [];
+      for (let k = 0; k < 7; k++) {
+        const off = k * (CH + 3);
+        cands.push(it.above ? it.y - 5 - off - CH : it.y + 5 + off);
+      }
+      // 兜底：自然位置都放不下时，从容器边界往里排（保证完整可见且互不重叠）
+      if (it.above) { for (let t = 1; t <= maxTop; t += CH + 3) cands.push(t); }
+      else { for (let t = maxTop; t >= 1; t -= CH + 3) cands.push(t); }
+      let best = null;
+      for (const top of cands) {
+        if (top < 1 || top > maxTop) continue;
+        const l = it.x - it.w / 2, r = it.x + it.w / 2;
+        const hit = placed.some((p) => !(r <= p.l || l >= p.r || top + CH <= p.t || top >= p.b));
+        if (!hit) { best = top; break; }
+      }
+      if (best === null) {
+        best = Math.max(1, Math.min(maxTop, it.above ? it.y - 5 - CH : it.y + 5));
+      }
+      it.top = best;
+      placed.push({ l: it.x - it.w / 2, r: it.x + it.w / 2, t: best, b: best + CH });
+    }
+    let h = '';
+    for (const it of items) {
+      const isNew = !seenMk.has(it.key);
+      seenMk.add(it.key);
+      h += '<div class="mk ' + it.cls + (it.above ? ' above' : ' below') + (isNew ? ' pop' : '') +
+           '" data-t="' + it.time + '" style="left:' + it.x.toFixed(1) + 'px;top:' + it.top.toFixed(1) +
+           'px">' + it.text + '</div>';
+    }
+    box.innerHTML = h;
+  }
+}
+
+function hlMarkers(key, times) {
+  const box = $('mk-' + key);
+  if (!box) return;
+  const want = times && times.length ? new Set(times) : null;
+  box.querySelectorAll('.mk').forEach((el) => {
+    el.classList.toggle('hl', !!want && want.has(+el.dataset.t));
+  });
+}
+
+/* 图上浮盈标签：跟随成本均价线的 y 坐标，交易所风格 */
+function renderPosLabels() {
+  const map = { 'BTC-USDT-SWAP': ['btc', series.btc], 'ETH-USDT-SWAP': ['eth', series.eth] };
+  for (const inst in map) {
+    const [key, s] = map[inst];
+    const box = $('pl-' + key);
+    if (!box || !s) continue;
+    // 单笔回溯只讲这一笔的买点/卖点/总盈利，不画光标那一刻的浮动盈亏
+    if (focusT) { box.innerHTML = ''; continue; }
+    let h = '';
+    for (const t of curActives) {
+      if (t.inst !== inst) continue;
+      let y = null;
+      try { y = s.priceToCoordinate(t.open_px); } catch (e) {}
+      if (y == null || !isFinite(y)) continue;
+      // 颜色与用词都跟盈亏正负走：正=浮盈（绿），负=浮亏（红），0=持平。
+      // 早先按 t.side 定色（空=红 多=绿），导致「空头浮盈」显示成红色浮亏。
+      const cls = t._pnl > 0 ? 'up' : t._pnl < 0 ? 'down' : 'flat';
+      const word = t._pnl < 0 ? '浮亏' : '浮盈';
+      h += '<div class="plabel ' + cls + '" style="top:' + y.toFixed(1) + 'px">' +
+        '#' + t.id + ' ' + (t.side === 'short' ? '空' : '多') + (t.qty ? ' ' + t.qty : '') +
+        ' <span class="k">成本</span> ' + fmtPx(t.open_px) +
+        ' <span class="k">' + word + '</span> <span class="pnl ' + cls + '">' + fmtUSD(t._pnl) +
+        ' (' + fmtPct(t._roi) + ')</span></div>';
+    }
+    box.innerHTML = h;
+  }
+}
+
+/* 当前回放时刻竖线（仅全景模式；实时播放时 K 线本身就在逐根推进） */
+function renderNowLine() {
+  for (const key of ['btc', 'eth']) {
+    const box = $('nw-' + key), c = charts[key];
+    if (!box || !c) continue;
+    let el = box.querySelector('.nowline');
+    if (view !== 'all') { if (el) el.remove(); continue; }
+    let x = null;
+    try { x = c.timeScale().timeToCoordinate(toSec(timeline[idx])); } catch (e) {}
+    if (x == null || !isFinite(x)) { if (el) el.remove(); continue; }
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'nowline';
+      box.appendChild(el);
+    }
+    el.style.left = x.toFixed(1) + 'px';
+  }
+}
+
+/* ---------- 渲染 ---------- */
+function render() {
+  const curMs = timeline[idx];
+
+  setChartData(curMs);
+  clearPriceLines();
+  buildMarkers(curMs);
+
+  let realized = 0, closedCount = 0;
+  const actives = [];
+  for (const t of T.trades) {
+    const oc = snap(t.open_ts), cc = t.close_ts != null ? snap(t.close_ts) : null;
+    const opened = oc <= curMs, closed = cc != null && cc <= curMs;
+    if (closed) { realized += t.realized; closedCount++; }
+    if (opened && !closed) actives.push(t);
+  }
+
+  // 成本均价线（带实时浮盈，交易所风格）
+  let upnl = 0;
+  for (const t of actives) {
+    const s = t.inst === 'BTC-USDT-SWAP' ? series.btc : series.eth;
+    const col = t.side === 'short' ? '#D9383A' : '#0A8F5B';
+    const c = candleAt(t.inst, curMs);
+    const mark = c ? c[4] : null;
+    const pnl = (mark != null && t.qty)
+      ? (t.side === 'short' ? (t.open_px - mark) : (mark - t.open_px)) * t.qty : 0;
+    const lev = parseFloat(t.lev) || 1;
+    const margin = t.qty ? t.open_px * t.qty / lev : null;
+    const roi = (margin && margin > 0) ? pnl / margin * 100 : null;
+    t._mark = mark; t._pnl = pnl; t._margin = margin; t._roi = roi;
+    upnl += pnl;
+    if (!focusT) {
+      priceLines.push({ series: s, line: s.createPriceLine({
+        price: t.open_px, color: col, lineWidth: 2, lineStyle: 0, axisLabelVisible: true, title: '',
+      }) });
+    }
+  }
+  // 单笔回溯：只画这一笔的成本线（不带浮动盈亏标签）
+  if (focusT) {
+    const s = focusT.inst === 'BTC-USDT-SWAP' ? series.btc : series.eth;
+    priceLines.push({ series: s, line: s.createPriceLine({
+      price: focusT.open_px, color: focusT.side === 'short' ? '#D9383A' : '#0A8F5B',
+      lineWidth: 2, lineStyle: 0, axisLabelVisible: true, title: '',
+    }) });
+  }
+
+  curActives = actives;
+  renderPosLabels();
+  renderNowLine();
+  renderMarkers();
+
+  // 锚点落在「当前这根 K 线之内」即算已生效。
+  // 若按 a.ts <= curMs 判，4H 末根 12-06 00:00 永远看不到 01:00 的提现锚点。
+  let wd = 0;
+  for (const a of T.anchors) if (a.withdraw && a.ts < curMs + BARS[bar]) wd = a.withdraw;
+
+  // 账户权益（未扣提现）= 初始 + 累计已实现 + 浮动盈亏。
+  // 刻意不给「账户资产 = 权益 − 提现」：提现时点不可考，中途值会失真到 $449 这种离谱数字。
+  const eqNoWd = T.meta.init_capital + realized + upnl;
+
+  drawEquity();
+
+  $('p-equity').textContent = fmtUSD(eqNoWd);
+  const mEq = Math.min(idx + 1, eqSeries ? eqSeries.n : 0);
+  const st = eqStats(mEq);
+  $('acct-sub').innerHTML = st.peak > -Infinity
+    ? '峰值 ' + fmtUSD(st.peak) + ' · 最大回撤 <span class="dn">' +
+      (st.mdd === 0 ? '0.0%' : fmtPct(st.mdd * 100)) + '</span>（' + bar + '）'
+    : '峰值 — · 最大回撤 —';
+  $('acct-sub').title = st.mdd < 0
+    ? '最大回撤按当前周期 ' + bar + ' 计算：自 ' + fmtUSD(st.ddPeak) + '（' +
+      fmtMD(timeline[st.ddFrom]) + '）跌至 ' + fmtUSD(eqSeries.eq[st.ddAt]) + '（' +
+      fmtMD(timeline[st.ddAt]) + '）。峰值 ' + fmtUSD(st.peak) + ' 出现在 ' +
+      fmtMD(timeline[st.peakAt]) + ' —— 两者不是同一段行情，回撤不是从峰值算的。' +
+      '周期越粗，谷底越可能被平滑，回撤数值越小。'
+    : '';
+  const negN = countNeg(mEq);
+  const warn = $('acct-warn');
+  warn.hidden = negN === 0;
+  if (negN) {
+    warn.textContent = '⚠ 模型负值 ' + negN + ' 根';
+    warn.title = '模型只按「初始资金 + 15 笔已实现 + 浮动盈亏」推算，未计强平，' +
+      '也未计中途追加保证金（他自述「经常加保证金扛单」，但金额与时点无公开记录）。' +
+      '已揭示区间内有 ' + negN + ' 根 K 线的权益为负（最低 ' + fmtUSD(eqMin(mEq)) +
+      '），属模型假象 —— 现实中仓位会先被强平，不会出现负权益。';
+  }
+  const rEl = $('p-realized');
+  rEl.textContent = fmtUSD(realized);
+  rEl.className = realized >= 0 ? 'up' : 'down';
+  const uEl = $('p-upnl');
+  uEl.textContent = fmtUSD(upnl);
+  uEl.className = upnl > 0 ? 'up' : upnl < 0 ? 'down' : '';
+  $('p-wd').textContent = fmtUSD(wd);
+  $('p-wd').title = '按币coin 快照的累计提现显示。' +
+    '已确认两次提现：600 万（11-21 12:06 → 11-23 11:29 空仓窗口）、' +
+    '900 万（12-05 07:07 最后一笔平仓之后）。' +
+    '存疑：11-20 / 11-21 快照读数为 170 万，与「600 万 + 900 万」口径不符，未证实。';
+  $('p-count').textContent = closedCount + ' / ' + T.trades.length;
+  // 必须与 closedCount 同口径（都用 snap 后的平仓 K 线），否则会出现「15/15 + 86.67%」
+  const winN = T.trades.filter((t) => t.close_ts != null && snap(t.close_ts) <= curMs && t.realized > 0).length;
+  $('p-wr').textContent = closedCount ? (winN / closedCount * 100).toFixed(2) + '%' : '—';
+  $('p-time').textContent = fmtT(curMs);
+  $('clock').textContent = fmtT(curMs);
+  $('p-prog').style.width = (idx / (timeline.length - 1) * 100).toFixed(1) + '%';
+
+  if (actives.length) {
+    $('pos-empty').style.display = 'none';
+    $('pos-body').style.display = 'block';
+    $('pos-count').textContent = actives.length + ' 个在场';
+    let h = '';
+    for (const t of actives) {
+      const cls = t._pnl > 0 ? 'up' : t._pnl < 0 ? 'down' : '';
+      h += '<div class="poscard">' +
+        '<div class="pos-head">' +
+          '<span class="coin">' + logoHtml(t.inst) + '</span>' +
+          '<span class="pos-sym">' + t.inst.replace('-USDT-SWAP', 'USDT 永续') + '</span>' +
+          '<span class="side ' + t.side + '">' + (t.side === 'short' ? '做空' : '做多') + '</span>' +
+          '<span class="lev">' + t.lev + '</span>' +
+          '<span class="pid">#' + t.id + '</span>' +
+        '</div>' +
+        '<div class="pos-grid">' +
+          '<div><label>持仓数量</label><b>' + (t.qty ? t.qty.toLocaleString() : '未披露') + '</b></div>' +
+          '<div><label>保证金(估)</label><b>' + fmtUSD(t._margin) + '</b></div>' +
+          '<div><label>开仓均价</label><b class="cost">' + fmtPx(t.open_px) + '</b></div>' +
+          '<div><label>标记价格</label><b>' + fmtPx(t._mark) + '</b></div>' +
+        '</div>' +
+        '<div class="pos-pnl">' +
+          '<div><label>' + (t._pnl < 0 ? '浮动亏损' : '浮动盈亏') + '</label><b class="big ' + cls + '">' +
+            fmtUSD(t._pnl) + '</b></div>' +
+          '<div><label>收益率</label><b class="big ' + cls + '">' + fmtPct(t._roi) + '</b></div>' +
+        '</div>' +
+        '<div class="pos-foot"><label>最终平仓价</label><span>' + fmtPx(t.close_px) +
+          '</span><label>最终已实现</label><span class="' + (t.realized >= 0 ? 'up' : 'down') +
+          '">' + fmtUSD(t.realized) + '</span></div>' +
+        (t.qty ? '' : '<div class="pos-note">数量未披露 · 浮动盈亏未计入曲线</div>') +
+        '</div>';
+    }
+    $('pos-list').innerHTML = h;
+  } else {
+    $('pos-empty').style.display = 'block';
+    $('pos-body').style.display = 'none';
+    $('pos-list').innerHTML = '';
+    $('pos-count').textContent = '0 个在场';
+  }
+
+  const cb = candleAt('BTC-USDT-SWAP', curMs), ce = candleAt('ETH-USDT-SWAP', curMs);
+  $('btc-px').textContent = cb ? fmtPx(cb[4]) : '—';
+  $('eth-px').textContent = ce ? fmtPx(ce[4]) : '—';
+  const bA = actives.filter((t) => t.inst === 'BTC-USDT-SWAP');
+  const eA = actives.filter((t) => t.inst === 'ETH-USDT-SWAP');
+  const bb = $('btc-badge'), eb = $('eth-badge');
+  bb.textContent = bA.length ? bA.map((t) => (t.side === 'short' ? '空' : '多') + '#' + t.id).join(' ') : '空仓';
+  bb.className = 'pos-badge' + (bA.length ? ' ' + bA[0].side : '');
+  eb.textContent = eA.length ? eA.map((t) => (t.side === 'short' ? '空' : '多') + '#' + t.id).join(' ') : '空仓';
+  eb.className = 'pos-badge' + (eA.length ? ' ' + eA[0].side : '');
+
+  document.querySelectorAll('.tr').forEach((el) => {
+    const id = +el.dataset.id;
+    const t = T.trades.find((x) => x.id === id);
+    el.classList.toggle('active', !!focusT && focusT.id === id);
+    el.classList.toggle('done', t.close_ts != null && t.close_ts <= curMs);
+  });
+
+  $('seek').value = Math.round(idx / (timeline.length - 1) * 100);
+  updateModeHint();
+}
+
+/* ---------- 视野 ---------- */
+function applyView() {
+  const w = $('chart-btc').clientWidth || 900;
+  for (const c of [charts.btc, charts.eth]) {
+    if (!c) continue;
+    try {
+      if (view === 'all') {
+        c.timeScale().applyOptions({ rightOffset: 0 });
+        if (focus) {
+          c.timeScale().setVisibleRange({
+            from: toSec(timeline[focus.zoomFrom]), to: toSec(timeline[focus.zoomTo]),
+          });
+        } else {
+          c.timeScale().fitContent();
+        }
+      } else {
+        // 实时播放：固定柱宽，最新一根稳定停在右侧第 8 根处
+        c.timeScale().applyOptions({ barSpacing: Math.max(2.5, w / WINDOW[bar]), rightOffset: 8 });
+        c.timeScale().scrollToRealTime();
+      }
+    } catch (e) {}
+  }
+  syncOverlay();
+  updateDensityNote();
+}
+
+/* 库把 K 线间距下限锁在 0.5px/根：周期太密时全景装不下全部 K 线，必须明说。
+ * 用纯几何判定（绘图区宽度 / 最小间距），不依赖库返回的可见范围（setData 后会读到旧值）。 */
+function updateDensityNote() {
+  const el = $('dense'), box = $('ov-btc');
+  if (!el || !box) return;
+  const maxBars = Math.floor(box.clientWidth / MIN_BAR_PX);
+  if (view !== 'all' || focusT || timeline.length <= maxBars) { el.hidden = true; return; }
+  const days = (maxBars * BARS[bar] / 86400000).toFixed(1);
+  const NAME = { '15m': '15分', '30m': '30分', '1H': '1小时', '4H': '4小时' };
+  // 只建议「比当前更粗、且在当前视口装得下」的周期（原来硬编码会建议切到当前周期）
+  const ok = ['15m', '30m', '1H', '4H'].filter((b) => BARS[b] > BARS[bar] &&
+    K.klines[b]['BTC-USDT-SWAP'].length <= maxBars);
+  el.hidden = false;
+  el.textContent = '⚠ ' + bar + ' 太密（K 线渲染下限 ' + MIN_BAR_PX + 'px/根），全景只能显示最近 ' +
+    days + ' 天' + (ok.length ? '；看全 38 天请用 ' + ok.map((b) => NAME[b]).join(' / ') : '');
+}
+
+function updateModeHint() {
+  if (focusT) {
+    $('modehint').textContent = '单笔回溯：只显示 #' + focusT.id +
+      ' 的买点、卖点与总盈利；点「全览」或 ✕ 退出';
+    return;
+  }
+  const n = document.querySelectorAll('.mk').length;
+  $('modehint').textContent = view === 'all'
+    ? '全景：全部 K 线 + 买卖点（当前标出 ' + n + ' / 30），竖线为当前时刻；可拖动/滚轮缩放、切换周期'
+    : '实时播放：K 线一根根冒出来，买卖点随时间出现，视图自动跟随最新一根';
+}
+
+/* ---------- 聚焦某一笔 ---------- */
+function recomputeFocus() {
+  if (!focusT) { focus = null; range = null; return; }
+  const t = focusT;
+  const a = idxOfMs(snap(t.open_ts));
+  const b = t.close_ts != null ? idxOfMs(snap(t.close_ts)) : timeline.length - 1;
+  const pad = Math.max(8, Math.round((b - a) * 0.35));
+  focus = {
+    id: t.id,
+    zoomFrom: Math.max(0, a - pad),
+    zoomTo: Math.min(timeline.length - 1, b + pad),
+    playFrom: a,
+    playTo: Math.min(timeline.length - 1, b + pad),
+  };
+  range = { from: focus.playFrom, to: focus.playTo };
+}
+
+/* 单笔回溯：只留这一笔的图与信息，其他内容暂时隐藏 */
+function applySolo() {
+  const L = document.querySelector('.left');
+  const R = document.querySelector('.right');
+  if (!L || !R) return;
+  const t = focusT;
+  // 状态类用 solomode：.solo 已被摘要卡占用，同名会互相污染
+  L.classList.toggle('solomode', !!t);
+  R.classList.toggle('solomode', !!t);
+  if (t) L.dataset.solo = t.inst === 'BTC-USDT-SWAP' ? 'btc' : 'eth';
+  else delete L.dataset.solo;
+
+  for (const key of ['btc', 'eth']) {
+    const el = $('solo-' + key);
+    if (!el) continue;
+    if (!t || (t.inst === 'BTC-USDT-SWAP') !== (key === 'btc')) {
+      el.hidden = true; el.innerHTML = ''; continue;
+    }
+    // 开仓/平仓分别是买还是卖 —— 空头是「卖开仓、买平仓」，多头反之
+    const ob = orderSide(t, false) === 'B';
+    const cb = t.close_ts != null ? orderSide(t, true) === 'B' : null;
+    el.hidden = false;
+    el.innerHTML =
+      '<div class="solo-h"><b>#' + t.id + '</b>' +
+        t.inst.replace('-USDT-SWAP', 'USDT 永续') +
+        '<span class="side ' + t.side + '">' + (t.side === 'short' ? '做空' : '做多') + '</span>' +
+        '<span class="lev">' + t.lev + '</span>' +
+        '<span class="qty">' + (t.qty ? t.qty.toLocaleString() + ' 张' : '数量未披露') + '</span>' +
+      '</div>' +
+      '<div class="solo-row"><span class="k">' + (ob ? '买点' : '卖点') + '（开仓）</span>' +
+        '<span class="v">' + fmtT(t.open_ts) + ' @ ' + fmtPx(t.open_px) + '</span></div>' +
+      (t.close_ts != null
+        ? '<div class="solo-row"><span class="k">' + (cb ? '买点' : '卖点') + '（平仓）</span>' +
+          '<span class="v">' + fmtT(t.close_ts) + ' @ ' + fmtPx(t.close_px) + '</span></div>'
+        : '<div class="solo-row"><span class="k">卖点（平仓）</span><span class="v">待考</span></div>') +
+      '<div class="solo-total ' + (t.realized >= 0 ? 'up' : 'down') + '">' +
+        '<span class="k">总盈利</span><b>' + fmtUSD(t.realized) + '</b>' +
+        '<span class="p">' + fmtPct(roiOf(t)) + '</span></div>';
+  }
+  fitCharts();      // 隐藏/恢复图表后尺寸会变，必须重新量一次
+}
+
+function updateFocusChip() {
+  const el = $('focus');
+  $('btn-fit').classList.toggle('on', !!focusT);
+  if (!focusT) { el.hidden = true; applySolo(); return; }
+  el.hidden = false;
+  $('focus-txt').textContent = '回溯 #' + focusT.id + ' ' +
+    focusT.inst.replace('-USDT-SWAP', '') + ' ' +
+    (focusT.side === 'short' ? '空' : '多') + ' ' + focusT.lev;
+  applySolo();
+}
+
+function clearFocus() {
+  focusT = null;
+  recomputeFocus();
+  updateFocusChip();
+}
+
+function jumpToTrade(t) {
+  stop();
+  focusT = t;
+  recomputeFocus();
+  idx = focus.playFrom;
+  anchorMs = timeline[idx];
+  fired.clear();
+  updateFocusChip();
+  render();
+  applyView();
+}
+
+/* ---------- 播放 ---------- */
+function step() {
+  const maxIdx = range ? range.to : timeline.length - 1;
+  if (idx >= maxIdx) { stop(); return; }
+  idx = Math.min(idx + 1, maxIdx);
+  anchorMs = timeline[idx];
+  fireSoundsAt(timeline[idx]);
+  render();
+  if (view === 'play') applyView();
+}
+
+/* 回放推进到 ms 时，触发该时刻的开/平仓音效 */
+function fireSoundsAt(ms) {
+  for (const t of T.trades) {
+    const oc = snap(t.open_ts), cc = t.close_ts != null ? snap(t.close_ts) : null;
+    if (oc === ms && !fired.has('o' + t.id)) {
+      fired.add('o' + t.id);
+      if (soundOn) (orderSide(t, false) === 'B' ? SFX.buy : SFX.sell)();
+      flashBadge(t, false);
+    }
+    if (cc === ms && !fired.has('c' + t.id)) {
+      fired.add('c' + t.id);
+      if (soundOn) (t.realized >= 0 ? SFX.win : SFX.lose)();
+      flashBadge(t, true);
+    }
+  }
+}
+
+/* 图上闪一下提示 */
+function flashBadge(t, isClose) {
+  const box = $('flash');
+  if (!box) return;
+  const el = document.createElement('div');
+  const good = isClose ? t.realized >= 0 : null;
+  el.className = 'flash-item ' +
+    (good === null ? (orderSide(t, false) === 'B' ? 'b' : 's') : (good ? 'w' : 'l'));
+  el.innerHTML = isClose
+    ? (orderSide(t, true) === 'B' ? 'B' : 'S') + ' #' + t.id + ' 平仓 ' + fmtUSD(t.realized)
+    : (orderSide(t, false) === 'B' ? 'B' : 'S') + ' #' + t.id +
+      (t.side === 'short' ? ' 开空 ' : ' 开多 ') + (t.qty || '') + ' @' + fmtPx(t.open_px);
+  box.appendChild(el);
+  while (box.children.length > 4) box.removeChild(box.firstChild);
+  setTimeout(() => { try { el.remove(); } catch (e) {} }, 2600);
+}
+
+function play() {
+  if (playing) return;
+  const maxIdx = range ? range.to : timeline.length - 1;
+  if (idx >= maxIdx) {
+    idx = range ? range.from : 0;
+    fired.clear();          // 重播必须清去重集合，否则第二遍音效与闪提示全都不触发
+  }
+  // 聚焦某笔时 idx 正好停在开仓那根，step() 是先 ++ 再触发，所以这里补一次
+  fireSoundsAt(timeline[idx]);
+  playing = true;
+  $('btn-play').textContent = '⏸ 暂停';
+  $('live-dot').classList.add('on');
+  timer = setInterval(step, Math.max(16, 1000 / speed));
+}
+function stop() {
+  playing = false;
+  if (timer) { clearInterval(timer); timer = null; }
+  $('btn-play').textContent = '▶ 播放';
+  $('live-dot').classList.remove('on');
+}
+function seekToIdx(i) {
+  idx = Math.max(0, Math.min(i, timeline.length - 1));
+  anchorMs = timeline[idx];
+  fired.clear();
+  render();
+  if (view === 'play') applyView();
+}
+function idxOfMs(ms) {
+  let lo = 0, hi = timeline.length - 1;
+  while (lo < hi) { const m = (lo + hi + 1) >> 1; if (timeline[m] <= ms) lo = m; else hi = m - 1; }
+  return lo;
+}
+
+/* ---------- 列表 ---------- */
+function buildTrades() {
+  const box = $('trades');
+  box.innerHTML = '';
+  for (const t of T.trades.slice().sort((a, b) => a.open_ts - b.open_ts)) {
+    const d = document.createElement('div');
+    d.className = 'tr ' + (t.realized >= 0 ? 'win' : 'lose');
+    d.dataset.id = t.id;
+    const cd = t.close_ts ? fmtMD(t.close_ts) : '待考';
+    d.innerHTML =
+      '<span class="n">' + t.id + '</span>' +
+      '<span class="m"><span class="l1">' + t.inst.replace('-USDT-SWAP', '') + ' ' +
+        (t.side === 'short' ? '空' : '多') + ' ' + t.lev +
+        '<span class="conf ' + t.close_conf + '">' + (CONF[t.close_conf] || t.close_conf) +
+        '</span></span>' +
+        '<span class="l2">' + fmtMD(t.open_ts) + ' → ' + cd + '</span></span>' +
+      '<span class="v" title="币coin 展示收益率 ' + t.roi + '；本页按已实现收益÷保证金重算">' +
+        '<b>' + fmtUSD(t.realized) + '</b><small>' + fmtPct(roiOf(t)) + '</small></span>';
+    d.onclick = () => jumpToTrade(t);
+    box.appendChild(d);
+  }
+}
+
+function buildSeekMarks() {
+  const box = $('seek-marks');
+  box.innerHTML = '';
+  const span = timeline[timeline.length - 1] - timeline[0];
+  for (const t of T.trades) {
+    const i = document.createElement('i');
+    i.className = (t.realized >= 0 ? 'win' : 'lose') + (focusT && focusT.id === t.id ? ' on' : '');
+    i.dataset.id = t.id;
+    i.style.left = ((t.open_ts - timeline[0]) / span * 100) + '%';
+    i.title = '#' + t.id + ' ' + fmtT(t.open_ts);
+    i.onclick = () => jumpToTrade(t);
+    box.appendChild(i);
+  }
+}
+
+/* ---------- 十字光标悬浮提示 ---------- */
+function tipHtml(t, isClose) {
+  const head = '<b>#' + t.id + '</b> ' + t.inst.replace('-USDT-SWAP', '') + ' ' +
+    (t.side === 'short' ? '做空' : '做多') + ' ' + t.lev;
+  if (!isClose) {
+    const lev = parseFloat(t.lev) || 1;
+    return head + ' · <b>开仓</b><br>' + fmtT(t.open_ts) + ' @ ' + fmtPx(t.open_px) +
+      '<br>数量 ' + (t.qty ? t.qty.toLocaleString() : '<i>未披露</i>') +
+      (t.qty ? ' · 保证金(估) ' + fmtUSD(t.open_px * t.qty / lev) : '');
+  }
+  const cls = t.realized >= 0 ? 'pos' : 'neg';
+  return head + ' · <b>平仓</b> <i>(' + (CONF[t.close_conf] || t.close_conf) + ')</i><br>' +
+    fmtT(t.close_ts) + ' @ ' + fmtPx(t.close_px) + '<br>已实现 <span class="' + cls + '">' +
+    fmtUSD(t.realized) + ' (' + fmtPct(roiOf(t)) + ')</span>' +
+    (t.roi !== fmtPct(roiOf(t)) ? '<br><i>币coin 展示 ' + t.roi + '</i>' : '');
+}
+
+function bindTips() {
+  for (const [key, inst] of [['btc', 'BTC-USDT-SWAP'], ['eth', 'ETH-USDT-SWAP']]) {
+    charts[key].subscribeCrosshairMove((param) => {
+      const tip = $('tip-' + key);
+      if (!tip) return;
+      if (!param || param.time == null || !param.point) {
+        tip.style.display = 'none'; hlMarkers(key, null); return;
+      }
+      // 精确命中优先；否则就近吸附——全景下一根 K 线可能只有 1px 宽，要求精确命中没法用
+      const c = charts[key], px = param.point.x;
+      let hits = [], exactAny = false;
+      for (const m of markers[inst]) {
+        let mx = null;
+        try { mx = c.timeScale().timeToCoordinate(m.time); } catch (e) {}
+        if (mx == null || !isFinite(mx)) continue;
+        const d = Math.abs(mx - px);
+        const ex = m.time === param.time;
+        if (ex) exactAny = true;
+        if (ex || d <= NEAR_PX) hits.push({ t: m.t, isClose: m.isClose, ex: ex, time: m.time, d: d });
+      }
+      if (exactAny) {
+        hits = hits.filter((h) => h.ex);
+      } else if (hits.length) {
+        const best = Math.min.apply(null, hits.map((h) => h.d));
+        hits = hits.filter((h) => h.d <= best + 1);
+      }
+      hlMarkers(key, hits.map((h) => h.time));
+      if (!hits.length) { tip.style.display = 'none'; return; }
+      tip.innerHTML = hits.map((h) => tipHtml(h.t, h.isClose)).join('<hr>');
+      tip.style.display = 'block';
+      const wrap = $('chart-' + key).parentElement;
+      const W = wrap.clientWidth, H = wrap.clientHeight;
+      const tw = tip.offsetWidth, th = tip.offsetHeight;
+      let left = param.point.x + 16, top = param.point.y + 16;
+      if (left + tw > W - 4) left = param.point.x - tw - 16;
+      if (top + th > H - 4) top = param.point.y - th - 16;
+      tip.style.left = Math.max(3, left) + 'px';
+      tip.style.top = Math.max(3, top) + 'px';
+    });
+  }
+}
+
+/* ---------- 启动 ---------- */
+/* 单文件版把数据内联成全局变量（双击 file:// 打开时 fetch 会被浏览器拦掉）；
+ * 目录版/线上版没有这两个全局变量，就照旧从 data/ 读。 */
+async function loadData(name, key) {
+  if (window[key]) return window[key];
+  const r = await fetch('data/' + name);
+  if (!r.ok) throw new Error(name + ' HTTP ' + r.status);
+  return r.json();
+}
+
+async function boot() {
+  const [k, t] = await Promise.all([
+    loadData('klines.json', '__KLINES__'),
+    loadData('trades.json', '__TRADES__'),
+  ]);
+  K = k; T = t;
+  if (!T.trades || !T.trades.length) throw new Error('trades.json 里没有交易数据');
+  if (!K.klines || !K.klines['1H']) throw new Error('klines.json 缺少 1H 周期数据');
+
+  prepLWC();
+  setBar('1H');
+  initCharts();
+  buildTrades();
+  buildSeekMarks();
+  bindTips();
+
+  $('coin-btc').innerHTML = logoHtml('BTC-USDT-SWAP');
+  $('coin-eth').innerHTML = logoHtml('ETH-USDT-SWAP');
+
+  $('t-init').textContent = fmtUSD(T.meta.init_capital);
+  $('t-cum').textContent = fmtUSD(T.meta.official_cum_pnl);
+  $('t-wd').textContent = fmtUSD(T.meta.official_withdraw);
+  $('t-roi').textContent = (T.meta.official_cum_pnl / T.meta.init_capital * 100)
+    .toLocaleString('en-US', { maximumFractionDigits: 0 }) + '%';
+  $('t-wr').textContent = T.meta.win_rate;
+  $('p-note').innerHTML = '官方收益 <b>' + fmtUSD(T.meta.official_cum_pnl) +
+    '</b> · 15 笔少 <b>' + fmtUSD(T.meta.official_cum_pnl - T.meta.total_realized) +
+    '</b>（币coin 四舍五入）<br>权益未扣提现 · 提现时点不可考';
+  $('p-note').title = '官方口径累计收益 ' + fmtUSD(T.meta.official_cum_pnl) +
+    '，账户资产 ' + fmtUSD(T.meta.official_equity) + '；本页按 15 笔已平仓加总计算，' +
+    '差额来自币coin 页面万级四舍五入。\n' +
+    '账户权益未扣提现：币coin 快照里的「累计提现」是时点累计值而非提现事件，' +
+    '提现发生在哪一刻无从得知，硬扣会让权益在 11-23 跌成负数。';
+
+  $('btn-play').onclick = () => playing ? stop() : play();
+  $('btn-reset').onclick = () => {
+    stop(); clearFocus(); idx = 0; anchorMs = timeline[0];
+    fired.clear(); seenMk.clear();
+    $('flash').innerHTML = '';
+    buildSeekMarks(); render(); applyView();
+  };
+  $('btn-fit').onclick = () => { clearFocus(); buildSeekMarks(); render(); applyView(); };
+  $('focus-x').onclick = () => { clearFocus(); buildSeekMarks(); render(); applyView(); };
+  $('chk-sound').onchange = (e) => {
+    soundOn = e.target.checked;
+    if (soundOn) SFX.buy();
+  };
+  $('sel-speed').onchange = (e) => { speed = +e.target.value; if (playing) { stop(); play(); } };
+  $('seek').oninput = (e) => {
+    stop(); clearFocus(); buildSeekMarks();
+    seekToIdx(Math.round(e.target.value / 100 * (timeline.length - 1)));
+  };
+  document.querySelectorAll('.viewbtn').forEach((b) => {
+    b.onclick = () => {
+      if (view === b.dataset.view) return;
+      view = b.dataset.view;
+      document.querySelectorAll('.viewbtn').forEach((x) => x.classList.toggle('on', x === b));
+      dataKey = ''; seenMk.clear();
+      updateModeHint(); render(); applyView();
+    };
+  });
+  document.querySelectorAll('.barbtn').forEach((b) => {
+    b.onclick = () => {
+      const curMs = timeline[idx];
+      stop();
+      document.querySelectorAll('.barbtn').forEach((x) => x.classList.remove('on'));
+      b.classList.add('on');
+      setBar(b.dataset.bar);
+      // 换周期后保持同一时刻：用 anchorMs（未被粗周期截断的原始时刻），
+      // 这样 1H → 4H → 1H 往返不会丢时间
+      idx = idxOfMs(anchorMs != null ? anchorMs : curMs);
+      anchorMs = anchorMs != null ? anchorMs : curMs;
+      recomputeFocus();
+      buildSeekMarks();
+      $('bar-label').textContent = b.dataset.bar;
+      $('bar-label2').textContent = b.dataset.bar;
+      render(); applyView();
+    };
+  });
+
+  updateModeHint();
+  updateFocusChip();
+  render();
+  applyView();
+  const onResize = () => { fitCharts(); applyView(); render(); };
+  window.addEventListener('resize', onResize);
+  setTimeout(onResize, 120);
+  setTimeout(onResize, 500);
+  // 缩放/拖动图表时，叠加层（标记、浮盈标签、竖线）要跟着重新定位
+  try {
+    const onView = () => {
+      renderPosLabels(); renderNowLine(); renderMarkers();
+      updateModeHint();      // 标记数会随可见范围变，applyView 之后必须刷新
+    };
+    charts.btc.timeScale().subscribeVisibleLogicalRangeChange(onView);
+    charts.eth.timeScale().subscribeVisibleLogicalRangeChange(onView);
+  } catch (e) {}
+
+  window.__replay = {
+    get timeline() { return timeline; },
+    get bar() { return bar; },
+    get view() { return view; },
+    get focus() { return focus; },
+    T, K, charts, series, getIdx: () => idx, seekToIdx, play, stop, setBar, render, applyView,
+    toSec, fromSec, tickLabel,
+    get eqSeries() { return eqSeries; }, get eqRange() { return eqRange; }, eqStats,
+    jumpToTrade: (id) => jumpToTrade(T.trades.find((t) => t.id === id)),
+    clearFocus,
+    getState: () => ({ idx, curMs: timeline[idx], playing, bar, view, n: timeline.length,
+                      focus: focus ? focus.id : null }),
+  };
+}
+
+boot().catch((e) => {
+  // 顶部 5 项在 HTML 里是静态硬编码的真实数字，加载失败时必须置空，
+  // 否则会显示一份「看起来正常」但其实是假的数据。
+  for (const id of ['t-init', 't-cum', 't-wd', 't-roi', 't-wr']) {
+    const el = $(id);
+    if (el) el.textContent = '—';
+  }
+  const box = document.createElement('div');
+  box.className = 'booterr';
+  box.textContent = '加载失败：' + e.message;
+  document.body.appendChild(box);
+});
+})();

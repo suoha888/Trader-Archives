@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>《老恶魔谈合约》完整典藏版 | 在线阅读 &amp; 高清 PDF 下载 — Trader-Archives</title>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>《老恶魔谈合约》完整典藏版 &amp; 15 笔实盘 K 线复盘 — Trader-Archives</title>
   <meta name="description" content="《老恶魔谈合约》完整典藏版（约 9,555 字 + 6 问核心答疑）：老恶魔八年主流币合约实战经验回顾，涵盖资金管理、短中线策略、止盈止损、滚仓、杠杆红线、防磨损与出金方法。支持全端在线顺畅阅读与 14 页高清重排版 PDF 免费下载。">
   <meta property="og:title" content="《老恶魔谈合约》完整典藏版 — Trader-Archives">
   <meta property="og:description" content="老恶魔八年合约实战经验回顾（约 9,555 字 + 核心答疑），全端在线阅读，页面底部提供 14 页高清重排版 PDF 免费下载。">
@@ -103,6 +104,13 @@
       text-overflow: ellipsis;
     }
 
+    .top-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
     .top-download-jump {
       display: inline-flex;
       align-items: center;
@@ -120,6 +128,15 @@
     }
     .top-download-jump:hover {
       background: rgba(255, 255, 255, 0.3);
+    }
+    .top-replay-jump {
+      background: #FEF3C7;
+      border-color: #FDE68A;
+      color: #92400E;
+    }
+    .top-replay-jump:hover {
+      background: #FFFFFF;
+      color: #78350F;
     }
 
     .progress-track {
@@ -292,6 +309,108 @@
     }
     .editor-text a:hover {
       text-decoration: underline;
+    }
+
+    /* Interactive K-line Replay Entry Banner */
+    .replay-banner {
+      background: linear-gradient(135deg, #FFFDF5 0%, #FEF3C7 100%);
+      border: 1.5px solid #E5B95C;
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 16px rgba(180, 83, 9, 0.08);
+    }
+
+    .replay-banner-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .replay-banner-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #92400E;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(180, 83, 9, 0.28);
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .replay-banner-title {
+      font-family: "Noto Serif SC", "PingFang SC", "Microsoft YaHei", serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-heading);
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .replay-banner-desc {
+      font-size: 13.5px;
+      color: #544D42;
+      line-height: 1.65;
+    }
+
+    .replay-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: var(--brand-amber);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(180, 83, 9, 0.24);
+      transition: all 0.2s ease;
+      align-self: center;
+    }
+    .replay-cta:hover {
+      background: var(--brand-amber-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 5px 16px rgba(180, 83, 9, 0.32);
+    }
+
+    .replay-metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .replay-metric {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(180, 83, 9, 0.16);
+      border-radius: 9px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+
+    .replay-metric-val {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-heading);
+      line-height: 1.3;
+      font-variant-numeric: tabular-nums;
+    }
+    .replay-metric-val.up {
+      color: #077A4D;
+    }
+
+    .replay-metric-lbl {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
     }
 
     /* Mode Switcher & Quick TOC */
@@ -736,6 +855,19 @@
         flex-direction: column;
         gap: 12px;
       }
+      .replay-banner {
+        padding: 16px 16px;
+      }
+      .replay-cta {
+        width: 100%;
+      }
+      .replay-metrics {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .top-download-jump {
+        padding: 4px 9px;
+        font-size: 12px;
+      }
       .btn-dl-primary, .btn-dl-secondary {
         width: 100%;
       }
@@ -762,8 +894,11 @@
   <header class="top-bar">
     <div class="top-bar-inner">
       <a class="top-back" href="../">← 返回 Trader-Archives 总站</a>
-      <span class="top-title">精选单篇典藏 · 《老恶魔谈合约》</span>
-      <a class="top-download-jump" href="#download-pdf">↓ 下载 PDF</a>
+      <span class="top-title">老恶魔档案 · 《老恶魔谈合约》+ 15 笔 K 线复盘</span>
+      <div class="top-actions">
+        <a class="top-download-jump top-replay-jump" href="trades/">📈 K 线复盘</a>
+        <a class="top-download-jump" href="#download-pdf">↓ 下载 PDF</a>
+      </div>
     </div>
     <div class="progress-track" aria-hidden="true">
       <div class="progress-bar" id="readProgress"></div>
@@ -805,6 +940,38 @@
           </div>
         </div>
       </div>
+
+      <!-- 「第七次出发」15 笔实盘 K 线复盘直达卡片 -->
+      <section class="replay-banner" aria-label="老恶魔第七次出发 15 笔实盘 K 线复盘入口">
+        <div class="replay-banner-top">
+          <div style="flex:1;min-width:220px;">
+            <div class="replay-banner-badge">📈 新增实盘交互 · 10.30–12.05（38 天）</div>
+            <div class="replay-banner-title">老恶魔「第七次出发」15 笔交易真实 OKX K 线复盘</div>
+            <p class="replay-banner-desc">
+              在真实 OKX 公开 K 线（15m / 30m / 1H / 4H）上回放 15 笔已平仓交易，支持全景 / 实时播放、1–10 倍速、单笔回溯、三层权益曲线与四档平仓时间精度标注。
+            </p>
+          </div>
+          <a class="replay-cta" href="trades/">📈 打开 15 笔 K 线复盘 →</a>
+        </div>
+        <div class="replay-metrics">
+          <div class="replay-metric">
+            <div class="replay-metric-val">$26,179</div>
+            <div class="replay-metric-lbl">初始资金</div>
+          </div>
+          <div class="replay-metric">
+            <div class="replay-metric-val up">$19,116,769</div>
+            <div class="replay-metric-lbl">累计收益（73,023%）</div>
+          </div>
+          <div class="replay-metric">
+            <div class="replay-metric-val">$15,000,000</div>
+            <div class="replay-metric-lbl">累计提现（78% 落袋）</div>
+          </div>
+          <div class="replay-metric">
+            <div class="replay-metric-val up">93.33%</div>
+            <div class="replay-metric-lbl">胜率（14 盈 / 1 亏）</div>
+          </div>
+        </div>
+      </section>
 
       <!-- 阅读模式切换 & 章节快速直达 -->
       <nav class="toolbar-panel" aria-label="阅读模式与目录导航">
@@ -1007,6 +1174,8 @@
     </p>
     <div class="footer-links">
       <a href="../">← 返回 Trader-Archives 总站</a>
+      <span>·</span>
+      <a href="trades/">📈 15 笔实盘 K 线复盘</a>
       <span>·</span>
       <a href="https://x.com/SUOHA_AI" target="_blank" rel="noopener noreferrer">关注站主 @SUOHA_AI ↗</a>
       <span>·</span>
