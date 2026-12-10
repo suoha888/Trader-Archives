@@ -72,6 +72,7 @@
     </div>
   </div>
   <span class="vsep"></span>
+  <label class="snd" title="在全景图上画出每一笔的建仓/加仓/减仓分腿（默认关闭，单笔回溯时始终显示）"><input type="checkbox" id="chk-legs"> 逐腿</label>
   <label class="snd" title="买卖 / 盈亏音效"><input type="checkbox" id="chk-sound" checked> 🔊 音效</label>
   <div class="focus" id="focus" hidden>
     <span id="focus-txt">聚焦</span><button id="focus-x" title="取消聚焦">✕</button>
@@ -86,6 +87,7 @@
       <span class="lg"><i class="chip b">B</i>买入 · 开多/平空</span>
       <span class="lg"><i class="chip s">S</i>卖出 · 开空/平多</span>
       <span class="lg"><i class="chip b hollow">B</i>空心 = 平仓</span>
+      <span class="lg"><i class="chip leg">卖100</i>逐腿（分仓/加减仓）</span>
       <span class="lg"><i class="ln"></i>成本均价线</span>
       <span class="lg"><i class="tagp">浮盈</i>持仓浮盈标签</span>
       <span class="lg">悬停 K 线看买卖点详情</span>
@@ -176,8 +178,10 @@
     <div class="flash" id="flash"></div>
   </section>
 
-  <!-- ===== 右：持仓 + 交易 ===== -->
+  <!-- ===== 右：持仓 + 单笔交割单 + 交易 ===== -->
   <aside class="right">
+    <div class="panel solodetail" id="solodetail" hidden></div>
+
     <div class="panel pos">
       <div class="panel-title">当前持仓<span class="hint" id="pos-count">0 个在场</span></div>
       <div id="pos-empty" class="pos-empty">空仓</div>
@@ -199,6 +203,7 @@
   <span>平仓时间：<i class="tag exact">精确</i>6 · <i class="tag rep">有据</i>3 · <i class="tag inf">推断</i>4 · <i class="tag inf">同小时</i>2</span>
   <span>收益率按收益÷保证金重算</span>
   <span>15 笔 $19,075,400 vs 官方 $19,116,769（差 0.216%）</span>
+  <span>逐腿 <b id="f-legs">41</b> 条（完整 10 · 部分 3 · 无腿 2）· 手续费合计 <b id="f-fee">$37,622</b>（全景默认关逐腿，点「逐腿」可开；单笔回溯始终显示）</span>
 </footer>
 
 <script src="assets/lib/lightweight-charts.js"></script>

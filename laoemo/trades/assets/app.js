@@ -57,6 +57,7 @@ let view = 'all';                   // all = 全景 | play = 实时播放
 let range = null;                   // 聚焦某一笔时的回放区间
 let focusT = null, focus = null;    // 被聚焦的那一笔 + 换算到当前周期的下标
 let soundOn = true, actx = null;
+let showLegs = false;               // 全景是否画逐腿标记（默认关，单笔回溯始终显示）
 let curActives = [];
 let markers = { 'BTC-USDT-SWAP': [], 'ETH-USDT-SWAP': [] };
 let dataKey = '';
@@ -435,13 +436,39 @@ function drawEquity() {
 }
 
 /* ---------- 图上 B/S 标记 ---------- */
+/* 逐腿：老恶魔 12-06「实盘详细交割单」给出的建仓分腿 / 加仓腿 / 分批减仓腿 */
+function mkLeg(t, lg, ms) {
+  const isOpen = lg.side === 'open';
+  const b = t.side === 'short' ? !isOpen : isOpen;
+  const c = candleAt(t.inst, ms);
+  const sz = lg.size >= 1000 ? (lg.size / 1000).toFixed(lg.size % 1000 === 0 ? 0 : 1) + 'k'
+                              : (Math.round(lg.size * 100) / 100);
+  return {
+    time: toSec(ms),
+    hi: c ? c[2] : lg.px,
+    lo: c ? c[3] : lg.px,
+    above: !b,
+    cls: 'leg ' + (b ? 'b' : 's') + (isOpen ? '' : ' hollow'),
+    text: (b ? '买' : '卖') + sz,
+    w: 44,
+    h: 15,
+    leg: true,
+    t: t, isClose: !isOpen, lg: lg,
+    key: t.inst + '|leg' + t.id + '|' + lg.ts + '|' + lg.size,
+  };
+}
+
 function buildMarkers(curMs) {
   markers = { 'BTC-USDT-SWAP': [], 'ETH-USDT-SWAP': [] };
-  // 单笔回溯：只标这一笔的买点与卖点（两个都标，不随时间隐藏）
+  // 单笔回溯：只标这一笔的买点与卖点 + 它的全部逐腿（不随时间隐藏）
   if (focusT) {
     const t = focusT;
     markers[t.inst].push(mkMarker(t, false, snap(t.open_ts)));
     if (t.close_ts != null) markers[t.inst].push(mkMarker(t, true, snap(t.close_ts)));
+    for (const lg of (t.legs || [])) {
+      if (lg.ts == null) continue;
+      markers[t.inst].push(mkLeg(t, lg, snap(lg.ts)));
+    }
     return;
   }
   const reveal = view === 'play';       // 实时播放才按时间逐个揭示；全景一次全标
@@ -449,6 +476,14 @@ function buildMarkers(curMs) {
     const oc = snap(t.open_ts), cc = t.close_ts != null ? snap(t.close_ts) : null;
     if (!reveal || oc <= curMs) markers[t.inst].push(mkMarker(t, false, oc));
     if (cc != null && (!reveal || cc <= curMs)) markers[t.inst].push(mkMarker(t, true, cc));
+    // 全景下默认不画逐腿（避免 38 个标签遮挡 K 线），点工具栏「逐腿」可打开
+    if (showLegs && (t.legs || []).length >= 2) {
+      for (const lg of t.legs) {
+        if (lg.ts == null) continue;
+        const ls = snap(lg.ts);
+        if (!reveal || ls <= curMs) markers[t.inst].push(mkLeg(t, lg, ls));
+      }
+    }
   }
 }
 
@@ -819,9 +854,10 @@ function updateModeHint() {
       ' 的买点、卖点与总盈利；点「全览」或 ✕ 退出';
     return;
   }
-  const n = document.querySelectorAll('.mk').length;
+  const n = document.querySelectorAll('.mk:not(.leg)').length;
+  const ln = document.querySelectorAll('.mk.leg').length;
   $('modehint').textContent = view === 'all'
-    ? '全景：全部 K 线 + 买卖点（当前标出 ' + n + ' / 30），竖线为当前时刻；可拖动/滚轮缩放、切换周期'
+    ? '全景：全部 K 线 + 买卖点（' + n + ' / 30' + (ln ? ' · 逐腿 ' + ln : '') + '），可拖动/滚轮缩放'
     : '实时播放：K 线一根根冒出来，买卖点随时间出现，视图自动跟随最新一根';
 }
 
@@ -841,6 +877,54 @@ function recomputeFocus() {
     playTo: Math.min(timeline.length - 1, b + pad),
   };
   range = { from: focus.playFrom, to: focus.playTo };
+}
+
+/* 单笔回溯：右侧上方交割单与逐腿明细卡（零遮挡 K 线，腿数据不全时诚实标注） */
+function renderSoloDetail(t) {
+  const el = $('solodetail');
+  if (!el) return;
+  if (!t) {
+    el.hidden = true;
+    el.innerHTML = '';
+    return;
+  }
+  const legs = t.legs || [];
+  const st = t.legs_status || 'none';
+  const badge = st === 'complete'
+    ? '<span class="legok">完整逐腿 ' + legs.length + ' 条</span>'
+    : (st === 'partial'
+      ? '<span class="legwarn">部分腿 ' + legs.length + ' 条（非全量）</span>'
+      : '<span class="legwarn">该笔无逐腿数据</span>');
+  const kvs = [];
+  if (t.fee_usd != null) kvs.push(['手续费', '-$' + t.fee_usd.toLocaleString('en-US'), 'fee']);
+  if (t.margin_wan != null) kvs.push(['保证金', t.margin_wan.toLocaleString('en-US') + ' 万U', '']);
+  if (t.pos_value_wan != null) kvs.push(['持仓价值', t.pos_value_wan.toLocaleString('en-US') + ' 万U', '']);
+  if (t.max_qty != null) kvs.push(['最大持仓', t.max_qty.toLocaleString('en-US') + ' 张', '']);
+  if (t.hold_str) kvs.push(['持仓时长', t.hold_str, '']);
+  let gridHtml = '';
+  if (kvs.length) {
+    gridHtml = '<div class="sd-grid">' + kvs.map(([k, v, cls]) =>
+      '<div class="sd-kv"><label>' + k + '</label><b' + (cls ? ' class="' + cls + '"' : '') + '>' + v + '</b></div>'
+    ).join('') + '</div>';
+  }
+  let legsHtml = '';
+  if (legs.length) {
+    legsHtml = '<div class="sd-legs-wrap"><div class="sd-legs-h"><span>逐腿操作记录（交割单）</span><span>时间 / 方向 / 数量 / 均价</span></div>';
+    for (const lg of legs) {
+      const isOpen = lg.side === 'open';
+      const b = t.side === 'short' ? !isOpen : isOpen;
+      legsHtml += '<div class="sd-leg">' +
+        '<span class="tm">' + fmtMD(lg.ts) + '</span>' +
+        '<span class="ac ' + (b ? 'b' : 's') + (isOpen ? '' : ' hollow') + '">' + (b ? '买' : '卖') + '</span>' +
+        '<span class="sz">' + lg.size.toLocaleString('en-US') + '</span>' +
+        '<span class="px">@' + fmtPx(lg.px) + '</span></div>';
+    }
+    legsHtml += '</div>';
+  } else {
+    legsHtml = '<div class="sd-legs-wrap"><div class="sd-empty">该笔交易暂无公开逐腿交割明细（仅保留仓位级开/平仓均价）</div></div>';
+  }
+  el.hidden = false;
+  el.innerHTML = '<div class="sd-head"><span>#' + t.id + ' 交割单与逐腿</span>' + badge + '</div>' + gridHtml + legsHtml;
 }
 
 /* 单笔回溯：只留这一笔的图与上方独立摘要栏，永不遮挡 K 线 */
@@ -890,6 +974,7 @@ function applySolo() {
       if (closeBtn) closeBtn.onclick = () => { clearFocus(); buildSeekMarks(); render(); applyView(); };
     }
   }
+  renderSoloDetail(t);
   fitCharts();      // 隐藏/恢复图表后尺寸会变，必须重新量一次
 }
 
@@ -1054,9 +1139,15 @@ function buildSeekMarks() {
 }
 
 /* ---------- 十字光标悬浮提示 ---------- */
-function tipHtml(t, isClose) {
+function tipHtml(t, isClose, lg) {
   const head = '<b>#' + t.id + '</b> ' + t.inst.replace('-USDT-SWAP', '') + ' ' +
     (t.side === 'short' ? '做空' : '做多') + ' ' + t.lev;
+  if (lg) {
+    const isOpen = lg.side === 'open';
+    const act = (t.side === 'short' ? !isOpen : isOpen) ? '买入' : '卖出';
+    return head + ' · <b>逐腿(' + (isOpen ? '开仓/加仓' : '平仓/减仓') + ')</b><br>' +
+      fmtT(lg.ts) + '<br>' + act + ' ' + lg.size.toLocaleString('en-US') + ' @ ' + fmtPx(lg.px);
+  }
   if (!isClose) {
     const lev = parseFloat(t.lev) || 1;
     return head + ' · <b>开仓</b><br>' + fmtT(t.open_ts) + ' @ ' + fmtPx(t.open_px) +
@@ -1088,7 +1179,7 @@ function bindTips() {
         const d = Math.abs(mx - px);
         const ex = m.time === param.time;
         if (ex) exactAny = true;
-        if (ex || d <= NEAR_PX) hits.push({ t: m.t, isClose: m.isClose, ex: ex, time: m.time, d: d });
+        if (ex || d <= NEAR_PX) hits.push({ t: m.t, isClose: m.isClose, lg: m.lg || null, ex: ex, time: m.time, d: d });
       }
       if (exactAny) {
         hits = hits.filter((h) => h.ex);
@@ -1098,7 +1189,7 @@ function bindTips() {
       }
       hlMarkers(key, hits.map((h) => h.time));
       if (!hits.length) { tip.style.display = 'none'; return; }
-      tip.innerHTML = hits.map((h) => tipHtml(h.t, h.isClose)).join('<hr>');
+      tip.innerHTML = hits.map((h) => tipHtml(h.t, h.isClose, h.lg)).join('<hr>');
       tip.style.display = 'block';
       const wrap = $('chart-' + key).parentElement;
       const W = wrap.clientWidth, H = wrap.clientHeight;
@@ -1136,6 +1227,15 @@ async function boot() {
   initCharts();
   buildTrades();
   buildSeekMarks();
+
+  const lg = $('chk-legs');
+  if (lg) lg.onchange = () => {
+    showLegs = lg.checked;
+    seenMk.clear();
+    render();
+  };
+  if ($('f-legs') && T.meta.total_legs != null) $('f-legs').textContent = String(T.meta.total_legs);
+  if ($('f-fee') && T.meta.total_fee_usd != null) $('f-fee').textContent = fmtUSD(T.meta.total_fee_usd);
   bindTips();
 
   $('coin-btc').innerHTML = logoHtml('BTC-USDT-SWAP');
@@ -1225,6 +1325,7 @@ async function boot() {
     get bar() { return bar; },
     get view() { return view; },
     get focus() { return focus; },
+    get showLegs() { return showLegs; },
     T, K, charts, series, getIdx: () => idx, seekToIdx, play, stop, setBar, render, applyView,
     toSec, fromSec, tickLabel,
     get eqSeries() { return eqSeries; }, get eqRange() { return eqRange; }, eqStats,

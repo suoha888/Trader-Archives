@@ -9,7 +9,13 @@
   "win_rate": "93.33%",
   "days": 38,
   "last_trade_close": "2026-12-05",
-  "flat_hours_at_snapshot": 18.5
+  "flat_hours_at_snapshot": 18.5,
+  "data_version": "v2-enriched",
+  "legs_complete": 10,
+  "legs_partial": 3,
+  "legs_none": 2,
+  "total_legs": 41,
+  "total_fee_usd": 37622.0
  },
  "trades": [
   {
@@ -31,7 +37,17 @@
    "calc_pnl": null,
    "close_conf": "inferred",
    "close_src": "由平仓均价反查 1H K 线（2026-10-30 02:00:00 该 K 线区间含 2325.0）",
-   "note": "第7实盘首笔；数量未披露"
+   "note": "第7实盘首笔；数量未披露",
+   "margin_wan": 2.59,
+   "pos_value_wan": 90.7,
+   "max_qty": 386.0,
+   "fee_usd": 180.0,
+   "hold_str": "1小时56分",
+   "legs_status": "none",
+   "legs_src": [
+    "01_okx_orbit"
+   ],
+   "legs": []
   },
   {
    "id": 14,
@@ -52,7 +68,17 @@
    "calc_pnl": 58008.0,
    "close_conf": "exact",
    "close_src": "OKX App 11-14 长图（精确到秒）",
-   "note": "「先做BTC空」；帖文「BTC短空6小时跑路」"
+   "note": "「先做BTC空」；帖文「BTC短空6小时跑路」",
+   "margin_wan": 3.47,
+   "pos_value_wan": 121.0,
+   "max_qty": 15.0,
+   "fee_usd": 237.0,
+   "hold_str": "5小时43分",
+   "legs_status": "none",
+   "legs_src": [
+    "01_okx_orbit"
+   ],
+   "legs": []
   },
   {
    "id": 13,
@@ -73,7 +99,32 @@
    "calc_pnl": 106990.0,
    "close_conf": "exact",
    "close_src": "OKX App 11-14 长图（精确到秒）",
-   "note": "「逐仓」2000 ETH 多单之二"
+   "note": "「逐仓」2000 ETH 多单之二",
+   "margin_wan": 6.42,
+   "pos_value_wan": 225.0,
+   "max_qty": 1000.0,
+   "fee_usd": 494.0,
+   "hold_str": "5天9小时50分",
+   "legs_status": "partial",
+   "legs_src": [
+    "01_okx_orbit"
+   ],
+   "legs": [
+    {
+     "ts": 1793336040000,
+     "dt": "2026-10-30 12:54",
+     "side": "open",
+     "size": 878.024,
+     "px": 2245.0
+    },
+    {
+     "ts": 1793373120000,
+     "dt": "2026-10-30 23:12",
+     "side": "open",
+     "size": 82.503,
+     "px": 2250.55
+    }
+   ]
   },
   {
    "id": 12,
@@ -94,7 +145,32 @@
    "calc_pnl": 134000.0,
    "close_conf": "exact",
    "close_src": "OKX App 11-14 长图（精确到秒）",
-   "note": "「全仓」2000 ETH 多单之一"
+   "note": "「全仓」2000 ETH 多单之一",
+   "margin_wan": 6.34,
+   "pos_value_wan": 222.0,
+   "max_qty": 1000.0,
+   "fee_usd": 457.0,
+   "hold_str": "5天12小时53分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit"
+   ],
+   "legs": [
+    {
+     "ts": 1793325060000,
+     "dt": "2026-10-30 09:51",
+     "side": "open",
+     "size": 500.0,
+     "px": 2193.0
+    },
+    {
+     "ts": 1793335800000,
+     "dt": "2026-10-30 12:50",
+     "side": "open",
+     "size": 500.0,
+     "px": 2245.0
+    }
+   ]
   },
   {
    "id": 11,
@@ -115,7 +191,32 @@
    "calc_pnl": 892200.0,
    "close_conf": "exact",
    "close_src": "OKX App 11-14 长图（精确到秒）",
-   "note": "反手做空，仓位放大到 5000"
+   "note": "反手做空，仓位放大到 5000",
+   "margin_wan": 33.0,
+   "pos_value_wan": 1154.0,
+   "max_qty": 5000.0,
+   "fee_usd": 2556.0,
+   "hold_str": "4天16小时23分",
+   "legs_status": "partial",
+   "legs_src": [
+    "01_okx_orbit"
+   ],
+   "legs": [
+    {
+     "ts": 1793803740000,
+     "dt": "2026-11-04 22:49",
+     "side": "open",
+     "size": 1000.0,
+     "px": 2372.0
+    },
+    {
+     "ts": 1793803800000,
+     "dt": "2026-11-04 22:50",
+     "side": "open",
+     "size": 1000.0,
+     "px": 2380.221
+    }
+   ]
   },
   {
    "id": 10,
@@ -136,7 +237,25 @@
    "calc_pnl": 112500.0,
    "close_conf": "exact",
    "close_src": "OKX App 11-14 长图（精确到秒）",
-   "note": ""
+   "note": "",
+   "margin_wan": 15.1,
+   "pos_value_wan": 527.0,
+   "max_qty": 2500.0,
+   "fee_usd": 1043.0,
+   "hold_str": "1天4小时55分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit"
+   ],
+   "legs": [
+    {
+     "ts": 1794213300000,
+     "dt": "2026-11-09 16:35",
+     "side": "open",
+     "size": 2500.0,
+     "px": 2109.0
+    }
+   ]
   },
   {
    "id": 9,
@@ -157,7 +276,54 @@
    "calc_pnl": 1924792.0,
    "close_conf": "exact",
    "close_src": "OKX App 11-14 长图（精确到秒）",
-   "note": "帖文「BTC空单拿了4天」；首次单笔破百万"
+   "note": "帖文「BTC空单拿了4天」；首次单笔破百万",
+   "margin_wan": 84.7,
+   "pos_value_wan": 2963.0,
+   "max_qty": 400.0,
+   "fee_usd": 5913.0,
+   "hold_str": "4天3小时2分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit",
+    "07_bcoin_domain"
+   ],
+   "legs": [
+    {
+     "ts": 1794183660000,
+     "dt": "2026-11-09 08:21",
+     "side": "open",
+     "size": 100.0,
+     "px": 74730.0
+    },
+    {
+     "ts": 1794317760000,
+     "dt": "2026-11-10 21:36",
+     "side": "open",
+     "size": 100.0,
+     "px": 73966.0
+    },
+    {
+     "ts": 1794318120000,
+     "dt": "2026-11-10 21:42",
+     "side": "open",
+     "size": 200.0,
+     "px": 73808.97
+    },
+    {
+     "ts": 1794539880000,
+     "dt": "2026-11-13 11:18",
+     "side": "close",
+     "size": 200.0,
+     "px": 69422.0
+    },
+    {
+     "ts": 1794540180000,
+     "dt": "2026-11-13 11:23",
+     "side": "close",
+     "size": 200.0,
+     "px": 69111.0
+    }
+   ]
   },
   {
    "id": 8,
@@ -178,7 +344,47 @@
    "calc_pnl": -627975.0,
    "close_conf": "inferred",
    "close_src": "由平仓均价反查 1H K 线（2026-11-14 22:00:00 该 K 线区间含 1856.6）",
-   "note": "★全账户唯一亏损单★"
+   "note": "★全账户唯一亏损单★",
+   "margin_wan": 72.8,
+   "pos_value_wan": 1455.0,
+   "max_qty": 7500.0,
+   "fee_usd": 2848.0,
+   "hold_str": "1天10分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit",
+    "07_bcoin_domain"
+   ],
+   "legs": [
+    {
+     "ts": 1794581400000,
+     "dt": "2026-11-13 22:50",
+     "side": "open",
+     "size": 5000.0,
+     "px": 1948.0
+    },
+    {
+     "ts": 1794583560000,
+     "dt": "2026-11-13 23:26",
+     "side": "open",
+     "size": 2500.0,
+     "px": 1925.0
+    },
+    {
+     "ts": 1794667500000,
+     "dt": "2026-11-14 22:45",
+     "side": "close",
+     "size": 2500.0,
+     "px": 1855.0
+    },
+    {
+     "ts": 1794667560000,
+     "dt": "2026-11-14 22:46",
+     "side": "close",
+     "size": 3000.0,
+     "px": 1858.0
+    }
+   ]
   },
   {
    "id": 7,
@@ -199,7 +405,32 @@
    "calc_pnl": 987200.0,
    "close_conf": "reported",
    "close_src": "专访口述「第二天早上6点10分市价止盈」",
-   "note": "亏完 25 小时后反手做空，当晚赚回"
+   "note": "亏完 25 小时后反手做空，当晚赚回",
+   "margin_wan": 70.5,
+   "pos_value_wan": 1833.0,
+   "max_qty": 10000.0,
+   "fee_usd": 3398.0,
+   "hold_str": "6小时35分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit"
+   ],
+   "legs": [
+    {
+     "ts": 1794670500000,
+     "dt": "2026-11-14 23:35",
+     "side": "open",
+     "size": 5215.301,
+     "px": 1835.0
+    },
+    {
+     "ts": 1794670800000,
+     "dt": "2026-11-14 23:40",
+     "side": "open",
+     "size": 4784.699,
+     "px": 1830.245
+    }
+   ]
   },
   {
    "id": 6,
@@ -220,7 +451,26 @@
    "calc_pnl": 22077.0,
    "close_conf": "inferred_same_hour",
    "close_src": "平仓价 64377.0 落在开仓同一根 1H K 线区间内（11-16 01:00 起） -> 同小时内开平，精确时刻不可考",
-   "note": "小仓位试单"
+   "note": "小仓位试单",
+   "margin_wan": 58.0,
+   "pos_value_wan": 638.0,
+   "max_qty": 98.8342,
+   "fee_usd": 1020.0,
+   "hold_str": "1分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit",
+    "07_bcoin_domain"
+   ],
+   "legs": [
+    {
+     "ts": 1794764940000,
+     "dt": "2026-11-16 01:49",
+     "side": "open",
+     "size": 98.8342,
+     "px": 64600.0
+    }
+   ]
   },
   {
    "id": 5,
@@ -241,7 +491,47 @@
    "calc_pnl": 2092500.0,
    "close_conf": "reported",
    "close_src": "币安广场快照「最后操作」",
-   "note": "专访 7500@1770+5000@1638=12500@1717.2"
+   "note": "专访 7500@1770+5000@1638=12500@1717.2",
+   "margin_wan": 107.0,
+   "pos_value_wan": 2147.0,
+   "max_qty": 12500.0,
+   "fee_usd": 3267.0,
+   "hold_str": "2天9小时58分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit",
+    "07_bcoin_domain"
+   ],
+   "legs": [
+    {
+     "ts": 1795026240000,
+     "dt": "2026-11-19 02:24",
+     "side": "open",
+     "size": 7500.0,
+     "px": 1770.0
+    },
+    {
+     "ts": 1795198800000,
+     "dt": "2026-11-21 02:20",
+     "side": "open",
+     "size": 5000.0,
+     "px": 1638.0
+    },
+    {
+     "ts": 1795233960000,
+     "dt": "2026-11-21 12:06",
+     "side": "close",
+     "size": 5000.0,
+     "px": 1552.0
+    },
+    {
+     "ts": 1795234920000,
+     "dt": "2026-11-21 12:22",
+     "side": "close",
+     "size": 7500.0,
+     "px": 1550.0
+    }
+   ]
   },
   {
    "id": 4,
@@ -262,7 +552,33 @@
    "calc_pnl": 3362052.0,
    "close_conf": "reported",
    "close_src": "币安广场快照「最后操作」",
-   "note": "专访 360@64549+40@62800=400@64374.1"
+   "note": "专访 360@64549+40@62800=400@64374.1",
+   "margin_wan": 172.0,
+   "pos_value_wan": 2575.0,
+   "max_qty": 400.0,
+   "fee_usd": 3851.0,
+   "hold_str": "5天12小时24分",
+   "legs_status": "partial",
+   "legs_src": [
+    "01_okx_orbit",
+    "07_bcoin_domain"
+   ],
+   "legs": [
+    {
+     "ts": 1794765120000,
+     "dt": "2026-11-16 01:52",
+     "side": "open",
+     "size": 100.0,
+     "px": 64510.0
+    },
+    {
+     "ts": 1794765540000,
+     "dt": "2026-11-16 01:59",
+     "side": "open",
+     "size": 100.0,
+     "px": 64540.0
+    }
+   ]
   },
   {
    "id": 3,
@@ -283,7 +599,75 @@
    "calc_pnl": 6066800.0,
    "close_conf": "inferred",
    "close_src": "由平仓均价反查 1H K 线（2026-12-05 02:00:00 该 K 线区间含 49880.25）",
-   "note": "★单笔最大盈利★ 多腿建仓均价"
+   "note": "★单笔最大盈利★ 多腿建仓均价",
+   "margin_wan": 230.0,
+   "pos_value_wan": 2299.0,
+   "max_qty": 400.0,
+   "fee_usd": 6870.0,
+   "hold_str": "11天19小时9分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit",
+    "07_bcoin_domain"
+   ],
+   "legs": [
+    {
+     "ts": 1795404660000,
+     "dt": "2026-11-23 11:31",
+     "side": "open",
+     "size": 200.0,
+     "px": 61500.0
+    },
+    {
+     "ts": 1795409640000,
+     "dt": "2026-11-23 12:54",
+     "side": "open",
+     "size": 100.0,
+     "px": 61200.0
+    },
+    {
+     "ts": 1795576320000,
+     "dt": "2026-11-25 11:12",
+     "side": "open",
+     "size": 100.0,
+     "px": 59450.0
+    },
+    {
+     "ts": 1795617780000,
+     "dt": "2026-11-25 22:43",
+     "side": "close",
+     "size": 200.0,
+     "px": 57444.0
+    },
+    {
+     "ts": 1795627980000,
+     "dt": "2026-11-26 01:33",
+     "side": "open",
+     "size": 200.0,
+     "px": 59380.0
+    },
+    {
+     "ts": 1796416260000,
+     "dt": "2026-12-05 04:31",
+     "side": "close",
+     "size": 200.0,
+     "px": 47633.0
+    },
+    {
+     "ts": 1796416800000,
+     "dt": "2026-12-05 04:40",
+     "side": "open",
+     "size": 200.0,
+     "px": 48650.0
+    },
+    {
+     "ts": 1796424000000,
+     "dt": "2026-12-05 06:40",
+     "side": "close",
+     "size": 400.0,
+     "px": 47222.0
+    }
+   ]
   },
   {
    "id": 2,
@@ -304,7 +688,68 @@
    "calc_pnl": 3059940.0,
    "close_conf": "inferred",
    "close_src": "由平仓均价反查 1H K 线（2026-12-05 06:00:00 该 K 线区间含 1453.15）",
-   "note": "与 #3 同时开仓"
+   "note": "与 #3 同时开仓",
+   "margin_wan": 169.0,
+   "pos_value_wan": 1689.0,
+   "max_qty": 10000.0,
+   "fee_usd": 3267.0,
+   "hold_str": "11天19小时29分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit",
+    "07_bcoin_domain"
+   ],
+   "legs": [
+    {
+     "ts": 1795404780000,
+     "dt": "2026-11-23 11:33",
+     "side": "open",
+     "size": 5000.0,
+     "px": 1735.0
+    },
+    {
+     "ts": 1795410840000,
+     "dt": "2026-11-23 13:14",
+     "side": "open",
+     "size": 2500.0,
+     "px": 1725.0
+    },
+    {
+     "ts": 1795576620000,
+     "dt": "2026-11-25 11:17",
+     "side": "open",
+     "size": 2500.0,
+     "px": 1663.0
+    },
+    {
+     "ts": 1796299800000,
+     "dt": "2026-12-03 20:10",
+     "side": "close",
+     "size": 3000.0,
+     "px": 1487.0
+    },
+    {
+     "ts": 1796312580000,
+     "dt": "2026-12-03 23:43",
+     "side": "open",
+     "size": 3000.0,
+     "px": 1602.0
+    },
+    {
+     "ts": 1796424000000,
+     "dt": "2026-12-05 06:40",
+     "side": "close",
+     "size": 5000.0,
+     "px": 1486.0
+    },
+    {
+     "ts": 1796425320000,
+     "dt": "2026-12-05 07:02",
+     "side": "close",
+     "size": 5000.0,
+     "px": 1400.0
+    }
+   ]
   },
   {
    "id": 1,
@@ -325,7 +770,26 @@
    "calc_pnl": 880000.0,
    "close_conf": "inferred_same_hour",
    "close_src": "平仓价 1432.0 落在开仓同一根 1H K 线区间内（12-05 07:00 起） -> 同小时内开平，精确时刻不可考",
-   "note": "空单全平后反手做多"
+   "note": "空单全平后反手做多",
+   "margin_wan": 269.0,
+   "pos_value_wan": 1344.0,
+   "max_qty": 10000.0,
+   "fee_usd": 2221.0,
+   "hold_str": "32分",
+   "legs_status": "complete",
+   "legs_src": [
+    "01_okx_orbit",
+    "07_bcoin_domain"
+   ],
+   "legs": [
+    {
+     "ts": 1796425620000,
+     "dt": "2026-12-05 07:07",
+     "side": "open",
+     "size": 10000.0,
+     "px": 1344.0
+    }
+   ]
   }
  ],
  "cum_events": [

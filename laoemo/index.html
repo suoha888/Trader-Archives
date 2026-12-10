@@ -561,6 +561,167 @@
       font-size: 16px;
     }
 
+    /* Profile Panel (Tab 2: Pure extracted text, zero duplication, zero third-party opinions) */
+    .profile-panel {
+      display: none;
+    }
+    .profile-panel.active {
+      display: block;
+    }
+
+    .profile-lead {
+      background: #FFFDF7;
+      border: 1px solid #EAE2D2;
+      border-left: 4px solid var(--border-amber);
+      border-radius: 0 10px 10px 0;
+      padding: 13px 16px;
+      font-size: 14.5px;
+      color: #44403C;
+      margin-bottom: 20px;
+      line-height: 1.75;
+    }
+
+    .info-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0 22px;
+      border: 1px solid var(--border-main);
+      border-radius: 10px;
+      background: #FFFFFF;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .info-table th {
+      background: #F7F2E7;
+      color: var(--text-heading);
+      font-weight: 700;
+      text-align: left;
+      padding: 10px 13px;
+      border-bottom: 1.5px solid #E5DAC4;
+      white-space: nowrap;
+    }
+
+    .info-table td {
+      padding: 9px 13px;
+      border-bottom: 1px solid #F1EBDD;
+      color: var(--text-main);
+      vertical-align: top;
+    }
+
+    .info-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge-yes {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #E4F7EE;
+      color: #077A4D;
+      border: 1px solid #A6E0C4;
+      white-space: nowrap;
+    }
+
+    .badge-no {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #FDECEC;
+      color: #B62B2D;
+      border: 1px solid #F5BFC0;
+      white-space: nowrap;
+    }
+
+    .badge-warn {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: #FEF3C7;
+      color: #92400E;
+      border: 1px solid #FCD34D;
+      white-space: nowrap;
+    }
+
+    .quote-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-main);
+      border-left: 4px solid var(--brand-amber);
+      border-radius: 0 10px 10px 0;
+      padding: 15px 18px;
+      margin: 14px 0 18px;
+      box-shadow: 0 2px 8px rgba(31, 27, 22, 0.03);
+    }
+
+    .quote-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--brand-amber);
+    }
+
+    .quote-meta span {
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--bg-amber-soft);
+      border: 1px solid #F3DFB4;
+    }
+
+    .quote-card blockquote {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.85;
+      color: #1F1B16;
+      white-space: pre-line;
+    }
+
+    .quote-note {
+      margin-top: 9px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border-main);
+      font-size: 13px;
+      color: var(--text-sub);
+      line-height: 1.65;
+    }
+
+    .fact-list {
+      list-style: none;
+      margin: 12px 0 8px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fact-list li {
+      background: #FFFFFF;
+      border: 1px solid var(--border-main);
+      border-radius: 9px;
+      padding: 11px 15px;
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: var(--text-main);
+    }
+
+    .fact-list li strong {
+      color: var(--text-heading);
+    }
+
     /* Embedded PDF Preview Panel (Lazy Loaded on Click) */
     .pdf-preview-panel {
       display: none;
@@ -945,10 +1106,10 @@
       <section class="replay-banner" aria-label="老恶魔第七次出发 15 笔实盘 K 线复盘入口">
         <div class="replay-banner-top">
           <div style="flex:1;min-width:220px;">
-            <div class="replay-banner-badge">📈 新增实盘交互 · 10.30–12.05（38 天）</div>
+            <div class="replay-banner-badge">📈 实盘交互 v2 · 10.30–12.05（38 天 · 含 41 条逐腿）</div>
             <div class="replay-banner-title">老恶魔「第七次出发」15 笔交易真实 OKX K 线复盘</div>
             <p class="replay-banner-desc">
-              在真实 OKX 公开 K 线（15m / 30m / 1H / 4H）上回放 15 笔已平仓交易，支持全景 / 实时播放、1–10 倍速、单笔回溯、三层权益曲线与四档平仓时间精度标注。
+              在真实 OKX 公开 K 线（15m / 30m / 1H / 4H）上回放 15 笔已平仓交易，已升级收录 41 条逐腿交割明细与手续费（合计 $37,622），支持全景 / 实时播放、1–10 倍速、单笔逐腿回溯与三层权益曲线。
             </p>
           </div>
           <a class="replay-cta" href="trades/">📈 打开 15 笔 K 线复盘 →</a>
@@ -977,10 +1138,13 @@
       <nav class="toolbar-panel" aria-label="阅读模式与目录导航">
         <div class="mode-switch" role="tablist">
           <button type="button" class="mode-btn active" id="btnWebMode" role="tab" aria-selected="true">
-            📖 网页全文顺畅阅读（推荐）
+            📖 《老恶魔谈合约》全文
+          </button>
+          <button type="button" class="mode-btn" id="btnProfileMode" role="tab" aria-selected="false">
+            👤 人物档案与补充发言
           </button>
           <button type="button" class="mode-btn" id="btnPdfMode" role="tab" aria-selected="false">
-            📄 PDF 原件在线预览（14 页）
+            📄 PDF 原件预览（14 页）
           </button>
         </div>
 
@@ -1122,7 +1286,202 @@
 <p>他排的安全顺序是支付宝、微信、银行卡，资金在 100 万以内尽量别走银行卡；不用快捷买卖，手动找注册两年以上、买单卖单都挂的搬砖商家，固定几个靠谱商家，非实名付款不收。他也提醒 C2C 出金有灰色性，这些方法只能降低风险，大额出金要考虑法律风险。</p>
       </section>
 
-      <!-- 模式 B：按需加载的 PDF 原件内嵌预览 -->
+      <!-- 模式 B：人物档案与补充一手发言（与全文零重复，纯文字提取，零第三方观点） -->
+      <section class="article-body profile-panel" id="profileReader" aria-label="老恶魔人物档案与补充发言">
+        <div class="profile-lead">
+          本页仅收录<strong>《老恶魔谈合约》之外</strong>的公开核实档案与老恶魔本人补充发言（不重复长文内容，不收录任何他人观点与杂乱截图，所有关键实盘记录均已转写为纯文字与结构化表格）。
+        </div>
+
+        <h2>一、公开账号识别（防假号 / 防带单）</h2>
+        <p>老恶魔自 2017 年入市，极度低调——无公开正脸照（全网头像均为同一张晚霞云海风景图），无 X（Twitter）账号，无币安广场本人账号，亦无任何本人出镜或出声的音视频。</p>
+
+        <div class="info-table-wrap">
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>平台</th>
+                <th>账号标识</th>
+                <th>归属核实</th>
+                <th>说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>币coin App</td>
+                <td>「老恶魔」（座右铭：船到桥头自然直）</td>
+                <td><span class="badge-yes">本人账号</span></td>
+                <td>唯一主要一手阵地（含实盘概况与发言栏，累计发言 34 条；2026-12-07 已删除实盘记录）</td>
+              </tr>
+              <tr>
+                <td>OKX 星球</td>
+                <td>「老恶魔coin」（ID：<code>872835218322173952</code>）</td>
+                <td><span class="badge-yes">本人账号</span></td>
+                <td>2026-12-05 至 12-06 发布了澄清帖、实盘公开说明及 4 组详细交割单，12-07 注销实盘</td>
+              </tr>
+              <tr>
+                <td>OKX 星球</td>
+                <td>空壳同名号（ID：<code>872855934232899584</code>）</td>
+                <td><span class="badge-warn">无发帖记录</span></td>
+                <td>未发布过任何公开帖子</td>
+              </tr>
+              <tr>
+                <td>QQ 交流群</td>
+                <td>「老恶魔交流群」</td>
+                <td><span class="badge-yes">本人在群潜水</span></td>
+                <td>群公告明示：「老恶魔潜水中，绝不会带单，或者收你任何费用！」</td>
+              </tr>
+              <tr>
+                <td>X（Twitter）</td>
+                <td>无</td>
+                <td><span class="badge-no">无本人账号</span></td>
+                <td>任何以老恶魔名义开设的推特账号均非本人</td>
+              </tr>
+              <tr>
+                <td>币安广场</td>
+                <td>无（同名号均为转载或自动模板号）</td>
+                <td><span class="badge-no">无本人账号</span></td>
+                <td>老恶魔本人未在币安广场开设官方账号</td>
+              </tr>
+              <tr>
+                <td>各音视频平台</td>
+                <td>无（市面「专访/口述」均属 AI 演绎）</td>
+                <td><span class="badge-no">零本人音视频</span></td>
+                <td>未接受过视频或语音采访，全部一手资产均为文字与实盘交割记录</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>二、公开实盘历程（2017 → 2026）</h2>
+        <div class="info-table-wrap">
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>时间节点</th>
+                <th>公开事件与实盘数据</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2017 – 2018</td>
+                <td>大学毕业在银行工作期间入市；自述曾于银行贷款 60 万元交易，2019 年通过大饼做空至 5,000、4,000 转多至 14,000 填平窟窿。</td>
+              </tr>
+              <tr>
+                <td>2021 年中</td>
+                <td>自述赚到币圈第一个 100 万元，之后逐步建立「翻倍提现 + 分份充值」资金管理纪律。</td>
+              </tr>
+              <tr>
+                <td>2022 – 2024</td>
+                <td>先后开启第 1 至第 5 个实盘（经历过单轮盈利百万 U，也经历过第 3 实盘亏损 115 万 U、第 5 实盘从 180 万 U 回撤至 10 万 U，以及 2023–2024 年 3 次千万级回撤）。</td>
+              </tr>
+              <tr>
+                <td>2024-11 起</td>
+                <td>开启第 6 个实盘（初始资金约 230 万人民币）。</td>
+              </tr>
+              <tr>
+                <td>2025-03-28</td>
+                <td>发布长文《老恶魔谈合约》（六篇共 9,555 字），明确标明为八年经验回顾、非实盘教学。</td>
+              </tr>
+              <tr>
+                <td>2025-11 ~ 12</td>
+                <td>第 5/6 实盘交割记录显示曾开出 ETH 空 50x / 66x、BTC 多 25x 等高倍单并遭遇大额亏损。</td>
+              </tr>
+              <tr>
+                <td>2025-12-12</td>
+                <td>凌晨 03:40 在币coin 发声休战并开启平台「合约冷静期」（2025-12-12 → 12-26，14 天内仅可平仓不可开新仓）。</td>
+              </tr>
+              <tr>
+                <td>2026-01-03</td>
+                <td>第 6 实盘币coin 概况页记录：累计发言 31 条，历史胜率 44.59%，月收益率 -84.15%。</td>
+              </tr>
+              <tr>
+                <td>2026-06-06 → 10-31</td>
+                <td>第 6 实盘后段关闭展示期间，资产分析页记录净亏 <strong>-$9,557,463.24</strong>（本人自述「关着实盘悄悄回撤了接近一千万刀」）。</td>
+              </tr>
+              <tr>
+                <td>2026-10-30 → 12-05</td>
+                <td>连续止损后重置账户，以 <strong>$26,179</strong> 开启第 7 实盘「第七次出发」：38 天完成 15 笔交易（14 盈 1 亏，胜率 93.33%），累计收益 <strong>$19,116,769</strong>（+73,023%），累计提现 <strong>$15,000,000</strong>，余额 $4,142,948 全现金收官。</td>
+              </tr>
+              <tr>
+                <td>2026-12-05 ~ 12-07</td>
+                <td>12-05 发布澄清帖并短暂开放实盘复盘；12-06 连发 4 组实盘详细交割单（含 41 条逐腿与 $37,622 手续费）；12-07 删除币coin 实盘记录并注销 OKX 实盘。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>三、本人补充发言原文（《老恶魔谈合约》之外）</h2>
+
+        <div class="quote-card">
+          <div class="quote-meta">
+            <span>2025-12-12 03:40</span>
+            <span>币coin 发言栏 · 一手原文</span>
+          </div>
+          <blockquote>玩不赢就赶紧跑，管不住手就冷静期。
+11月底之后，难度陡然增加，震荡行情太容易磨损本金了，也容易把心态搞崩。
+So，大哥们，月底见🙂</blockquote>
+          <div class="quote-note">
+            <strong>附同帖开启的平台规则（文字提取）：</strong>币coin「合约冷静期」2025/12/12 → 2025/12/26（平台功能时长 14 天，无法提前终止；期间已有仓位仅可减仓、平仓或调整保证金与杠杆，禁止增仓和开立新仓）。
+          </div>
+        </div>
+
+        <div class="quote-card">
+          <div class="quote-meta">
+            <span>2026-12-05</span>
+            <span>币coin 发言栏 &amp; OKX 星球 · 澄清帖完整原文</span>
+          </div>
+          <blockquote>澄清一下：
+10.31号在连续止损之后心态崩了，就把第六个实盘重置了。
+恰好账户剩下两万多刀，所以第七个实盘数据看起来如此夸张。
+其实在前面连续震荡和大涨的几个月里，我关着实盘悄悄回撤了接近一千万刀。
+
+我这打法想做起来，只能不断依赖试错去赌单边行情，对了狠狠拿住吃复利，错了只能挨打充值，所以要复制成功很有难度。
+
+我很认同「时势造英雄」这句话——作为纯裸k玩家，我的操盘技术绝对算不上牛逼，赚到钱的原因只不过因为行情确实来了，且我做到了以下几方面：
+首先学会如何去控制资金，让你一直有子弹活在这个市场里面，等到行情来。
+其次要学会怎么锻炼心态和定力，在单边行情真的来临之时，在市场趋势没有明显更改之时，拿住浮盈。
+最后，赚到钱且已提现之后，思考如何再次复制之前赚到钱的路径，不断循环即可。</blockquote>
+        </div>
+
+        <div class="quote-card">
+          <div class="quote-meta">
+            <span>2026-12-05 14:14</span>
+            <span>OKX 星球 · 实盘短暂开放说明</span>
+          </div>
+          <blockquote>实盘暂时打开了，要学习的可以去复盘，这个实盘太招摇了，估计过阵子我就删掉了</blockquote>
+        </div>
+
+        <div class="quote-card">
+          <div class="quote-meta">
+            <span>2026-12-06</span>
+            <span>OKX 星球 · 交割单评论区本人 2 条数据更正</span>
+          </div>
+          <blockquote>更正啊 ETH加仓了2500个 不是加7500个 刚看错了
+看操作记录 57444平了200个 59380补回平掉的200个</blockquote>
+          <div class="quote-note">
+            <strong>说明：</strong>第二条原话补全了 #3（11-23 BTC 空 10x）盘中一次 200 枚 BTC 先平后补的独立分腿，已完整录入交互式 K 线复盘站 v2 逐腿数据。
+          </div>
+        </div>
+
+        <div class="quote-card">
+          <div class="quote-meta">
+            <span>QQ 交流群</span>
+            <span>群公告原文</span>
+          </div>
+          <blockquote>老恶魔潜水中，绝不会带单，或者收你任何费用！</blockquote>
+        </div>
+
+        <h2>四、客观数据口径与常见误区纠偏</h2>
+        <ul class="fact-list">
+          <li><strong>「35 倍杠杆红线」仅在第 7 实盘成立：</strong>第 7 实盘 15 笔交易均未超过 35x（随资金增长从 35x 降至 5x），但第 5/6 实盘交割记录中实际出现过 50x / 66x 仓位。</li>
+          <li><strong>「93.33% 胜率」仅限第 7 实盘阶段样本：</strong>该数字统计的是 2026-10-30 至 12-05 的 15 笔交易（14 盈 1 亏）；第 6 实盘 2026-01-03 概况页历史胜率为 44.59%、月收益率 -84.15%。</li>
+          <li><strong>「14 天冷静期」属平台功能时长：</strong>老恶魔本人发言仅提及「管不住手就冷静期」，14 天为币coin 合约冷静期功能的固定时长。</li>
+          <li><strong>「实盘时间与均价」口径说明：</strong>15 笔开/平仓均价为仓位级多腿加权均价（10 笔完整逐腿重算与均价 0.00% 偏差）；币coin 申报时间与 OKX 成交时间存在 1–6 分钟口径差；15 笔中 10 笔有完整逐腿、3 笔仅部分腿、2 笔无逐腿数据，已在 K 线复盘站逐笔明示。</li>
+          <li><strong>《老恶魔谈合约》共六篇无第七篇：</strong>原文共六部分 9,555 字，定位为个人经验回顾而非教学，且全网无任何本人音视频访谈。</li>
+        </ul>
+      </section>
+
+      <!-- 模式 C：按需加载的 PDF 原件内嵌预览 -->
       <section class="pdf-preview-panel" id="pdfReader" aria-label="PDF 原件预览">
         <div class="pdf-tip-bar">
           <span>若微信或手机浏览器无法直接内嵌翻页，可点右侧新窗口打开，或切回「网页全文顺畅阅读」。</span>
@@ -1188,8 +1547,10 @@
   <script>
     (function () {
       var btnWeb = document.getElementById('btnWebMode');
+      var btnProfile = document.getElementById('btnProfileMode');
       var btnPdf = document.getElementById('btnPdfMode');
       var webReader = document.getElementById('webReader');
+      var profileReader = document.getElementById('profileReader');
       var pdfReader = document.getElementById('pdfReader');
       var tocRow = document.getElementById('tocRow');
       var pdfFrame = document.getElementById('pdfFrame');
@@ -1198,13 +1559,18 @@
       var pdfLoaded = false;
 
       function setMode(mode) {
+        var isWeb = mode === 'web';
+        var isProfile = mode === 'profile';
         var isPdf = mode === 'pdf';
-        btnWeb.classList.toggle('active', !isPdf);
-        btnWeb.setAttribute('aria-selected', String(!isPdf));
+        btnWeb.classList.toggle('active', isWeb);
+        btnWeb.setAttribute('aria-selected', String(isWeb));
+        btnProfile.classList.toggle('active', isProfile);
+        btnProfile.setAttribute('aria-selected', String(isProfile));
         btnPdf.classList.toggle('active', isPdf);
         btnPdf.setAttribute('aria-selected', String(isPdf));
-        webReader.style.display = isPdf ? 'none' : 'block';
-        tocRow.style.display = isPdf ? 'none' : 'flex';
+        webReader.style.display = isWeb ? 'block' : 'none';
+        tocRow.style.display = isWeb ? 'flex' : 'none';
+        profileReader.classList.toggle('active', isProfile);
         pdfReader.classList.toggle('active', isPdf);
         if (isPdf && !pdfLoaded) {
           pdfFrame.src = 'laoemo-contracts.pdf#view=FitH';
@@ -1213,7 +1579,9 @@
       }
 
       btnWeb.addEventListener('click', function () { setMode('web'); });
+      btnProfile.addEventListener('click', function () { setMode('profile'); });
       btnPdf.addEventListener('click', function () { setMode('pdf'); });
+      if (window.location.hash === '#profile') { setMode('profile'); }
 
       window.addEventListener('scroll', function () {
         var doc = document.documentElement;

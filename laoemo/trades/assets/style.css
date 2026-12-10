@@ -205,6 +205,13 @@ select{border:1.5px solid var(--accent);border-radius:7px;padding:4px 8px;backgr
 .mk.below::after{content:"";position:absolute;left:calc(50% + var(--ax, 0px));margin-left:-4px;bottom:100%;
   border:4px solid transparent;border-bottom-color:var(--c)}
 .mk.hl{z-index:5;outline:2px solid var(--ink);outline-offset:1px}
+/* 逐腿标记：比主买卖标签小一号，避免抢视觉重心 */
+.mk.leg{width:auto;min-width:34px;height:15px;padding:0 4px;font-size:9.5px;letter-spacing:-.2px;opacity:.92;z-index:1}
+.chip.leg{width:auto;padding:0 5px;font-size:9.5px;background:var(--down);color:#fff;
+  border-radius:4px;font-weight:700;letter-spacing:-.2px}
+.mk.leg.b{--c:var(--up);background:var(--c);color:#fff}
+.mk.leg.s{--c:var(--down);background:var(--c);color:#fff}
+.mk.leg.hollow{background:#fff;color:var(--c);box-shadow:0 0 0 1.2px var(--c) inset}
 .mk.pop{animation:pop .34s cubic-bezier(.2,1.5,.4,1)}
 @keyframes pop{from{opacity:0;transform:translateX(-50%) scale(.4)}
   to{opacity:1;transform:translateX(-50%) scale(1)}}
@@ -366,6 +373,40 @@ select{border:1.5px solid var(--accent);border-radius:7px;padding:4px 8px;backgr
 .left.solomode[data-solo="eth"] .chartbox.btc{display:none}
 .left.solomode .flash{left:auto;right:12px}
 .right.solomode .panel.pos{display:none}
+/* 单笔交割单与逐腿明细卡（位于右侧上方，绝不遮挡左侧 K 线图） */
+.solodetail{background:var(--yellow3);border-color:var(--accent);flex:0 0 auto;max-height:310px;
+  display:flex;flex-direction:column;overflow:hidden}
+.solodetail[hidden]{display:none}
+.sd-head{display:flex;align-items:center;gap:6px;font-weight:800;font-size:13.5px;
+  margin-bottom:6px;padding-bottom:5px;border-bottom:2px solid var(--yellow);flex:0 0 auto}
+.legwarn{font-size:10.5px;font-weight:700;color:#8A5A00;background:var(--yellow2);
+  border:1px solid var(--accent);border-radius:4px;padding:1px 6px;margin-left:auto;white-space:nowrap}
+.legok{font-size:10.5px;font-weight:700;color:var(--up-t);background:var(--upbg);
+  border:1px solid var(--upbd);border-radius:4px;padding:1px 6px;margin-left:auto;white-space:nowrap}
+.sd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 8px;
+  background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 8px;margin-bottom:6px;flex:0 0 auto}
+.sd-kv{min-width:0}
+.sd-kv label{display:block;font-size:11px;font-weight:600;color:var(--ink3);line-height:1.2}
+.sd-kv b{display:block;font-size:13px;font-weight:800;color:var(--ink);line-height:1.3;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sd-kv b.fee{color:var(--down-t)}
+.sd-legs-wrap{flex:1 1 auto;min-height:0;overflow:auto;background:#fff;border:1px solid var(--line);
+  border-radius:7px;padding:5px 8px}
+.sd-legs-wrap::-webkit-scrollbar{width:5px}
+.sd-legs-wrap::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}
+.sd-legs-h{font-size:11.5px;font-weight:800;color:var(--ink2);margin-bottom:4px;
+  display:flex;align-items:center;justify-content:space-between}
+.sd-leg{display:grid;grid-template-columns:86px 26px 1fr auto;gap:6px;align-items:center;
+  padding:2px 0;border-top:1px dashed var(--line2);font-size:12px;line-height:1.45;font-variant-numeric:tabular-nums}
+.sd-leg:first-of-type{border-top:0}
+.sd-leg .tm{color:var(--ink3);font-weight:600;white-space:nowrap}
+.sd-leg .ac{text-align:center;font-size:11px;font-weight:800;border-radius:3px;padding:0 3px;color:#fff}
+.sd-leg .ac.b{background:var(--up)} .sd-leg .ac.s{background:var(--down)}
+.sd-leg .ac.hollow{background:#fff;color:var(--c);box-shadow:0 0 0 1.2px var(--c) inset}
+.sd-leg .ac.b.hollow{--c:var(--up)} .sd-leg .ac.s.hollow{--c:var(--down)}
+.sd-leg .sz{font-weight:800;text-align:right;color:var(--ink)}
+.sd-leg .px{font-weight:700;color:var(--ink2);white-space:nowrap}
+.sd-empty{font-size:12px;color:var(--ink3);padding:4px 0;text-align:center}
 .mk.wide{width:auto;min-width:26px;height:20px;padding:0 7px;font-size:11.5px;
   border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.16)}
 .mk.wide.hollow{box-shadow:0 0 0 2px var(--c) inset,0 1px 4px rgba(0,0,0,.16)}
@@ -388,6 +429,7 @@ select{border:1.5px solid var(--accent);border-radius:7px;padding:4px 8px;backgr
   .acct-nums{flex:0 0 auto;border-right:0;border-bottom:1px solid var(--line)}
   .acct-curve{flex:0 0 220px}
   .pos{max-height:none}
+  .solodetail{max-height:none}
   .panel.grow{flex:0 0 auto}
   .trades{flex:0 0 auto;overflow:visible}
   .top-left{flex:1 1 100%;flex-wrap:wrap;gap:8px 10px}
