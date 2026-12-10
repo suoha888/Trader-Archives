@@ -15,6 +15,10 @@ const TZ = 8 * 3600 * 1000;
 const $ = (id) => document.getElementById(id);
 const BARS = { '15m': 900000, '30m': 1800000, '1H': 3600000, '4H': 14400000 };
 const WINDOW = { '15m': 320, '30m': 240, '1H': 150, '4H': 90 };
+// 单笔实盘演练：按周期自适应的开仓前酝酿根数、平仓后验证根数与特写同屏柱数
+const SOLO_PRE  = { '4H': 8, '1H': 16, '30m': 20, '15m': 24 };
+const SOLO_POST = { '4H': 6, '1H': 10, '30m': 12, '15m': 16 };
+const SOLO_WIN  = { '4H': 48, '1H': 72, '30m': 84, '15m': 96 };
 const CONF = { exact: '精确', reported: '有据', inferred: '推断', inferred_same_hour: '同小时' };
 const CH = 15, CW = 26;            // 图上 B/S 标记的尺寸（碰撞避让用）
 const MIN_BAR_PX = 0.5;            // lightweight-charts 的 K 线最小间距，无法突破
@@ -617,7 +621,7 @@ function syncRsiRanges() {
   for (const ck of ['btc', 'eth']) {
     if (!charts[ck] || !rsiCharts[ck]) continue;
     try {
-      const ro = view === 'all' ? (focus ? 4 : 0) : 8;
+      const ro = view === 'all' ? (focus ? 4 : 0) : (focusT ? 10 : 8);
       rsiCharts[ck].timeScale().applyOptions({ rightOffset: ro });
       const r = charts[ck].timeScale().getVisibleLogicalRange();
       if (r) {
@@ -769,14 +773,17 @@ function mkLeg(t, lg, ms) {
 
 function buildMarkers(curMs) {
   markers = { 'BTC-USDT-SWAP': [], 'ETH-USDT-SWAP': [] };
-  // 单笔回溯：只标这一笔的买点与卖点 + 它的全部逐腿（不随时间隐藏）
+  // 单笔回溯：全景看全段；实时演练（view === 'play'）无剧透按时间逐一揭晓开仓/逐腿/平仓
   if (focusT) {
     const t = focusT;
-    markers[t.inst].push(mkMarker(t, false, snap(t.open_ts)));
-    if (t.close_ts != null) markers[t.inst].push(mkMarker(t, true, snap(t.close_ts)));
+    const rev = view === 'play';
+    const oc = snap(t.open_ts), cc = t.close_ts != null ? snap(t.close_ts) : null;
+    if (!rev || oc <= curMs) markers[t.inst].push(mkMarker(t, false, oc));
+    if (cc != null && (!rev || cc <= curMs)) markers[t.inst].push(mkMarker(t, true, cc));
     for (const lg of (t.legs || [])) {
       if (lg.ts == null) continue;
-      markers[t.inst].push(mkLeg(t, lg, snap(lg.ts)));
+      const ls = snap(lg.ts);
+      if (!rev || ls <= curMs) markers[t.inst].push(mkLeg(t, lg, ls));
     }
     return;
   }
@@ -975,14 +982,18 @@ function render() {
       }) });
     }
   }
-  // 单笔回溯：同时画开仓价实线与平仓价虚线，价差一目了然
+  // 单笔回溯：全景同时画开/平仓线；实盘演练按时间无剧透依次出现
   if (focusT) {
     const s = focusT.inst === 'BTC-USDT-SWAP' ? series.btc : series.eth;
-    priceLines.push({ series: s, line: s.createPriceLine({
-      price: focusT.open_px, color: focusT.side === 'short' ? '#D9383A' : '#0A8F5B',
-      lineWidth: 2, lineStyle: 0, axisLabelVisible: true, title: '开仓',
-    }) });
-    if (focusT.close_px != null) {
+    const rev = view === 'play';
+    const oc = snap(focusT.open_ts), cc = focusT.close_ts != null ? snap(focusT.close_ts) : null;
+    if (!rev || oc <= curMs) {
+      priceLines.push({ series: s, line: s.createPriceLine({
+        price: focusT.open_px, color: focusT.side === 'short' ? '#D9383A' : '#0A8F5B',
+        lineWidth: 2, lineStyle: 0, axisLabelVisible: true, title: '开仓',
+      }) });
+    }
+    if (focusT.close_px != null && (!rev || (cc != null && cc <= curMs))) {
       priceLines.push({ series: s, line: s.createPriceLine({
         price: focusT.close_px, color: focusT.realized >= 0 ? '#0A8F5B' : '#D9383A',
         lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '平仓',
@@ -995,6 +1006,7 @@ function render() {
   renderNowLine();
   renderMarkers();
   renderAiLayer();
+  updateSoloBarState(curMs);
 
   // 锚点落在「当前这根 K 线之内」即算已生效。
   // 若按 a.ts <= curMs 判，4H 末根 12-06 00:00 永远看不到 01:00 的提现锚点。
@@ -1130,8 +1142,10 @@ function applyView() {
           c.timeScale().fitContent();
         }
       } else {
-        // 实时播放：固定柱宽，最新一根稳定停在右侧第 8 根处
-        c.timeScale().applyOptions({ barSpacing: Math.max(2.5, w / WINDOW[bar]), rightOffset: 8 });
+        // 实时播放：单笔演练用特写视野（~72根宽、右留10根），全局回放用宽视野
+        const winBars = focusT ? (SOLO_WIN[bar] || 72) : WINDOW[bar];
+        const ro = focusT ? 10 : 8;
+        c.timeScale().applyOptions({ barSpacing: Math.max(focusT ? 4 : 2.5, w / winBars), rightOffset: ro });
         c.timeScale().scrollToRealTime();
       }
     } catch (e) {}
@@ -1160,8 +1174,10 @@ function updateDensityNote() {
 
 function updateModeHint() {
   if (focusT) {
-    $('modehint').textContent = '单笔回溯：只显示 #' + focusT.id +
-      ' 的买点、卖点与总盈利；点「全览」或 ✕ 退出';
+    const pre = SOLO_PRE[bar] || 16;
+    $('modehint').textContent = view === 'play'
+      ? '单笔实盘演练 #' + focusT.id + '：从开仓前 ' + pre + ' 根(' + bar + ')无剧透逐根推进；点「看全段」恢复完整图'
+      : '单笔回溯 #' + focusT.id + '：点「▶ 演练本单」可从开仓前 ' + pre + ' 根重演开平仓全过程';
     return;
   }
   const n = document.querySelectorAll('.mk:not(.leg)').length;
@@ -1177,14 +1193,20 @@ function recomputeFocus() {
   const t = focusT;
   const a = idxOfMs(snap(t.open_ts));
   const b = t.close_ts != null ? idxOfMs(snap(t.close_ts)) : timeline.length - 1;
-  // 短单至少留出左右各 24 根上下文，避免屏幕里只剩十几根粗柱子
+  // 短单静态全景至少留出左右各 24 根上下文；实时演练按周期自适应前置/后置根数
   const pad = Math.max(24, Math.round((b - a) * 0.38));
+  const pre = SOLO_PRE[bar] || 16;
+  const post = SOLO_POST[bar] || 10;
   focus = {
     id: t.id,
+    openIdx: a,
+    closeIdx: b,
+    preBars: pre,
+    postBars: post,
     zoomFrom: Math.max(0, a - pad),
     zoomTo: Math.min(timeline.length - 1, b + pad),
-    playFrom: a,
-    playTo: Math.min(timeline.length - 1, b + pad),
+    playFrom: Math.max(0, a - pre),
+    playTo: Math.min(timeline.length - 1, b + post),
   };
   range = { from: focus.playFrom, to: focus.playTo };
 }
@@ -1257,9 +1279,12 @@ function renderAiLayer() {
       h += '<div class="ai-slline" style="top:' + y.toFixed(1) + 'px"><span class="ai-sltag" style="top:' +
            tagTopRel.toFixed(1) + 'px">' + ln.label + '</span></div>';
     }
-    // 3. 关键裸 K 形态引导气泡（带 SVG 引导虚线 + 锚点圆点，自动避让标记/左侧色带/底部成交量）
+    // 3. 关键裸 K 形态引导气泡（单笔实盘演练时无剧透按时间逐一浮现）
     let svgLines = '';
+    const soloPlay = !!(focusT && view === 'play');
+    const curMs = timeline[idx];
     for (const co of (rev.callouts || [])) {
+      if (soloPlay && snap(co.ts) > curMs) continue;
       let ax = null, ay = null;
       try { ax = c.timeScale().timeToCoordinate(toSec(snap(co.ts))); } catch (e) {}
       try { ay = s.priceToCoordinate(co.px); } catch (e) {}
@@ -1311,6 +1336,10 @@ function switchBar(targetBar) {
   idx = idxOfMs(anchorMs != null ? anchorMs : curMs);
   anchorMs = anchorMs != null ? anchorMs : curMs;
   recomputeFocus();
+  if (focusT && focus && view === 'play') {
+    idx = Math.max(focus.playFrom, Math.min(focus.playTo, idx));
+    anchorMs = timeline[idx];
+  }
   buildSeekMarks();
   $('bar-label').textContent = targetBar;
   $('bar-label2').textContent = targetBar;
@@ -1455,31 +1484,150 @@ function applySolo() {
         '<div class="solo-id">' +
           '<span class="coin">' + logoHtml(t.inst) + '</span>' +
           '<b>#' + t.id + '</b>' +
-          '<span>' + t.inst.replace('-USDT-SWAP', 'USDT') + '</span>' +
-          '<span class="side ' + t.side + '">' + (t.side === 'short' ? '做空' : '做多') + '</span>' +
+          '<span>' + t.inst.replace('-USDT-SWAP', '') + '</span>' +
+          '<span class="side ' + t.side + '">' + (t.side === 'short' ? '空' : '多') + '</span>' +
           '<span class="lev">' + t.lev + '</span>' +
-          '<span class="qty">' + (t.qty ? t.qty.toLocaleString() + ' 张' : '数量未披露') + '</span>' +
+          '<span class="qty">' + (t.qty ? t.qty.toLocaleString() + '张' : '量未披露') + '</span>' +
           '<span class="conf ' + t.close_conf + '">' + (CONF[t.close_conf] || t.close_conf) + '</span>' +
         '</div>' +
         '<div class="solo-pts">' +
-          '<span class="solo-pt"><span class="k">' + (ob ? '买开' : '卖开') + '</span>' +
-            '<span class="v">' + fmtMD(t.open_ts) + ' @ ' + fmtPx(t.open_px) + '</span></span>' +
+          '<span class="solo-pt"><span class="k">开</span>' +
+            '<span class="v">' + fmtMD(t.open_ts) + ' @' + fmtPx(t.open_px) + '</span></span>' +
           (t.close_ts != null
-            ? '<span class="solo-pt"><span class="k">' + (cb ? '买平' : '卖平') + '</span>' +
-              '<span class="v">' + fmtMD(t.close_ts) + ' @ ' + fmtPx(t.close_px) + '</span></span>'
-            : '<span class="solo-pt"><span class="k">平仓</span><span class="v">待考</span></span>') +
+            ? '<span class="solo-pt"><span class="k">平</span>' +
+              '<span class="v">' + fmtMD(t.close_ts) + ' @' + fmtPx(t.close_px) + '</span></span>'
+            : '<span class="solo-pt"><span class="k">平</span><span class="v">待考</span></span>') +
         '</div>' +
-        '<div class="solo-pnl ' + (t.realized >= 0 ? 'up' : 'down') + '">' +
+        '<div class="solo-pnl ' + (t.realized >= 0 ? 'up' : 'down') + '" id="solo-pnl">' +
           '<span class="k">盈利</span><b>' + fmtUSD(t.realized) + '</b>' +
           '<span class="p">' + fmtPct(roiOf(t)) + '</span>' +
         '</div>' +
-        '<button class="solo-x" id="solo-close" title="返回全景双图">✕ 返回全景</button>';
+        '<div class="solo-acts">' +
+          '<button class="solo-play" id="solo-play" title="从开仓前自动预留 K 线开始无剧透实盘演练">▶ 演练本单</button>' +
+          '<button class="solo-x" id="solo-full" hidden title="退出实时演练，查看本单完整 K 线">▦ 全段</button>' +
+          '<button class="solo-x" id="solo-close" title="返回全景双图">✕ 全景</button>' +
+        '</div>';
+      const playBtn = $('solo-play');
+      if (playBtn) playBtn.onclick = () => {
+        if (view === 'play' && playing) { stop(); updateSoloBarState(timeline[idx]); }
+        else startSoloReplay();
+      };
+      const fullBtn = $('solo-full');
+      if (fullBtn) fullBtn.onclick = () => exitSoloReplay();
       const closeBtn = $('solo-close');
-      if (closeBtn) closeBtn.onclick = () => { clearFocus(); buildSeekMarks(); render(); applyView(); };
+      if (closeBtn) closeBtn.onclick = () => { stop(); clearFocus(); buildSeekMarks(); render(); applyView(); };
+      updateSoloBarState(timeline[idx]);
     }
   }
   renderSoloDetail(t);
   fitCharts();      // 隐藏/恢复图表后尺寸会变，必须重新量一次
+}
+
+/* 同步单笔顶部栏状态：实时浮盈 / 开仓倒计时 / 演练按钮文案 */
+function updateSoloBarState(curMs) {
+  if (!focusT || !focus) return;
+  const pnlEl = $('solo-pnl');
+  const playBtn = $('solo-play');
+  const fullBtn = $('solo-full');
+  const soloPlay = view === 'play';
+  if (fullBtn) fullBtn.hidden = !soloPlay;
+  if (playBtn) {
+    playBtn.classList.toggle('playing', soloPlay && playing);
+    if (!soloPlay) playBtn.textContent = '▶ 演练本单';
+    else if (playing) playBtn.textContent = '⏸ 暂停';
+    else if (idx >= focus.playTo) playBtn.textContent = '↺ 重播本单';
+    else playBtn.textContent = '▶ 继续';
+  }
+  if (!pnlEl) return;
+  const t = focusT;
+  if (!soloPlay) {
+    pnlEl.className = 'solo-pnl ' + (t.realized >= 0 ? 'up' : 'down');
+    pnlEl.innerHTML = '<span class="k">盈利</span><b>' + fmtUSD(t.realized) + '</b><span class="p">' + fmtPct(roiOf(t)) + '</span>';
+    return;
+  }
+  const oc = snap(t.open_ts), cc = t.close_ts != null ? snap(t.close_ts) : null;
+  if (curMs < oc) {
+    const left = Math.max(1, focus.openIdx - idx);
+    pnlEl.className = 'solo-pnl pre';
+    pnlEl.innerHTML = '<span class="k">开仓铺垫</span><b class="pre">距开仓 ' + left + ' 根</b>';
+  } else if (cc == null || curMs < cc) {
+    const c = candleAt(t.inst, curMs);
+    const mark = c ? c[4] : t.open_px;
+    const lev = parseFloat(t.lev) || 1;
+    // 若有完整逐腿记录，按截至当前 K 线的真实持仓数量与加权开仓均价算实时浮盈，避免多腿/做T单初期失真
+    let curQty = t.qty || 0, avgPx = t.open_px, partRealized = 0;
+    if (t.legs_status === 'complete' && t.legs && t.legs.length) {
+      let q = 0, cost = 0, real = 0;
+      for (const lg of t.legs) {
+        if (lg.ts == null || snap(lg.ts) > curMs) continue;
+        if (lg.side === 'open') {
+          cost += lg.size * lg.px;
+          q += lg.size;
+        } else if (q > 0) {
+          const a = cost / q;
+          const dq = Math.min(q, lg.size);
+          real += (t.side === 'short' ? (a - lg.px) : (lg.px - a)) * dq;
+          q -= dq;
+          cost = q > 0 ? a * q : 0;
+        }
+      }
+      if (q > 0) { curQty = q; avgPx = cost / q; partRealized = real; }
+    }
+    const diff = t.side === 'short' ? (avgPx - mark) : (mark - avgPx);
+    const upnl = curQty ? (diff * curQty + partRealized) : 0;
+    const margin = curQty ? (avgPx * curQty / lev) : 0;
+    const pct = margin > 0 ? (upnl / margin * 100) : ((diff / avgPx) * lev * 100);
+    const cls = (curQty ? upnl : diff) > 0 ? 'up' : ((curQty ? upnl : diff) < 0 ? 'down' : '');
+    if (curQty) {
+      pnlEl.className = 'solo-pnl ' + cls;
+      pnlEl.innerHTML = '<span class="k">实时浮盈</span><b>' + fmtUSD(upnl) + '</b><span class="p">' + fmtPct(pct) + '</span>';
+    } else {
+      pnlEl.className = 'solo-pnl ' + cls;
+      pnlEl.innerHTML = '<span class="k">持仓中</span><b>' + fmtPct(pct) + '</b>';
+    }
+  } else {
+    pnlEl.className = 'solo-pnl ' + (t.realized >= 0 ? 'up' : 'down');
+    pnlEl.innerHTML = '<span class="k">已落袋</span><b>' + fmtUSD(t.realized) + '</b><span class="p">' + fmtPct(roiOf(t)) + '</span>';
+  }
+}
+
+/* 启动/继续/重播单笔实盘演练（从开仓前 N 根自适应起跑，无剧透推进） */
+function startSoloReplay() {
+  if (!focusT || !focus) return;
+  const freshStart = view !== 'play' || idx < focus.playFrom || idx >= focus.playTo;
+  if (view !== 'play') {
+    view = 'play';
+    document.querySelectorAll('.viewbtn').forEach((x) =>
+      x.classList.toggle('on', x.dataset.view === 'play'));
+  }
+  if (freshStart) {
+    idx = focus.playFrom;
+    anchorMs = timeline[idx];
+    dataKey = '';
+    seenMk.clear();
+    fired.clear();
+  }
+  render();
+  applyView();
+  play();
+  updateSoloBarState(timeline[idx]);
+}
+
+/* 退出单笔演练，回到本单完整静态复盘视图 */
+function exitSoloReplay() {
+  if (!focusT || !focus) return;
+  stop();
+  view = 'all';
+  document.querySelectorAll('.viewbtn').forEach((x) =>
+    x.classList.toggle('on', x.dataset.view === 'all'));
+  idx = focus.openIdx;
+  anchorMs = timeline[idx];
+  dataKey = '';
+  seenMk.clear();
+  fired.clear();
+  render();
+  applyView();
+  requestAnimationFrame(() => { fitCharts(); applyView(); syncRsiRanges(); renderMarkers(); renderNowLine(); renderAiLayer(); });
 }
 
 function updateFocusChip() {
@@ -1512,7 +1660,7 @@ function jumpToTrade(t) {
   focusT = t;
   soloTab = (AI && AI.reviews && AI.reviews[String(t.id)]) ? 'ai' : 'legs';
   recomputeFocus();
-  idx = focus.playFrom;
+  idx = focus.openIdx;
   anchorMs = timeline[idx];
   fired.clear();
   updateFocusChip();
@@ -1538,9 +1686,10 @@ function step() {
   if (view === 'play') applyView();
 }
 
-/* 回放推进到 ms 时，触发该时刻的开/平仓音效 */
+/* 回放推进到 ms 时，触发该时刻的开/平仓音效（单笔演练时仅触发本单，避免串音） */
 function fireSoundsAt(ms) {
-  for (const t of T.trades) {
+  const list = focusT ? [focusT] : T.trades;
+  for (const t of list) {
     const oc = snap(t.open_ts), cc = t.close_ts != null ? snap(t.close_ts) : null;
     if (oc === ms && !fired.has('o' + t.id)) {
       fired.add('o' + t.id);
@@ -1591,6 +1740,7 @@ function stop() {
   if (timer) { clearInterval(timer); timer = null; }
   $('btn-play').textContent = '▶ 播放';
   $('live-dot').classList.remove('on');
+  if (focusT) updateSoloBarState(timeline[idx]);
 }
 function seekToIdx(i) {
   idx = Math.max(0, Math.min(i, timeline.length - 1));
@@ -1792,7 +1942,11 @@ async function boot() {
     '账户权益未扣提现：币coin 快照里的「累计提现」是时点累计值而非提现事件，' +
     '提现发生在哪一刻无从得知，硬扣会让权益在 11-23 跌成负数。';
 
-  $('btn-play').onclick = () => playing ? stop() : play();
+  $('btn-play').onclick = () => {
+    if (playing) { stop(); return; }
+    if (focusT && view === 'all') { startSoloReplay(); return; }
+    play();
+  };
   $('btn-reset').onclick = () => {
     stop(); clearFocus(); idx = 0; anchorMs = timeline[0];
     fired.clear(); seenMk.clear();
@@ -1813,6 +1967,10 @@ async function boot() {
   document.querySelectorAll('.viewbtn').forEach((b) => {
     b.onclick = () => {
       if (view === b.dataset.view) return;
+      if (focusT) {
+        if (b.dataset.view === 'play') { startSoloReplay(); return; }
+        else { exitSoloReplay(); return; }
+      }
       view = b.dataset.view;
       document.querySelectorAll('.viewbtn').forEach((x) => x.classList.toggle('on', x === b));
       dataKey = ''; seenMk.clear();
@@ -1851,7 +2009,7 @@ async function boot() {
     get focus() { return focus; },
     get showLegs() { return showLegs; },
     get indOn() { return Object.assign({}, indOn); },
-    toggleInd, LWC_IND,
+    toggleInd, startSoloReplay, exitSoloReplay, LWC_IND,
     T, K, charts, series, rsiCharts, rsiSeries, getIdx: () => idx, seekToIdx, play, stop, setBar, render, applyView,
     toSec, fromSec, tickLabel,
     get eqSeries() { return eqSeries; }, get eqRange() { return eqRange; }, eqStats,
