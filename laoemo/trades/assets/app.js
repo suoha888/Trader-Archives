@@ -46,9 +46,13 @@ const fmtMD = (ms) => {
          pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes());
 };
 
-let K = null, T = null, V = null, AI = null;
-let LWC = {}, LWC_VOL = {};         // 预转好的 lightweight-charts K 线与成交量数据
+let K = null, T = null, V = null, AI = null, W = null;
+let LWC = {}, LWC_VOL = {}, LWC_IND = {}; // 预转好的 K 线、OKX 成交量与 EMA/RSI 指标数据
 let charts = {}, series = {}, volSeries = {}, priceLines = [];
+let emaSeries = { btc: {}, eth: {} }, rsiCharts = {}, rsiSeries = {};
+let indOn = { vol: true, ema: false, rsi: false }; // 指标开关：精简裸 K 三件套
+const hoverMs = { btc: null, eth: null };          // 鼠标悬停所在 K 线时间戳
+const syncingRsi = { btc: false, eth: false };     // 主图与 RSI 副图双向同步防递归锁
 let showAiOverlay = true;           // 单笔回溯时是否在图上画 AI 支撑阻力带与关键形态标注
 let soloTab = 'ai';                 // 右侧单笔面板当前页签：'ai' | 'legs'
 let bar = '1H';
@@ -159,11 +163,33 @@ function syncOverlay() {
 function fitCharts() {
   for (const key of ['btc', 'eth']) {
     const el = $('chart-' + key);
-    if (!el || !charts[key]) continue;
-    const w = el.clientWidth, h = el.clientHeight;
-    if (w > 0 && h > 0) { try { charts[key].resize(w, h); } catch (e) {} }
+    if (el && charts[key]) {
+      const w = el.clientWidth, h = el.clientHeight;
+      if (w > 0 && h > 0) { try { charts[key].resize(w, h); } catch (e) {} }
+    }
+    const rel = $('rsi-' + key);
+    if (rel && rsiCharts[key] && indOn.rsi) {
+      const rw = rel.clientWidth, rh = rel.clientHeight;
+      if (rw > 0 && rh > 0) { try { rsiCharts[key].resize(rw, rh); } catch (e) {} }
+    }
   }
   syncOverlay();
+}
+
+function mkRsiChart(el) {
+  return LightweightCharts.createChart(el, {
+    width: el.clientWidth || 900,
+    height: el.clientHeight || 64,
+    layout: { background: { type: 'solid', color: '#FFFFFF' }, textColor: '#5C5234', fontSize: 10 },
+    grid: { vertLines: { color: '#F8F1D2' }, horzLines: { color: '#FBF6E2' } },
+    rightPriceScale: { borderColor: '#EFE2B4', minimumWidth: 70, scaleMargins: { top: 0.1, bottom: 0.1 } },
+    timeScale: { visible: false, borderColor: '#EFE2B4', rightOffset: 0 },
+    localization: {
+      timeFormatter: (t) => fmtT(fromSec(t)),
+      priceFormatter: (p) => p.toFixed(1),
+    },
+    crosshair: { mode: LightweightCharts.CrosshairMode.Normal },
+  });
 }
 
 function initCharts() {
@@ -185,20 +211,104 @@ function initCharts() {
   volSeries.eth = charts.eth.addHistogramSeries(vsOpts);
   volSeries.btc.priceScale().applyOptions({ scaleMargins: { top: 0.79, bottom: 0 } });
   volSeries.eth.priceScale().applyOptions({ scaleMargins: { top: 0.79, bottom: 0 } });
+
+  const emaCfg = [
+    ['e20', '#2563EB', 1.4],
+    ['e60', '#D97706', 1.4],
+    ['e200', '#7C3AED', 1.6],
+  ];
+  for (const key of ['btc', 'eth']) {
+    emaSeries[key] = {};
+    for (const [id, color, lineWidth] of emaCfg) {
+      emaSeries[key][id] = charts[key].addLineSeries({
+        color, lineWidth, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: true,
+      });
+    }
+    rsiCharts[key] = mkRsiChart($('rsi-' + key));
+    rsiSeries[key] = rsiCharts[key].addLineSeries({
+      color: '#7C3AED', lineWidth: 1.5, priceLineVisible: false, lastValueVisible: true,
+      autoscaleInfoProvider: () => ({ priceRange: { minValue: 5, maxValue: 95 } }),
+    });
+    rsiSeries[key].createPriceLine({ price: 70, color: 'rgba(217,56,58,.58)', lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '' });
+    rsiSeries[key].createPriceLine({ price: 30, color: 'rgba(10,143,91,.58)', lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '' });
+    // 主图与 RSI 副图时间轴双向同步
+    charts[key].timeScale().subscribeVisibleLogicalRangeChange((r) => {
+      if (!r || !indOn.rsi || syncingRsi[key]) return;
+      syncingRsi[key] = true;
+      try { rsiCharts[key].timeScale().setVisibleLogicalRange(r); } catch (e) {}
+      syncingRsi[key] = false;
+    });
+    rsiCharts[key].timeScale().subscribeVisibleLogicalRangeChange((r) => {
+      if (!r || !indOn.rsi || syncingRsi[key]) return;
+      syncingRsi[key] = true;
+      try { charts[key].timeScale().setVisibleLogicalRange(r); } catch (e) {}
+      syncingRsi[key] = false;
+    });
+  }
 }
 
-/* 预转换每个周期/标的的数据（含真实 OKX 成交量与 ≥1.5×均量放量着色），避免回放时逐帧构造对象 */
+/* 标准 EMA（含 OKX 前置历史收盘价预热，确保从第 0 根起零冷启动） */
+function calcEMA(pre, closes, n) {
+  const all = pre.concat(closes);
+  const offset = pre.length;
+  const out = new Array(closes.length);
+  const k = 2 / (n + 1);
+  let ema = null;
+  if (all.length >= n) {
+    let sum = 0;
+    for (let i = 0; i < n; i++) sum += all[i];
+    ema = sum / n;
+    for (let i = n; i < all.length; i++) {
+      ema = all[i] * k + ema * (1 - k);
+      if (i >= offset) out[i - offset] = ema;
+    }
+    if (n - 1 >= offset) out[n - 1 - offset] = sum / n;
+  }
+  return out;
+}
+
+/* 标准 Wilder RSI(14)（与 OKX / TradingView RMA 口径一致，含历史预热） */
+function calcRSI(pre, closes, n) {
+  const all = pre.concat(closes);
+  const offset = pre.length;
+  const out = new Array(closes.length);
+  if (all.length <= n) return out;
+  let gSum = 0, lSum = 0;
+  for (let i = 1; i <= n; i++) {
+    const d = all[i] - all[i - 1];
+    if (d > 0) gSum += d; else lSum -= d;
+  }
+  let ag = gSum / n, al = lSum / n;
+  const toRsi = (g, l) => l === 0 ? 100 : 100 - 100 / (1 + g / l);
+  if (n >= offset) out[n - offset] = toRsi(ag, al);
+  for (let i = n + 1; i < all.length; i++) {
+    const d = all[i] - all[i - 1];
+    const g = d > 0 ? d : 0;
+    const l = d < 0 ? -d : 0;
+    ag = (ag * (n - 1) + g) / n;
+    al = (al * (n - 1) + l) / n;
+    if (i >= offset) out[i - offset] = toRsi(ag, al);
+  }
+  return out;
+}
+
+/* 预转换每个周期/标的的数据（含 OKX 真实 USDT 成交量与历史预热 EMA/RSI），避免回放时逐帧构造对象 */
 function prepLWC() {
   LWC = {};
   LWC_VOL = {};
+  LWC_IND = {};
   for (const b in BARS) {
     LWC[b] = {};
     LWC_VOL[b] = {};
+    LWC_IND[b] = {};
     for (const inst in K.klines[b]) {
       const karr = K.klines[b][inst];
       const varr = V && V.volumes && V.volumes[b] ? V.volumes[b][inst] : null;
-      LWC[b][inst] = karr.map((k) => ({
-        time: toSec(k[0]), open: k[1], high: k[2], low: k[3], close: k[4],
+      const pre = (W && W.closes && W.closes[b] && W.closes[b][inst]) ? W.closes[b][inst] : [];
+      const closes = karr.map((k) => k[4]);
+      const times = karr.map((k) => toSec(k[0]));
+      LWC[b][inst] = karr.map((k, i) => ({
+        time: times[i], open: k[1], high: k[2], low: k[3], close: k[4],
       }));
       if (varr) {
         LWC_VOL[b][inst] = karr.map((k, i) => {
@@ -211,32 +321,115 @@ function prepLWC() {
           const col = up
             ? (surge ? 'rgba(10,143,91,0.78)' : 'rgba(10,143,91,0.36)')
             : (surge ? 'rgba(217,56,58,0.78)' : 'rgba(217,56,58,0.36)');
-          return { time: toSec(k[0]), value: val, color: col };
+          return { time: times[i], value: val, color: col };
         });
       }
+      const r20 = calcEMA(pre, closes, 20);
+      const r60 = calcEMA(pre, closes, 60);
+      const r200 = calcEMA(pre, closes, 200);
+      const rRsi = calcRSI(pre, closes, 14);
+      const toPts = (arr) => {
+        const pts = [];
+        for (let i = 0; i < arr.length; i++) {
+          if (arr[i] != null && isFinite(arr[i])) pts.push({ time: times[i], value: arr[i] });
+        }
+        return pts;
+      };
+      LWC_IND[b][inst] = {
+        e20: toPts(r20), e60: toPts(r60), e200: toPts(r200), rsi: toPts(rRsi),
+        raw: { e20: r20, e60: r60, e200: r200, rsi: rRsi },
+      };
     }
   }
 }
 
-function volAt(inst, ms) {
-  if (!V || !V.volumes || !V.volumes[bar] || !V.volumes[bar][inst]) return null;
+/* 格式化 OKX 真实 USDT 成交额（原始单位：$M 百万 USDT） */
+function fmtVolUSDT(vM) {
+  if (vM == null || !isFinite(vM)) return '—';
+  if (vM >= 100) return (vM / 100).toFixed(2) + '亿 USDT';
+  if (vM >= 1) return Math.round(vM * 100).toLocaleString('en-US') + '万 USDT';
+  return Math.round(vM * 1e6).toLocaleString('en-US') + ' USDT';
+}
+
+function barIdxAt(inst, ms) {
   const arr = K.klines[bar][inst];
-  const varr = V.volumes[bar][inst];
   const step = BARS[bar];
   let lo = 0, hi = arr.length - 1;
   while (lo <= hi) {
     const m = (lo + hi) >> 1;
     if (arr[m][0] + step <= ms) lo = m + 1;
     else if (arr[m][0] > ms) hi = m - 1;
-    else {
-      let sum = 0, cnt = 0;
-      for (let j = Math.max(0, m - 19); j <= m; j++) { sum += (varr[j] || 0); cnt++; }
-      const v = varr[m] || 0;
-      const r = cnt && sum > 0 ? v / (sum / cnt) : 1;
-      return { v: v, r: r };
+    else return m;
+  }
+  return -1;
+}
+
+function volAt(inst, ms) {
+  if (!V || !V.volumes || !V.volumes[bar] || !V.volumes[bar][inst]) return null;
+  const m = barIdxAt(inst, ms);
+  if (m < 0) return null;
+  const varr = V.volumes[bar][inst];
+  let sum = 0, cnt = 0;
+  for (let j = Math.max(0, m - 19); j <= m; j++) { sum += (varr[j] || 0); cnt++; }
+  const v = varr[m] || 0;
+  const r = cnt && sum > 0 ? v / (sum / cnt) : 1;
+  return { v: v, r: r };
+}
+
+function indAt(inst, ms) {
+  const rec = LWC_IND[bar] && LWC_IND[bar][inst];
+  if (!rec) return null;
+  const m = barIdxAt(inst, ms);
+  if (m < 0) return null;
+  return { e20: rec.raw.e20[m], e60: rec.raw.e60[m], e200: rec.raw.e200[m], rsi: rec.raw.rsi[m] };
+}
+
+/* 更新顶部行情/成交额/指标实时读数（支持悬停指定 K 线或回退到当前回放时刻） */
+function updateHeaderReadout(key, inst, ms, isHover) {
+  const c = candleAt(inst, ms);
+  const lbl = $(key + '-px-lbl');
+  const pxEl = $(key + '-px');
+  const vEl = $(key + '-vol');
+  const iEl = $(key + '-ind');
+  const rLbl = $('rsi-lbl-' + key);
+  if (lbl) lbl.textContent = isHover ? fmtMD(ms) : '最新';
+  if (pxEl) pxEl.textContent = c ? fmtPx(c[4]) : '—';
+  const vb = volAt(inst, ms);
+  if (vEl) {
+    if (vb) {
+      vEl.textContent = '成交额 ' + fmtVolUSDT(vb.v) + ' (' + vb.r.toFixed(2) + '×)';
+      vEl.classList.toggle('surge', vb.r >= 1.5);
+      vEl.title = 'OKX 实测 USDT 成交额 $' + (vb.v * 1e6).toLocaleString('en-US', { maximumFractionDigits: 0 }) +
+                  ' USDT（相对20周期均量 ' + vb.r.toFixed(2) + '×）';
+    } else {
+      vEl.textContent = '';
+      vEl.classList.remove('surge');
     }
   }
-  return null;
+  const ind = indAt(inst, ms);
+  if (iEl) {
+    let ih = '';
+    if (ind && indOn.ema) {
+      if (ind.e20 != null) ih += '<span class="e20">E20 ' + fmtPx(ind.e20) + '</span>';
+      if (ind.e60 != null) ih += '<span class="e60">E60 ' + fmtPx(ind.e60) + '</span>';
+      if (ind.e200 != null) ih += '<span class="e200">E200 ' + fmtPx(ind.e200) + '</span>';
+    }
+    if (ind && indOn.rsi && ind.rsi != null) {
+      const rCls = ind.rsi >= 70 ? ' hi' : (ind.rsi <= 30 ? ' lo' : '');
+      ih += '<span class="rsi' + rCls + '">RSI14 ' + ind.rsi.toFixed(1) + '</span>';
+    }
+    iEl.innerHTML = ih;
+  }
+  if (rLbl) {
+    if (ind && ind.rsi != null) {
+      const rCls = ind.rsi >= 70 ? ' hi' : (ind.rsi <= 30 ? ' lo' : '');
+      rLbl.textContent = 'RSI(14) ' + ind.rsi.toFixed(1) + (ind.rsi >= 70 ? ' · 超买' : (ind.rsi <= 30 ? ' · 超卖' : ''));
+      rLbl.className = 'rsi-lbl' + rCls;
+    } else {
+      rLbl.textContent = 'RSI(14)';
+      rLbl.className = 'rsi-lbl';
+    }
+  }
 }
 
 function setBar(b) {
@@ -356,26 +549,83 @@ function clearPriceLines() {
   priceLines = [];
 }
 
-/* 只在数据真的变了才 setData（全景模式下数据恒定，回放时不再重复提交） */
+/* 只在数据或指标开关真的变了才 setData（全景模式下数据恒定，回放时按帧推进） */
 function setChartData(curMs) {
-  const key = view + '|' + bar + '|' + (view === 'all' ? 'full' : idx);
+  const indSig = (indOn.vol ? '1' : '0') + (indOn.ema ? '1' : '0') + (indOn.rsi ? '1' : '0');
+  const key = view + '|' + bar + '|' + indSig + '|' + (view === 'all' ? 'full' : idx);
   if (key === dataKey) return;
   dataKey = key;
-  const fb = LWC[bar]['BTC-USDT-SWAP'], fe = LWC[bar]['ETH-USDT-SWAP'];
-  const vb = LWC_VOL[bar] && LWC_VOL[bar]['BTC-USDT-SWAP'];
-  const ve = LWC_VOL[bar] && LWC_VOL[bar]['ETH-USDT-SWAP'];
-  if (view === 'all') {
-    series.btc.setData(fb);
-    series.eth.setData(fe);
-    if (vb && volSeries.btc) volSeries.btc.setData(vb);
-    if (ve && volSeries.eth) volSeries.eth.setData(ve);
-  } else {
-    const nb = countUpTo('BTC-USDT-SWAP', curMs);
-    const ne = countUpTo('ETH-USDT-SWAP', curMs);
-    series.btc.setData(fb.slice(0, nb));
-    series.eth.setData(fe.slice(0, ne));
-    if (vb && volSeries.btc) volSeries.btc.setData(vb.slice(0, nb));
-    if (ve && volSeries.eth) volSeries.eth.setData(ve.slice(0, ne));
+  const pairs = [['btc', 'BTC-USDT-SWAP'], ['eth', 'ETH-USDT-SWAP']];
+  for (const [ck, inst] of pairs) {
+    const f = LWC[bar][inst];
+    const v = LWC_VOL[bar] && LWC_VOL[bar][inst];
+    const ind = LWC_IND[bar] && LWC_IND[bar][inst];
+    const n = view === 'all' ? f.length : countUpTo(inst, curMs);
+    series[ck].setData(view === 'all' ? f : f.slice(0, n));
+    if (volSeries[ck]) {
+      volSeries[ck].setData((indOn.vol && v) ? (view === 'all' ? v : v.slice(0, n)) : []);
+    }
+    if (emaSeries[ck]) {
+      for (const ek of ['e20', 'e60', 'e200']) {
+        if (!emaSeries[ck][ek]) continue;
+        if (!indOn.ema || !ind) { emaSeries[ck][ek].setData([]); continue; }
+        const pts = ind[ek];
+        emaSeries[ck][ek].setData(view === 'all' ? pts : (pts.length === f.length ? pts.slice(0, n) : pts.filter((p) => fromSec(p.time) <= curMs)));
+      }
+    }
+    if (rsiSeries[ck]) {
+      if (!indOn.rsi || !ind) { rsiSeries[ck].setData([]); }
+      else {
+        const pts = ind.rsi;
+        rsiSeries[ck].setData(view === 'all' ? pts : (pts.length === f.length ? pts.slice(0, n) : pts.filter((p) => fromSec(p.time) <= curMs)));
+      }
+    }
+  }
+}
+
+/* 切换裸 K 三件套指标开关（VOL / EMA / RSI），静态全景与动态回放实时联动 */
+function toggleInd(name) {
+  if (!(name in indOn)) return;
+  indOn[name] = !indOn[name];
+  document.querySelectorAll('.indbtn').forEach((b) => {
+    b.classList.toggle('on', !!indOn[b.dataset.ind]);
+  });
+  for (const ck of ['btc', 'eth']) {
+    if (name === 'vol' && charts[ck]) {
+      charts[ck].priceScale('right').applyOptions({
+        scaleMargins: indOn.vol ? { top: 0.08, bottom: 0.24 } : { top: 0.06, bottom: 0.05 },
+      });
+    }
+    if (name === 'rsi') {
+      const rw = $('rsi-wrap-' + ck);
+      if (rw) rw.hidden = !indOn.rsi;
+    }
+  }
+  dataKey = '';
+  fitCharts();
+  render();
+  applyView();
+  requestAnimationFrame(() => {
+    fitCharts();
+    syncRsiRanges();
+    renderPosLabels(); renderNowLine(); renderMarkers(); renderAiLayer();
+  });
+}
+
+function syncRsiRanges() {
+  if (!indOn.rsi) return;
+  for (const ck of ['btc', 'eth']) {
+    if (!charts[ck] || !rsiCharts[ck]) continue;
+    try {
+      const ro = view === 'all' ? (focus ? 4 : 0) : 8;
+      rsiCharts[ck].timeScale().applyOptions({ rightOffset: ro });
+      const r = charts[ck].timeScale().getVisibleLogicalRange();
+      if (r) {
+        syncingRsi[ck] = true;
+        rsiCharts[ck].timeScale().setVisibleLogicalRange(r);
+        syncingRsi[ck] = false;
+      }
+    } catch (e) { syncingRsi[ck] = false; }
   }
 }
 
@@ -840,12 +1090,8 @@ function render() {
     $('pos-count').textContent = '0 个在场';
   }
 
-  const cb = candleAt('BTC-USDT-SWAP', curMs), ce = candleAt('ETH-USDT-SWAP', curMs);
-  $('btc-px').textContent = cb ? fmtPx(cb[4]) : '—';
-  $('eth-px').textContent = ce ? fmtPx(ce[4]) : '—';
-  const vbNow = volAt('BTC-USDT-SWAP', curMs), veNow = volAt('ETH-USDT-SWAP', curMs);
-  if ($('btc-vol')) $('btc-vol').textContent = vbNow ? ('量 $' + vbNow.v.toFixed(0) + 'M (' + vbNow.r.toFixed(2) + '×)') : '';
-  if ($('eth-vol')) $('eth-vol').textContent = veNow ? ('量 $' + veNow.v.toFixed(0) + 'M (' + veNow.r.toFixed(2) + '×)') : '';
+  updateHeaderReadout('btc', 'BTC-USDT-SWAP', hoverMs.btc != null ? hoverMs.btc : curMs, hoverMs.btc != null);
+  updateHeaderReadout('eth', 'ETH-USDT-SWAP', hoverMs.eth != null ? hoverMs.eth : curMs, hoverMs.eth != null);
   const bA = actives.filter((t) => t.inst === 'BTC-USDT-SWAP');
   const eA = actives.filter((t) => t.inst === 'ETH-USDT-SWAP');
   const bb = $('btc-badge'), eb = $('eth-badge');
@@ -890,6 +1136,7 @@ function applyView() {
       }
     } catch (e) {}
   }
+  syncRsiRanges();
   syncOverlay();
   updateDensityNote();
 }
@@ -948,9 +1195,7 @@ function renderAiLayer() {
     const box = $('ai-' + key);
     const c = charts[key], s = series[key];
     if (!box || !c || !s) continue;
-    const volChrome = V
-      ? '<div class="ai-vol-sep"></div><div class="ai-vol-badge">📊 成交量 (OKX USDT) · 深色柱 ≥1.5×放量</div>'
-      : '';
+    const volChrome = (V && indOn.vol) ? '<div class="ai-vol-sep"></div>' : '';
     const rev = (focusT && focusT.inst === inst && AI && AI.reviews) ? AI.reviews[String(focusT.id)] : null;
     if (!rev || !showAiOverlay) {
       box.innerHTML = volChrome;
@@ -960,7 +1205,7 @@ function renderAiLayer() {
     if (W <= 0 || H <= 0) { box.innerHTML = ''; continue; }
 
     let h = volChrome;
-    const maxY = H * 0.77;  // 严格避让底部 21.5% 成交量副图
+    const maxY = indOn.vol ? H * 0.77 : H * 0.94;  // 开启成交量时严格避让底部 21.5% 副图
     const placedC = [];     // 统一碰撞注册表：左侧标签 + 买/卖标记 + AI 引导气泡
     const leftTagYs = [];
     // 0. 读取已渲染的买/卖标记位置，让引导气泡自动避让
@@ -1072,8 +1317,8 @@ function switchBar(targetBar) {
   render();
   applyView();
   if (focusT) renderSoloDetail(focusT);
-  requestAnimationFrame(() => { fitCharts(); applyView(); renderMarkers(); renderNowLine(); renderAiLayer(); });
-  setTimeout(() => { renderMarkers(); renderAiLayer(); }, 120);
+  requestAnimationFrame(() => { fitCharts(); applyView(); syncRsiRanges(); renderMarkers(); renderNowLine(); renderAiLayer(); });
+  setTimeout(() => { syncRsiRanges(); renderMarkers(); renderAiLayer(); }, 120);
 }
 
 /* 单笔回溯：右侧上方双 Tab（AI 裸 K 推演 + 交割单与逐腿明细，零遮挡左侧 K 线） */
@@ -1274,7 +1519,7 @@ function jumpToTrade(t) {
   render();
   applyView();
   // 下一帧再校准一次叠加层坐标，避免刚展开单图高度时的 1 帧偏移
-  requestAnimationFrame(() => { fitCharts(); applyView(); renderMarkers(); renderNowLine(); renderAiLayer(); });
+  requestAnimationFrame(() => { fitCharts(); applyView(); syncRsiRanges(); renderMarkers(); renderNowLine(); renderAiLayer(); });
   // 窄屏端交易列表在图表下方，点选后自动滚动回单笔信息栏与 K 线图
   if (window.innerWidth <= 1180) {
     const sb = $('solobar');
@@ -1425,10 +1670,17 @@ function bindTips() {
   for (const [key, inst] of [['btc', 'BTC-USDT-SWAP'], ['eth', 'ETH-USDT-SWAP']]) {
     charts[key].subscribeCrosshairMove((param) => {
       const tip = $('tip-' + key);
-      if (!tip) return;
       if (!param || param.time == null || !param.point) {
-        tip.style.display = 'none'; hlMarkers(key, null); return;
+        hoverMs[key] = null;
+        if (timeline.length) updateHeaderReadout(key, inst, timeline[idx], false);
+        if (tip) tip.style.display = 'none';
+        hlMarkers(key, null);
+        return;
       }
+      const ms = fromSec(param.time);
+      hoverMs[key] = ms;
+      updateHeaderReadout(key, inst, ms, true);
+      if (!tip) return;
       // 精确命中优先；否则就近吸附——全景下一根 K 线可能只有 1px 宽，要求精确命中没法用
       const c = charts[key], px = param.point.x;
       let hits = [], exactAny = false;
@@ -1449,7 +1701,9 @@ function bindTips() {
       }
       hlMarkers(key, hits.map((h) => h.time));
       if (!hits.length) { tip.style.display = 'none'; return; }
-      tip.innerHTML = hits.map((h) => tipHtml(h.t, h.isClose, h.lg)).join('<hr>');
+      const vb = volAt(inst, ms);
+      const volLine = vb ? '<hr><i>当根成交额 ' + fmtVolUSDT(vb.v) + '（' + vb.r.toFixed(2) + '× 均量）</i>' : '';
+      tip.innerHTML = hits.map((h) => tipHtml(h.t, h.isClose, h.lg)).join('<hr>') + volLine;
       tip.style.display = 'block';
       const wrap = $('chart-' + key).parentElement;
       const W = wrap.clientWidth, H = wrap.clientHeight;
@@ -1460,6 +1714,18 @@ function bindTips() {
       tip.style.left = Math.max(3, left) + 'px';
       tip.style.top = Math.max(3, top) + 'px';
     });
+    if (rsiCharts[key]) {
+      rsiCharts[key].subscribeCrosshairMove((param) => {
+        if (!param || param.time == null) {
+          hoverMs[key] = null;
+          if (timeline.length) updateHeaderReadout(key, inst, timeline[idx], false);
+          return;
+        }
+        const ms = fromSec(param.time);
+        hoverMs[key] = ms;
+        updateHeaderReadout(key, inst, ms, true);
+      });
+    }
   }
 }
 
@@ -1481,13 +1747,14 @@ async function loadOpt(name) {
 }
 
 async function boot() {
-  const [k, t, v, ai] = await Promise.all([
+  const [k, t, v, ai, wm] = await Promise.all([
     loadData('klines.json', '__KLINES__'),
     loadData('trades.json', '__TRADES__'),
     loadOpt('volumes.json'),
     loadOpt('ai_pa_reviews.json'),
+    loadOpt('warmup.json'),
   ]);
-  K = k; T = t; V = v; AI = ai;
+  K = k; T = t; V = v; AI = ai; W = wm;
   if (!T.trades || !T.trades.length) throw new Error('trades.json 里没有交易数据');
   if (!K.klines || !K.klines['1H']) throw new Error('klines.json 缺少 1H 周期数据');
 
@@ -1555,6 +1822,9 @@ async function boot() {
   document.querySelectorAll('.barbtn').forEach((b) => {
     b.onclick = () => switchBar(b.dataset.bar);
   });
+  document.querySelectorAll('.indbtn').forEach((b) => {
+    b.onclick = () => toggleInd(b.dataset.ind);
+  });
 
   updateModeHint();
   updateFocusChip();
@@ -1580,7 +1850,9 @@ async function boot() {
     get view() { return view; },
     get focus() { return focus; },
     get showLegs() { return showLegs; },
-    T, K, charts, series, getIdx: () => idx, seekToIdx, play, stop, setBar, render, applyView,
+    get indOn() { return Object.assign({}, indOn); },
+    toggleInd, LWC_IND,
+    T, K, charts, series, rsiCharts, rsiSeries, getIdx: () => idx, seekToIdx, play, stop, setBar, render, applyView,
     toSec, fromSec, tickLabel,
     get eqSeries() { return eqSeries; }, get eqRange() { return eqRange; }, eqStats,
     jumpToTrade: (id) => jumpToTrade(T.trades.find((t) => t.id === id)),
