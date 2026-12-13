@@ -5,7 +5,7 @@
 
 🌐 **在线阅读总站**：[https://suoha888.github.io/Trader-Archives/](https://suoha888.github.io/Trader-Archives/)  
 👤 **站主与项目维护**：**梭哈.AI**（[@SUOHA_AI](https://x.com/SUOHA_AI)）· [关注站主 X 主页 ↗](https://x.com/SUOHA_AI)  
-🤖 **全站 AI 问答助手**：全站 **17 个子站** 均已统一接入 **一 KOL 一库全量本地 RAG 索引（`data/ai_rag_index.json`，合计 37,535 条索引文档）+ Vercel Edge Serverless 流式网关**（`gemini-3.1-flash-lite` + SSE 实时流式推送，前端零硬编码密钥、支持日期段精准检索、`#t-XX` / `#art-XX` 专题锚点一键跳转、单次会话 3 轮上限与单 IP 限流）。
+🤖 **全站 AI 问答助手**：全站 **17 个子站** 均已统一接入 **一 KOL 一库全量本地 RAG 索引（`data/ai_rag_index.json`，合计 37,761 条索引文档）+ Vercel Edge Serverless 流式网关**（`gemini-3.1-flash-lite` + SSE 实时流式推送，前端零硬编码密钥、支持日期段精准检索、`#t-XX` / `#art-XX` 专题锚点一键跳转、单次会话 3 轮上限与单 IP 限流）。
 
 ---
 
@@ -28,16 +28,16 @@
 | 13 | **magnolia** | [@0xmagnolia](https://x.com/0xmagnolia) | 蓝筹 Alpha 波段与一级链上实战 | **781 / 1,249** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/0xmagnolia/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/0xmagnolia/data) |
 | 14 | **danny · agintender** | [@agintender](https://x.com/agintender) | 合约算法镰刀、做市黑盒、潮汕钱庄与 129 篇深度长文（含早期英文独立区） | **1,295 / 3,277** + 129 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/agintender/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/agintender/data) |
 | 15 | **ZTZZ ₿** | [@ZTZZBTC](https://x.com/ZTZZBTC) | 主观做市、空头纪律与 6.7 万字《慢就是快》 | **715 / 886** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/ztzzbtc/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/ztzzbtc/data) |
-| 16 | **5块的糖** | [@17zxhold](https://x.com/17zxhold) | 小资金山寨滚仓、强庄识别、止损保命与提现守财 | **535 / 2,324** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/17zxhold/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/17zxhold/data) |
+| 16 | **5块的糖** | [@17zxhold](https://x.com/17zxhold) | 小资金山寨滚仓、币安实盘平仓单、强庄识别与提现守财 | **535 / 2,324** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/17zxhold/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/17zxhold/data) |
 | 17 | **Vida · 方程式新闻** | [@Vida_BWE](https://x.com/Vida_BWE) | 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘 | **907 / 1,328** + 70 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/vida_bwe/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/vida_bwe/data) |
 
 ---
 
 ## 📜 精选单篇典藏 · PDF 专刊
 
-| # | 作品 | 作者 | 内容概要 | 规模 | 在线阅读 | 实盘复盘 / PDF |
+| # | 作品 | 作者 | 内容概要 | 规模 | 在线阅读 | 高清 PDF |
 | :-: | :--- | :--- | :--- | :---: | :---: | :---: |
-| 01 | **《老恶魔谈合约》完整典藏版** | 老恶魔（2025.03.28 / 2026 实盘） | 八年主流币合约经验谈（资金管理、短中线、止盈止损、滚仓、杠杆红线、防磨损与出金，附 6 问答疑）+ 「第七次出发」15 笔已平仓真实 OKX K 线复盘（$26,179 → $19,116,769，胜率 93.33%） | **9,555 字 · 14 页 · 15 笔 K 线** | [📖 在线阅读](https://suoha888.github.io/Trader-Archives/laoemo/) | [📈 K 线复盘](https://suoha888.github.io/Trader-Archives/laoemo/trades/) · [⬇️ 下载 PDF](https://suoha888.github.io/Trader-Archives/laoemo/laoemo-contracts.pdf) |
+| 01 | **《老恶魔谈合约》完整典藏版** | 老恶魔（2025.03.28） | 八年主流币合约经验谈：资金管理、短中线、止盈止损、滚仓、杠杆红线、防磨损与出金，附 6 问核心答疑 | **9,555 字 · 14 页** | [📖 在线阅读](https://suoha888.github.io/Trader-Archives/laoemo/) | [⬇️ 下载 PDF](https://suoha888.github.io/Trader-Archives/laoemo/laoemo-contracts.pdf) |
 
 ---
 
@@ -75,9 +75,9 @@ Trader-Archives/
 ├── 0xmagnolia/          # magnolia · 蓝筹 Alpha 波段与一级链上实战（781 / 1,249 + 1 长文 · 6 卷 16 节）
 ├── agintender/          # danny · agintender · 合约算法镰刀、做市黑盒、潮汕钱庄与 129 篇深度长文（含早期英文独立区）（1,295 / 3,277 + 129 长文 · 6 卷 16 节）
 ├── ztzzbtc/             # ZTZZ ₿ · 主观做市、空头纪律与 6.7 万字《慢就是快》（715 / 886 + 1 长文 · 6 卷 16 节）
-├── 17zxhold/            # 5块的糖 · 小资金山寨滚仓、强庄识别、止损保命与提现守财（535 / 2,324 · 5 卷 11 节）
+├── 17zxhold/            # 5块的糖 · 小资金山寨滚仓、币安实盘平仓单、强庄识别与提现守财（535 / 2,324 · 5 卷 11 节）
 ├── vida_bwe/            # Vida · 方程式新闻 · 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘（907 / 1,328 + 70 长文 · 6 卷 14 节）
-└── laoemo/              # 📜【单篇典藏】《老恶魔谈合约》完整典藏版在线阅读页 + 14 页高清 PDF + trades/（第七次出发 15 笔真实 OKX K 线复盘）
+└── laoemo/              # 📜【单篇典藏】《老恶魔谈合约》完整典藏版在线阅读页 + 14 页高清重排版 PDF
 ```
 
 ---
