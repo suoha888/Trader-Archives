@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>熬鹰资本「P2 黄仁勋事件链」26 笔实盘 K 线复盘 — Trader-Archives</title>
+<meta name="description" content="熬鹰资本（@thankUcrypto）币安带单号 P2 黄仁勋事件链 26 笔已平仓实盘 K 线复盘：21 天 9 品种，胜率 80.77%，净盈亏 +$1,184,326，含四周期 K 线、USDT 成交量、EMA/RSI、逐腿交割单、喊单原话气泡与 26 笔 AI 裸K推演。">
+<link rel="icon" type="image/png" sizes="192x192" href="../../images/favicon.png?v=suoha">
+<link rel="shortcut icon" href="../../favicon.ico?v=suoha">
+<link rel="apple-touch-icon" sizes="180x180" href="../../images/apple-touch-icon.png?v=suoha">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-left">
+    <div class="topnav">
+      <a class="navpill" href="../" title="返回熬鹰全量推文与直播档案页">← 熬鹰档案</a>
+      <a class="navpill" href="../../" title="返回 Trader-Archives 总站">总站</a>
+    </div>
+    <div class="brand">
+      <img class="logo" src="assets/avatar.jpg" alt="熬鹰资本头像">
+      <div class="brand-txt">
+        <h1>熬鹰资本「P2 黄仁勋事件链」实盘复盘</h1>
+        <p>币安带单号 · 26 笔 · 11-05→11-26 (21天) · 9 品种 · 含喊单原话与四周期 K 线</p>
+      </div>
+    </div>
+  </div>
+  <div class="topstats">
+    <div class="ts" title="P2 阶段 26 笔已实现净盈亏合计（第三方逐笔净额口径，含手续费）"><label>P2 净盈亏</label><b id="t-cum" class="up">+$1,184,326</b></div>
+    <div class="ts" title="剔除最大单笔 ETH 20x 空单 (+$941,979) 后的其余 25 笔净盈亏"><label>剔最大 1 笔</label><b id="t-ex1" class="up">+$242,347</b></div>
+    <div class="ts" title="21 胜 / 5 负（做空胜率 90.9%，做多胜率 73.3%）"><label>胜率</label><b id="t-wr">80.77%</b></div>
+    <div class="ts" title="P2 已实现权益曲线最大回撤"><label>最大回撤</label><b id="t-mdd" class="down">-$85,597</b></div>
+    <div class="ts" title="带单号保证金余额 $881,010 · 跟单规模 AUM $6.51M · 跟单者累计盈利 $11.05M（非本人收益）"><label>带单保证金</label><b id="t-margin">$881,010</b></div>
+  </div>
+  <div class="authorbox">
+    <span class="author-label">网站作者：</span>
+    <a class="author" href="https://x.com/SUOHA_AI" target="_blank" rel="noopener noreferrer"
+       title="网站作者：梭哈.AI @SUOHA_AI">
+      <img class="author-av" src="assets/author.jpg" alt="梭哈.AI @SUOHA_AI">
+      <span class="author-txt">梭哈.AI @SUOHA_AI</span>
+    </a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <button id="btn-play" class="btn primary">▶ 播放</button>
+  <button id="btn-reset" class="btn" title="回到起点并取消聚焦">↺ 重置</button>
+  <span class="vsep"></span>
+  <div class="grp"><label>周期</label>
+    <div class="seg" id="seg-bar">
+      <button class="barbtn" data-bar="15m">15分</button>
+      <button class="barbtn" data-bar="30m">30分</button>
+      <button class="barbtn on" data-bar="1H">1小时</button>
+      <button class="barbtn" data-bar="4H">4小时</button>
+    </div>
+  </div>
+  <div class="grp"><label>速度</label>
+    <select id="sel-speed">
+      <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+      <option value="4" selected>4</option><option value="5">5</option><option value="6">6</option>
+      <option value="7">7</option><option value="8">8</option><option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+  <span class="vsep"></span>
+  <div class="grp"><label>视野</label>
+    <div class="seg view" id="seg-view">
+      <button class="viewbtn on" data-view="all">▦ 全景</button>
+      <button class="viewbtn" data-view="play">▶ 实时播放</button>
+    </div>
+  </div>
+  <span class="vsep"></span>
+  <label class="snd" title="在全景图上画出每一笔的建仓/加仓/减仓逐腿（默认关闭，单笔回溯时始终显示）"><input type="checkbox" id="chk-legs"> 逐腿</label>
+  <label class="snd" title="买卖 / 盈亏音效"><input type="checkbox" id="chk-sound" checked> 🔊 音效</label>
+  <span class="vsep"></span>
+  <div class="grp"><label>图层</label>
+    <div class="seg ind-grp" id="ind-grp">
+      <button class="indbtn on" data-ind="vol" title="OKX 真实 USDT 成交量副图（可开关）">VOL</button>
+      <button class="indbtn" data-ind="ema" title="EMA 20 / 60 / 200 均线（320根历史预热）">EMA</button>
+      <button class="indbtn" data-ind="rsi" title="Wilder RSI(14) 动量副图（含 70/30 超买超卖线）">RSI</button>
+      <button class="indbtn on" data-ind="quotes" title="在 K 线图上叠加熬鹰本人喊单/观点气泡（悬停看原话，点击跳 X 原帖）">💬 喊单</button>
+    </div>
+  </div>
+  <div class="focus" id="focus" hidden>
+    <span id="focus-txt">聚焦</span><button id="focus-x" title="取消聚焦">✕</button>
+  </div>
+  <div class="clock" id="clock">2026-11-03 00:00</div>
+</div>
+
+<main class="layout">
+  <!-- ===== 左：9 品种快切 + 主 K 线 + 时间轴 + 权益面板 ===== -->
+  <section class="left">
+    <div class="legend">
+      <span class="lg"><i class="chip b">B</i>买入·开多/平空</span>
+      <span class="lg"><i class="chip s">S</i>卖出·开空/平多</span>
+      <span class="lg"><i class="chip b hollow">B</i>空心=平仓</span>
+      <span class="lg"><i class="chip leg">加/减</i>逐腿</span>
+      <span class="lg"><i class="chip qt">💬</i>喊单原话</span>
+      <span class="lg"><i class="ln"></i>成本均价</span>
+      <span class="lg"><i class="tagp">浮盈</i>浮盈标签</span>
+      <span class="modehint" id="modehint"></span>
+      <button class="mini" id="btn-shots" title="查看 P2 窗口内熬鹰本人 10 张实盘截图证据">📷 实盘截图(10)</button>
+      <button class="mini" id="btn-fit" title="恢复全览">⤢ 全览</button>
+    </div>
+
+    <div class="symbar" id="symbar"></div>
+
+    <div class="densebar" id="dense" hidden></div>
+
+    <div class="solobar" id="solobar" hidden></div>
+
+    <div class="chartbox grow main-chart">
+      <div class="chart-head">
+        <span class="coin" id="coin-main"></span>
+        <span class="sym" id="sym-main">ETH-USDT-SWAP</span>
+        <span class="bar-tag" id="bar-label">1H</span>
+        <span class="pos-badge" id="main-badge">空仓</span>
+        <span class="ind-read" id="main-ind"></span>
+        <span class="px"><small id="main-px-lbl">最新</small><span id="main-px">—</span><small class="vol-hd" id="main-vol"></small></span>
+      </div>
+      <div class="chartwrap">
+        <div id="chart-main" class="chart"></div>
+        <div class="ov" id="ov-main">
+          <div class="lv" id="ai-main"></div>
+          <div class="lv" id="nw-main"></div>
+          <div class="lv" id="pl-main"></div>
+          <div class="lv" id="qt-main"></div>
+          <div class="lv" id="mk-main"></div>
+        </div>
+        <div class="tip" id="tip-main"></div>
+        <div class="wm">X：@SUOHA_AI</div>
+        <div class="loading-mask" id="chart-loading" hidden>加载品种 K 线中…</div>
+      </div>
+      <div class="rsiwrap" id="rsi-wrap-main" hidden>
+        <div id="rsi-main" class="rsichart"></div>
+        <span class="rsi-lbl" id="rsi-lbl-main">RSI(14)</span>
+      </div>
+    </div>
+
+    <div class="seek">
+      <input type="range" id="seek" min="0" max="100" value="0">
+      <div class="seek-marks" id="seek-marks" title="绿=盈利平仓 · 红=亏损平仓 · 点击跳至该笔"></div>
+      <div class="post-strip" id="post-strip" title="P2 窗口策略喊单情绪轴（绿=看多 · 红=看空 · 灰=中性，点击跳至该时刻）">
+        <span class="ps-lbl">喊单情绪</span>
+        <div class="ps-track" id="post-marks"></div>
+      </div>
+    </div>
+
+    <!-- ===== 账户面板：累计已实现 + 权益曲线 ===== -->
+    <div class="acct">
+      <div class="acct-head">
+        <span class="sym">P2 阶段盈亏曲线</span>
+        <span class="acct-tag">币安带单号·已实现净额</span>
+        <span class="acct-sub" id="acct-sub">峰值 — · 最大回撤 —</span>
+        <span class="live" id="live-dot">●</span>
+        <span class="acct-time" id="p-time">—</span>
+      </div>
+      <div class="acct-body">
+        <div class="acct-nums">
+          <div class="big">
+            <label>阶段动态盈亏（已实现 + 当前品种浮盈）</label>
+            <b id="p-equity">$0</b>
+          </div>
+          <div class="rows">
+            <div class="kv"><label>累计已实现</label><b id="p-realized" class="up">$0</b></div>
+            <div class="kv"><label>当前品种浮盈</label><b id="p-upnl">$0</b></div>
+            <div class="kv"><label>已平仓</label><b id="p-count">0 / 26</b></div>
+            <div class="kv"><label>阶段胜率</label><b id="p-wr">—</b></div>
+            <div class="kv"><label>已发喊单</label><b id="p-posts">0 / 77</b></div>
+          </div>
+          <div class="prog"><div class="prog-bar"><i id="p-prog"></i></div></div>
+          <div class="prog-note" id="p-note">带单号系降杠杆小号，365天盈利 $2.94M（跟单者 $11.05M 非本人）；P2 含 ETH 20x 单笔 +$94.2 万。</div>
+        </div>
+        <div class="acct-curve"><div id="chart-eq" class="chart"></div>
+          <div class="wm wm-eq">X：@SUOHA_AI</div></div>
+      </div>
+    </div>
+
+    <div class="flash" id="flash"></div>
+  </section>
+
+  <!-- ===== 右：单笔推演/喊单/交割单 + 当前持仓 + 26 笔交易 ===== -->
+  <aside class="right">
+    <div class="panel solodetail" id="solodetail" hidden></div>
+
+    <div class="panel pos">
+      <div class="panel-title">当前持仓<span class="hint" id="pos-count">0 个在场</span></div>
+      <div id="pos-empty" class="pos-empty">空仓</div>
+      <div id="pos-body" style="display:none"><div id="pos-list"></div></div>
+    </div>
+
+    <div class="panel grow">
+      <div class="panel-title">
+        <span>26 笔交易</span>
+        <div class="tr-filter" id="tr-filter">
+          <button class="tfbtn on" data-f="all">全部 26</button>
+          <button class="tfbtn" data-f="sym" id="tf-sym-btn">仅当前</button>
+          <button class="tfbtn" data-f="quoted">有喊单</button>
+        </div>
+      </div>
+      <div class="trades" id="trades"></div>
+    </div>
+  </aside>
+</main>
+
+<!-- 实盘截图证据灯箱 -->
+<div class="modal" id="shot-modal" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <b id="modal-title">📷 P2 窗口熬鹰实盘截图证据（10 张）</b>
+      <button class="solo-x" id="modal-close">✕ 关闭</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<footer class="note">
+  <b>数据核验</b>
+  <span>双源一致：TG 实时频道 26 笔 = 第三方逐笔 26 笔（差额中位 $562 为手续费）</span>
+  <span>K 线：8 主力品种 OKX 四周期（与币安价差 ≤0.03%，含真实 USDT 成交量 + 320 根预热）+ 牛来币安归档</span>
+  <span>价格落点校验：<b>26 / 26 全通过</b></span>
+  <span>北京时间 UTC+8</span>
+  <span>原话：<b>25 / 26 笔</b>对齐 X 逐字原帖 + 窗口内 77 条策略喊单 + 10 张实盘截图</span>
+  <span>26 笔 AI 裸K推演与量价标注（非投资建议）</span>
+</footer>
+
+<script src="assets/lib/lightweight-charts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
