@@ -21,21 +21,18 @@ const NEAR_PX = 18;
 
 const LOGO = {
   BTCUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#F7931A"/><path fill="#fff" d="M46.103 27.444c.637-4.258-2.605-6.547-7.038-8.074l1.438-5.768-3.511-.875-1.4 5.616c-.923-.23-1.871-.447-2.813-.662l1.41-5.653-3.509-.875-1.439 5.766c-.764-.174-1.514-.346-2.242-.527l.004-.018-4.572-1.143-.882 3.547s2.463.565 2.441.607c1.361.34 1.608 1.241 1.568 1.956l-1.568 6.289c.094.023.216.05.35.082-.113-.028-.234-.06-.35-.082l-2.2 8.821c-.166.412-.588 1.031-1.536.635.034.02-2.441-.609-2.441-.609l-1.668 3.853 4.317 1.076c.803.2 1.591.412 2.369.612l-1.453 5.831 3.507.875 1.439-5.765c.962.26 1.898.5 2.814.726l-1.432 5.735 3.511.875 1.452-5.822c5.987 1.132 10.489.675 12.385-4.739 1.528-4.358-.077-6.875-3.226-8.515 2.294-.527 4.022-2.028 4.483-5.14zM38.079 38.69c-1.085 4.354-8.406 2.002-10.785 1.398l1.928-7.729c2.379.594 9.977 1.762 8.857 6.331zm1.158-10.909c-.988 3.96-7.086 1.951-9.065 1.457l1.748-7.01c1.979.494 8.327 1.415 7.317 5.553z"/></svg>',
-  ETHUSDT: '<svg viewBox="0 0 256 417" aria-hidden="true"><polygon fill="#627EEA" points="127.9611 0 125.1661 9.5 125.1661 285.168 127.9611 287.958 255.9231 212.32"/><polygon fill="#627EEA" opacity=".6" points="127.962 0 0 212.32 127.962 287.959 127.962 154.158"/><polygon fill="#627EEA" points="127.9611 312.1866 126.3861 314.1066 126.3861 412.3056 127.9611 416.9066 255.9991 236.5866"/><polygon fill="#627EEA" opacity=".6" points="127.962 416.9052 0 236.5852 127.962 312.1862 127.962 416.9052"/><polygon fill="#454A75" points="127.9611 287.958 255.9211 212.32 127.9611 154.158"/><polygon fill="#8A92B2" points="0 212.32 127.9611 287.958 127.9611 154.158"/><polygon fill="#454A75" points="127.9611 312.1866 255.9991 236.5866 127.9611 287.958"/><polygon fill="#8A92B2" points="0 236.5866 127.9611 312.1866 127.9611 287.958"/></svg>',
-};
-const BADGE_BG = {
-  SKHYNIXUSDT: ['#DC2626', 'SK'],
-  NVDAUSDT:    ['#16A34A', 'NV'],
-  ZECUSDT:     ['#D97706', 'ZC'],
-  MUUSDT:      ['#2563EB', 'MU'],
-  SNDKUSDT:    ['#EA580C', 'SD'],
-  SPCXUSDT:    ['#0F172A', 'SP'],
-  NIULAIUSDT:  ['#B45309', '牛'],
+  ETHUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#627EEA"/><polygon fill="#fff" fill-opacity=".65" points="32,10 32,26.4 45.8,32.6"/><polygon fill="#fff" points="32,10 18.2,32.6 32,26.4"/><polygon fill="#fff" fill-opacity=".65" points="32,42.5 32,54 45.8,35.3"/><polygon fill="#fff" points="32,54 32,42.5 18.2,35.3"/><polygon fill="#fff" fill-opacity=".25" points="32,40 45.8,32.6 32,26.4"/><polygon fill="#fff" fill-opacity=".6" points="18.2,32.6 32,40 32,26.4"/></svg>',
+  ZECUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#F4B728"/><circle cx="32" cy="32" r="24" fill="none" stroke="#fff" stroke-width="3.2"/><path fill="#fff" d="M29.4 13.5h5.2v5.3h9.2v4.6L28.6 40.6h15.2v5h-9.2v5.2h-5.2v-5.2h-9.2v-4.6l15.2-17.2H20.2v-5h9.2v-5.3z"/></svg>',
+  NVDAUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#76B900"/><path fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" d="M12 32c5-11 16-16 26-14 8 1.5 14 7.5 14 14s-6 12.5-15 13c-8 .4-14.5-4.5-15.5-11-.8-5.2 3.2-10 9.2-10.3 4.8-.2 8.8 2.8 9 7 .2 3.5-2.6 6.2-6.2 6.2-2.6 0-4.6-1.7-4.6-3.9"/></svg>',
+  SKHYNIXUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#EA002C"/><path fill="#F47725" d="M36 10c10 0 18 6.5 18 14.5 0 6.2-4.8 11.2-12 12.8 4.2-4 5-9.5 1.8-13.2-2.8-3.2-8.2-3.8-13.8-1.4C31 15 32.5 10 36 10z"/><text x="30" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="25" fill="#fff">SK</text></svg>',
+  MUUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#005CB9"/><ellipse cx="32" cy="32" rx="23" ry="11" transform="rotate(-24 32 32)" fill="none" stroke="#7CC4FA" stroke-width="3"/><path fill="#fff" d="M17 44V20h6.6l8.4 13.6L40.4 20H47v24h-6.2V30.4L33.4 42h-2.8l-7.4-11.6V44H17z"/></svg>',
+  SNDKUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#E31837"/><path fill="#fff" d="M44 17H24.5c-4.7 0-8.5 3.6-8.5 8.1 0 4.2 3.1 7.3 7.8 8.2l11.4 2.1c1.8.3 2.8 1.2 2.8 2.5 0 1.6-1.5 2.7-3.8 2.7H17v6.4h18.2c6.2 0 10.8-3.8 10.8-9.2 0-4.7-3.4-7.9-8.8-8.9l-11-2c-1.8-.3-2.7-1.1-2.7-2.2 0-1.3 1.2-2.2 3.1-2.2H44V17z"/></svg>',
+  SPCXUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0F172A"/><path fill="none" stroke="#fff" stroke-width="5.2" stroke-linecap="round" d="M17 46L34 29M17 18l27 28"/><path fill="none" stroke="#38BDF8" stroke-width="4.4" stroke-linecap="round" d="M27 36c6-9 15-16 25-20"/></svg>',
+  NIULAIUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#D97706"/><path fill="#FFFBEB" d="M14 19c2 9 7 14 13 15l-2 12h14l-2-12c6-1 11-6 13-15-4 5-8 7-13 7h-10c-5 0-9-2-13-7z"/><circle cx="27" cy="35" r="2.2" fill="#92400E"/><circle cx="37" cy="35" r="2.2" fill="#92400E"/></svg>',
 };
 function logoHtml(key) {
   if (LOGO[key]) return LOGO[key];
-  const cfg = BADGE_BG[key] || ['#5C5234', key.slice(0, 2)];
-  return '<span class="coin-pill" style="background:' + cfg[0] + '">' + cfg[1] + '</span>';
+  return '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#5C5234"/><text x="32" y="40" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="24" fill="#fff">' + esc(key.slice(0, 2)) + '</text></svg>';
 }
 
 const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -820,14 +817,25 @@ function renderAiLayer() {
       try { y = candleSeries.priceToCoordinate(ln.px); } catch (e) {}
       if (y == null || !isFinite(y) || y < 8 || y > maxY) continue;
       let tagCenter = y - 2;
+      let hitLeft = false;
       for (const zy of leftTagYs) {
-        if (Math.abs(tagCenter - zy) < 22) tagCenter = y <= zy ? Math.max(12, zy - 23) : Math.min(maxY - 12, zy + 23);
+        if (Math.abs(tagCenter - zy) < 22) {
+          const tryY = y <= zy ? zy - 23 : zy + 23;
+          if (tryY >= 12 && tryY <= maxY - 12 && !leftTagYs.some((o) => Math.abs(tryY - o) < 18)) {
+            tagCenter = tryY;
+          } else {
+            hitLeft = true;
+          }
+        }
       }
       const tagTopRel = (tagCenter - 9) - y;
       const slw = Math.min(250, ln.label.length * 9.2 + 24);
-      placedC.push({ x: 8 + slw / 2, y: tagCenter, w: slw, h: 24 });
-      h += '<div class="ai-slline" style="top:' + y.toFixed(1) + 'px"><span class="ai-sltag" style="top:' +
-           tagTopRel.toFixed(1) + 'px">' + esc(ln.label) + '</span></div>';
+      const slStyle = hitLeft
+        ? 'top:' + tagTopRel.toFixed(1) + 'px;left:auto;right:8px'
+        : 'top:' + tagTopRel.toFixed(1) + 'px';
+      placedC.push({ x: hitLeft ? (W - 8 - slw / 2) : (8 + slw / 2), y: tagCenter, w: slw, h: 24 });
+      h += '<div class="ai-slline" style="top:' + y.toFixed(1) + 'px"><span class="ai-sltag" style="' +
+           slStyle + '">' + esc(ln.label) + '</span></div>';
     }
   }
 
@@ -1787,9 +1795,8 @@ function buildSymbar() {
   $('symbar').innerHTML = T.symbols.map((s) => {
     const pcls = s.pnl >= 0 ? 'up' : 'down';
     return '<button class="symbtn' + (s.key === curKey ? ' on' : '') + '" data-key="' + esc(s.key) + '" title="' + esc(s.inst) + ' · ' + s.count + '笔 · ' + fmtSig(s.pnl) + '">' +
-      '<span class="coin" style="width:15px;height:15px">' + logoHtml(s.key) + '</span>' +
-      '<span>' + esc(s.sym) + '</span>' +
-      '<span class="scnt">' + s.count + '</span>' +
+      '<span class="coin sym-coin">' + logoHtml(s.key) + '</span>' +
+      '<span class="sname">' + esc(s.sym) + '</span>' +
       '<span class="spnl ' + pcls + '">' + fmtShortUSD(s.pnl) + '</span></button>';
   }).join('');
   $('symbar').querySelectorAll('.symbtn').forEach((b) => {

@@ -110,26 +110,24 @@ select{border:1.5px solid var(--accent);border-radius:7px;padding:3px 6px;backgr
 .mini.on{background:var(--yellow);color:var(--ink)}
 
 /* ===== 9 品种快切条 ===== */
-.symbar{display:flex;align-items:center;gap:4px;flex:0 0 auto;overflow-x:auto;padding:1px 0;scrollbar-width:thin}
+.symbar{display:flex;align-items:center;gap:3px;flex:0 0 auto;overflow-x:auto;padding:2px 0;scrollbar-width:thin}
 .symbar::-webkit-scrollbar{height:4px}
 .symbar::-webkit-scrollbar-thumb{background:var(--line);border-radius:2px}
 .symbtn{display:inline-flex;align-items:center;gap:3.5px;flex:0 0 auto;
   border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:6px;
-  padding:2px 5.5px;cursor:pointer;font-family:inherit;font-size:11px;font-weight:800;line-height:1.3;white-space:nowrap}
+  padding:2.5px 4.5px;cursor:pointer;font-family:inherit;font-size:10.6px;font-weight:800;line-height:1.25;white-space:nowrap}
 .symbtn:hover{background:var(--yellow3);border-color:var(--accent)}
 .symbtn.on{background:var(--ink);color:var(--yellow);border-color:var(--ink);box-shadow:0 1px 4px rgba(31,27,16,.18)}
-.symbtn .scnt{font-size:9.8px;font-weight:700;padding:0 3.5px;border-radius:99px;background:var(--yellow2);color:var(--ink2)}
-.symbtn.on .scnt{background:rgba(255,216,77,.2);color:var(--yellow)}
-.symbtn .spnl{font-size:10.3px;font-weight:800}
+.symbtn .sname{display:inline-block;line-height:1.2}
+.symbtn .spnl{font-size:10px;font-weight:800}
 .symbtn .spnl.up{color:var(--up-t)} .symbtn .spnl.down{color:var(--down-t)}
 .symbtn.on .spnl.up{color:#7FE0B4} .symbtn.on .spnl.down{color:#FF9B9C}
 
-/* ===== 币种 LOGO ===== */
-.coin{width:20px;height:20px;flex:0 0 auto;display:inline-grid;place-items:center}
-.coin svg{width:100%;height:100%;display:block}
-.coin-pill{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;
-  font-size:9.5px;font-weight:900;color:#fff;letter-spacing:-.4px;line-height:1}
-.poscard .coin{width:24px;height:24px}
+/* ===== 币种 LOGO（严格 100% 适配容器，绝不穿模溢出） ===== */
+.coin{width:20px;height:20px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;border-radius:5px}
+.coin svg{width:100%;height:100%;display:block;flex:0 0 auto}
+.sym-coin{width:16px;height:16px;border-radius:4px}
+.poscard .coin{width:24px;height:24px;border-radius:6px}
 
 /* ===== 图表 ===== */
 .chartbox{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;
@@ -368,8 +366,8 @@ select{border:1.5px solid var(--accent);border-radius:7px;padding:3px 6px;backgr
 .solobar{flex:0 0 auto;display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;
   padding:5px 10px;background:var(--yellow3);border:1.5px solid var(--accent);border-radius:8px;font-size:12px;line-height:1.3}
 .solobar[hidden]{display:none}
-.solo-id{display:inline-flex;align-items:center;gap:4px;font-weight:800;font-size:13px;white-space:nowrap}
-.solo-id .coin{width:17px;height:17px}
+.solo-id{display:inline-flex;align-items:center;gap:5px;font-weight:800;font-size:13px;white-space:nowrap}
+.solo-id .coin{width:18px;height:18px;border-radius:4px}
 .solo-id .qty{font-size:11px;color:var(--ink3);font-weight:700}
 .solo-pts{display:flex;align-items:center;flex-wrap:wrap;gap:3px 8px;min-width:0}
 .solo-pt{display:inline-flex;align-items:baseline;gap:3px;white-space:nowrap}
