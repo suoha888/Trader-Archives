@@ -1,6 +1,6 @@
-/* 熬鹰资本「P2 黄仁勋事件链」26 笔实盘 K 线复盘（基于老恶魔标杆引擎迁移增强）
- * 数据：data/trades.json + data/klines/<SYMBOL>.json（按品种懒加载四周期+成交量+320根预热）+ data/ai_pa_reviews.json
- * 时间：存储真实 UTC 毫秒；图轴统一平移 +8h 后按纯 getUTC* 渲染北京时间（零双倍偏移）
+/* 熬鹰资本「P2 黄仁勋事件链」26 笔实盘 K 线复盘
+ * 数据：data/trades.json + data/klines/<SYMBOL>.json（按品种懒加载四周期+成交量+历史预热）+ data/ai_pa_reviews.json
+ * 时间：存储真实 UTC 毫秒；图轴统一平移 +8h 后按纯 getUTC* 渲染北京时间
  */
 (function () {
 'use strict';
@@ -24,7 +24,7 @@ const LOGO = {
 const BADGE_BG = {
   SKHYNIXUSDT: ['#DC2626', 'SK'],
   NVDAUSDT:    ['#16A34A', 'NV'],
-  ZECUSDT:     ['#D97706', 'ZEC'],
+  ZECUSDT:     ['#D97706', 'ZC'],
   MUUSDT:      ['#2563EB', 'MU'],
   SNDKUSDT:    ['#EA580C', 'SD'],
   SPCXUSDT:    ['#0F172A', 'SP'],
@@ -90,6 +90,8 @@ let focusT = null, focus = null;
 let soundOn = true, actx = null;
 let showLegs = false;
 let showAiOverlay = true;
+let soloUnlock = false;     // 单笔无剧透演练：用户是否手动提前解锁
+let soloLastPhase = '';     // 记录单笔演练阶段变化（pre -> hold -> done）以自动刷新右侧复盘
 let soloTab = 'ai';         // 'ai' | 'quotes' | 'legs'
 let trFilter = 'all';       // 'all' | 'sym' | 'quoted'
 let indOn = { vol: true, ema: false, rsi: false, quotes: true };
@@ -301,8 +303,8 @@ function initCharts() {
     color: '#7C3AED', lineWidth: 1.5, priceLineVisible: false, lastValueVisible: true,
     autoscaleInfoProvider: () => ({ priceRange: { minValue: 5, maxValue: 95 } }),
   });
-  rsiSeries.createPriceLine({ price: 70, color: 'rgba(217,56,58,.58)', lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '' });
-  rsiSeries.createPriceLine({ price: 30, color: 'rgba(10,143,91,.58)', lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: '' });
+  rsiSeries.createPriceLine({ price: 70, color: 'rgba(217,56,58,.52)', lineWidth: 1, lineStyle: 2, axisLabelVisible: false, title: '' });
+  rsiSeries.createPriceLine({ price: 30, color: 'rgba(10,143,91,.52)', lineWidth: 1, lineStyle: 2, axisLabelVisible: false, title: '' });
 
   chart.timeScale().subscribeVisibleLogicalRangeChange((r) => {
     if (r && indOn.rsi && !syncingRsi) {
@@ -446,15 +448,19 @@ function buildEquitySeries() {
 }
 
 function eqStats(m) {
-  if (!eqSeries || m <= 0) return { peak: 0, peakAt: 0, mdd: 0, ddAt: 0, ddFrom: 0, ddPeak: 0 };
-  let peak = eqSeries.lock[0], peakAt = 0, runPeak = eqSeries.lock[0], runPeakAt = 0;
+  if (!eqSeries || m <= 0 || !timeline.length) return { peak: 0, peakAt: 0, mdd: 0, ddAt: 0, ddFrom: 0, ddPeak: 0 };
+  const curMs = timeline[Math.min(m - 1, timeline.length - 1)];
+  let peak = 0, peakAt = 0, runPeak = 0, runPeakAt = 0;
   let maxDdVal = 0, ddAt = 0, ddFrom = 0, ddPeak = 0;
-  for (let i = 0; i < m; i++) {
-    const v = eqSeries.lock[i];
-    if (v > peak) { peak = v; peakAt = i; }
-    if (v > runPeak) { runPeak = v; runPeakAt = i; }
+  // Strictly compute peak & max drawdown from exact trade-by-trade cum_events so 15m/30m/1H/4H NEVER diverge!
+  for (const ev of (T.cum_events || [])) {
+    if (snap(ev.ts) > curMs) break;
+    const ei = idxOfMs(snap(ev.ts));
+    const v = ev.cum_realized;
+    if (v > peak) { peak = v; peakAt = ei; }
+    if (v > runPeak) { runPeak = v; runPeakAt = ei; }
     const dd = v - runPeak;
-    if (dd < maxDdVal) { maxDdVal = dd; ddAt = i; ddFrom = runPeakAt; ddPeak = runPeak; }
+    if (dd < maxDdVal) { maxDdVal = dd; ddAt = ei; ddFrom = runPeakAt; ddPeak = runPeak; }
   }
   return { peak, peakAt, mdd: maxDdVal, ddAt, ddFrom, ddPeak };
 }
@@ -515,7 +521,7 @@ function updateHeaderReadout(ms, isHover) {
       vEl.textContent = '量 ' + fmtVolUSDT(vo.value) + (vo.ratio >= 1.4 ? ' (' + vo.ratio.toFixed(1) + '×)' : '');
       vEl.className = 'vol-hd' + (vo.ratio >= 1.5 ? ' surge' : '');
     } else if (!hasVol) {
-      vEl.textContent = '币安OHLC(无量)';
+      vEl.textContent = (bar === '15m' || bar === '30m') ? '币安归档(无量·非#26段1H)' : '币安归档(无量)';
       vEl.className = 'vol-hd';
     } else {
       vEl.textContent = '';
@@ -700,7 +706,7 @@ function renderQuoteDots() {
   let h = '';
   for (const q of Array.from(qMap.values()).sort((a, b) => a.ts - b.ts)) {
     const qs = snap(q.ts);
-    if (rev && qs > curMs) continue;
+    if (rev && q.ts > curMs + BARS[bar] - 1) continue;
     const c = candleAt(curKey, qs);
     if (!c) continue;
     let x = null, y = null;
@@ -791,31 +797,36 @@ function renderAiLayer() {
     top = Math.max(2, top); bot = Math.min(maxY, bot);
     const zH = Math.max(14, bot - top), zMid = top + zH / 2;
     leftTagYs.push(zMid);
-    const zw = Math.min(270, z.label.length * 8.5 + 20);
-    placedC.push({ x: 8 + zw / 2, y: zMid, w: zw, h: 20 });
+    const zw = Math.min(285, z.label.length * 9.2 + 26);
+    placedC.push({ x: 8 + zw / 2, y: zMid, w: zw, h: 24 });
     h += '<div class="ai-zone ' + z.type + '" style="top:' + top.toFixed(1) + 'px;height:' +
          zH.toFixed(1) + 'px"><span class="ai-ztag">' + esc(z.label) + '</span></div>';
   }
-  for (const ln of (rev.lines || [])) {
-    let y = null;
-    try { y = candleSeries.priceToCoordinate(ln.px); } catch (e) {}
-    if (y == null || !isFinite(y) || y < 8 || y > maxY) continue;
-    let tagCenter = y - 2;
-    for (const zy of leftTagYs) {
-      if (Math.abs(tagCenter - zy) < 20) tagCenter = y <= zy ? Math.max(12, zy - 21) : Math.min(maxY - 12, zy + 21);
+  const soloPlay = !!(focusT && view === 'play');
+  const curMs = timeline[idx];
+  // Hide SL defense line before entry during no-spoiler solo replay!
+  const hideSlPre = soloPlay && !soloUnlock && curMs < snap(focusT.open_ts);
+  if (!hideSlPre) {
+    for (const ln of (rev.lines || [])) {
+      let y = null;
+      try { y = candleSeries.priceToCoordinate(ln.px); } catch (e) {}
+      if (y == null || !isFinite(y) || y < 8 || y > maxY) continue;
+      let tagCenter = y - 2;
+      for (const zy of leftTagYs) {
+        if (Math.abs(tagCenter - zy) < 22) tagCenter = y <= zy ? Math.max(12, zy - 23) : Math.min(maxY - 12, zy + 23);
+      }
+      const tagTopRel = (tagCenter - 9) - y;
+      const slw = Math.min(250, ln.label.length * 9.2 + 24);
+      placedC.push({ x: 8 + slw / 2, y: tagCenter, w: slw, h: 24 });
+      h += '<div class="ai-slline" style="top:' + y.toFixed(1) + 'px"><span class="ai-sltag" style="top:' +
+           tagTopRel.toFixed(1) + 'px">' + esc(ln.label) + '</span></div>';
     }
-    const tagTopRel = (tagCenter - 9) - y;
-    const slw = Math.min(220, ln.label.length * 8.5 + 20);
-    placedC.push({ x: 8 + slw / 2, y: tagCenter, w: slw, h: 20 });
-    h += '<div class="ai-slline" style="top:' + y.toFixed(1) + 'px"><span class="ai-sltag" style="top:' +
-         tagTopRel.toFixed(1) + 'px">' + esc(ln.label) + '</span></div>';
   }
 
   let svgLines = '';
-  const soloPlay = !!(focusT && view === 'play');
-  const curMs = timeline[idx];
   for (const co of (rev.callouts || [])) {
-    if (soloPlay && snap(co.ts) > curMs) continue;
+    // Strictly hide future callouts during no-spoiler replay (exact close_ts check for exit callout!)
+    if (soloPlay && !soloUnlock && (co.is_exit ? curMs < snap(focusT.close_ts) : snap(co.ts) > curMs)) continue;
     let ax = null, ay = null;
     try { ax = chart.timeScale().timeToCoordinate(toSec(snap(co.ts))); } catch (e) {}
     try { ay = candleSeries.priceToCoordinate(co.px); } catch (e) {}
@@ -960,8 +971,10 @@ function drawEquity() {
 
   if (st.peak > 0 && st.peakAt < m) {
     const px = X(st.peakAt), py = Y(st.peak);
+    const pkLx = px > x1 - 110 ? Math.max(x0 + 4, px - 98) : Math.min(px + 6, x1 - 92);
+    const pkLy = Math.max(py - 9, y0 + 10);
     svg += '<circle cx="' + f1(px) + '" cy="' + f1(py) + '" r="3.5" fill="#E8A200" stroke="#fff" stroke-width="1.5"/>' +
-           '<text x="' + f1(Math.min(px + 6, x1 - 92)) + '" y="' + f1(Math.max(py - 6, y0 + 10)) +
+           '<text x="' + f1(pkLx) + '" y="' + f1(pkLy) +
            '" font-size="10" font-weight="700" fill="#8A6A00">峰值 ' + fmtShortUSD(st.peak) + '</text>';
   }
   if (st.mdd < -5000 && st.ddAt < m) {
@@ -1044,9 +1057,8 @@ function render() {
   eqEl.className = dynEq >= 0 ? 'up' : 'down';
 
   const st = eqStats(Math.min(idx + 1, eqSeries ? eqSeries.n : 0));
-  const dispMdd = (closedCount === T.trades.length && T.meta.max_dd_realized != null) ? T.meta.max_dd_realized : st.mdd;
   $('acct-sub').innerHTML = st.peak > 0
-    ? '已实现峰值 ' + fmtUSD(st.peak) + ' · 最大回撤 <span class="dn">' + fmtUSD(dispMdd) + '</span>'
+    ? '已实现峰值 ' + fmtUSD(st.peak) + ' · 最大回撤 <span class="dn">' + fmtUSD(st.mdd) + '</span>'
     : '已实现峰值 — · 最大回撤 —';
 
   const rEl = $('p-realized');
@@ -1194,6 +1206,10 @@ async function selectSymbol(key, keepFocus) {
   render();
   applyView();
   requestAnimationFrame(() => { fitCharts(); applyView(); renderAllOverlays(); });
+  if (window.innerWidth <= 1180) {
+    const sb = $('solobar');
+    if (sb) sb.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 }
 
 function recomputeFocus() {
@@ -1218,9 +1234,13 @@ function renderSoloDetail(t) {
   if (!el) return;
   if (!t) { el.hidden = true; el.innerHTML = ''; return; }
   const rev = (AI && AI.reviews) ? AI.reviews[String(t.id)] : null;
-  const qCnt = (t.quotes || []).length;
-  const sCnt = (t.shots || []).length;
-  const lCnt = (t.legs || []).length;
+  const curMs = timeline[idx] || 0;
+  const oc = snap(t.open_ts), cc = snap(t.close_ts);
+  const spoilerGuard = !!(focusT && view === 'play' && !soloUnlock && curMs < cc);
+  const visQuotes = spoilerGuard ? (t.quotes || []).filter((q) => q.ts <= curMs + BARS[bar] - 1) : (t.quotes || []);
+  const visLegs = spoilerGuard ? (t.legs || []).filter((lg) => lg.ts <= curMs + BARS[bar] - 1) : (t.legs || []);
+  const visShots = spoilerGuard ? [] : (t.shots || []);
+  const qCnt = visQuotes.length, sCnt = visShots.length, lCnt = visLegs.length;
 
   const tabsHtml = '<div class="sd-tabs">' +
     '<button class="sd-tab' + (soloTab === 'ai' ? ' on' : '') + '" data-sdtab="ai">🧠 AI 裸K</button>' +
@@ -1230,7 +1250,16 @@ function renderSoloDetail(t) {
     '</div>';
 
   let bodyHtml = '';
-  if (soloTab === 'ai' && rev) {
+  if (soloTab === 'ai' && spoilerGuard) {
+    const phaseTxt = curMs < oc
+      ? '当前处于「开仓前铺垫」阶段：已自动隐藏方向结论、出场价、最终盈亏与未来喊单，陪你按实时裸 K 自行推演。'
+      : '当前处于「持仓演练中」：已隐藏平仓价与最终盈亏，推进至平仓 K 线后自动解锁完整 AI 复盘与实盘截图。';
+    bodyHtml = '<div class="ai-card"><div class="replay-lock">' +
+      '<h4>🔒 无剧透实盘演练进行中</h4>' +
+      '<p>' + phaseTxt + '</p>' +
+      '<button class="solo-x" id="btn-unlock-solo">🔓 提前解锁完整 AI 复盘</button>' +
+      '</div></div>';
+  } else if (soloTab === 'ai' && rev) {
     const barHint = (rev.best_bar && rev.best_bar !== bar)
       ? '<button class="ai-barbtn" id="ai-switch-bar" data-bar="' + rev.best_bar + '">🔎 切 ' + rev.best_bar + ' 看形态</button>'
       : '';
@@ -1256,24 +1285,24 @@ function renderSoloDetail(t) {
     let qh = '<div class="ai-card">';
     if (qCnt) {
       qh += '<div class="ai-sec-t" style="margin-bottom:5px">关联 X 逐字原话（' + qCnt + ' 条 · 绝不改写）</div>';
-      for (const q of t.quotes) {
+      for (const q of visQuotes) {
         const dCls = q.dir > 0 ? 'bull' : (q.dir < 0 ? 'bear' : 'neu');
         const dTxt = q.dir > 0 ? '看多' : (q.dir < 0 ? '看空' : '观点');
-        const relTxt = q.rel === 'in_hold' ? '持仓期发声' : (q.rel === 'pre_open' ? '开仓前发声' : '平仓后发声');
+        const tierTxt = q.tier === 'direct' ? '点名该品种' : (q.rel === 'in_hold' ? '持仓期发声' : '同期发声');
         const diffH = ((q.ts - t.open_ts) / 3600000).toFixed(1);
         qh += '<div class="qt-item">' +
           '<div class="qt-h"><span class="qt-time">' + esc(q.sgt) + '</span>' +
           '<span class="qt-dir ' + dCls + '">' + dTxt + '</span>' +
-          '<span class="qt-rel">' + relTxt + ' (' + (diffH >= 0 ? '+' : '') + diffH + 'h)</span>' +
+          '<span class="qt-rel">' + tierTxt + ' (' + (diffH >= 0 ? '+' : '') + diffH + 'h)</span>' +
           '<a class="qt-link" href="' + esc(q.url) + '" target="_blank" rel="noopener noreferrer">看原帖 ↗</a></div>' +
           '<div class="qt-txt">' + esc(q.text) + '</div></div>';
       }
     } else {
-      qh += '<div class="sd-empty">该笔持仓窗口前后无匹配 X 喊单原话（共 25/26 笔有原话，此为唯一静默单）</div>';
+      qh += '<div class="sd-empty">' + (spoilerGuard ? '截至当前时刻暂无已发布的关联喊单（继续推进以解锁）' : '该笔持仓窗口前后无匹配 X 喊单原话') + '</div>';
     }
     if (sCnt) {
       qh += '<div class="ai-sec-t" style="margin-top:8px">同期熬鹰实盘截图证据（点击放大）</div><div class="shot-thumbs">';
-      for (const sh of t.shots) {
+      for (const sh of visShots) {
         qh += '<div class="shot-th" data-shot="' + esc(sh.file) + '" data-stitle="' + esc(sh.title) + '">' +
               '<img src="assets/shots/' + encodeURIComponent(sh.file) + '" alt="' + esc(sh.title) + '">' +
               '<span>' + esc(sh.title) + '</span></div>';
@@ -1283,17 +1312,21 @@ function renderSoloDetail(t) {
     qh += '</div>';
     bodyHtml = qh;
   } else {
-    const gridHtml = '<div class="sd-grid">' +
-      '<div class="sd-kv"><label>名义本金</label><b>' + fmtUSD(t.notional) + '</b></div>' +
-      '<div class="sd-kv"><label>保证金(估)</label><b>' + fmtUSD(t.margin) + '</b></div>' +
-      '<div class="sd-kv"><label>持仓时长</label><b>' + t.hold_h + 'h</b></div>' +
-      '<div class="sd-kv"><label>MFE 最大浮盈</label><b class="up">+' + t.mfe_pct.toFixed(2) + '%</b></div>' +
-      '<div class="sd-kv"><label>MAE 最大浮亏</label><b class="down">' + t.mae_pct.toFixed(2) + '%</b></div>' +
-      '<div class="sd-kv"><label>价格变动</label><b class="' + (t.move_pct >= 0 ? 'up' : 'down') + '">' + fmtPct(t.move_pct) + '</b></div>' +
-      '</div>';
-    let legsHtml = '<div class="sd-legs-wrap"><div class="sd-legs-h"><span>实时监控逐腿变动（TG @shipan_jiankong）</span><span>时间 / 动作 / 仓位 / 标记价</span></div>';
+    const gridHtml = spoilerGuard
+      ? '<div class="sd-grid"><div class="sd-kv"><label>演练状态</label><b>无剧透进行中</b></div>' +
+        '<div class="sd-kv"><label>杠杆</label><b>' + esc(t.lev) + '</b></div>' +
+        '<div class="sd-kv"><label>已揭示逐腿</label><b>' + lCnt + ' 条</b></div></div>'
+      : '<div class="sd-grid">' +
+        '<div class="sd-kv"><label>名义本金</label><b>' + fmtUSD(t.notional) + '</b></div>' +
+        '<div class="sd-kv"><label>保证金(估)</label><b>' + fmtUSD(t.margin) + '</b></div>' +
+        '<div class="sd-kv"><label>持仓时长</label><b>' + t.hold_h + 'h</b></div>' +
+        '<div class="sd-kv"><label>MFE 最大浮盈</label><b class="up">+' + t.mfe_pct.toFixed(2) + '%</b></div>' +
+        '<div class="sd-kv"><label>MAE 最大浮亏</label><b class="down">' + t.mae_pct.toFixed(2) + '%</b></div>' +
+        '<div class="sd-kv"><label>价格变动</label><b class="' + (t.move_pct >= 0 ? 'up' : 'down') + '">' + fmtPct(t.move_pct) + '</b></div>' +
+        '</div>';
+    let legsHtml = '<div class="sd-legs-wrap"><div class="sd-legs-h"><span>币安带单号逐腿（TG @shipan_jiankong）</span><span>时间 / 动作 / 变动量 / 标记价</span></div>';
     if (lCnt) {
-      for (const lg of t.legs) {
+      for (const lg of visLegs) {
         const isOpen = (lg.event === 'open' || lg.event === 'add');
         const b = t.side === 'short' ? !isOpen : isOpen;
         legsHtml += '<div class="sd-leg">' +
@@ -1303,7 +1336,7 @@ function renderSoloDetail(t) {
           '<span class="px">@' + fmtPx(lg.px) + '</span></div>';
       }
     } else {
-      legsHtml += '<div class="sd-empty">该笔在监控频道仅留存仓位级开/平仓均价（无盘中加减仓记录）</div>';
+      legsHtml += '<div class="sd-empty">' + (spoilerGuard ? '截至当前时刻尚未触发逐腿订单' : '该笔仅留存仓位级开/平仓均价') + '</div>';
     }
     legsHtml += '</div>';
     bodyHtml = gridHtml + legsHtml;
@@ -1314,6 +1347,8 @@ function renderSoloDetail(t) {
   el.querySelectorAll('.sd-tab').forEach((btn) => {
     btn.onclick = () => { soloTab = btn.dataset.sdtab; renderSoloDetail(t); };
   });
+  const unl = $('btn-unlock-solo');
+  if (unl) unl.onclick = () => { soloUnlock = true; renderSoloDetail(t); updateSoloBarState(timeline[idx]); renderAiLayer(); };
   const aiBtn = $('solo-ai-toggle');
   if (aiBtn) aiBtn.onclick = () => {
     showAiOverlay = !showAiOverlay;
@@ -1348,7 +1383,7 @@ function applySolo() {
         '<span class="lev">' + esc(t.lev) + '</span>' +
         '<span class="qty">' + fmtMagUSD(t.notional) + '</span>' +
       '</div>' +
-      '<div class="solo-pts">' +
+      '<div class="solo-pts" id="solo-pts">' +
         '<span class="solo-pt"><span class="k">开</span><span class="v">' + fmtMD(t.open_ts) + ' @' + fmtPx(t.open_px) + '</span></span>' +
         '<span class="solo-pt"><span class="k">平</span><span class="v">' + fmtMD(t.close_ts) + ' @' + fmtPx(t.close_px) + '</span></span>' +
       '</div>' +
@@ -1386,12 +1421,34 @@ function updateSoloBarState(curMs) {
   }
   if (!pnlEl) return;
   const t = focusT;
+  const ptsEl = $('solo-pts');
+  const oc = snap(t.open_ts), cc = snap(t.close_ts);
+  const guard = soloPlay && !soloUnlock;
+  if (ptsEl) {
+    if (!guard || curMs >= cc) {
+      ptsEl.innerHTML =
+        '<span class="solo-pt"><span class="k">开</span><span class="v">' + fmtMD(t.open_ts) + ' @' + fmtPx(t.open_px) + '</span></span>' +
+        '<span class="solo-pt"><span class="k">平</span><span class="v">' + fmtMD(t.close_ts) + ' @' + fmtPx(t.close_px) + '</span></span>';
+    } else if (curMs < oc) {
+      ptsEl.innerHTML =
+        '<span class="solo-pt"><span class="k">开</span><span class="v">待触发</span></span>' +
+        '<span class="solo-pt"><span class="k">平</span><span class="v">待触发</span></span>';
+    } else {
+      ptsEl.innerHTML =
+        '<span class="solo-pt"><span class="k">开</span><span class="v">' + fmtMD(t.open_ts) + ' @' + fmtPx(t.open_px) + '</span></span>' +
+        '<span class="solo-pt"><span class="k">平</span><span class="v">持仓演练中…</span></span>';
+    }
+  }
+  const phase = !soloPlay ? 'all' : (curMs < oc ? 'pre' : (curMs < cc ? 'hold' : 'done'));
+  if (phase !== soloLastPhase) {
+    soloLastPhase = phase;
+    renderSoloDetail(t);
+  }
   if (!soloPlay) {
     pnlEl.className = 'solo-pnl ' + (t.pnl >= 0 ? 'up' : 'down');
     pnlEl.innerHTML = '<span class="k">净盈亏</span><b>' + fmtSig(t.pnl) + '</b><span class="p">' + fmtPct(t.roi_pct) + '</span>';
     return;
   }
-  const oc = snap(t.open_ts), cc = snap(t.close_ts);
   if (curMs < oc) {
     const left = Math.max(1, focus.openIdx - idx);
     pnlEl.className = 'solo-pnl pre';
@@ -1419,23 +1476,29 @@ function startSoloReplay() {
     document.querySelectorAll('.viewbtn').forEach((x) => x.classList.toggle('on', x.dataset.view === 'play'));
   }
   if (fresh) {
+    soloUnlock = false;
+    soloLastPhase = '';
     idx = focus.playFrom;
     anchorMs = timeline[idx];
     dataKey = '';
     seenMk.clear();
     fired.clear();
   }
+  renderSoloDetail(focusT);
   render(); applyView(); play(); updateSoloBarState(timeline[idx]);
 }
 
 function exitSoloReplay() {
   if (!focusT || !focus) return;
   stop();
+  soloUnlock = false;
+  soloLastPhase = '';
   view = 'all';
   document.querySelectorAll('.viewbtn').forEach((x) => x.classList.toggle('on', x.dataset.view === 'all'));
   idx = focus.openIdx;
   anchorMs = timeline[idx];
   dataKey = ''; seenMk.clear(); fired.clear();
+  renderSoloDetail(focusT);
   render(); applyView();
   requestAnimationFrame(() => { fitCharts(); applyView(); renderAllOverlays(); });
 }
@@ -1480,6 +1543,10 @@ async function jumpToTrade(t) {
   render();
   applyView();
   requestAnimationFrame(() => { fitCharts(); applyView(); renderAllOverlays(); });
+  if (window.innerWidth <= 1180) {
+    const sb = $('solobar');
+    if (sb) sb.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 }
 
 function switchBar(targetBar) {
@@ -1586,10 +1653,10 @@ function stop() {
 function buildSymbar() {
   $('symbar').innerHTML = T.symbols.map((s) => {
     const pcls = s.pnl >= 0 ? 'up' : 'down';
-    return '<button class="symbtn' + (s.key === curKey ? ' on' : '') + '" data-key="' + esc(s.key) + '">' +
-      '<span class="coin" style="width:16px;height:16px">' + logoHtml(s.key) + '</span>' +
+    return '<button class="symbtn' + (s.key === curKey ? ' on' : '') + '" data-key="' + esc(s.key) + '" title="' + esc(s.inst) + ' · ' + s.count + '笔 · ' + fmtSig(s.pnl) + '">' +
+      '<span class="coin" style="width:15px;height:15px">' + logoHtml(s.key) + '</span>' +
       '<span>' + esc(s.sym) + '</span>' +
-      '<span class="scnt">' + s.count + '笔</span>' +
+      '<span class="scnt">' + s.count + '</span>' +
       '<span class="spnl ' + pcls + '">' + fmtShortUSD(s.pnl) + '</span></button>';
   }).join('');
   $('symbar').querySelectorAll('.symbtn').forEach((b) => {
@@ -1753,7 +1820,7 @@ function openShotModal(singleFile, singleTitle) {
     body.innerHTML = (T.shots || []).map((sh) =>
       '<div class="shot-card" data-f="' + esc(sh.file) + '" data-t="' + esc(sh.title) + '">' +
         '<img src="assets/shots/' + encodeURIComponent(sh.file) + '" alt="' + esc(sh.title) + '" loading="lazy">' +
-        '<div class="sc-t">' + esc(sh.title) + '</div></div>'
+        '<div class="sc-t">' + (sh.account_tag ? '<span class="sc-tag">' + esc(sh.account_tag) + '</span>' : '') + esc(sh.title) + '</div></div>'
     ).join('');
     body.querySelectorAll('.shot-card').forEach((c) => {
       c.onclick = () => openShotModal(c.dataset.f, c.dataset.t);
@@ -1824,6 +1891,22 @@ function bindControls() {
   });
 
   window.addEventListener('resize', () => { fitCharts(); drawEquity(); renderAllOverlays(); });
+  window.addEventListener('keydown', (e) => {
+    if (e.target && /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+    if (e.key === 'Escape') {
+      if (!$('shot-modal').hidden) { $('shot-modal').hidden = true; return; }
+      if (focusT) { stop(); clearFocus(); buildSeekMarks(); render(); applyView(); }
+    } else if (e.key === ' ') {
+      e.preventDefault();
+      playing ? stop() : play();
+    } else if (e.key === 'ArrowRight') {
+      stop(); step();
+    } else if (e.key === 'ArrowLeft') {
+      stop();
+      const mn = range ? range.from : 0;
+      if (idx > mn) { idx--; anchorMs = timeline[idx]; render(); if (view === 'play') applyView(); }
+    }
+  });
 }
 
 /* ---------- 启动 ---------- */

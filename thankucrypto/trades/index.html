@@ -31,7 +31,7 @@
     <div class="ts" title="P2 阶段 26 笔已实现净盈亏合计（第三方逐笔净额口径，含手续费）"><label>P2 净盈亏</label><b id="t-cum" class="up">+$1,184,326</b></div>
     <div class="ts" title="剔除最大单笔 ETH 20x 空单 (+$941,979) 后的其余 25 笔净盈亏"><label>剔最大 1 笔</label><b id="t-ex1" class="up">+$242,347</b></div>
     <div class="ts" title="21 胜 / 5 负（做空胜率 90.9%，做多胜率 73.3%）"><label>胜率</label><b id="t-wr">80.77%</b></div>
-    <div class="ts" title="P2 已实现权益曲线最大回撤"><label>最大回撤</label><b id="t-mdd" class="down">-$85,597</b></div>
+    <div class="ts" title="P2 已实现权益曲线最大回撤"><label>最大回撤</label><b id="t-mdd" class="down">-$86,116</b></div>
     <div class="ts" title="带单号保证金余额 $881,010 · 跟单规模 AUM $6.51M · 跟单者累计盈利 $11.05M（非本人收益）"><label>带单保证金</label><b id="t-margin">$881,010</b></div>
   </div>
   <div class="authorbox">
@@ -93,15 +93,15 @@
   <!-- ===== 左：9 品种快切 + 主 K 线 + 时间轴 + 权益面板 ===== -->
   <section class="left">
     <div class="legend">
-      <span class="lg"><i class="chip b">B</i>买入·开多/平空</span>
-      <span class="lg"><i class="chip s">S</i>卖出·开空/平多</span>
-      <span class="lg"><i class="chip b hollow">B</i>空心=平仓</span>
+      <span class="lg"><i class="chip b">B</i>买·开多/平空</span>
+      <span class="lg"><i class="chip s">S</i>卖·开空/平多</span>
+      <span class="lg"><i class="chip b hollow">B</i>空心=平</span>
       <span class="lg"><i class="chip leg">加/减</i>逐腿</span>
-      <span class="lg"><i class="chip qt">💬</i>喊单原话</span>
-      <span class="lg"><i class="ln"></i>成本均价</span>
-      <span class="lg"><i class="tagp">浮盈</i>浮盈标签</span>
+      <span class="lg"><i class="chip qt">💬</i>喊单</span>
+      <span class="lg"><i class="ln"></i>成本线</span>
+      <span class="lg"><i class="tagp">浮盈</i>浮盈</span>
       <span class="modehint" id="modehint"></span>
-      <button class="mini" id="btn-shots" title="查看 P2 窗口内熬鹰本人 10 张实盘截图证据">📷 实盘截图(10)</button>
+      <button class="mini" id="btn-shots" title="查看 P2 窗口内熬鹰本人 10 张实盘截图证据">📷 截图(10)</button>
       <button class="mini" id="btn-fit" title="恢复全览">⤢ 全览</button>
     </div>
 
@@ -219,8 +219,8 @@
 <footer class="note">
   <b>数据核验</b>
   <span>双源一致：TG 实时频道 26 笔 = 第三方逐笔 26 笔（差额中位 $562 为手续费）</span>
-  <span>K 线：8 主力品种 OKX 四周期（与币安价差 ≤0.03%，含真实 USDT 成交量 + 320 根预热）+ 牛来币安归档</span>
-  <span>价格落点校验：<b>26 / 26 全通过</b></span>
+  <span>K 线：8 主力品种 OKX 四周期（与币安价差 ≤0.03%，含真实 USDT 成交量 + 320 根预热，SNDK 已 1:8 前复权）+ 牛来币安归档（10-17 上线无量）</span>
+  <span>均价落点（全持仓区间）：<b>26 / 26 全通过</b>（币安实盘逐腿 <b>112 条</b>）</span>
   <span>北京时间 UTC+8</span>
   <span>原话：<b>25 / 26 笔</b>对齐 X 逐字原帖 + 窗口内 77 条策略喊单 + 10 张实盘截图</span>
   <span>26 笔 AI 裸K推演与量价标注（非投资建议）</span>
