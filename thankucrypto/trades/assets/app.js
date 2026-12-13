@@ -13,6 +13,8 @@ const WINDOW = { '15m': 300, '30m': 220, '1H': 150, '4H': 90 };
 const SOLO_PRE  = { '4H': 8, '1H': 16, '30m': 20, '15m': 24 };
 const SOLO_POST = { '4H': 6, '1H': 10, '30m': 12, '15m': 16 };
 const SOLO_WIN  = { '4H': 48, '1H': 72, '30m': 84, '15m': 96 };
+// 全局播放自动切品种：提前多少根 K 线预切到下一笔即将开仓的品种
+const LEAD_BARS = { '4H': 3, '1H': 6, '30m': 10, '15m': 14 };
 const CH = 15, CW = 26;
 const MIN_BAR_PX = 0.5;
 const NEAR_PX = 18;
@@ -88,6 +90,9 @@ let view = 'all';
 let range = null;
 let focusT = null, focus = null;
 let soundOn = true, actx = null;
+let autoSwitchSym = true;   // 全局播放时自动提前切换到即将下单的品种
+let lastCueTradeId = null;  // 防止同一笔开仓前重复弹预告
+let lastAutoSwitchIdx = -999; // 切镜冷却，防止并发持仓频繁抖动
 let showLegs = false;
 let showAiOverlay = true;
 let soloUnlock = false;     // 单笔无剧透演练：用户是否手动提前解锁
@@ -397,7 +402,10 @@ function idxOfMs(ms) {
 
 function setBar(b) {
   bar = b;
-  const arr = curKArr();
+  // 始终优先使用标准完整 2401/1201/601/151 网格品种（ETHUSDT）作为全局统一时间轴，
+  // 避免自动切到 NIULAIUSDT（15m/30m 非均匀）时主时间轴长度跳变！
+  const refKey = (KCACHE.ETHUSDT && KCACHE.ETHUSDT.klines[b] && KCACHE.ETHUSDT.klines[b].length) ? 'ETHUSDT' : curKey;
+  const arr = (KCACHE[refKey] && KCACHE[refKey].klines[b]) ? KCACHE[refKey].klines[b] : curKArr();
   timeline = arr.map((k) => k[0]);
   dataKey = '';
   seenMk.clear();
@@ -1181,7 +1189,119 @@ function updateModeHint() {
   const symCnt = T.trades.filter((t) => t.key === curKey).length;
   $('modehint').textContent = view === 'all'
     ? curKey.replace('USDT', '') + ' 全景（' + symCnt + ' 笔 · ' + curQuotesOnChart.length + ' 条图上喊单），悬停气泡看原话'
-    : '实时播放：K 线逐根推进，买卖点与喊单同步浮现';
+    : '实时播放：' + (autoSwitchSym ? '🎬 已开启自动提前切品种（下单前 ' + (LEAD_BARS[bar] || 6) + ' 根切图）' : '固定当前品种逐根回放');
+}
+
+/* 后台静默预热其余 8 个品种 JSON，确保自动切品种 0ms 无缝零卡顿 & 全品种实时浮盈立即可算 */
+function preloadAllSymbols() {
+  if (!T || !T.symbols) return;
+  const rest = T.symbols.map((s) => s.key).filter((k) => !KCACHE[k]);
+  (async () => {
+    for (const k of rest) {
+      try {
+        const r = await fetch('data/klines/' + k + '.json');
+        if (r.ok) {
+          KCACHE[k] = await r.json();
+          prepSymbolLWC(k);
+        }
+      } catch (e) {}
+    }
+    if (eqSeries) {
+      buildEquitySeries();
+      drawEquity();
+    }
+  })();
+}
+
+/* 播放中同步无缝切品种（不中断播放、不改当前时间游标 curMs） */
+function switchSymbolDuringPlay(targetKey, cueText) {
+  if (!targetKey || targetKey === curKey) return;
+  if (!KCACHE[targetKey]) {
+    // 若极早期尚未预热完，异步拉取后切入，不报错
+    loadSymbolData(targetKey).then(() => {
+      if (!focusT && autoSwitchSym) switchSymbolDuringPlay(targetKey, cueText);
+    }).catch(() => {});
+    return;
+  }
+  curKey = targetKey;
+  const symInfo = T.symbols.find((s) => s.key === targetKey);
+  $('coin-main').innerHTML = logoHtml(targetKey);
+  $('sym-main').textContent = symInfo ? symInfo.inst : targetKey;
+  $('tf-sym-btn').textContent = '仅 ' + (symInfo ? symInfo.sym : targetKey.replace('USDT', ''));
+  document.querySelectorAll('.symbtn').forEach((b) => {
+    const on = b.dataset.key === targetKey;
+    b.classList.toggle('on', on);
+    b.classList.remove('cuing');
+    if (on) {
+      void b.offsetWidth;
+      b.classList.add('cuing');
+      try { b.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' }); } catch (e) {}
+    }
+  });
+  dataKey = '';
+  seenMk.clear();
+  if (trFilter === 'sym') buildTrades();
+  if (cueText) {
+    pushFlash('cue', cueText, 3200);
+  }
+}
+
+function pushFlash(cls, text, dur) {
+  const box = $('flash');
+  if (!box) return;
+  while (box.children.length >= 3) box.firstElementChild.remove();
+  const el = document.createElement('div');
+  el.className = 'flash-item ' + cls;
+  el.textContent = text;
+  box.appendChild(el);
+  setTimeout(() => el.remove(), dur || 2600);
+}
+
+/* 导播调度器：在下一笔新单开仓前 LEAD 根 K 线自动提前切换品种；当前空仓时跟进在场持仓 */
+function maybeAutoSwitchSymbol(curMs) {
+  if (!autoSwitchSym || focusT || !T || !T.trades) return;
+  const leadMs = (LEAD_BARS[bar] || 6) * BARS[bar];
+  const stepMs = BARS[bar];
+
+  // 1. 最高优先级：寻找即将开仓（或刚刚开仓）的下一笔交易（按 open_ts 排序）
+  const upcoming = T.trades
+    .filter((t) => {
+      const oc = snap(t.open_ts);
+      return curMs >= oc - leadMs && curMs <= oc + stepMs;
+    })
+    .sort((a, b) => a.open_ts - b.open_ts);
+
+  if (upcoming.length) {
+    // 优先还没开仓但最临近的那一笔；若已到开仓点且刚开仓，锁定它
+    const pick = upcoming.find((t) => snap(t.open_ts) >= curMs) || upcoming[0];
+    const oc = snap(pick.open_ts);
+    const leftBars = Math.max(0, Math.round((oc - curMs) / stepMs));
+    if (pick.key !== curKey) {
+      lastAutoSwitchIdx = idx;
+      lastCueTradeId = pick.id;
+      const cue = leftBars > 0
+        ? '🎬 切至 ' + pick.sym + ' · 距 #' + pick.id + ' ' + (pick.side === 'short' ? '开空' : '开多') + ' ' + pick.lev + ' 还有 ' + leftBars + ' 根'
+        : '🎬 切至 ' + pick.sym + ' · #' + pick.id + ' ' + (pick.side === 'short' ? '开空' : '开多') + ' ' + pick.lev + ' 入场';
+      switchSymbolDuringPlay(pick.key, cue);
+    } else if (lastCueTradeId !== pick.id && leftBars > 0) {
+      lastCueTradeId = pick.id;
+      pushFlash('cue', '🎬 即将入场：' + pick.sym + ' #' + pick.id + ' ' + (pick.side === 'short' ? '开空' : '开多') + ' ' + pick.lev + '（' + leftBars + ' 根后）', 2800);
+    }
+    return;
+  }
+
+  // 2. 次优先级：如果当前品种此刻没有任何在场持仓，而其他品种有在场持仓，且过了 3 根冷却期，平滑切到最先平仓/最新开仓的持仓品种
+  if (idx - lastAutoSwitchIdx < 3) return;
+  const curHasActive = T.trades.some((t) => t.key === curKey && snap(t.open_ts) <= curMs && snap(t.close_ts) >= curMs);
+  if (curHasActive) return;
+  const otherActives = T.trades
+    .filter((t) => t.key !== curKey && snap(t.open_ts) <= curMs && snap(t.close_ts) >= curMs)
+    .sort((a, b) => a.close_ts - b.close_ts);
+  if (otherActives.length) {
+    const pick = otherActives[0];
+    lastAutoSwitchIdx = idx;
+    switchSymbolDuringPlay(pick.key, '🎬 跟进在场仓位：切至 ' + pick.sym + ' #' + pick.id + '（' + (pick.side === 'short' ? '空' : '多') + ' ' + pick.lev + '）');
+  }
 }
 
 /* ---------- 品种切换与单笔聚焦 ---------- */
@@ -1605,18 +1725,12 @@ function fireSoundsAt(ms) {
 }
 
 function flashBadge(t, isClose) {
-  const box = $('flash');
-  const el = document.createElement('div');
   const b = orderSide(t, isClose) === 'B';
   if (isClose) {
-    el.className = 'flash-item ' + (t.pnl >= 0 ? 'w' : 'l');
-    el.textContent = '#' + t.id + ' ' + t.sym + ' 平仓 ' + fmtSig(t.pnl);
+    pushFlash(t.pnl >= 0 ? 'w' : 'l', '#' + t.id + ' ' + t.sym + ' 平仓 ' + fmtSig(t.pnl), 2200);
   } else {
-    el.className = 'flash-item ' + (b ? 'b' : 's');
-    el.textContent = '#' + t.id + ' ' + t.sym + ' ' + (t.side === 'short' ? '开空' : '开多') + ' ' + t.lev + ' @' + fmtPx(t.open_px);
+    pushFlash(b ? 'b' : 's', '#' + t.id + ' ' + t.sym + ' ' + (t.side === 'short' ? '开空' : '开多') + ' ' + t.lev + ' @' + fmtPx(t.open_px), 2200);
   }
-  box.appendChild(el);
-  setTimeout(() => el.remove(), 2400);
 }
 
 function step() {
@@ -1624,16 +1738,35 @@ function step() {
   if (idx >= lim) { stop(); if (focusT) updateSoloBarState(timeline[idx]); return; }
   idx++;
   anchorMs = timeline[idx];
+  maybeAutoSwitchSymbol(timeline[idx]);
   fireSoundsAt(timeline[idx]);
   render();
   if (view === 'play') applyView();
 }
 
+function smartGlobalStartIdx() {
+  if (!T || !T.trades || !T.trades.length || !timeline.length) return 0;
+  const firstOpen = Math.min(...T.trades.map((t) => t.open_ts));
+  const lead = (LEAD_BARS[bar] || 6) + 2;
+  return Math.max(0, idxOfMs(snap(firstOpen)) - lead);
+}
+
 function play() {
   if (playing) return;
   const lim = range ? range.to : timeline.length - 1;
-  const startAt = range ? range.from : 0;
-  if (idx >= lim) { idx = startAt; anchorMs = timeline[idx]; fired.clear(); seenMk.clear(); dataKey = ''; }
+  const startAt = range ? range.from : smartGlobalStartIdx();
+  if (idx >= lim) {
+    idx = startAt;
+    anchorMs = timeline[idx];
+    fired.clear();
+    seenMk.clear();
+    lastCueTradeId = null;
+    lastAutoSwitchIdx = -999;
+    dataKey = '';
+    maybeAutoSwitchSymbol(timeline[idx]);
+    render();
+    if (view === 'play') applyView();
+  }
   playing = true;
   $('btn-play').textContent = '⏸ 暂停';
   $('live-dot').classList.add('on');
@@ -1848,19 +1981,26 @@ function bindControls() {
   document.querySelectorAll('.viewbtn').forEach((b) => {
     b.onclick = () => {
       const nv = b.dataset.view;
-      if (nv === view) return;
+      if (nv === view) {
+        if (nv === 'play' && !playing) play();
+        return;
+      }
       stop();
       view = nv;
       document.querySelectorAll('.viewbtn').forEach((x) => x.classList.toggle('on', x.dataset.view === nv));
       if (nv === 'play') {
-        idx = focus ? focus.playFrom : 0;
+        idx = focus ? focus.playFrom : smartGlobalStartIdx();
         anchorMs = timeline[idx];
+        lastCueTradeId = null;
+        lastAutoSwitchIdx = -999;
+        maybeAutoSwitchSymbol(timeline[idx]);
       }
       dataKey = ''; seenMk.clear(); fired.clear();
       render(); applyView();
       if (nv === 'play') play();
     };
   });
+  $('chk-autosym').onchange = (e) => { autoSwitchSym = e.target.checked; updateModeHint(); };
   $('chk-legs').onchange = (e) => { showLegs = e.target.checked; render(); };
   $('chk-sound').onchange = (e) => { soundOn = e.target.checked; };
   document.querySelectorAll('.indbtn').forEach((b) => { b.onclick = () => toggleInd(b.dataset.ind); });
@@ -1950,6 +2090,8 @@ async function boot() {
     applyView();
     requestAnimationFrame(() => { fitCharts(); applyView(); renderAllOverlays(); });
     setTimeout(() => { fitCharts(); renderAllOverlays(); }, 180);
+    // 首屏渲染完毕后在后台静默预加载其余 8 个品种，确保实时播放自动切品种零卡顿！
+    setTimeout(preloadAllSymbols, 250);
   } catch (err) {
     const div = document.createElement('div');
     div.className = 'booterr';
