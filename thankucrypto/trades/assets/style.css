@@ -110,14 +110,27 @@ select{border:1.5px solid var(--accent);border-radius:7px;padding:3px 6px;backgr
 .mini.on{background:var(--yellow);color:var(--ink)}
 
 /* ===== 9 品种快切条 ===== */
-.symbar{display:flex;align-items:center;gap:3px;flex:0 0 auto;overflow-x:auto;padding:2px 0;scrollbar-width:thin}
+.symbar{display:flex;align-items:center;gap:2.5px;flex:0 0 auto;overflow-x:auto;padding:4px 3px 2px 1px;scrollbar-width:thin}
 .symbar::-webkit-scrollbar{height:4px}
 .symbar::-webkit-scrollbar-thumb{background:var(--line);border-radius:2px}
-.symbtn{display:inline-flex;align-items:center;gap:3.5px;flex:0 0 auto;
+.symbtn{position:relative;display:inline-flex;align-items:center;gap:3.5px;flex:0 0 auto;
   border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:6px;
   padding:2.5px 4.5px;cursor:pointer;font-family:inherit;font-size:10.6px;font-weight:800;line-height:1.25;white-space:nowrap}
 .symbtn:hover{background:var(--yellow3);border-color:var(--accent)}
+.symbtn.live-long{border-color:var(--up);background:#F0FDF7}
+.symbtn.live-short{border-color:var(--down);background:#FFF5F5}
+.symbtn.live-long:hover{background:#E4F7EE;border-color:var(--up)}
+.symbtn.live-short:hover{background:#FDECEC;border-color:var(--down)}
 .symbtn.on{background:var(--ink);color:var(--yellow);border-color:var(--ink);box-shadow:0 1px 4px rgba(31,27,16,.18)}
+.symbtn.on.live-long{border-color:var(--up)}
+.symbtn.on.live-short{border-color:var(--down)}
+.symbtn.live-long::after,.symbtn.live-short::after{
+  content:"";position:absolute;top:-3px;right:-3px;width:7.5px;height:7.5px;border-radius:50%;
+  border:1.5px solid #fff;pointer-events:none;z-index:2;animation:livepulse 1.6s ease-in-out infinite;
+}
+.symbtn.live-long::after{background:var(--up);box-shadow:0 0 0 1px rgba(10,143,91,.35)}
+.symbtn.live-short::after{background:var(--down);box-shadow:0 0 0 1px rgba(217,56,58,.35)}
+@keyframes livepulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.22);opacity:.72}}
 .symbtn .sname{display:inline-block;line-height:1.2}
 .symbtn .spnl{font-size:10px;font-weight:800}
 .symbtn .spnl.up{color:var(--up-t)} .symbtn .spnl.down{color:var(--down-t)}

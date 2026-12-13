@@ -756,7 +756,7 @@ function renderQuoteDots() {
   });
 }
 
-/* ---------- 图上 AI 裸K推演标注层 ---------- */
+/* ---------- 图上裸K关键位标注层 ---------- */
 function renderAiLayer() {
   const box = $('ai-main');
   if (!box || !chart || !candleSeries) return;
@@ -1037,7 +1037,7 @@ function render() {
     const pnl = c ? (t.side === 'short' ? (t.open_px - mark) : (mark - t.open_px)) * qtyEst : 0;
     const roi = t.margin > 0 ? (pnl / t.margin * 100) : 0;
     t._mark = mark; t._pnl = pnl; t._roi = roi;
-    if (t.key === curKey) upnl += pnl;
+    if (c) upnl += pnl;
     if (!focusT && t.key === curKey) {
       priceLines.push(candleSeries.createPriceLine({
         price: t.open_px, color: t.side === 'short' ? '#D9383A' : '#0A8F5B',
@@ -1095,7 +1095,7 @@ function render() {
   if (actives.length) {
     $('pos-empty').style.display = 'none';
     $('pos-body').style.display = 'block';
-    $('pos-count').textContent = actives.length + ' 个在场';
+    $('pos-count').textContent = actives.length > 1 ? actives.length + ' 个同时在场' : '1 个在场';
     $('pos-list').innerHTML = actives.map((t) => {
       const cls = t._pnl > 0 ? 'up' : t._pnl < 0 ? 'down' : '';
       return '<div class="poscard" data-tid="' + t.id + '">' +
@@ -1135,6 +1135,32 @@ function render() {
   const bEl = $('main-badge');
   bEl.textContent = curA.length ? curA.map((t) => (t.side === 'short' ? '空' : '多') + '#' + t.id).join(' ') : '空仓';
   bEl.className = 'pos-badge' + (curA.length ? ' ' + curA[0].side : '');
+
+  // 顶部 9 品种条同步亮起当前所有在场持仓品种的绿/红呼吸灯（方案 A）
+  const actBySym = new Map();
+  for (const t of actives) {
+    if (!actBySym.has(t.key)) actBySym.set(t.key, []);
+    actBySym.get(t.key).push(t);
+  }
+  document.querySelectorAll('#symbar .symbtn').forEach((btn) => {
+    const k = btn.dataset.key;
+    const list = actBySym.get(k);
+    const hasLong = !!(list && list.some((x) => x.side === 'long'));
+    const hasShort = !!(list && list.some((x) => x.side === 'short'));
+    btn.classList.toggle('live-long', hasLong);
+    btn.classList.toggle('live-short', !hasLong && hasShort);
+    const symInfo = T.symbols.find((s) => s.key === k);
+    const baseTip = symInfo ? (symInfo.inst + ' · ' + symInfo.count + '笔 · ' + fmtSig(symInfo.pnl)) : k;
+    if (list && list.length) {
+      const liveTxt = list.map((x) =>
+        '#' + x.id + ' ' + (x.side === 'short' ? '空' : '多') + ' ' + x.lev +
+        (KCACHE[k] ? '（浮盈 ' + fmtSig(x._pnl) + '）' : '')
+      ).join(' / ');
+      btn.title = baseTip + ' ｜ 当前在场：' + liveTxt + ' · 点击切图';
+    } else {
+      btn.title = baseTip;
+    }
+  });
 
   document.querySelectorAll('.tr').forEach((el) => {
     const id = +el.dataset.id;
@@ -1190,14 +1216,14 @@ function updateModeHint() {
   if (focusT) {
     const pre = SOLO_PRE[bar] || 16;
     $('modehint').textContent = view === 'play'
-      ? '单笔无剧透演练 #' + focusT.id + '：从开仓前 ' + pre + ' 根(' + bar + ')逐根推进'
-      : '单笔回溯 #' + focusT.id + ' ' + focusT.sym + '：点「▶ 演练本单」可无剧透重演全过程';
+      ? '单笔演练 #' + focusT.id + '：从开仓前 ' + pre + ' 根(' + bar + ')逐根看盘'
+      : '单笔复盘 #' + focusT.id + ' ' + focusT.sym + '：点「▶ 演练本单」可藏住答案重新看一遍';
     return;
   }
   const symCnt = T.trades.filter((t) => t.key === curKey).length;
   $('modehint').textContent = view === 'all'
     ? curKey.replace('USDT', '') + ' 全景（' + symCnt + ' 笔 · ' + curQuotesOnChart.length + ' 条图上喊单），悬停气泡看原话'
-    : '实时播放：' + (autoSwitchSym ? '🎬 已开启自动提前切品种（下单前 ' + (LEAD_BARS[bar] || 6) + ' 根切图）' : '固定当前品种逐根回放');
+    : '实时播放：' + (autoSwitchSym ? '🎬 自动切品种已开（开仓前 ' + (LEAD_BARS[bar] || 6) + ' 根切图，同时在场品种亮绿/红点）' : '固定看当前品种（同时在场品种亮绿/红点）');
 }
 
 /* 后台静默预热其余 8 个品种 JSON，确保自动切品种 0ms 无缝零卡顿 & 全品种实时浮盈立即可算 */
@@ -1216,7 +1242,7 @@ function preloadAllSymbols() {
     }
     if (eqSeries) {
       buildEquitySeries();
-      drawEquity();
+      render();
     }
   })();
 }
@@ -1293,7 +1319,7 @@ function maybeAutoSwitchSymbol(curMs) {
       switchSymbolDuringPlay(pick.key, cue);
     } else if (lastCueTradeId !== pick.id && leftBars > 0) {
       lastCueTradeId = pick.id;
-      pushFlash('cue', '🎬 即将入场：' + pick.sym + ' #' + pick.id + ' ' + (pick.side === 'short' ? '开空' : '开多') + ' ' + pick.lev + '（' + leftBars + ' 根后）', 2800);
+      pushFlash('cue', '🎬 快开仓了：' + pick.sym + ' #' + pick.id + ' ' + (pick.side === 'short' ? '开空' : '开多') + ' ' + pick.lev + '（' + leftBars + ' 根后）', 2800);
     }
     return;
   }
@@ -1308,7 +1334,7 @@ function maybeAutoSwitchSymbol(curMs) {
   if (otherActives.length) {
     const pick = otherActives[0];
     lastAutoSwitchIdx = idx;
-    switchSymbolDuringPlay(pick.key, '🎬 跟进在场仓位：切至 ' + pick.sym + ' #' + pick.id + '（' + (pick.side === 'short' ? '空' : '多') + ' ' + pick.lev + '）');
+    switchSymbolDuringPlay(pick.key, '🎬 切回在场仓位：' + pick.sym + ' #' + pick.id + '（' + (pick.side === 'short' ? '空' : '多') + ' ' + pick.lev + '）');
   }
 }
 
@@ -1356,7 +1382,7 @@ function recomputeFocus() {
   range = { from: focus.playFrom, to: focus.playTo };
 }
 
-/* ---------- 单笔右侧 3-Tab 详情（AI 裸K推演 + 喊单/实盘截图 + 交割单） ---------- */
+/* ---------- 单笔右侧 3-Tab 详情（裸K复盘 + 喊单/实盘截图 + 交割单） ---------- */
 function renderSoloDetail(t) {
   const el = $('solodetail');
   if (!el) return;
@@ -1371,7 +1397,7 @@ function renderSoloDetail(t) {
   const qCnt = visQuotes.length, sCnt = visShots.length, lCnt = visLegs.length;
 
   const tabsHtml = '<div class="sd-tabs">' +
-    '<button class="sd-tab' + (soloTab === 'ai' ? ' on' : '') + '" data-sdtab="ai">🧠 AI 裸K</button>' +
+    '<button class="sd-tab' + (soloTab === 'ai' ? ' on' : '') + '" data-sdtab="ai">📝 裸K复盘</button>' +
     '<button class="sd-tab' + (soloTab === 'quotes' ? ' on' : '') + '" data-sdtab="quotes">💬 喊单(' + qCnt + (sCnt ? '+' + sCnt + '图' : '') + ')</button>' +
     '<button class="sd-tab' + (soloTab === 'legs' ? ' on' : '') + '" data-sdtab="legs">📋 交割(' + lCnt + ')</button>' +
     '<button class="solo-ai-btn' + (showAiOverlay ? ' on' : '') + '" id="solo-ai-toggle" title="开关图上支撑阻力带与关键K线标注">图上线</button>' +
@@ -1380,12 +1406,12 @@ function renderSoloDetail(t) {
   let bodyHtml = '';
   if (soloTab === 'ai' && spoilerGuard) {
     const phaseTxt = curMs < oc
-      ? '当前处于「开仓前铺垫」阶段：已自动隐藏方向结论、出场价、最终盈亏与未来喊单，陪你按实时裸 K 自行推演。'
-      : '当前处于「持仓演练中」：已隐藏平仓价与最终盈亏，推进至平仓 K 线后自动解锁完整 AI 复盘与实盘截图。';
+      ? '还没走到开仓点：先藏住买卖价、结果和后面的喊单，跟着实时 K 线自己判断。'
+      : '持仓演练中：先藏住平仓价和最终盈亏，走到平仓那一根自动揭晓完整复盘和截图。';
     bodyHtml = '<div class="ai-card"><div class="replay-lock">' +
-      '<h4>🔒 无剧透实盘演练进行中</h4>' +
+      '<h4>🔒 演练中 · 答案已隐藏</h4>' +
       '<p>' + phaseTxt + '</p>' +
-      '<button class="solo-x" id="btn-unlock-solo">🔓 提前解锁完整 AI 复盘</button>' +
+      '<button class="solo-x" id="btn-unlock-solo">🔓 提前看完整复盘</button>' +
       '</div></div>';
   } else if (soloTab === 'ai' && rev) {
     const barHint = (rev.best_bar && rev.best_bar !== bar)
@@ -1400,15 +1426,15 @@ function renderSoloDetail(t) {
         '<div class="ai-rc"><label>入场均价</label><b>' + fmtMD(t.open_ts) + ' @ ' + fmtPx(t.open_px) + '</b></div>' +
         '<div class="ai-rc"><label>出场均价（持仓 ' + t.hold_h + 'h）</label><b>' + fmtMD(t.close_ts) + ' @ ' + fmtPx(t.close_px) + '</b></div>' +
       '</div>' +
-      '<div class="ai-sec"><div class="ai-sec-t">开仓依据（裸 K 形态 + 成交量 + 原话）</div><ul class="ai-ul">' +
+      '<div class="ai-sec"><div class="ai-sec-t">开仓盘面与原话</div><ul class="ai-ul">' +
         rev.entry_points.map((x) => '<li>' + x + '</li>').join('') + '</ul></div>' +
-      '<div class="ai-sec"><div class="ai-sec-t">止盈 / 结构防守推演</div><ul class="ai-ul">' +
+      '<div class="ai-sec"><div class="ai-sec-t">平仓结果与止损参考</div><ul class="ai-ul">' +
         rev.exit_sl.map((x) => '<li>' + x + '</li>').join('') + '</ul></div>' +
-      '<div class="ai-sec"><div class="ai-sec-t">事件链与盘面背景</div><div class="ai-macro">' + esc(rev.macro) + '</div></div>' +
+      '<div class="ai-sec"><div class="ai-sec-t">当时发生了什么</div><div class="ai-macro">' + esc(rev.macro) + '</div></div>' +
       '<div class="ai-rules">' +
         rev.rules.map((r) => '<span class="ai-pill ' + (r.ok ? 'ok' : 'warn') + '">' + (r.ok ? '✅ ' : '⚠️ ') + esc(r.txt) + '</span>').join('') +
       '</div>' +
-      '<div class="ai-foot">口径：' + esc(rev.confidence_note) + ' · ' + esc(AI.disclaimer || '') + '</div></div>';
+      '<div class="ai-foot">核验：' + esc(rev.confidence_note) + ' · ' + esc(AI.disclaimer || '') + '</div></div>';
   } else if (soloTab === 'quotes') {
     let qh = '<div class="ai-card">';
     if (qCnt) {
@@ -1441,7 +1467,7 @@ function renderSoloDetail(t) {
     bodyHtml = qh;
   } else {
     const gridHtml = spoilerGuard
-      ? '<div class="sd-grid"><div class="sd-kv"><label>演练状态</label><b>无剧透进行中</b></div>' +
+      ? '<div class="sd-grid"><div class="sd-kv"><label>演练状态</label><b>演练中</b></div>' +
         '<div class="sd-kv"><label>杠杆</label><b>' + esc(t.lev) + '</b></div>' +
         '<div class="sd-kv"><label>已揭示逐腿</label><b>' + lCnt + ' 条</b></div></div>'
       : '<div class="sd-grid">' +
@@ -1519,7 +1545,7 @@ function applySolo() {
         '<span class="k">净盈亏</span><b>' + fmtSig(t.pnl) + '</b><span class="p">' + fmtPct(t.roi_pct) + '</span>' +
       '</div>' +
       '<div class="solo-acts">' +
-        '<button class="solo-play" id="solo-play" title="从开仓前自动预留 K 线开始无剧透实盘演练">▶ 演练本单</button>' +
+        '<button class="solo-play" id="solo-play" title="从开仓前几根 K 线开始，藏住答案重演这一单">▶ 演练本单</button>' +
         '<button class="solo-x" id="solo-full" hidden title="退出实时演练，查看本单完整 K 线">▦ 全段</button>' +
         '<button class="solo-x" id="solo-close" title="返回全景视图">✕ 全景</button>' +
       '</div>';
@@ -1564,7 +1590,7 @@ function updateSoloBarState(curMs) {
     } else {
       ptsEl.innerHTML =
         '<span class="solo-pt"><span class="k">开</span><span class="v">' + fmtMD(t.open_ts) + ' @' + fmtPx(t.open_px) + '</span></span>' +
-        '<span class="solo-pt"><span class="k">平</span><span class="v">持仓演练中…</span></span>';
+        '<span class="solo-pt"><span class="k">平</span><span class="v">持仓中…</span></span>';
     }
   }
   const phase = !soloPlay ? 'all' : (curMs < oc ? 'pre' : (curMs < cc ? 'hold' : 'done'));
@@ -1648,6 +1674,7 @@ function clearFocus() {
 
 async function jumpToTrade(t) {
   stop();
+  if ($('flash')) $('flash').innerHTML = '';
   if (view !== 'all') {
     view = 'all';
     document.querySelectorAll('.viewbtn').forEach((x) => x.classList.toggle('on', x.dataset.view === 'all'));
@@ -1973,6 +2000,7 @@ function bindControls() {
   $('btn-play').onclick = () => (playing ? stop() : play());
   $('btn-reset').onclick = () => {
     stop(); clearFocus();
+    if ($('flash')) $('flash').innerHTML = '';
     view = 'all';
     document.querySelectorAll('.viewbtn').forEach((x) => x.classList.toggle('on', x.dataset.view === 'all'));
     idx = timeline.length - 1;
