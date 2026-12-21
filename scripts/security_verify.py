@@ -24,6 +24,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 FROZEN_SLUGS = {"thankucrypto", "laoemo"}
+STATIC_NO_AI_SLUGS = {"shuangfantian"}
 
 SECRET_PATTERNS = [
     ("Atria Key (atr_)", re.compile(r"atr_[A-Za-z0-9_-]{12,}")),
@@ -101,18 +102,19 @@ def check_subsites(errors: list[str]) -> None:
             errors.append(f"{slug}/index.html missing Content-Security-Policy meta")
         if 'name="referrer"' not in txt:
             errors.append(f"{slug}/index.html missing Referrer-Policy meta")
-        if ".replace(/'/g,'&#39;')" not in txt and '.replace(/\'/g,"&#39;")' not in txt:
-            errors.append(f"{slug}/index.html escHtml does not escape single quotes")
-        if "function safeHttpUrl(" not in txt:
-            errors.append(f"{slug}/index.html missing safeHttpUrl() scheme validator")
-        if "onclick=\"showModalImage('${escHtml(p)}')\"" in txt:
-            errors.append(f"{slug}/index.html still uses unsafe inline onclick in dynamic card")
-        if "t.roleOrder || 4" in txt and "parseInt(t.roleOrder, 10)" not in txt:
-            errors.append(f"{slug}/index.html rCls not coerced to integer")
-        if "${cached.ragCount || 0}" in txt:
-            errors.append(f"{slug}/index.html cached.ragCount not coerced to Number")
-        if "<untrusted_archive_excerpts>" not in txt:
-            errors.append(f"{slug}/index.html missing <untrusted_archive_excerpts> prompt boundary")
+        if slug not in STATIC_NO_AI_SLUGS:
+            if ".replace(/'/g,'&#39;')" not in txt and '.replace(/\'/g,"&#39;")' not in txt:
+                errors.append(f"{slug}/index.html escHtml does not escape single quotes")
+            if "function safeHttpUrl(" not in txt:
+                errors.append(f"{slug}/index.html missing safeHttpUrl() scheme validator")
+            if "onclick=\"showModalImage('${escHtml(p)}')\"" in txt:
+                errors.append(f"{slug}/index.html still uses unsafe inline onclick in dynamic card")
+            if "t.roleOrder || 4" in txt and "parseInt(t.roleOrder, 10)" not in txt:
+                errors.append(f"{slug}/index.html rCls not coerced to integer")
+            if "${cached.ragCount || 0}" in txt:
+                errors.append(f"{slug}/index.html cached.ragCount not coerced to Number")
+            if "<untrusted_archive_excerpts>" not in txt:
+                errors.append(f"{slug}/index.html missing <untrusted_archive_excerpts> prompt boundary")
         for m in re.finditer(r'target="_blank"\s+rel="noopener"(?!\s*noreferrer)', txt):
             errors.append(f"{slug}/index.html has target=_blank rel='noopener' without noreferrer")
             break
