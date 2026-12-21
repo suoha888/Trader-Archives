@@ -464,6 +464,40 @@
             }
         }
 
+
+        /* Independent Live Lead-Trading Portfolio Section */
+        .lead-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-top: 16px;
+        }
+        .lead-stat-box {
+            background: var(--bg-card-alt);
+            border: 1px solid var(--border-light);
+            border-radius: 10px;
+            padding: 10px 12px;
+            text-align: center;
+        }
+        .lead-stat-box .ks-val.up { color: var(--accent-green); }
+        .lead-stat-box .ks-val.amber { color: var(--brand-amber); }
+        .lead-stat-box .ks-val.down { color: #B91C1C; }
+        .lead-stat-sub {
+            font-size: 10.5px;
+            color: var(--text-muted);
+            margin-top: 1px;
+        }
+        .lead-risk-ribbon {
+            background: #FEF2F2;
+            color: #991B1B;
+            border-color: #FCA5A5;
+        }
+        @media (max-width: 640px) {
+            .lead-stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
         /* Footer */
         .footer {
             margin-top: auto;
@@ -2071,6 +2105,98 @@
             </div>
         </section>
 
+        <!-- 实盘带单档案 · 公开流水复盘 -->
+        <section class="monograph-section" id="lead-portfolios">
+            <div class="section-header">
+                <div>
+                    <h2 class="section-title">
+                        <span>📊</span> 实盘带单档案 · 公开流水复盘
+                    </h2>
+                </div>
+                <div class="section-desc">
+                    无公开交易语录 · 仅依据交易所公开实盘账本、资金规模与逐笔 K 线拆解留档
+                </div>
+            </div>
+
+            <div class="monograph-card">
+                <div class="kol-card-ribbon lead-risk-ribbon">⚠ 不设止损 · 隐藏持仓 · 已关 16 历史号</div>
+                <div class="monograph-main">
+                    <div class="kol-card-top" style="margin-bottom: 14px;">
+                        <img src="shuangfantian/trades/assets/avatar.jpg" alt="爽翻天头像" class="kol-avatar" loading="lazy" decoding="async">
+                        <div class="kol-identity">
+                            <div class="kol-name-row">
+                                <span class="kol-name">爽翻天</span>
+                            </div>
+                            <div class="kol-handle">币安公域合约带单 · Portfolio 5170016259600335617 · 2026-08-07 开号（运行 135 天）</div>
+                        </div>
+                    </div>
+
+                    <h3 class="kol-book-title">爽翻天「币安公域带单」实盘规模数据与 199 笔全品种 K 线复盘</h3>
+
+                    <div class="kol-tags">
+                        <span class="kol-tag">无公开交易语录</span>
+                        <span class="kol-tag">TradFi + Crypto 14 品种</span>
+                        <span class="kol-tag">500U→1.52万U</span>
+                        <span class="kol-tag">573 条近60天逐腿</span>
+                        <span class="kol-tag">~3×–4.6× 马丁实证</span>
+                        <span class="kol-tag">OKX 四周期 K 线</span>
+                    </div>
+
+                    <p class="kol-summary">
+                        该带单员极少公开发言，无成体系语录，本分区纯按公开实盘数据建档：2026-08-17→12-20 平仓 199 笔（覆盖 SNDK、SOXL、SKHYNIX、NVDA、ANT、SPCX 等 14 品种，SNDK 贡献 52.3% 利润），近 60 天逐腿委托观测到清晰的 ~3×–4.6× 倒金字塔挂单马丁加仓。项目自述「不设止损」、开启隐藏持仓（positionShow: false）、历史关闭 16 个带单项目，仅供复盘研究，绝非跟单建议。
+                    </p>
+
+                    <div class="lead-stats-grid">
+                        <div class="lead-stat-box">
+                            <div class="ks-val amber">$5.37M</div>
+                            <div class="ks-lbl">跟单管理规模 (AUM)</div>
+                            <div class="lead-stat-sub">1,000 / 1,000 满员</div>
+                        </div>
+                        <div class="lead-stat-box">
+                            <div class="ks-val">$15,243</div>
+                            <div class="ks-lbl">自有保证金</div>
+                            <div class="lead-stat-sub">≈ 352× 跟单放大</div>
+                        </div>
+                        <div class="lead-stat-box">
+                            <div class="ks-val up">+$27,652</div>
+                            <div class="ks-lbl">180D 累计盈利</div>
+                            <div class="lead-stat-sub">已提现 $12,908</div>
+                        </div>
+                        <div class="lead-stat-box">
+                            <div class="ks-val up">+$1.97M</div>
+                            <div class="ks-lbl">跟单者总盈亏</div>
+                            <div class="lead-stat-sub">30% 分润 · 返佣 $1.9万</div>
+                        </div>
+                        <div class="lead-stat-box">
+                            <div class="ks-val">135 天</div>
+                            <div class="ks-lbl">开号运行天数</div>
+                            <div class="lead-stat-sub">199 笔平仓 (125天)</div>
+                        </div>
+                        <div class="lead-stat-box">
+                            <div class="ks-val">96.48%</div>
+                            <div class="ks-lbl">平仓胜率 / MDD</div>
+                            <div class="lead-stat-sub" style="color:#B91C1C;font-weight:700;">180D MDD 47.72%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="monograph-side">
+                    <div class="monograph-stats">
+                        <div>
+                            <div class="ks-val">14 品种</div>
+                            <div class="ks-lbl">OKX 四周期 K 线</div>
+                        </div>
+                        <div>
+                            <div class="ks-val">199 笔</div>
+                            <div class="ks-lbl">22 笔裸K+马丁复盘</div>
+                        </div>
+                    </div>
+                    <a href="shuangfantian/trades/" class="btn btn-primary">📈 199 笔实盘 K 线复盘</a>
+                    <a href="shuangfantian/" class="btn btn-secondary" style="background:#FEF3C7; color:#92400E; border-color:#E5B95C;">📊 带单数据与风控档案</a>
+                </div>
+            </div>
+        </section>
+
     </div>
 
     <!-- 页脚 -->
@@ -2116,6 +2242,8 @@
                 <a href="ztzzbtc/">ZTZZ 主观做市</a>
                 <span>·</span>
                 <a href="laoemo/">老恶魔谈合约</a>
+                <span>·</span>
+                <a href="shuangfantian/">爽翻天带单复盘</a>
                 <span>·</span>
                 <a href="https://github.com/suoha888/Trader-Archives" target="_blank" rel="noopener noreferrer">GitHub 源码仓库</a>
                 <span>·</span>
