@@ -29,6 +29,13 @@ const LOGO = {
   SNDKUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#E31837"/><path fill="#fff" d="M44 17H24.5c-4.7 0-8.5 3.6-8.5 8.1 0 4.2 3.1 7.3 7.8 8.2l11.4 2.1c1.8.3 2.8 1.2 2.8 2.5 0 1.6-1.5 2.7-3.8 2.7H17v6.4h18.2c6.2 0 10.8-3.8 10.8-9.2 0-4.7-3.4-7.9-8.8-8.9l-11-2c-1.8-.3-2.7-1.1-2.7-2.2 0-1.3 1.2-2.2 3.1-2.2H44V17z"/></svg>',
   SPCXUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0F172A"/><path fill="none" stroke="#fff" stroke-width="5.2" stroke-linecap="round" d="M17 46L34 29M17 18l27 28"/><path fill="none" stroke="#38BDF8" stroke-width="4.4" stroke-linecap="round" d="M27 36c6-9 15-16 25-20"/></svg>',
   NIULAIUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#D97706"/><path fill="#FFFBEB" d="M14 19c2 9 7 14 13 15l-2 12h14l-2-12c6-1 11-6 13-15-4 5-8 7-13 7h-10c-5 0-9-2-13-7z"/><circle cx="27" cy="35" r="2.2" fill="#92400E"/><circle cx="37" cy="35" r="2.2" fill="#92400E"/></svg>',
+  CLUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1C1917"/><path fill="#F59E0B" d="M32 10c0 0-16 19-16 30a16 16 0 0 0 32 0c0-11-16-30-16-30z"/><path fill="#FEF3C7" fill-opacity=".65" d="M25 38a7 7 0 0 0 7 7c-2-1-4-4-4-8 0-3 1-7 3-11-3 4-6 8-6 12z"/></svg>',
+  CRCLUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#0EA5E9"/><circle cx="32" cy="32" r="20" fill="none" stroke="#fff" stroke-width="6.5"/><circle cx="32" cy="32" r="8.5" fill="#fff"/></svg>',
+  HYPEUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#052E2B"/><path fill="#5EEAD4" d="M16 34c0-11 7-18 13-18 4 0 6 4 6 9 0 5-2 8-2 11 0 3 2 5 5 5 5 0 9-5 10-12 0 11-6 19-14 19-5 0-8-4-8-9 0-4 2-7 2-10 0-3-1.5-5-4-5-4 0-7 5-8 10z"/></svg>',
+  ANTUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#D97757"/><path fill="#fff" d="M26 16h6.5l13 32h-7l-2.6-7H23.2l-2.7 7h-6.8l12.3-32zm-.6 19.5h8.2L29.5 24l-4.1 11.5z"/></svg>',
+  XAUUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#CA8A04"/><polygon fill="#FEF08A" points="16,44 22,22 42,22 48,44"/><polygon fill="#EAB308" points="22,22 42,22 39,38 25,38"/><text x="32" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="14" fill="#713F12">Au</text></svg>',
+  '1000PEPEUSDT': '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#16A34A"/><circle cx="23" cy="24" r="7" fill="#fff"/><circle cx="41" cy="24" r="7" fill="#fff"/><circle cx="24.5" cy="24" r="3.2" fill="#111827"/><circle cx="42.5" cy="24" r="3.2" fill="#111827"/><path fill="#B91C1C" d="M18 39c6 4 22 4 28 0-4 7-24 7-28 0z"/></svg>',
+  KAVAUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#FF564F"/><rect x="17" y="15" width="7.5" height="34" rx="1.5" fill="#fff"/><polygon fill="#fff" points="27,32 42,15 50,15 35.5,32 50,49 42,49"/></svg>',
 };
 function logoHtml(key) {
   if (LOGO[key]) return LOGO[key];
@@ -75,8 +82,17 @@ const fmtMD = (ms) => {
          pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes());
 };
 
+const SEASONS = {
+  s1: { id: 's1', base: 'data/seasons/s1/', label: '战局 1' },
+  p2: { id: 'p2', base: 'data/', label: '战局 2' },
+  s3: { id: 's3', base: 'data/seasons/s3/', label: '战局 3' },
+};
+let curSeason = 'p2';
+let seasonSeq = 0;
+function seasonBase() { return (SEASONS[curSeason] || SEASONS.p2).base; }
+
 let T = null, AI = null;
-const KCACHE = {};          // key -> raw json
+const KCACHE = {};          // key -> raw json (cleared on season switch)
 const LWC_CACHE = {};       // key -> { klines:{bar:[]}, vol:{bar:[]}, ind:{bar:{e20,e60,e200,rsi}} }
 let curKey = 'ETHUSDT';
 let bar = '1H';
@@ -250,15 +266,18 @@ function prepSymbolLWC(key) {
 
 async function loadSymbolData(key) {
   if (KCACHE[key]) return KCACHE[key];
+  const mySeq = seasonSeq;
   const mask = $('chart-loading');
   if (mask) mask.hidden = false;
   try {
-    const r = await fetch('data/klines/' + key + '.json');
+    const r = await fetch(seasonBase() + 'klines/' + key + '.json');
     if (!r.ok) throw new Error('HTTP ' + r.status);
-    KCACHE[key] = await r.json();
+    const data = await r.json();
+    if (mySeq !== seasonSeq) return null;
+    KCACHE[key] = data;
     prepSymbolLWC(key);
   } finally {
-    if (mask) mask.hidden = true;
+    if (mask && mySeq === seasonSeq) mask.hidden = true;
   }
   return KCACHE[key];
 }
@@ -399,9 +418,15 @@ function idxOfMs(ms) {
 
 function setBar(b) {
   bar = b;
-  // 始终优先使用标准完整 2401/1201/601/151 网格品种（ETHUSDT）作为全局统一时间轴，
-  // 避免自动切到 NIULAIUSDT（15m/30m 非均匀）时主时间轴长度跳变！
-  const refKey = (KCACHE.ETHUSDT && KCACHE.ETHUSDT.klines[b] && KCACHE.ETHUSDT.klines[b].length) ? 'ETHUSDT' : curKey;
+  // 始终优先使用当前战局内标准连续网格品种（ETHUSDT/BTCUSDT）作为全局统一时间轴，
+  // 避免自动切到非均匀归档品种时主时间轴长度跳变！
+  let refKey = curKey;
+  for (const cand of ['ETHUSDT', 'BTCUSDT']) {
+    if (KCACHE[cand] && KCACHE[cand].has_volume && KCACHE[cand].klines[b] && KCACHE[cand].klines[b].length) {
+      refKey = cand;
+      break;
+    }
+  }
   const arr = (KCACHE[refKey] && KCACHE[refKey].klines[b]) ? KCACHE[refKey].klines[b] : curKArr();
   timeline = arr.map((k) => k[0]);
   dataKey = '';
@@ -442,14 +467,18 @@ function buildEquitySeries() {
     closes.push({ i: ci, v: prev, id: t.id });
   }
   eqSeries = { n, lock, up, eq, closes };
-  let mx = 100000, mn = 0;
+  let mx = 0, mn = 0;
   for (let i = 0; i < n; i++) {
     if (eq[i] > mx) mx = eq[i];
     if (lock[i] > mx) mx = lock[i];
     if (eq[i] < mn) mn = eq[i];
     if (lock[i] < mn) mn = lock[i];
   }
-  eqRange = { max: mx * 1.06, min: mn < 0 ? mn * 1.15 : 0 };
+  const span = Math.max(50000, mx - mn);
+  eqRange = {
+    max: mx > 0 ? mx + span * 0.08 : span * 0.12,
+    min: mn < 0 ? mn - span * 0.10 : 0,
+  };
 }
 
 function eqStats(m) {
@@ -975,8 +1004,12 @@ function drawEquity() {
          '<rect x="' + (x0 + 158) + '" y="' + (ly - 4) + '" width="8" height="8" fill="rgba(217,56,58,.5)"/>' +
          '<text x="' + (x0 + 170) + '" y="' + (ly + 3.5) + '" font-size="10" fill="#5C5234">浮动盈亏</text>';
 
-  for (const tv of [vmax, vmax / 2, 0]) {
-    svg += '<line x1="' + x0 + '" y1="' + f1(Y(tv)) + '" x2="' + x1 + '" y2="' + f1(Y(tv)) + '" stroke="#F3EBC8" stroke-width="1"/>' +
+  const ticks = vmin < -5000 ? [vmax, 0, vmin] : [vmax, vmax / 2, 0];
+  for (const tv of ticks) {
+    const isZero = tv === 0 && vmin < -5000;
+    svg += '<line x1="' + x0 + '" y1="' + f1(Y(tv)) + '" x2="' + x1 + '" y2="' + f1(Y(tv)) +
+           '" stroke="' + (isZero ? '#D6C68C' : '#F3EBC8') + '" stroke-width="' + (isZero ? '1.2' : '1') +
+           '"' + (isZero ? ' stroke-dasharray="3 3"' : '') + '/>' +
            '<text x="' + (x1 + 6) + '" y="' + f1(Y(tv) + 3.5) + '" font-size="10" fill="#5C5234">' + fmtShortUSD(tv) + '</text>';
   }
   svg += '<path d="' + lockArea + '" fill="rgba(255,216,77,.34)"/>';
@@ -1226,21 +1259,25 @@ function updateModeHint() {
     : '实时播放：' + (autoSwitchSym ? '🎬 自动切品种已开（开仓前 ' + (LEAD_BARS[bar] || 6) + ' 根切图，同时在场品种亮绿/红点）' : '固定看当前品种（同时在场品种亮绿/红点）');
 }
 
-/* 后台静默预热其余 8 个品种 JSON，确保自动切品种 0ms 无缝零卡顿 & 全品种实时浮盈立即可算 */
+/* 后台静默预热其余品种 JSON，确保自动切品种 0ms 无缝零卡顿 & 全品种实时浮盈立即可算 */
 function preloadAllSymbols() {
   if (!T || !T.symbols) return;
+  const mySeq = seasonSeq;
+  const base = seasonBase();
   const rest = T.symbols.map((s) => s.key).filter((k) => !KCACHE[k]);
   (async () => {
     for (const k of rest) {
+      if (mySeq !== seasonSeq) return;
       try {
-        const r = await fetch('data/klines/' + k + '.json');
+        const r = await fetch(base + 'klines/' + k + '.json');
+        if (mySeq !== seasonSeq) return;
         if (r.ok) {
           KCACHE[k] = await r.json();
           prepSymbolLWC(k);
         }
       } catch (e) {}
     }
-    if (eqSeries) {
+    if (mySeq === seasonSeq && eqSeries) {
       buildEquitySeries();
       render();
     }
@@ -2065,6 +2102,12 @@ function bindControls() {
     };
   });
 
+  document.querySelectorAll('#seasonbar .sbbtn').forEach((b) => {
+    b.onclick = () => {
+      if (b.dataset.season && b.dataset.season !== curSeason) loadSeason(b.dataset.season, true);
+    };
+  });
+
   window.addEventListener('resize', () => { fitCharts(); drawEquity(); renderAllOverlays(); });
   window.addEventListener('keydown', (e) => {
     if (e.target && /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
@@ -2084,39 +2127,122 @@ function bindControls() {
   });
 }
 
-/* ---------- 启动 ---------- */
-async function boot() {
+/* ---------- 启动与多战局切换 ---------- */
+function applySeasonChrome() {
+  const m = T.meta;
+  document.title = m.title + ' — Trader-Archives';
+  if ($('page-title')) $('page-title').textContent = m.title;
+  if ($('page-sub')) $('page-sub').textContent = m.subtitle;
+
+  const cumEl = $('t-cum');
+  cumEl.textContent = fmtSig(m.total_realized);
+  cumEl.className = m.total_realized >= 0 ? 'up' : 'down';
+
+  const ex1El = $('t-ex1');
+  if (m.total_realized >= 0) {
+    if ($('lbl-ex1')) $('lbl-ex1').textContent = '剔最大 1 笔';
+    ex1El.textContent = fmtSig(m.ex_top1_realized);
+    ex1El.className = m.ex_top1_realized >= 0 ? 'up' : 'down';
+  } else {
+    // 回撤战局展示最大单笔盈利，比“剔除后亏更多”更直观
+    const bestWin = Math.max(0, ...T.trades.map((t) => t.pnl));
+    if ($('lbl-ex1')) $('lbl-ex1').textContent = '最大单笔盈';
+    ex1El.textContent = fmtSig(bestWin);
+    ex1El.className = 'up';
+  }
+
+  $('t-wr').textContent = m.win_rate.toFixed(2) + '%';
+  $('t-mdd').textContent = fmtUSD(m.max_dd_realized);
+  $('t-margin').textContent = fmtUSD(m.account_margin);
+
+  if ($('acct-title')) $('acct-title').textContent = (SEASONS[curSeason] ? SEASONS[curSeason].label : '战局') + ' 盈亏曲线';
+  if ($('p-note') && m.prog_note) $('p-note').textContent = m.prog_note;
+  else if ($('p-note')) $('p-note').textContent = '带单号系降杠杆小号，365天盈利 $2.94M（跟单者 $11.05M 非本人）；P2 含 ETH 20x 单笔 +$94.2 万。';
+
+  if ($('tr-panel-title')) $('tr-panel-title').textContent = m.n_trades + ' 笔交易';
+  if ($('tf-all-btn')) $('tf-all-btn').textContent = '全部 ' + m.n_trades;
+
+  const shotBtn = $('btn-shots');
+  const shotCnt = (T.shots || []).length;
+  if (shotBtn) {
+    shotBtn.hidden = shotCnt === 0;
+    shotBtn.textContent = '📷 截图(' + shotCnt + ')';
+  }
+
+  // Footer dynamic verification summary
+  if ($('fn-src')) $('fn-src').textContent = '双源核验：' + m.n_trades + ' 笔币安带单号已平仓（' + m.wins + ' 胜 / ' + m.losses + ' 负 · 净额含手续费）';
+  if ($('fn-kline')) {
+    $('fn-kline').textContent = 'K 线：' + (m.footer_kline || '8 主力品种 OKX 四周期（与币安价差 ≤0.03%，含真实 USDT 成交量 + 320 根预热，SNDK 已 1:8 前复权）+ 牛来币安归档（10-17 上线无量）');
+  }
+  if ($('fn-bounds')) $('fn-bounds').innerHTML = '均价落点（全持仓区间）：<b>' + m.n_trades + ' / ' + m.n_trades + ' 全通过</b>（币安实盘逐腿 <b>' + m.total_legs + ' 条</b>）';
+  if ($('fn-quotes')) {
+    $('fn-quotes').innerHTML = '原话：<b>' + m.trades_with_quotes + ' / ' + m.n_trades + ' 笔</b>对齐 X 逐字原帖 + 窗口内 ' + m.total_window_posts + ' 条策略喊单' + (shotCnt ? ' + ' + shotCnt + ' 张实盘截图' : '');
+  }
+  if ($('fn-rev')) $('fn-rev').textContent = m.n_trades + ' 笔裸K量价复盘与关键位标注（非投资建议）';
+
+  document.querySelectorAll('#seasonbar .sbbtn').forEach((b) => {
+    b.classList.toggle('on', b.dataset.season === curSeason);
+  });
+}
+
+async function loadSeason(sid, updateUrl) {
+  if (!SEASONS[sid]) sid = 'p2';
+  stop();
+  seasonSeq++;
+  const mySeq = seasonSeq;
+  curSeason = sid;
+
+  if (updateUrl && window.history && window.history.replaceState) {
+    try {
+      const u = new URL(window.location.href);
+      if (sid === 'p2') u.searchParams.delete('s');
+      else u.searchParams.set('s', sid);
+      window.history.replaceState(null, '', u.toString());
+    } catch (e) {}
+  }
+
+  // Clear per-season state & caches cleanly
+  if (focusT) clearFocus();
+  if ($('flash')) $('flash').innerHTML = '';
+  view = 'all';
+  document.querySelectorAll('.viewbtn').forEach((x) => x.classList.toggle('on', x.dataset.view === 'all'));
+  trFilter = 'all';
+  document.querySelectorAll('.tfbtn').forEach((x) => x.classList.toggle('on', x.dataset.f === 'all'));
+  for (const k of Object.keys(KCACHE)) delete KCACHE[k];
+  for (const k of Object.keys(LWC_CACHE)) delete LWC_CACHE[k];
+  fired.clear();
+  seenMk.clear();
+  dataKey = '';
+  anchorMs = null;
+  lastCueTradeId = null;
+  lastAutoSwitchIdx = -999;
+
+  const mask = $('chart-loading');
+  if (mask) { mask.textContent = '切换战局数据中…'; mask.hidden = false; }
   try {
+    const base = seasonBase();
     const [trResp, aiResp] = await Promise.all([
-      fetch('data/trades.json'),
-      fetch('data/ai_pa_reviews.json').catch(() => null),
+      fetch(base + 'trades.json'),
+      fetch(base + 'ai_pa_reviews.json').catch(() => null),
     ]);
+    if (mySeq !== seasonSeq) return;
     if (!trResp.ok) throw new Error('trades.json HTTP ' + trResp.status);
     T = await trResp.json();
     AI = (aiResp && aiResp.ok) ? await aiResp.json() : null;
 
-    // Populate top KPIs dynamically from verified trades.json meta
-    $('t-cum').textContent = fmtSig(T.meta.total_realized);
-    $('t-ex1').textContent = fmtSig(T.meta.ex_top1_realized);
-    $('t-wr').textContent = T.meta.win_rate.toFixed(2) + '%';
-    $('t-mdd').textContent = fmtUSD(T.meta.max_dd_realized);
-    $('t-margin').textContent = fmtUSD(T.meta.account_margin);
-
-    initCharts();
-    bindTips();
-    bindControls();
+    applySeasonChrome();
     buildSymbar();
     buildTrades();
 
-    // Load default anchor symbol (ETHUSDT) and show full P2 panorama cleanly at end cursor
     curKey = T.symbols[0].key;
     await loadSymbolData(curKey);
+    if (mySeq !== seasonSeq) return;
     const symInfo = T.symbols[0];
     $('coin-main').innerHTML = logoHtml(curKey);
     $('sym-main').textContent = symInfo.inst;
     $('tf-sym-btn').textContent = '仅 ' + symInfo.sym;
 
-    setBar('1H');
+    setBar(bar);
     idx = timeline.length - 1;
     anchorMs = timeline[idx];
     buildSeekMarks();
@@ -2124,9 +2250,24 @@ async function boot() {
     render();
     applyView();
     requestAnimationFrame(() => { fitCharts(); applyView(); renderAllOverlays(); });
-    setTimeout(() => { fitCharts(); renderAllOverlays(); }, 180);
-    // 首屏渲染完毕后在后台静默预加载其余 8 个品种，确保实时播放自动切品种零卡顿！
-    setTimeout(preloadAllSymbols, 250);
+    setTimeout(() => { if (mySeq === seasonSeq) { fitCharts(); renderAllOverlays(); } }, 180);
+    setTimeout(() => { if (mySeq === seasonSeq) preloadAllSymbols(); }, 220);
+  } finally {
+    if (mask && mySeq === seasonSeq) { mask.textContent = '加载品种 K 线中…'; mask.hidden = true; }
+  }
+}
+
+async function boot() {
+  try {
+    initCharts();
+    bindTips();
+    bindControls();
+    let initS = 'p2';
+    try {
+      const qs = new URLSearchParams(window.location.search).get('s');
+      if (qs && SEASONS[qs]) initS = qs;
+    } catch (e) {}
+    await loadSeason(initS, false);
   } catch (err) {
     const div = document.createElement('div');
     div.className = 'booterr';

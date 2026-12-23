@@ -22,16 +22,16 @@
     <div class="brand">
       <img class="logo" src="assets/avatar.jpg" alt="熬鹰资本头像">
       <div class="brand-txt">
-        <h1>熬鹰资本「P2 黄仁勋事件链」实盘复盘</h1>
-        <p>币安带单号 · 26 笔 · 11-05→11-26 (21天) · 9 品种 · 含喊单原话与四周期 K 线</p>
+        <h1 id="page-title">熬鹰资本「P2 黄仁勋事件链」实盘复盘</h1>
+        <p id="page-sub">币安带单号 · 26 笔 · 11-05→11-26 (21天) · 9 品种 · 含喊单原话与四周期 K 线</p>
       </div>
     </div>
   </div>
   <div class="topstats">
-    <div class="ts" title="P2 阶段 26 笔已实现净盈亏合计（第三方逐笔净额口径，含手续费）"><label>P2 净盈亏</label><b id="t-cum" class="up">+$1,184,326</b></div>
-    <div class="ts" title="剔除最大单笔 ETH 20x 空单 (+$941,979) 后的其余 25 笔净盈亏"><label>剔最大 1 笔</label><b id="t-ex1" class="up">+$242,347</b></div>
-    <div class="ts" title="21 胜 / 5 负（做空胜率 90.9%，做多胜率 73.3%）"><label>胜率</label><b id="t-wr">80.77%</b></div>
-    <div class="ts" title="P2 已实现权益曲线最大回撤"><label>最大回撤</label><b id="t-mdd" class="down">-$86,116</b></div>
+    <div class="ts" id="ts-cum" title="当前战局已实现净盈亏合计（第三方逐笔净额口径，含手续费）"><label id="lbl-cum">战局净盈亏</label><b id="t-cum" class="up">+$1,184,326</b></div>
+    <div class="ts" id="ts-ex1" title="剔除最大单笔盈利后的其余单净盈亏"><label id="lbl-ex1">剔最大 1 笔</label><b id="t-ex1" class="up">+$242,347</b></div>
+    <div class="ts" id="ts-wr" title="当前战局胜率"><label>胜率</label><b id="t-wr">80.77%</b></div>
+    <div class="ts" id="ts-mdd" title="当前战局已实现权益曲线最大回撤"><label>最大回撤</label><b id="t-mdd" class="down">-$86,116</b></div>
     <div class="ts" title="带单号保证金余额 $881,010 · 跟单规模 AUM $6.51M · 跟单者累计盈利 $11.05M（非本人收益）"><label>带单保证金</label><b id="t-margin">$881,010</b></div>
   </div>
   <div class="authorbox">
@@ -43,6 +43,22 @@
     </a>
   </div>
 </header>
+
+<nav class="seasonbar" id="seasonbar" aria-label="战局切换">
+  <span class="sb-lbl">战局切换</span>
+  <div class="sb-tabs">
+    <button class="sbbtn" data-season="s1" title="2026-09-29 → 11-05：10月反手波段与11月初连亏60万大止损前传，无缝衔接战局2">
+      <span class="sb-num">战局 1</span><span class="sb-name">10月反手 &amp; 连亏60万前传</span><span class="sb-meta down">14笔 · -$206K</span>
+    </button>
+    <button class="sbbtn on" data-season="p2" title="2026-11-05 → 11-26：黄仁勋事件链21天9品种净赚$118.4万">
+      <span class="sb-num">战局 2</span><span class="sb-name">11月黄仁勋事件链</span><span class="sb-meta up">26笔 · +$1.18M</span>
+    </button>
+    <button class="sbbtn" data-season="s3" title="2026-11-26 → 12-11：12月海力士/ANT/NVDA大回撤与BTC/ETH多空反杀实录">
+      <span class="sb-num">战局 3</span><span class="sb-name">12月大回撤与反杀实录</span><span class="sb-meta down">14笔 · -$242K</span>
+    </button>
+  </div>
+  <span class="sb-chain">54 笔连续实盘（09-29 → 12-11 · 0 断档）</span>
+</nav>
 
 <div class="toolbar">
   <button id="btn-play" class="btn primary">▶ 播放</button>
@@ -152,7 +168,7 @@
     <!-- ===== 账户面板：累计已实现 + 权益曲线 ===== -->
     <div class="acct">
       <div class="acct-head">
-        <span class="sym">P2 阶段盈亏曲线</span>
+        <span class="sym" id="acct-title">战局盈亏曲线</span>
         <span class="acct-tag">币安带单号·已实现净额</span>
         <span class="acct-sub" id="acct-sub">峰值 — · 最大回撤 —</span>
         <span class="live" id="live-dot">●</span>
@@ -194,9 +210,9 @@
 
     <div class="panel grow">
       <div class="panel-title">
-        <span>26 笔交易</span>
+        <span id="tr-panel-title">26 笔交易</span>
         <div class="tr-filter" id="tr-filter">
-          <button class="tfbtn on" data-f="all">全部 26</button>
+          <button class="tfbtn on" data-f="all" id="tf-all-btn">全部 26</button>
           <button class="tfbtn" data-f="sym" id="tf-sym-btn">仅当前</button>
           <button class="tfbtn" data-f="quoted">有喊单</button>
         </div>
@@ -217,14 +233,14 @@
   </div>
 </div>
 
-<footer class="note">
+<footer class="note" id="footer-note">
   <b>数据核验</b>
-  <span>双源一致：TG 实时频道 26 笔 = 第三方逐笔 26 笔（差额中位 $562 为手续费）</span>
-  <span>K 线：8 主力品种 OKX 四周期（与币安价差 ≤0.03%，含真实 USDT 成交量 + 320 根预热，SNDK 已 1:8 前复权）+ 牛来币安归档（10-17 上线无量）</span>
-  <span>均价落点（全持仓区间）：<b>26 / 26 全通过</b>（币安实盘逐腿 <b>112 条</b>）</span>
+  <span id="fn-src">双源一致：TG 实时频道 26 笔 = 第三方逐笔 26 笔（差额中位 $562 为手续费）</span>
+  <span id="fn-kline">K 线：8 主力品种 OKX 四周期（与币安价差 ≤0.03%，含真实 USDT 成交量 + 320 根预热，SNDK 已 1:8 前复权）+ 牛来币安归档（10-17 上线无量）</span>
+  <span id="fn-bounds">均价落点（全持仓区间）：<b>26 / 26 全通过</b>（币安实盘逐腿 <b>112 条</b>）</span>
   <span>北京时间 UTC+8</span>
-  <span>原话：<b>25 / 26 笔</b>对齐 X 逐字原帖 + 窗口内 77 条策略喊单 + 10 张实盘截图</span>
-  <span>26 笔裸K量价复盘与关键位标注（非投资建议）</span>
+  <span id="fn-quotes">原话：<b>25 / 26 笔</b>对齐 X 逐字原帖 + 窗口内 77 条策略喊单 + 10 张实盘截图</span>
+  <span id="fn-rev">26 笔裸K量价复盘与关键位标注（非投资建议）</span>
 </footer>
 
 <script src="assets/lib/lightweight-charts.js"></script>
