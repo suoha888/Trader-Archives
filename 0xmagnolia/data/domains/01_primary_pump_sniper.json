@@ -42,7 +42,7 @@
     "favoriteCount": 3112,
     "retweetCount": 826,
     "replyCount": 373,
-    "viewCount": 2744036,
+    "viewCount": 2816008,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1622516378078175233",
     "text": "《如何在一级市场💩里淘金》具体包括以下内容：\n–1：主要介绍一级市场注意事项，防范风险；警惕骗局；\n–2：一级土狗板块分类；合约检测工具；土狗打法；一级预售；\n–3：一级土狗出货逻辑；如何判断利好；怎样寻找金狗；\n–4：经典一级土狗案例分析；一周k线上涨期原则；国内外一级市场社区推荐；"
@@ -66,7 +66,7 @@
     "favoriteCount": 1126,
     "retweetCount": 171,
     "replyCount": 114,
-    "viewCount": 361427,
+    "viewCount": 362533,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1842064940791955602",
     "text": "小资金如何在一级存活下来？（50u起步）\n具体包括以下内容:\n1.怎么找到优质项目，不参与PVP\n2.如何在提高胜率下稳健止盈\n3.判断出货点位，以及滚仓标埋伏\n4.资金大了怎么开始运作？\n  前言:因为之前投票让大家选择小资金，大部分选的50u，所以就以50u作为例子来起更。\n小资金最重要的就是求稳，切记千万不要赌。小资金更需要稳健滚仓，一旦错了一步，全盘皆输，大资金还有赌的机会，因为风险承担能力强。但小资金不行，你输一次那就是真输了。"
@@ -90,7 +90,7 @@
     "favoriteCount": 555,
     "retweetCount": 206,
     "replyCount": 40,
-    "viewCount": 223799,
+    "viewCount": 224285,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1628008041756135424",
     "text": "《二级市场如何埋伏彩票险中求胜》\n–主要包括以下内容：\n1.赛道确定，赛道小市值项目如何选择；\n2.如何判断有庄吸筹，切时点位埋伏；\n3.彩票出货点位逻辑；\n4.二级市场信息主要来源；以及相关博主推荐，如何判断利好，如何筛选信息提高判断力；\n5.小彩票如何进行仓位分配，以及长期现货仓位配置；"
@@ -304,9 +304,9 @@
     "dryScore": 72,
     "shortNote": "一级市场高赔率操作",
     "favoriteCount": 302,
-    "retweetCount": 45,
+    "retweetCount": 46,
     "replyCount": 75,
-    "viewCount": 141345,
+    "viewCount": 144771,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2076462931089461405",
     "text": "一级赔率最高的操作\n1.抄别人不敢抄的底\n2.低位敢埋伏\n3.确定性概念早期大资金追高\n4.用AI找bug\n5. 发币\n6.盗钱包\n7.捆绑\n8.rug https://t.co/wV06Mcj642"
@@ -402,7 +402,7 @@
     "favoriteCount": 341,
     "retweetCount": 55,
     "replyCount": 36,
-    "viewCount": 56770,
+    "viewCount": 57274,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2030853629440336187",
     "text": "币圈OpenClaw变现\n1.自动发币 2.自动塞内盘 3.聪明钱追踪 4.Alpha信号推送 5.自动量化策略 6.链上套利/MEV工具\n考虑到私钥泄露，要写好本地bot签名。\n\n举例\n# 多钱包支持：从环境变量或本地加密文件读取私钥\nPRIVATE_KEYS = os.environ.get(\"BOT_PRIVATE_KEYS\", \"\").split(\",\")  # 多个私钥用逗号分隔\nWALLETS = [Account.from_key(k) for k in PRIVATE_KEYS]\n\n# Uniswap V2 Router\nUNISWAP_ROUTER = \"0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D\"\nUNISWAP_ROUTER_ABI = json.loads(\"\"\"[\n  {\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"amountOutMin\",\"type\":\"uint256\"},\n             {\"internalType\":\"address[]\",\"name\":\"path\",\"type\":\"address[]\"},\n             {\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},\n             {\"internalType\":\"uint256\",\"name\":\"deadline\",\"type\":\"uint256\"}],\n   \"name\":\"swapExactETHForTokens\",\n   \"outputs\":[{\"internalType\":\"uint256[]\",\"name\":\"amounts\",\"type\":\"uint256[]\"}],\n   \"stateMutability\":\"payable\",\n   \"type\":\"function\"}\n]\"\"\")\nrouter_contract = w3.eth.contract(address=UNISWAP_ROUTER, abi=UNISWAP_ROUTER_ABI)\n\n# 最大并行交易数，防止 nonce 冲突\nMAX_CONCURRENT_TX = 5\n\n# ---------------------------\n# 签名交易函数\n# ---------------------------\ndef swap_eth_for_token(wallet: Account, token_address: str, eth_amount: float, slippage: float = 0.01):\n    eth_wei = w3.toWei(eth_amount, \"ether\")\n    path = [w3.toChecksumAddress(\"0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2\"),  # WETH\n            w3.toChecksumAddress(token_address)]\n    # 简化滑点计算\n    amountOutMin = int(eth_wei * (1 - slippage))\n    deadline = w3.eth.get_block(\"latest\")[\"timestamp\"] + 300  # 5分钟有效\n    nonce = w3.eth.get_transaction_count(wallet.address)\n    tx = router_contract.functions.swapExactETHForTokens(\n        amountOutMin, path, wallet.address, deadline\n    ).buildTransaction({\n        \"from\": wallet.address,\n        \"value\": eth_wei,\n        \"gas\": 250_000,\n        \"gasPrice\": w3.toWei('50', 'gwei'),\n        \"nonce\": nonce,\n        \"chainId\": 1\n    })\n    signed_tx = w3.eth.account.sign_transaction(tx, wallet.key)\n    tx_hash = w3.eth.send_raw_transaction(signed_tx.rawTransaction)\n    print(f\"[INFO] {wallet.address} 交易发送成功: {tx_hash.hex()}\")\n    return tx_hash\n\n# ---------------------------\n# 信号队列管理（优先级队列，智能延迟控制）\n# ---------------------------\nclass SignalQueue:\n    def __init__(self):\n        self.heap = []  # 使用 heapq 维护优先级队列\n    def push(self, signal):\n        # 优先级 = 交易金额 / 延迟，可按策略调整\n        priority = -float(signal.get(\"eth_amount\", 0.0))  # 金额越大优先级越高\n        heapq.heappush(self.heap, (priority, signal))\n    def pop(self):\n        if self.heap:\n            return heapq.heappop(self.heap)[1]\n        return None\n    def empty(self):\n        return len(self.heap) == 0\n\nsignal_queue = SignalQueue()\n\n# ---------------------------\n# 处理交易任务\n# ---------------------------\nasync def process_signals():\n    sem = asyncio.Semaphore(MAX_CONCURRENT_TX)\n    while True:\n        if signal_queue.empty():\n            await asyncio.sleep(0.1)\n            continue\n        signal = signal_queue.pop()\n        token_address = signal.get(\"token\")\n        eth_amount = float(signal.get(\"eth_amount\", 0.0))\n        slippage = float(signal.get(\"slippage\", 0.01))\n        # 轮询钱包\n        for wallet in WALLETS:\n            async with sem:\n                try:\n                    swap_eth_for_token(wallet, token_address, eth_amount, slippage)\n                except Exception as e:\n                    print(f\"[ERROR] 交易失败 {wallet.address}: {e}\")\n\n# ---------------------------\n# 接收策略服务器信号\n# ---------------------------\nasync def listen_trade_signals():\n    uri = \"ws://localhost:8765\"  # 策略服务器 WebSocket\n    async with websockets.connect(uri) as websocket:\n        print(\"[INFO] 已连接策略服务器，等待交易信号...\")\n        while True:\n            message = await websocket.recv()\n            signal = json.loads(message)\n            # 过滤非法信号\n            token_address = signal.get(\"token\")"
@@ -451,7 +451,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1579,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HMrHjO2aIAAB7G0.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2074689989825433983",
     "text": "@Zhou66Vic @bitben_hodl @PayAINetwork https://t.co/sBC6uD60p8的官方合作，主要看有没有背书，主力资金会不会介入，当然，payai起来，也能溢流到dreams https://t.co/APOAJaGRwx"
   },
@@ -475,7 +477,10 @@
     "retweetCount": 1,
     "replyCount": 3,
     "viewCount": 1249,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GJQG6bsXoAAXyjr.jpg",
+      "images/pbs_GJQG6btWIAASWCG.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1771048172518817797",
     "text": "@bitgetglobal  开放 $fish （ton的meme龙头）的充值口了应该快上了bitget了，没有bitget的可以先注册一个，到时候就能在bitget买卖 $fish 了，没有注册过的家人们可以用我的邀请码哦🤗 https://t.co/NocN6GPp4l"
   },
@@ -552,6 +557,30 @@
     "text": "再说一遍一级就是黑暗森林\n    1.卖完任何币用cointool 或 revoke cash取消代币授权，图安全就直接换新钱包\n \n   2.不要用任何公开的链上bot，尤其是电报bot，即使他们收手续费能赚很多，但是你能保证他团队里没人动坏心思吗？ok都能出内鬼，你们是怎么敢把私钥给别人的？（我用的bot都是让现实中的朋友专门写的，我从来不信陌生人）\n   \n  3.不要用ave等看线软件做你的交互钱包，单纯就是用来看线的。钱包用tp okx 小狐狸 trustwallet ，sol的phantom也出过问题，solflare还行。"
   },
   {
+    "id": "1821030000793157716",
+    "date": "2024-08-07 03:45",
+    "volumeId": "vol-1",
+    "volumeName": "一级扫链与内外盘实战",
+    "domainId": "01_primary_pump_sniper",
+    "domainName": "一级扫链与内外盘实战",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "一级入门与 50U 小资金存活指南",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "警惕海豚类割韭菜手法",
+    "favoriteCount": 192,
+    "retweetCount": 6,
+    "replyCount": 40,
+    "viewCount": 20651,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1821030000793157716",
+    "text": "@MaxShia_BTC ⚠️注意啊，这个海豚就是以前bsc的PVP大割，他会建元老群 核心成员群 然后再接着以下好几个分支群，以此根据群交的钱不同然后陆续抬轿子，以后他推特发的项目就是最后一轮轿子"
+  },
+  {
     "id": "1882330262882939384",
     "date": "2025-01-23 07:31",
     "volumeId": "vol-1",
@@ -570,7 +599,7 @@
     "favoriteCount": 140,
     "retweetCount": 13,
     "replyCount": 33,
-    "viewCount": 54491,
+    "viewCount": 54688,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1882330262882939384",
     "text": "新型钓鱼🎣方式\n钓鱼团队会对你的钱包发送 持有代币 同名貔貅币，只要你不小心买入，他们就会立刻卖出。\n以下是钓鱼团队地址\nAjFt8e4cW2Hgtq5AFeKGXPHuzZrhHtgpbyiAU8MV1Ccd\n\nC5Jtpi8ELXWbcDtkv17Jg3Yo3bp946MTc9Qv5sLDMsgU\n\n7YddBVgP61pX7c6fsVRxovjto6osdggPtDkojT9reJL4"
@@ -738,7 +767,7 @@
     "favoriteCount": 224,
     "retweetCount": 195,
     "replyCount": 123,
-    "viewCount": 154803,
+    "viewCount": 154884,
     "local_images": [
       "images/1810986788028305781_0.jpg",
       "images/1810986788028305781_1.jpg",
@@ -817,7 +846,8 @@
     "replyCount": 56,
     "viewCount": 55974,
     "local_images": [
-      "images/1955884095126560908_0.jpg"
+      "images/1955884095126560908_0.jpg",
+      "images/pbs_GySyOBua4AEJ8g8.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1955884095126560908",
     "text": "$vvaifu → $send → $blink → $gfm → $launchcoin→$nobody→$useless → $Uranus →  发币平台风口搞了快一年，11月前你还有几次机会？ https://t.co/MEcj3im0iP"
@@ -1235,7 +1265,7 @@
     "favoriteCount": 51,
     "retweetCount": 0,
     "replyCount": 13,
-    "viewCount": 33570,
+    "viewCount": 33797,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2071199754269474890",
     "text": "黑鬼新钱包里相对市值较低且他已关注没跑路代币\n@useAtelier  AI雇佣市场（AI版Fiverr）市值180k 纯当彩票"
@@ -1283,8 +1313,10 @@
     "favoriteCount": 49,
     "retweetCount": 2,
     "replyCount": 68,
-    "viewCount": 45692,
-    "local_images": [],
+    "viewCount": 45892,
+    "local_images": [
+      "images/pbs_HLTDMPRasAAisYg.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2068492747657695551",
     "text": "zero榜一刚买了\n他地址4rGhZ4NsmKWCdP6apioNiJAogNSVw5pgf6FY7FbEuMQW https://t.co/UCWTczhcGb"
   },
@@ -1425,11 +1457,12 @@
     "dryScore": 90,
     "shortNote": "熊市一级项目接力流程",
     "favoriteCount": 287,
-    "retweetCount": 29,
+    "retweetCount": 30,
     "replyCount": 47,
-    "viewCount": 33278,
+    "viewCount": 34038,
     "local_images": [
-      "images/2071544241831194667_0.jpg"
+      "images/2071544241831194667_0.jpg",
+      "images/pbs_HL-agnVaUAAPxiV.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2071544241831194667",
     "text": "熊市一级还是很难玩的，必须要kol接力，一般流程如下:\n1.扫链达人内盘扫到好项目，跟单➕小群集力射出去，开到外盘会有狙击专门吃迁移这段时间的流动性，开到外盘瞬间推高，内盘流动性退出，狙击bot退出。因为一天能狙击几百上千个盘子，积少成多。\n2.外盘射出去后，项目概念好√ 官推蓝v√ Dev持续运营√  精品搜寻kol（粉丝5000以下）一般四五个会集中一段时间shill，一般会有不错的涨幅。开盘抄底的流动性开始退出。\n3.因为流动性不足，涨幅已经收紧了，但已经有小集群做市bot进场了。他们在等大kol买入跟单，以及喊单流动性。一旦等到就会跟着买单在一小时内拉高，只有这一小时的流动性退出。\n4.熊市想破10m，必须在前二个阶段前就吸收好筹码。各大中外kol接力喊单。\n5.阴谋集团勾兑。\n\n对一级不熟悉还是先别进入战壕，但可以观察他们的k线，积累经验，明年流动性更好的时候再操作。多看少动。"
@@ -1669,13 +1702,39 @@
     "favoriteCount": 164,
     "retweetCount": 24,
     "replyCount": 36,
-    "viewCount": 663078,
+    "viewCount": 663955,
     "local_images": [
       "images/2073665611687952759_0.jpg",
-      "images/2073665611687952759_1.jpg"
+      "images/2073665611687952759_1.jpg",
+      "images/pbs_HMcj4kda4AAEwxm.jpg",
+      "images/pbs_HMcj4kZaUAA0FjZ.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2073665611687952759",
     "text": "想玩 @RobinhoodCrypto 链，直接用主网钱包/任意L2(比如arb)，使用 @Uniswap 的跨链swap就行。\n比如在arb先交换为robinhood的ETH，再用robinhood的ETH，去购买robinhood的代币。注意先提前查看是不是ETH池子。 https://t.co/PG7kiyPCgQ"
+  },
+  {
+    "id": "2114391652249022843",
+    "date": "2026-10-25 16:20",
+    "volumeId": "vol-1",
+    "volumeName": "一级扫链与内外盘实战",
+    "domainId": "01_primary_pump_sniper",
+    "domainName": "一级扫链与内外盘实战",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Pump 内外盘迁移与接力链路",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "项目发射需要时间沉淀",
+    "favoriteCount": 22,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 16653,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2114391652249022843",
+    "text": "@KyleBands1 @Pumpfun Solid thesis, but it needs more time to marinate before the pump."
   },
   {
     "id": "2080607974352159013",
@@ -1696,7 +1755,7 @@
     "favoriteCount": 209,
     "retweetCount": 22,
     "replyCount": 76,
-    "viewCount": 52355,
+    "viewCount": 53413,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2080607974352159013",
     "text": "bsc你要赚只能装唐，但你不能把这套逻辑搬到sol，sol这些人已经标准化工厂流水线化了，这些狗东西23 24 25年把勾兑 发币 控筹 拉盘 社媒接力 贿赂手段全部体系化了, 你要不然好好赚内盘的钱，要不然玩二段，中间30k到100k的风险是最大的，控筹没做好直接给你浇给了。"
@@ -1720,7 +1779,7 @@
     "favoriteCount": 99,
     "retweetCount": 57,
     "replyCount": 35,
-    "viewCount": 54639,
+    "viewCount": 54675,
     "local_images": [
       "images/1811302565247889849_0.jpg",
       "images/1811302565247889849_1.jpg",
@@ -1803,6 +1862,32 @@
     "text": "@_RichChen 笑死，币安投的vc割人币还少吗，ok更不用说了，你就这么相信交易所？"
   },
   {
+    "id": "1881973074737930253",
+    "date": "2025-01-22 07:52",
+    "volumeId": "vol-1",
+    "volumeName": "一级扫链与内外盘实战",
+    "domainId": "01_primary_pump_sniper",
+    "domainName": "一级扫链与内外盘实战",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Pump 内外盘迁移与接力链路",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 232,
+    "retweetCount": 7,
+    "replyCount": 64,
+    "viewCount": 76353,
+    "local_images": [
+      "images/pbs_Gh4cLKga8AEcRn2.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1881973074737930253",
+    "text": "逻辑不变\n叙事还在\n狗庄没走\n唯一剩下的就是资金回流 https://t.co/BvNq7UeUvF"
+  },
+  {
     "id": "2047651153396261358",
     "date": "2026-04-24 12:17",
     "volumeId": "vol-1",
@@ -1845,7 +1930,7 @@
     "favoriteCount": 7,
     "retweetCount": 1,
     "replyCount": 3,
-    "viewCount": 10048,
+    "viewCount": 29971,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2099043974816395373",
     "text": "@Rita88 @Pumpfun @longdotxyz 不是， 这个模式是 @longdotxyz 在 $Ai 4m的时候推出来的激励模式，pump在学"

@@ -16,11 +16,13 @@
     "dryScore": 95,
     "shortNote": "实盘是检验交易的黄金标准",
     "favoriteCount": 302,
-    "retweetCount": 22,
+    "retweetCount": 23,
     "replyCount": 50,
-    "viewCount": 63308,
+    "viewCount": 63841,
     "local_images": [
-      "images/pbs_G4j-RgWa8AEoLs7.jpg"
+      "images/pbs_G4j-RgWa8AEoLs7.jpg",
+      "images/pbs_G4kAGqebAAAkyEU.jpg",
+      "images/pbs_G4kAH_HbYAA5vhJ.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1984117602680238368",
     "text": "参考炒币博主们在推特上的对行情看多/看空推文，\n核心痛点是，你很难从他的语言表达里，去量化，\n他这个看多看空，是多大把握、值得多少轻重仓位下注、\n周期级别、持续多久、成立条件/invalidate条件等等...\n\n每次有人问我“现在对行情怎么看？”，\n我心里第一反应都是：\n我在币Coin都免费实时公开实盘了，\n甚至这个实盘就是“只交易BTC”\n来把各种小币买卖的噪音过滤掉了，\n甚至这个实盘24小时实时公开我的每笔订单了，\n甚至订单成交都能通过微信公众号推送提醒了，\n其实是不太需要再问我了。\n实盘数据和仓位状态每时每刻，\n在以量化方式在展示我的看法和对策。\n语言表达不如实盘表达。\n\n应该没有人不认同，\n实盘是检验投资交易者历史观点、\n实力水平的最高黄金标准。\n\n不过确实，币Coin产品似乎已经停止改进，\n只做维护性运营了。\n\n那么鉴于币圈交易所包括CEX、DEX，\n既然都允许用户自助创建只读Api Key，\n币圈应该有一个第三方的交易员\n“交易实盘版Dune Analytics/Data Hub + AI”平台产品，\n起到一种次时代的交易员“大众点评”“豆瓣影评”的作用，\n让传统的币coin、聪明钱、跟单交易这些产品，\n黯然失色甚至退出历史舞台：\n\n1 必须是开放平台，支持尽可能多的交易所API，不局限于某个交易所\n2 必须可以通过网页公开访问\n3 数据统计专业、模块化\n4 可以ai分析我各个交易账号的历史交易数据、仓位，给出“体检报告”和“诊断建议”：比如当前各账号的仓位总共是个什么状态的总结，历史交易数据里哪里做得好/不好，我实践了一种怎么样的交易方式，可以怎么复盘迭代改进，等等。（如果我选择公开实盘，那这个实盘的ai分析部分也可随之公开）\n5 不仅仅是自己，甚至任何人都能对任何一个公开实盘、交易数据的交易员，对其交易历史数据，输入Prompt去分析查询、总结，问答...\n6 像Dune一样，允许用户创建、分享自定义实盘数据看板，可开放供所有人使用\n7 ...欢迎大家补充\n\n如果说Web3应该要去领先于传统金融股票市场一个版本，那么这是最起码、基础的产品姿势。\n\n如果有这样的产品，将有机会是\n对所有交易所APP用户使用频率/时长的“吸血鬼攻击”。"
@@ -122,6 +124,30 @@
     "text": "@865108755Nxx 公开实盘的一个很大好处就是无需解释争论，一切都在公开的每个操作里。"
   },
   {
+    "id": "2105957723124678716",
+    "date": "2026-10-02 09:47",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "开源六年 BTC 实盘订单与复盘",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 98,
+    "dryScore": 98,
+    "shortNote": "公开实盘与一人公司心法",
+    "favoriteCount": 218,
+    "retweetCount": 32,
+    "replyCount": 24,
+    "viewCount": 33692,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2105957723124678716",
+    "text": "我是怎么做内容的：\n\n开只做 BTC 交易的账号，\n把交易接入24小时实时免费全公开实盘平台，\n和推友一起vibe实盘交易数据Dashboard：\nhttps://t.co/O6iIV9JE0s\nhttps://t.co/pKjwBUoD4l\n\n用Codex把2020~2026 BTC 交易全量数据上传到\nhttps://t.co/Ukhd9GsADG\n\n在HyperLiquid开只做BTC交易的账号：\nhttps://t.co/DhKaF4Fb9S\n相当于全网任何 AI 都能免费实时地\n仅凭一句提示词就能接入我的所有交易上下文。\n\n不需要发推口述观点，不需要晒单。\n因为免费24小时实时公开，\n一键直达的BTC交易实盘，\n全方位胜过一切千言万语。\n\n多年积累的交易思维分享沉淀在X上，\n相当于Grok自动接入了相关长期思考迭代上下文。\n\n发30个引体向上的视频，在AIGC泛滥时代之前：\nhttps://t.co/LZ7uLZ2hch\n\n不接任何商务广告，不碰返佣。\n100%只靠交易本身。\n\n2026年的兴趣+上下文驱动一人交易分享公司。"
+  },
+  {
     "id": "2045420631295242340",
     "date": "2026-04-18 08:34",
     "volumeId": "vol-1",
@@ -140,7 +166,7 @@
     "favoriteCount": 3678,
     "retweetCount": 715,
     "replyCount": 262,
-    "viewCount": 591965,
+    "viewCount": 595977,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2045420631295242340",
     "text": "今天我把近6年BTC历史交易数据，开源到Github了：\nhttps://t.co/Ukhd9Gt8te\n\n2020年5月1日至今4万多条订单，17万多条成交明细，\n两轮完整牛熊2000多天日夜博弈，全在这套数据里。\n\nAI时代，最宝贵的就是上下文。\n你在整个互联网，可能都很难找到这种等级的\n真金白银二级市场交易上下文数据，任你下载使用。\n\n去年11月，我把Bitmex只读Api Key公开一两周时，\n还没龙虾，就少数网友vibe了一些数据分析、产品。\n比如：\n@WeWill_Rocky 做的 https://t.co/De723I3ukG\n我自己做的交易时光机：https://t.co/3lIVpxBfGL\n当时其他一些相关内容：https://t.co/O6iIV9KbQ0\n\n现在更多人有了龙虾、爱马仕，\n把个人二级交易真金白银数据喂给AI Agent这件事，\n门槛大大降低，更多人能做了，也有了更高的含金量。\n\n所以秉承Open Intelligence理念，\n我想向这个混沌的世界贡献自己的减熵Legacy，\n在Hermes-Agent的帮助下，\n开源了这个数据仓库，\n后续可能尝试自动化定期更新。\n\n只要把这个Github网址\nhttps://t.co/Ukhd9Gt8te\n发给你的龙虾爱马仕，就能指挥它做任何角度的分析，\n很好奇，大家对这样一份数据，\n能炼化出些什么奇趣的角度？\n希望能在后续看到一些有趣的回响。\nHappy vibing & Happy birthday to myself"
@@ -164,9 +190,12 @@
     "favoriteCount": 793,
     "retweetCount": 136,
     "replyCount": 139,
-    "viewCount": 217043,
+    "viewCount": 220919,
     "local_images": [
-      "images/pbs_G5ndRWgacAAslzy.jpg"
+      "images/pbs_G5ndRWgacAAslzy.jpg",
+      "images/pbs_G5ndRWdaQAAZLii.jpg",
+      "images/pbs_G5ndRWjasAAILG7.jpg",
+      "images/pbs_G5ndRWdacAA2hKr.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1988864007407824995",
     "text": "为什么这个实盘可以做到：\n1️⃣近五年、三年、一年、三个月以来都跑赢BTC\n2️⃣近三年回撤远低于BTC本身\n3️⃣近三年只交易BTC币本位合约\n4️⃣近五年没有充币，近三年没有提币（曲线低噪）\n5️⃣每笔交易订单实时公开\n\n我只交易BTC来公开实盘，其中一个原因是利他，因为\n资金曲线反映的就是最纯粹和这个单一标的缠斗的结果，\n对于看实盘的人来说，不会因为看到各种小币买卖记录，\n看得头晕目眩，或者分不清损益到底来自交易什么币。\n且哪怕是不炒BTC的人，也可以当做大盘晴雨表。\n不知道长期跟踪这个实盘的推友，\n给自己带来显著帮助的多吗？\n\n以及：\n市面上有哪些其他，\n长期全公开纯交易BTC的实盘？\n欢迎在评论区推荐。\n\n因为别说N年，\n哪怕是别人坚持一两年的全公开纯BTC实盘，\n哪怕没有跑赢BTC很多，\n我都想如获至宝般地去研究他，\n去跟踪解析下他每一笔订单，\n他在不同时候的交易，可能是怎么想的，\n何时防守、何时进攻到什么程度，\n权衡了什么，像是什么策略等等...\n就好像是棋手、电竞选手，\n一定会想、需要去研究对手的棋谱、比赛视频。\n（此处推荐相关韩国电影《终极对弈》）\n对于想精进二级交易能力，\n尤其是有意把二级交易当长期来做的BTC玩家来说，\n这种是价值很大的参考素材。\n\n前阵子很多人说，\n“不要相信OG总结的所谓如何从多少到多少，他们都是\n赶上以前容易的早期红利/割韭菜/其他收入”\n“现在的BTC不是散户能玩的了”等等...\n\n但这个实盘，365天24小时“全程直播”，\n如何用一笔笔订单，能从3万u开始，只交易BTC，\n近2年多做到极低回撤，同时却有85倍左右复利结果，\n（2022年底重新从1个BTC多做起）\n尤其在最近一年半年各种诸如“总统画线”、1011清算下，\n在资金曲线上看不到什么影响（图1），\n这难道不是很多人想达到的状态吗？\n你不好奇这具体是怎么做到的吗？\n每一笔交易过程和结果，可都是全透明让你看的。\n不需要加群订阅码，不需要问你返佣，更没收费。\n这该值得分析参考，或者哪怕简单点直接照抄呢？\n\n然而现实是，\n我公开这个实盘的过程中，\n这轮周期的两三年里，在发这条推文之前，\n“只要抄这个实盘作业，就能大幅跑赢BTC”\n这个事实在持续不断验证的情况下，\n我从没看到过有人聊对这个实盘进行分析，\n我从没收到过一条信息，表示想交流诸如：\n“为什么现在是35%仓位？不是更多或更少？”\n“为什么这里买/卖的多？那里买/卖得少？”\n“你是实现这样的资金曲线，核心是什么方法、思维？”\n\n反而大家乐此不疲地在分析讨论的是，\n这个内幕哥实盘如何了，那个麻吉哥实盘又如何了。\n嘴上都知道路遥知马力，都知道时间是试金石，\n不少人经历一两轮周期后也都更向往更稳定的复利，\n想减少对短期超高风险的参与，想要交易和生活的平衡，\n但当这样纯BTC低回撤复利几十倍的公开实盘，\n和快速大开大合玩刺激“哥”们的暴富爆亏实盘，\n都摆在面前时，身体却是诚实的，\n都还是只去关心后者。\n\n你觉得原因是什么？\n\n是因为只想很短时间快速暴富吗？\n好像也不都是这样，因为身边有一些不玩快速暴富游戏、做月级别或以上BTC周期的朋友，来问我“对行情怎么看？”的时候，能感觉出来他们也都明显是没有先花1分钟看一眼我实盘仓位的。\n\n是觉得看起来太费神？执行力不够？\n是，也不是。\n说“是”是因为，如果你要深度、有效解读我的交易，这个确实不是大多数人能做到的。这也是为什么我前段时间呼吁期待真正好用的新一代“AI跟踪分析总结自己/别人的实盘”产品。\n说“不是”是因为，其实你不需要怎么解读，甚至不用看买卖订单，就也能每天简单抄作业：只需要看实盘页面上的“合约仓位：空/多n倍”这一个数字。比如“空0.6倍”，就等于是套保了60%仓位，或者说就是40%仓位做多（币本位合约算法），这就是小学数学，且因为只交易BTC，而BTC又约等于Crypto大盘指数，所以也不存在“这个实盘交易的币种你不玩/不关心”的问题。\n\n是因为大家不相信“免费实时全透明公开”的东西会有良心/高价值？得组织个XX社群，整个订阅码，甚至搞收费，大家才会觉得有价值？\n好像也不都是这样，因为有不少知道这个实盘长期含金量的朋友，其中包括深耕交易的KOL朋友，好像也没有深入跟踪的（除了hazenlee在某次Space提过一嘴）。\n如果有人发推文，分享关于如何深入分析解读我的实盘交易、如何做到低回撤复利，应该是能获取一些高质量流量的。但事实上，哪怕为了流量去这样做的，也没有。\n\n我非常崇尚\"Open Intelligence\"，\n什么意思呢，就像是有些难破的谜案，\n有人能通过Google公开资料来搞定，\n多年来我一直认为，\n一个人哪怕光是凭着“擅长Google”，\n就能过得比大多数人都好\n（今天这里的“Google”一定程度上迁移到了和AI交流），\n包括《仙逆》里王林仅通过观察下雨，来获得能力跃迁。\n\n这种哲学就是，世界上有很多智慧，\n很多大价值问题的思路，甚至答案，\n往往就公开在大家身边，甚至眼前，\n但是大部分人视而不见、充耳不闻。\n所以我长期公开这样的实盘的其中一个想法，\n也是想以自己的方式，在现实中强化这个哲学。"
@@ -215,7 +244,9 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 519,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GrE-hczb0AA8v6r.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1923427849958195623",
     "text": "关于你说的23~25年是否跑赢的问题，\nBTC 23~25年+300%，是指：\n现在BTC价格/23年3月16日BTC价格 - 1\n= 103k/25k - 1 \n= 312%\n\n同样23年3月16日 ~ 25年现在，这段时间里，\n账号资金是从 8w多，变为现在232wu（如下图）\n相对应的收益率计算算法，应该是：\n(现在的账号资产+23年3月16日以来提现金额)/23年3月16日账号资产 - 1\n= (232w+0)/8w - 1\n= 2800%\n\n近两年收益率其实是+2800%左右，远大于同期BTC +312%\n\n你说的“23~25年收益率净增长<同期BTC净涨幅”的算法，是有“不等号左右两边，取值时间互相不一致”的问题的。\n\n不等号的左边，是想评估23~25年的资金增长能力，\n但是你说的 252%-100%=152% 这个算法里，\n252%这个部分，却是暗含了，\n拿21年2月5日资金量 143w 作为分母去算这件事，\n\n因为APP界面显示的收益率252%，相当于：\n(现在的账号资产+21年2月以来提现金额)/21年2月账号资产 - 1\n=(232w+272w)/143w - 1\n=252%\n\n导致了里面包含的变量取值时间，和你要比较的跑赢跑输时间段，是互相不一致的。\n\n比较一段时间里，两者之间跑赢跑输的基础前提是：\n被不等号比较的两者，取值时间点互相一致。\n包括上面说的，该实盘在21年2月~23年、21年2月~25年都跑赢了BTC的比较，也是在此基础前提上进行的。\n\n只有非要从21年4月和11月那两个中间短暂的巨大收益高潮的尖尖去作为起始日期算至今，才是跑输的。那两个收益高点，其实也正是很好的说明一个交易员如何走过“盈亏同源”阶段的反面教材例子。"
   },
@@ -239,7 +270,9 @@
     "retweetCount": 5,
     "replyCount": 5,
     "viewCount": 32711,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G3XYXkOa0AA5ogX.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1978726011786117293",
     "text": "@turingou 看了一眼MSTR走势和溢价指数情况，\n是在2025年7月18日开始崩，\n和我在7月12日预告的7月18日BTC 100天周期结束日\n居然一天不差严丝合缝😂：\nhttps://t.co/kjdI7rawIo https://t.co/wlffHBgBs3"
   },
@@ -258,13 +291,16 @@
     "qualityTier": "S",
     "qualityScore": 90,
     "dryScore": 90,
-    "shortNote": "Open Intelligence：实盘数据开源",
-    "favoriteCount": 816,
+    "shortNote": "Open Intelligence：实盘数据开源的魅力",
+    "favoriteCount": 818,
     "retweetCount": 149,
     "replyCount": 75,
-    "viewCount": 308937,
+    "viewCount": 314436,
     "local_images": [
-      "images/tw_1993190610745098589_8710.jpg"
+      "images/tw_1993190610745098589_8710.jpg",
+      "images/pbs_G6k8SssbwAUm1kE.jpg",
+      "images/pbs_G6k8SsgaIAERxLn.jpg",
+      "images/pbs_G6k8Sska4AASRUw.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1993190610745098589",
     "text": "我应该是第一个，把自己Cex实盘只读Api，\n直接公布于众的人？\n\n一两天的工夫，已经有好几个推友公开分享，\n把我2020年5月~2025年11月，\n长达5年半、每天不间断的交易数据，扒了底朝天：\n\n@Mstone_crypto ：\nhttps://t.co/jYMB5M7ZLl\n独到的2020年~2025年“实际杠杆率”可视化（图1~2）\n\n@fuckboi999911 ：\nhttps://t.co/fo6543skav\n导出60多mb原始数据csv，还先问过我之后放到网盘分享给推友（图3）\n\n@HyperTrenders ：https://t.co/tktreSIc3S\n好家伙，直接把20多mb的csv公开下载链接了（图4）\n\n跟这些推友都素不相识，事先也没有私聊过，\n但对公开事物真相的认真研究求索、分享精神不谋而合。\n\n最近其他基于我实盘的推友分析\n@wendy_2026 ：\nhttps://t.co/FGI5BpUeqR\n已经是第7篇分析，相对前面几篇的洞察深度、角度有明显的迭代进步\n@bitares：\nhttps://t.co/g0VnHRj0vF\n用我的 HyperLiquid 实盘练习 Vibe coding 可视化需求，甚至可视化到TradingView上\n\n这是一种我眼中 \"Open Intelligence\" 的魅力。\n\n也关联呼应我之前的一些推文：\nhttps://t.co/6gZZS89xyu\n关于公开实盘的想法\nhttps://t.co/9Ifv4WVxJe\n对新一代+ai、 community-driven实盘平台的期待\n\n希望以此抛砖引玉，\n引起更多人在实盘这件事上挖掘、创造价值的兴趣。"
@@ -288,7 +324,7 @@
     "favoriteCount": 563,
     "retweetCount": 56,
     "replyCount": 52,
-    "viewCount": 275325,
+    "viewCount": 280517,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1991986503942324376",
     "text": "我的 HyperLiquid 账号开起来了，\n依旧是从 1BTC 左右开始：\nhttps://t.co/a2PTDWasBH\n\nhttps://t.co/RR29Dv4Hd2\nHyperLiquid除了这两个实盘工具，还有其他好的推荐吗？"
@@ -336,7 +372,7 @@
     "favoriteCount": 124,
     "retweetCount": 16,
     "replyCount": 54,
-    "viewCount": 44495,
+    "viewCount": 44590,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1866734751262052773",
     "text": "复盘一个币安合约账号，\n最近一年来截止今日的盈亏率统计，\n（去年此时12月BTC 价格42000）\n如录屏所示，包含一些有意思的细节数据，\n\n比如按这一年的开仓平仓统计，实现+687%收益的整体胜率其实只有52%，\n比如4～9月资金曲线几乎走成一条平线。 https://t.co/m0ET6ZwbcJ"
@@ -361,7 +397,9 @@
     "retweetCount": 0,
     "replyCount": 18,
     "viewCount": 30940,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F3w88vYawAI1ar6.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1692296423583408296",
     "text": "刚刚BTC闪跌到26000多，\n和我8月6日发推的画线图几乎一样。\n\n有多少推特博主，\n能在大跌前，不讲各种废话，\n\n提前一周多，帮你把大跌的剧本，\n用线直接画出来，来提醒你？\n\n可能是裸K分析的魔法🧐 https://t.co/1Olk7BifP8"
   },
@@ -410,7 +448,8 @@
     "replyCount": 6,
     "viewCount": 28572,
     "local_images": [
-      "images/tw_1993202431363367154_470.jpg"
+      "images/tw_1993202431363367154_470.jpg",
+      "images/pbs_G6lFmnWakAAtp-M.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1993202431363367154",
     "text": "@HyperTrenders @Mstone_crypto @fuckboi999911 是的，整个账号5年半来，\n入金只有2020年5月1日的两笔共1个多BTC，\n\n2021~2022期间，提走60多个BTC，后续暂时还没提过，\n\n所以我在币coin的实盘签名叫做，从1个BTC开始。\n\n很多人可能不相信，或者粗看也不知道这个点的含金量，\n所以公开api也是一个多重验证。 https://t.co/TmcJQRYcLE"
@@ -436,7 +475,8 @@
     "replyCount": 9,
     "viewCount": 18736,
     "local_images": [
-      "images/tw_1749383518592053436_8821.jpg"
+      "images/tw_1749383518592053436_8821.jpg",
+      "images/pbs_GEcO-bTbsAAw0_G.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1749383518592053436",
     "text": "1月10日在ETF通过之前，\n公开发的这条BTC交易计划\n（图1/下方引用推）\n\n在这个bitmex币本位合约账号的执行效果（视频2）：\n在1月 #btc 42000～49000～41000大幅波动的情况下，保住了10～12月做多的果实。\n\n（11月时同bitmex账号记录：https://t.co/u1OXXyeCVQ） https://t.co/ydLpOu3mKZ"
@@ -509,7 +549,10 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 3670,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GR8GAV1bwAAO4tO.jpg",
+      "images/pbs_GR8GefNbcAADyDk.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1810172987762671955",
     "text": "可以视为两个阶段： 4月~6月12日，用很轻的仓位去玩BTC波段，所以期间结果是上下来回没什么大收获（一共10几个BTC保证金，日常套保10个多点）\n\n6月12日左右，感觉长时间墨迹后跌破68000信号更确认了（图1），所以除了套保还多开空了一些（一共10几个BTC保证金，日常套保10几个+开空几个，大概20个左右），当做是替有些链上钱包里的BTC也一起套保了吧。\n\n其中对100天的上头周期规律观察也起到了很大的作用（图2）"
   },
@@ -557,7 +600,9 @@
     "retweetCount": 2,
     "replyCount": 1,
     "viewCount": 2539,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GOGGZdhbwAEtvgE.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1792861917062861208",
     "text": "4月开始重视捕捉eth/btc汇率反转机会，一个重要原因就是因为：操作eth/btc汇率合约的一个好处就是，可以无视btc/usdt涨跌，无论btc涨跌都不影响从汇率机会中获利，避开大盘U本位强弱判断不确定性。\n\n就我个人策略来说，4月~5月跌到0.046时，“硬抗”是不存在的，因为我最低挂单挂到0.038+手动定投，订单金字塔都还没击穿（\n“挂到自己都觉得不太能成交的位置”是一个我长期践行的宝藏方法）。\n\n如果你参考过@Web3Nina 分享过的这篇定投思维，就能理解这个方法+进阶手动优化方法。且我在4月3日的推文里也写了：\n“好对接下来两个月eth/btc汇率的交易计划更从容（比如制定一个针对这个时间窗逐步投入的计划）”\n\nhttps://t.co/Di5j4LAX9l"
   },
@@ -605,7 +650,10 @@
     "retweetCount": 1,
     "replyCount": 3,
     "viewCount": 3890,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gqmm2jwbcAEqbfj.jpg",
+      "images/pbs_Gqmm4c3WIAEUpvt.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1921251082061443385",
     "text": "整体是跑赢了BTC现货的，跑赢不跑赢不是看短期的，是看长期整体的，比如： \n\n1. 看最近1年，BTC从60k~103K，但资金从868K~2312K（图1） \n\n2. 看最近3个月，BTC从96K~103K，BTC在此期间大起大落，但资金从1664K~2312K，资金在此期间没有大起大落，且持续在刷新历史新高（图2）\n\n3. 从2020年账号创立至今也是跑赢，在这里有详述：https://t.co/8v7UwQoL2N\n\n是像@hazenlee说的，肯定在其他地方有更多的BTC现货，鸡蛋肯定不会放在一个篮子里。我甚至有最近一年都没动过的现货账号。 \n\n但仍旧是非常有参考意义，参考什么样的操作策略下实现这种更稳+长期跑赢的收益曲线。"
   },
@@ -629,7 +677,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 2517,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GrEpYIRagAA0RQ0.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1923365011386159347",
     "text": "@LabtuC @hazenlee 跑赢不跑赢除了看短期，更重要是看长期整体的。 \n比如，最近一个月是跑输的\n（BTC 84K~103K +22%，账号2232K~2320k +4%），\n但是按最近三个月、最近一年、甚至包括按最近二年、三年、四年、五年（如图），都是大幅度跑赢BTC的。\n\n这里也有具体数字说明：\nhttps://t.co/1aHP9JoQii https://t.co/01JYev4Xa2"
   },
@@ -653,7 +703,10 @@
     "retweetCount": 2,
     "replyCount": 2,
     "viewCount": 1296,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G3GgTSGasAAD49C.jpg",
+      "images/pbs_G3GgTSGbsAAVWPO.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1977537972158509425",
     "text": "@St_Jimmyyyy 我的btc币本位实盘的实时操作和仓位变化，目前还是随时公开任何人都能看的。美股就仍然是按上面引用推里说的计划在做，没变。 https://t.co/DHGv6ytyOT"
   },
@@ -725,7 +778,10 @@
     "retweetCount": 2,
     "replyCount": 4,
     "viewCount": 12500,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GoFGqPPbsAAuVqd.jpg",
+      "images/pbs_GoFI9mcbEAA4HC_.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1909888581801505018",
     "text": "@wy_wuyufeng @indigox 我前面几个月里在900上方分批卖出了大半，\n2025年3月初（竖线的地方）又开始慢慢分批买入了，但买的速度比较慢。它如果继续跌，我就加速增加买入量，它如果继续震荡，我就继续缓速买入。\n去年中旬到目前为止，我所有的netflix相关交易历史如图2所示。 https://t.co/l26PbKyEZe"
   },
@@ -819,10 +875,10 @@
     "qualityScore": 85,
     "dryScore": 85,
     "shortNote": "AI生成链上实盘总结视频",
-    "favoriteCount": 195,
-    "retweetCount": 8,
-    "replyCount": 43,
-    "viewCount": 65140,
+    "favoriteCount": 224,
+    "retweetCount": 10,
+    "replyCount": 45,
+    "viewCount": 109618,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2101196527595327611",
     "text": "我的 HyperLiquid 只交易 BTC 实盘账号：\nhttps://t.co/DhKaF4FIZq\n从2025年11月开始，跑到现在10个月了。\n\n昨晚用 GPT-6 Astra 通过3句话\n对交易情况做了个3分钟总结视频⬇️ \n效果还行，只消耗了1%周额度。\n\n3句话让 Astra 生成视频的过程，\n和 GPT-5.6、Grok 分析文字版对比，\n我放在下面评论区。\n\n让 Astra 自动做链上实盘的简报视频\n是不错的用例，只要丢个链上地址给它就行。\n\n这个实盘10个月以来的交易情况，你怎么看？\n有对你产生过参考意义吗？\n\n如果有其他长期只交易BTC的链上公开实盘地址，\n也欢迎在评论区分享。\n\n这样只要把本推文的 URL 丢给 AI,\n就能把同类一并做汇总分析、处理。"
@@ -848,7 +904,8 @@
     "replyCount": 39,
     "viewCount": 219331,
     "local_images": [
-      "images/tw_1923317410376843560_8933.jpg"
+      "images/tw_1923317410376843560_8933.jpg",
+      "images/pbs_GrD1gZ_aMAAELsK.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1923317410376843560",
     "text": "花了半小时，把我的币coin实盘\nbitmex币本位合约资金曲线，\n最近一年（24.5.17 ~ 25.5.16）和\n最近三个月（25.2.17 ~ 25.5.16）\n跟 #BTC 同期走势K线做了个叠加，再去对比着复盘。\n\n期间N多次的，局部/整体的，确定性/不确定性的对策，\n跑输/跑赢之间的权衡取舍，悦然化在曲线上。 https://t.co/yMH0d3L3Xe"
@@ -923,7 +980,9 @@
     "retweetCount": 0,
     "replyCount": 17,
     "viewCount": 38380,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F9TpPrYb0AAacmi.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1717253890939539880",
     "text": "好巧不巧，\n\n$ordi 在 OKX 现货，\n\n前天最低价3.833u，\n今天最高价5.888u，\n\n正好都是我的订单部分成交卡住的😅\n录个屏纪念下\n#BRC20 https://t.co/SWnLNlk2cj"
   },
@@ -947,7 +1006,9 @@
     "retweetCount": 1,
     "replyCount": 4,
     "viewCount": 22906,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F-ipyPWbYAA00n5.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1722813758668734526",
     "text": "ETH/BTC 汇率，\n11月5日发的这条推说了已平空，等反弹\n\n昨晚反弹迅猛从 0.052 直冲 0.057，\n半天，收复了两三周跌幅。\n\n目前看，初步明显压力在9月的起跌点0.06~0.063左右，\n按以往历史规律，ETH/BTC 汇率反弹到位的话，\n也可能是BTC进入最后一波冲刺阶段的其中一个信号，继续保持跟踪。"
   },
@@ -971,7 +1032,10 @@
     "retweetCount": 5,
     "replyCount": 7,
     "viewCount": 5142,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HOh-L2NbcAAauQr.jpg",
+      "images/pbs_HOh-L2MaAAAMM7z.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2083053596984349179",
     "text": "第一波反弹已经达预期，目前已多数卖出。\n后续会在下方继续再接。关于具体怎么接，我目前计划大致参考2021年519后btc eth（图2）的这种结构去应对。 https://t.co/hfgvySWw7d"
   },
@@ -995,7 +1059,11 @@
     "retweetCount": 2,
     "replyCount": 11,
     "viewCount": 105762,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fv52lgsaEAAeItj.jpg",
+      "images/pbs_Fv52xvXaEAAj9Xi.jpg",
+      "images/pbs_Fv53BMSaEAAIm_M.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1656893365622042624",
     "text": "虽然今天 $ordi 加速血洗，但是今天凌晨后半夜在新建的Telegram备份群里提醒的 $cncl 倒还能打完后几个小时就地板价十倍了。\nordi 按照之前我推特里提到的 “h” 分型猜想，在走出h形之预期有最后一段加速新低。所以直到刚才，我还在一点点加买 ordi 。但假如btc大盘继续走弱新低，那就只能暂时歇息下。 https://t.co/g5XCpTISUr"
   },
@@ -1068,7 +1136,8 @@
     "replyCount": 3,
     "viewCount": 4221,
     "local_images": [
-      "images/tw_1921241205938999788_4558.jpg"
+      "images/tw_1921241205938999788_4558.jpg",
+      "images/pbs_Gqmerr1asAAWupS.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1921241205938999788",
     "text": "@changcyrusliu @CanxinH40243 @865108755Nxx 感谢帮忙提醒，是需要注意，我公开的bitmex实盘，是用100%的BTC现货作为保证金，只做币本位合约。\n这样的情况下，\nA=币本位合约做空BTC的仓位价值\nB=现货BTC持仓价值\nA<B时，相当于部分套保，账号整体多头；\nA=B时，相当于全部套保；\nA>B时，相当于账号空头。 https://t.co/ABqxPoU4ja"
@@ -1237,7 +1306,12 @@
     "retweetCount": 1,
     "replyCount": 0,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FSskMGcUcAAPoPZ.jpg",
+      "images/pbs_FSskMGaUcAAaApN.jpg",
+      "images/pbs_FSskMGZUsAA5b41.jpg",
+      "images/pbs_FSskMGXUcAAJJn4.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1525352697993433094",
     "text": "图一 中间空白是在睡觉\n图三 是昨晚我的订单把 $luna 在0.000061托住\n\n#binance #LUNA https://t.co/oygkXJ8d75"
   },
@@ -1261,7 +1335,9 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 5060,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GR8LLNAbYAA-14k.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1810178486688174298",
     "text": "@duncan092021 btc/ixic 在下图这个红框位置我先用4~6成仓左侧交易挂单买入（类似于赌复现2021年519后的行情），所以目前是已经接到一部分了。 https://t.co/OUNWzYCrqH"
   },
@@ -1284,7 +1360,7 @@
     "favoriteCount": 136,
     "retweetCount": 18,
     "replyCount": 48,
-    "viewCount": 73940,
+    "viewCount": 74019,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1886686759972692248",
     "text": "截至今天2月4日，\n按12月思路执行交易的效果，\n可以看到前面资金曲线更“大开大合”一些，\n最近两三个月明显更收敛一些： https://t.co/VLhtdhHghh"
@@ -1308,7 +1384,7 @@
     "favoriteCount": 91,
     "retweetCount": 0,
     "replyCount": 26,
-    "viewCount": 26342,
+    "viewCount": 27749,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2102733398062297536",
     "text": "有意思的热知识：\n\n在任何一个 CEX 里导出、分析复盘\n自己账号的所有历史交易数据，\n非常非常麻烦。\n\n而在 HyperLiquid 导出、分析复盘\n任何一个人的所有历史交易数据，\n反而是简单到只需要一句话，\n把一行地址丢给任何一个 AI。"
@@ -1333,7 +1409,12 @@
     "retweetCount": 4,
     "replyCount": 10,
     "viewCount": 70006,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FvAu9_8aEAIHec9.jpg",
+      "images/pbs_FvAu_FQakAAPh2q.jpg",
+      "images/pbs_FvAu_2faUAABdiN.jpg",
+      "images/pbs_FvAvA-UaUAAMp3-.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1652872898858872838",
     "text": "3月31日开始，\n和 @yfhgsarw 一起 otc 买 ordi 的全程实录。\n#brc20 https://t.co/25Uq0ag4yP"
   },
@@ -1362,6 +1443,30 @@
     "text": "@Vito777_ @SanQingBlessMe 最近两年不做5min级别的，\n这从挂单区间上能看出来，\n大多数时候别说5min，\n30min波动幅度也大概率不超过图上两个挂单之间的距离。\n但是比如做1h、4h级别，\n部分时候需要zoom in看看5min、15min线的。\n这个挂单看上去很多，但是从BTC最近波动率角度去看，这些挂单，最近平均一天成交也就2个、3个订单。"
   },
   {
+    "id": "1525353536434819072",
+    "date": "2022-05-14 05:53",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "开源六年 BTC 实盘订单与复盘",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "币安托底LUNA实录",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/1525353536434819072",
+    "text": "接上一条推，昨晚在币安托住 $luna 0.000061最低价的时候录了个视频\n#Binance  #LUNA https://t.co/Z3JnmSVzFS"
+  },
+  {
     "id": "1864892454123770021",
     "date": "2024-12-06 04:39",
     "volumeId": "vol-1",
@@ -1381,7 +1486,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 870,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GeFttkAakAAXY2V.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1864892454123770021",
     "text": "@chaoge_btc 还可以，这批买单上个月就挂了，只是当时挂的位置范围更低，期间每隔一两天根据新的走势，只花几分钟略微移动调整一下，不用花很多时间。 https://t.co/UFZm1oZWFT"
   },
@@ -1405,7 +1512,10 @@
     "retweetCount": 38,
     "replyCount": 53,
     "viewCount": 414382,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvoRmllWAAAfJnz.jpg",
+      "images/pbs_GvoR-S1WoAE025r.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1943888069544804795",
     "text": "更新下BTC币本位合约实盘，\n叠加BTC走势，最近365天资金曲线的日拱一卒（图1）\n\nBTC这波快速单边上涨，\n从2025年4月9日开始算，\n7月18日左右将达到100天（图2），\n这规律连续管用了那么多回，这次会不一样吗？ https://t.co/MDWbxvtW2c"
   },
@@ -1455,7 +1565,9 @@
     "retweetCount": 2,
     "replyCount": 6,
     "viewCount": 16137,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GAeprXEb0AA8jhx.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1731575880055705979",
     "text": "10月17日、23日先后在FT和推特发的，\n这个BTC 40000+剧本，\n本来预期要两三个月，\n结果只花了一个半月... https://t.co/AIft54O3vd"
   },
@@ -1479,7 +1591,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 43184,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F-JJhShbEAAD1j0.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1721019268886888528",
     "text": "这波ETH/BTC汇率做空已经基本平仓，\n等反弹情况看看下个信号出来再玩 https://t.co/PjH8n8dr8Q"
   },
@@ -1527,7 +1641,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 2385,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GlzRZd0XAAA0VvH.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1899623678402544123",
     "text": "@liangxihuigui 同样是按这个累计收益的统计，\n我的公开实盘最近刚突破2021年最高点。\n共勉。 https://t.co/vnePnhdS2R"
   },
@@ -1551,7 +1667,9 @@
     "retweetCount": 0,
     "replyCount": 13,
     "viewCount": 23645,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fw5jxFnXsAAE86g.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1661375788464193536",
     "text": "今天5月24日早上8点29分，\n发的这条关于注意自己持仓风险的推，\n当时 $ordi 还在9.4u，\n8点39分开始跌破9.3u，现在晚上是7.9u。\n勉强算是及时的提醒吧。 https://t.co/gQ6O21ZUE2"
   },
@@ -1652,6 +1770,30 @@
     "text": "@pahopeBTC @Tiffany07164714 可行的，其实我上面这个回复已经大体回答了这个问题，比如上面说的\n\n“假设是空0.67倍，就是相当于做空套保了6.7 BTC， 合计仓位等于拿着3.3 BTC做多”\n\n那么换算到u本位，10BTC约等于100w\n上述说的合计“拿着3.3 BTC做多”\n基本等同于，你有100w保证金在u本位合约，\n做多33w的 BTC/USDT，也就是33%做多仓"
   },
   {
+    "id": "2117478174452019605",
+    "date": "2026-11-03 04:45",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "开源六年 BTC 实盘订单与复盘",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "历史订单上下文导出尝试",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1584,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2117478174452019605",
+    "text": "@linyiLYi 之前的相关订单上下文导出尝试：\nhttps://t.co/hvMP1qwjUE"
+  },
+  {
     "id": "2012448670273409142",
     "date": "2026-01-17 08:55",
     "volumeId": "vol-1",
@@ -1671,7 +1813,12 @@
     "retweetCount": 1,
     "replyCount": 12,
     "viewCount": 56750,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G-2nYohaoAA6aDb.jpg",
+      "images/pbs_G-2nYoibkAAnarW.jpg",
+      "images/pbs_G-2nYtAaUAA6XV3.jpg",
+      "images/pbs_G-2nYofa8AAW1nV.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2012448670273409142",
     "text": "2.6 BTC https://t.co/3zdYYyb0vR"
   },
@@ -1770,6 +1917,56 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1785345318542078121",
     "text": "@LandryWell31194 @0xjuu_17 这是账号的收益率数据，是从2021年某一个时间接入API开始算的，随后提现了一些资金，所以这个数据就没参考性了。\n\n比如你接入API时资金是100万，\n但紧接着提走90万，\n用剩下的10万通过一年赚了40万利润，\n实际这段是赚400%，\n但收益率显示是把最开始那100万当做分母来计算，\n所以显示成 40万/100万=40%"
+  },
+  {
+    "id": "2105938736080998616",
+    "date": "2026-10-02 08:31",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "开源六年 BTC 实盘订单与复盘",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "发问实盘背后的交易逻辑",
+    "favoriteCount": 161,
+    "retweetCount": 21,
+    "replyCount": 70,
+    "viewCount": 60631,
+    "local_images": [
+      "images/pbs_HTnKZbFXoAAcjcl.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2105938736080998616",
+    "text": "有没有推友真正深入研究过\n这个HyperLiquid BTC 实盘的操作，\n比如最近一个多月的买点。为什么会买在这些时机呢？\n\n如果真的有那么多人真正在研究学习交易，\n为什么从没人问？为什么？\n\n有多少推友一直在参考，或干脆抄作业的？\n如果关注了但没有参考，\n是因为你过去一年的BTC操作跑赢了这个实盘吗？ https://t.co/49wUIO271P"
+  },
+  {
+    "id": "2105959524632793390",
+    "date": "2026-10-02 09:54",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "开源六年 BTC 实盘订单与复盘",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "公开交易数据时代的交易员现状",
+    "favoriteCount": 13,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2188,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2105959524632793390",
+    "text": "@cluec3 都2026年了，2万粉的\n“价格行为交易员 丨交易系统教学”博主，\n居然还不知道 HyperLiquid 实时公开所有交易数据。"
   },
   {
     "id": "1993621486322733223",
@@ -1892,6 +2089,30 @@
     "text": "@chaoge_btc 这不是机器人网格，也不是普通网格策略，只是手动挂单主观交易而已。"
   },
   {
+    "id": "2105964804234187004",
+    "date": "2026-10-02 10:15",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "开源六年 BTC 实盘订单与复盘",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 626,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2105964804234187004",
+    "text": "@jane333666 @pepeli520 @brandon_2333 日线占一半以上，其次是周，再其次是N小时那些。"
+  },
+  {
     "id": "2092803111090077955",
     "date": "2026-08-27 02:35",
     "volumeId": "vol-1",
@@ -1958,7 +2179,7 @@
     "favoriteCount": 347,
     "retweetCount": 39,
     "replyCount": 43,
-    "viewCount": 210455,
+    "viewCount": 211651,
     "local_images": [
       "images/tw_1997546764774388209_4109.jpg"
     ],
@@ -1984,7 +2205,7 @@
     "favoriteCount": 1521,
     "retweetCount": 325,
     "replyCount": 121,
-    "viewCount": 319263,
+    "viewCount": 323249,
     "local_images": [
       "images/tw_1995742733324222738_5642.jpg"
     ],
@@ -2010,7 +2231,7 @@
     "favoriteCount": 485,
     "retweetCount": 72,
     "replyCount": 56,
-    "viewCount": 75167,
+    "viewCount": 79272,
     "local_images": [
       "images/tw_2091737922978639965_4505.jpg",
       "images/pbs_HQdJvnuaMAAgNDC.jpg"
@@ -2037,7 +2258,7 @@
     "favoriteCount": 316,
     "retweetCount": 39,
     "replyCount": 46,
-    "viewCount": 175621,
+    "viewCount": 176268,
     "local_images": [
       "images/tw_1996467523911663653_7703.jpg"
     ],
@@ -2084,13 +2305,39 @@
     "qualityScore": 85,
     "dryScore": 85,
     "shortNote": "策略可视化：直观理解防守区间",
-    "favoriteCount": 40,
-    "retweetCount": 5,
+    "favoriteCount": 46,
+    "retweetCount": 6,
     "replyCount": 1,
-    "viewCount": 16313,
-    "local_images": [],
+    "viewCount": 22580,
+    "local_images": [
+      "images/pbs_HTC_N0LbsAA6MZD.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2103391326251479082",
     "text": "@Jason60704294 给你的策略做了个可视化版本，便于直观理解⬇️\n通过可视化，很明显能看出，\n你的2和3的“2个防守区间”（绿色方框），\n就是2025年2段冲高区域的\n上半部分FOMO尾部套牢区（绿色半透明填色区）。 https://t.co/BtajIGZS1a"
+  },
+  {
+    "id": "2132763720891920576",
+    "date": "2026-12-15 09:04",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "交易时光机与全息复盘工具",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "建议CEX提供自动生成的高光复盘视频",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2252,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2132763720891920576",
+    "text": "@keyahayek cex 除了应该重视交易数据上下文方便导出，\n也可以直接提供“复盘视频”供用户观看下载传播。\n就像打完一盘游戏，自动生成高光视频供分享一样。\nhttps://t.co/899XmAZKsB"
   },
   {
     "id": "1992948349889319377",
@@ -2141,6 +2388,30 @@
     "text": "@MindwingsD 做得还很粗糙简单，开源出来就是希望能启发更多人，\n在这个“全量可视化”基础上，拓展出更多角度。"
   },
   {
+    "id": "2130756774122930302",
+    "date": "2026-12-09 20:09",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "早期 BitMEX 与币本位实战积累",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 92,
+    "dryScore": 92,
+    "shortNote": "加密交易的终极本质",
+    "favoriteCount": 227,
+    "retweetCount": 32,
+    "replyCount": 13,
+    "viewCount": 25012,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2130756774122930302",
+    "text": "但我认为，交易 Crypto 这个 Game ，和在交易 Crypto 中能加速训练的交易能力，和德州扑克这种 Game 不同的是：\n\n1. 交易之所以更“终极”，就是因为建立在可交易的万物春夏秋冬反复、扩张和衰退之间来回矫枉过正的反复，这个自然规律上。这是在几百年乃至千年历史的尺度上反复验证的。这项能力可以让自己有机会“东边不亮西边亮”：就像 @thankUcrypto 在Crypto 合约交易中磨练的能力，迁移到美股合约产品上。\n\n2. 收敛回到 Crypto 这个交易标的来讲的话。往后的 10 年里，如果相信依旧是数字化、信息科技加速吞噬世界的阶段，那么 Crypto 的纯粹数字化属性、可编程性让它依旧有很大机会这场加速突变中获得意外红利，我依旧在交易 BTC ，主要原因就是因为这个判断。\n而这种红利，和上述所说的“春夏秋冬”中的“冬”之间就会产生很大的、突然的势能差（或者说俗话说的“上涨空间是跌出来的），就像 2021 年如果你在最高点 6xk 买入，那么 2025 年顶部 12xk 你才 +100% ，但如果你在 2023 年 20k 买入（市场在这个位置附近给了所有人长达8个多月的时间窗），故事就完全不一样了。\n\n3. 这也取决于你的预期，你把这个游戏当做什么。如果你把交易当“快速暴富游戏”，那么你需要清楚自己知道，自己在玩的是“快速而拥挤的奥运会”，赢下这样的短时间奥运会不仅需要实力，也需要时运配合。\n但如果你真正把交易当做人生几十年的长期马拉松对待，你会发现这条跑道上异常空旷，根本没多少人跟你竞争，而且你会发现这个游戏其实本就不需要你与别人竞争，你只需要专注打败过去的自己，结果自然就会以副产品的形式而来。"
+  },
+  {
     "id": "1907720182480646536",
     "date": "2025-04-03 09:01",
     "volumeId": "vol-1",
@@ -2159,9 +2430,12 @@
     "favoriteCount": 603,
     "retweetCount": 104,
     "replyCount": 54,
-    "viewCount": 311705,
+    "viewCount": 312413,
     "local_images": [
-      "images/tw_1907720182480646536_3097.jpg"
+      "images/tw_1907720182480646536_3097.jpg",
+      "images/pbs_GnmGrq6aMAIOW66.jpg",
+      "images/pbs_GnmGsaJbgAAO3ap.jpg",
+      "images/pbs_GnmGuZLa0AAEIzS.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1907720182480646536",
     "text": "在币圈如果只炒BTC，甚至极致到只专注BTC本身而忽视宏观，效果可以怎么样？相信很多人或多或少都想到过这个问题。\n我最近在币coin实盘公开了一个多月的Bitmex账号（包含近4年数据），应该是一个很好的说明案例。这个账号目前为止：\n2020年5月1日充值 1.83BTC ，\n2021年4月和12月，和2022年1月和2月提现过（图3）。\n\n2021年2月5日开始接入币coin开始统计至今，\n99%+的交易量都在BTC币本位合约上，\n统计结果如图1~2所示。\n2022年11月（竖直线）之前，资金曲线比较“凉兮”，比较大起大落；在那之后，如同彻头彻尾换了一个人在操作，转向日拱一卒，“慢就是快”。\n\n这个账号4、5年的操作过程里，大体上是我迭代的2.0~3.0阶段，有很多故事和经验总结可以讲，但说来话长，以后有机会再聊。\n\n这里先顺便聊一个，炒BTC是否一定必须要关心宏观经济的问题。长期熟悉我的推友知道，我无论在推特还是微信，都几乎从来不聊不分析宏观。\n背后其实有一个常年逐步通过实践在验证的暴论猜想，还没完全形成确定性结论：\n就是大部分时候，炒BTC其实也可以不研究宏观，\n甚至！如果你想的话，\n只把BTC研究透了，并以此从BTC倒推美股大盘，也许也是可行的？：\n表面上人会觉得“怎么可能小盘决定大盘？倒反天罡？”\n但换一个角度理解，\nBTC小盘，是美股大盘，的“调研盘”。\n好比是之前有个人polymarket上赌trump赢，\n是因为他使用了一种创造性的民间调研方式（问人“你觉得隔壁邻居会投票给谁？”），撇除了其余所有噪音，在茫茫信息海洋中提炼了关键信息差。他用一个局部小样本，去推演全局结果。\n可能其实就是因为，全局的趋势倾向，与维度合适的某些局部小样本中也保持一致性。\n好比是，我要决策明天要不要带雨伞出门，我不花很大力气去研究复杂的天气因子：气压、气温、风速、风向、湿度、海洋流动、云层等等来判断。我可以只看：今天蜻蜓有没有低飞， 蚂蚁有没有搬家。\n那么就是，局部小样本里其实就已经包含了足够反映全局的关键信息。\n核心前提是，两者的流动性来源重叠性是很高的，都来自相似的人群的偏高风险的美金钱包。\n这也是为什么，专注btc本身，而未必一定要搞懂美股大盘，就也有机会做好btc交易的原因。要搞懂美股大盘，就相当于直接去研究那个全局数据，那因子就复杂多了，那就反而把这个问题的研究拓展复杂了。\n我精力有限，所以如无必要，勿增实体。\n\n当然我并非否定研究宏观的价值，我也经常阅读很多人分享的宏观分析，增加自己对别人角度的了解。并不会断定“我的路径是最好的，别的路径不好”，因为这就像不同门派的武功一样，每个人的擅长不一样，每个人可以“连接过去的点”不一样，就适合去修习不同的门派路子，汝之蜜糖彼之砒霜，或反之亦然。我反而是想说，很多条路径都可以通罗马，连我这种有点反直觉的路径都走到现在了还活在市场上，那么说明其中可行的路径的多元化数量，要远比大家想象得多。\n你看到一个人在某一条路径上做得好，是个单一的结果，背后看不到的，可能是他试错了很多种路径后才筛选下来的结果。\n长期来说，如果认为投资交易是自己要做很多年的事情，甚至是自己四五十岁后最终的可选落脚点之一，\n那么在过程里，面向寻求适合自己的路径\n（比如多开几个账号，同时试错不同的策略路径，彼此隔离开去benchmark，那么一轮周期下来可能验证了三四种路径对自己的适合度），\n远比面向寻求一时一日的“结果”\n（全部放在一个账号里，或者即使多个账号其实用的是同一种策略），\n要重要得多。"
@@ -2231,9 +2505,9 @@
     "dryScore": 80,
     "shortNote": "2024交易复盘：长期思考与周期判断",
     "favoriteCount": 668,
-    "retweetCount": 106,
+    "retweetCount": 107,
     "replyCount": 310,
-    "viewCount": 479259,
+    "viewCount": 536936,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1899667968776360007",
     "text": "延续2023年惯例，从2024年的推文里挑了40多条，\n梳理上比之前更偏重长期思考复盘价值的考虑：\n\n2023年12月25日 “BTC ETH SOL之间汇率关系:为什么老大往往会拉拢老三，一起打压老二？”\nhttps://t.co/qoPzbHKi2v\n\n2023年12月25日 “ETH/BTC 汇率本轮为何难以反脆弱所涉及的概念”\nhttps://t.co/tKlErNrvv7\n\n2023年12月27日 “汇总几条在2023年对ETH/BTC汇率的观点”\nhttps://t.co/FifmrFPnAg\n\n2023年12月27日 “meme是牛市发动机+汇总几条在2023年分析meme逻辑的推文”\nhttps://t.co/aTlaFPSHyf\n\n2024年1月9日 “ETH的危机深层原因和潜在机会”\nhttps://t.co/ZVBIEssObE\n\n2024年1月13日 “1月11日对BTC ETF的看法：不要高估短期影响，不要低估长期影响（space录屏）”\nhttps://t.co/EmIpC41KAe\n\n2024年1月23日 “BTC在2023年后的第二个100天周期”\nhttps://t.co/cWf8XpFFtA\n\n2024年1月27日 “用MOBA游戏类比交易中的从猥琐发育到后期复利”\nhttps://t.co/T7ms7MRn6q\n\n2024年1月30日 “AI叙事可能炒成Web4，是ETH迫切需要、仅剩不多的救命稻草，大家还没来得及反应过来”\nhttps://t.co/AUTtHetYII\n\n2024年2月16日 “WLD上涨引领AI板块成为香饽饽”\nhttps://t.co/c4KzLoVzQl\n\n2024年2月17日 “Crypto未来最大的多头，可能是AI”\nhttps://t.co/iceMIJHMuv\n\n2024年2月28日 “很多人觉得山寨币没跟上，是因为守旧于上轮defi utility价值思维，没有往meme主导思维转变”\nhttps://t.co/YjbYGPvBEi\n\n2024年3月2日 “meme填补技术创新缺失的空位，solana需要meme来助攻。此轮是meme的第二轮，还有很大空间，但对技术币来说是更饱和的第三轮。行业越成熟，越考验PMF而不是技术本身。”\nhttps://t.co/NPE5VCIjOh\n\n2024年3月6日 “牛市降低玩家智商的一种三步节奏，类似‘狼来了’的规律”\nhttps://t.co/78aVIWqEDJ\n\n2024年3月6日 “牛市中主观经历大涨后第一次大回调时，没有逢低买入产生的不甘心心理”\nhttps://t.co/HJ1bQTemry\n\n2024年3月22日 “已计划4月减半之际减仓退出一波（4月将要走完2023年开始算的第3个100天暴涨周期）”\nhttps://t.co/VmLuymbbIf\n\n2024年3月22日 “SOL/BTC 在3月18日汇率0.003，已触及2022/2021年的顶部。汇率K线一定要看，比xxx/usdt的线多太多有价值信息。”\nhttps://t.co/wAByWGHbsQ\n\n2024年4月1日 “传统世界出现大规模造富浪潮之后，往往利多黄金走势。像是资金外出打野赚麻之后，把黄金视为回家种田的堡垒，”\nhttps://t.co/CqfWsq8uJW\n\n2024年4月1日 “meme币炒作资金上是零和游戏，但在fun乐趣的角度上不是零和游戏。山寨季已经来了，只不过在meme币上，而不在价值币上。”\nhttps://t.co/rX7X0XSRdh\n\n2024年4月3日 “ETH/BTC汇率下跌已经460天，40天后将达到500天周期（后续汇率反弹了20%维持了两个月，但没有成功反转趋势）”\nhttps://t.co/QDAbt32du4\n\n2024年5月1日 “复盘过去一个多月，运用BTC 100天周期规律的大道至简，却非常有效的优势”\nhttps://t.co/PhMgQULBUm\n\n2024年5月1日 “很多人在牛市里，是死在“对账号市值的心理锚点”这个巨大的坑上，为了回到一个心里锚定的账号市值（执念）”\nhttps://t.co/feWxCaR5fP\n\n2024年5月21日 “ETH/BTC 汇率在5月20日出现单日10%涨幅”\nhttps://t.co/QBCro3VcwQ\n\n2024年6月18日 “健身和炒币之间关系的感悟，从情绪玩家到理性玩家的转变，依靠的不是意志力，而是找到有持续性的科学方法的正反馈循环。第一轮牛市甚至可能是纯交学费，第二轮深刻体验什么叫赚到再亏回去，第三轮才开始尝试怎么把赚到的留住。”\nhttps://t.co/iuRBdwI1bR\n\n2024年7月8日 “过去一年bitmex账号资金曲线”\nhttps://t.co/eUKq4eeC3S\n\n2024年9月18日 “主动式AI是被低估的突破口”\nhttps://t.co/bYFhnOcuCv\n\n2024年10月5日 “持续正反馈的关键，很重要的是在走一步看一步中纠错的能力。”\nhttps://t.co/CPtEW6KAcC\n\n2024年10月6日 “浅经验普通玩家炒A股，搞来搞去不如指数，所以买指数ETF比较好。就像是，很多在币圈牛市来了又失望离开的人，大多是没有把BTC当做仓位的重心。”\nhttps://t.co/bucHtMXULE\n\n2024年10月25日 “推荐男士内裤，提升生活品质”\nhttps://t.co/Jzen6YSQgX\n\n2024年10月30日 “你知道2024年哪种数字货币最畅销吗？”\nhttps://t.co/LrgL0mWyqx\n\n2024年11月10日 “如果BTC从70K上涨10%突破历史新高，可以让小币进入表现时间窗。但80%仓位在BTC上依旧是币圈长期生存的铁律。(space录屏）”\nhttps://t.co/Y8q85j6j1g\n\n2024年11月11日 “Netflix奈飞可能是未来AI应用落地的潜在黑马，开始累积美股nflx仓位（此时nflx价格800美元）”\nhttps://t.co/TWb6HiUQpI\n\n2024年11月13日 “跟踪PEPE/DOGE市值占比、汇率带来的交易机会”\nhttps://t.co/WH19j3tL5F\n\n2024年12月6日 “BTC突破10万，但从9月7日算起单边快速上涨已达90天，12月14日左右（准确的是12月16日）将达到100天。100天后需要休息的至简规律会再次显灵吗？”\nhttps://t.co/SpgmFvSmVH\n\n2024年12月18日 “对币安钱包alpha区的建议”\nhttps://t.co/fTZg1bksz5\n\n2024年12月19日 “BTC 又一个100天周期已经完成（2023年开始算的第4个100天暴涨周期）”\nhttps://t.co/s4SKUIFcf4\n\n2025年1月18日 “从Trump币上获取亲身体验和认知经验，而不是赚钱的视角”\nhttps://t.co/MeHVysvmxL\n\n2025年1月19日 “时长角度判断高潮时间窗，曾经doge、shib是3~6天，这轮玩家更熟悉剧本了，节奏也许更快？”\nhttps://t.co/w9j98Uxhpr\n\n2025年1月24日 “补钙的过程中，发现补充维生素D3缓解失眠问题”\nhttps://t.co/4fCNFFPJdv\n\n2025年2月4日 “过去一年bitmex账号资金曲线，根据12月的100天周期方法的交易计划，让最近两三个月资金波动明显收敛”\nhttps://t.co/XxOfMkcGrB\n\n2025年2月5日 “复盘黄金走势变强和英伟达、特斯拉价格高点的巧妙关系”\nhttps://t.co/aNKWvWYEpr"
@@ -2255,10 +2529,12 @@
     "dryScore": 80,
     "shortNote": "专注二级市场的初心",
     "favoriteCount": 288,
-    "retweetCount": 28,
+    "retweetCount": 29,
     "replyCount": 44,
-    "viewCount": 72295,
-    "local_images": [],
+    "viewCount": 72394,
+    "local_images": [
+      "images/pbs_GlQRsIRXwAAfjjF.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1897160937964232809",
     "text": "昨晚翻老聊天记录，\n翻到一条2020年的视频，\n和一条当时说为什么自己专注二级市场的原因。 https://t.co/qXqrf1mYtX"
   },
@@ -2285,6 +2561,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1993976590376796566",
     "text": "@pahopeBTC 需要注意的是HyperLiquid和Bitmex不同，HL是U本位合约，所以看起来更直观一些：做多仓位=净多，做空仓位=净空（不像Bitmex上以BTC为保证金的币本位合约，做空仓位的显示存在套保性质，需要合计得出U本位净敞口）。"
+  },
+  {
+    "id": "2112822343424688353",
+    "date": "2026-10-21 08:24",
+    "volumeId": "vol-1",
+    "volumeName": "开源实盘与交易时光机",
+    "domainId": "01_live_data_timemachine",
+    "domainName": "开源实盘与交易时光机",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "早期 BitMEX 与币本位实战积累",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "",
+    "favoriteCount": 18,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 5297,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2112822343424688353",
+    "text": "@WallStreet0Name 这个看两者动态汇率%会好得多，\n因为不能假定分子经过长时间巨变但分母不变\n（尤其是如果两者量级没有相差超过100倍）"
   },
   {
     "id": "1988953120664383629",
@@ -2331,7 +2631,8 @@
     "replyCount": 0,
     "viewCount": 925,
     "local_images": [
-      "images/tw_1988941855204208981_3931.jpg"
+      "images/tw_1988941855204208981_3931.jpg",
+      "images/pbs_G5ojKMcacAEjXZZ.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1988941855204208981",
     "text": "你的理解大致没错，\n假设上面这个图里的买单全部成交，\n也就是比如BTC一次性跌到85000的情况下，\n这批买单会买入37 BTC左右，综合成本90000左右。\n（Bitmex有一个好的地方是，有一个挂单统计功能，如图）\n那么加上保证金的20多个BTC，\n相当于总共做多50多个BTC，\n相当于整体开多5m左右，\n再加上考虑BTC本身价格减值，和保证金的浮亏，\n这样的情况下相当于可能变成2.2m左右保证金开多了5m左右的多单。"
@@ -2357,7 +2658,8 @@
     "replyCount": 13,
     "viewCount": 49265,
     "local_images": [
-      "images/tw_1899621609864118692_2582.jpg"
+      "images/tw_1899621609864118692_2582.jpg",
+      "images/pbs_GlzO90BacAALeO2.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1899621609864118692",
     "text": "@cryptopainter 我在币coin上跑了4年的bitmex实盘，\n签名是“从1btc开始”，\n就是两次都从不到2btc开始，\n亲身实践了“快就是快”和“慢就是快”\n这两种截然不同的道路。\n可以看到2022年11月竖线左侧，和竖线右侧，就像是两个完全不同的人做的交易。 https://t.co/YCtxgC5Odi"
@@ -2406,7 +2708,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 7458,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GAlcmsSbIAAK-pT.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1732017652913328513",
     "text": "9月份我做空 ETH/BTC 汇率时，\n甚至把这种“反比”现象，\n直接运用到了赔率的考虑中去，如图\nhttps://t.co/jqrWH4Gv4V https://t.co/D5TmPsxwAV"
   },
@@ -2651,7 +2955,8 @@
     "replyCount": 2,
     "viewCount": 12296,
     "local_images": [
-      "images/tw_1663655466420035584_8250.jpg"
+      "images/tw_1663655466420035584_8250.jpg",
+      "images/pbs_FxZ9uvFaUAAMUmR.png"
     ],
     "tweetUrl": "https://x.com/coolish/status/1663655466420035584",
     "text": "OXBT 这个名字，包含 Bitgod 对 Bitmex 的致敬。\n是Bitmex发明了永续合约这个币圈拳头产品。\n刚刚发现，Bitmex也上线了 $ordi 50x永续合约。不过成交量实在清淡，也几乎没人谈论此事。唏嘘，曾经的王者交易所。\n\nThe name OXBT is a tribute to Bitmex by @BitGod21. Bitmex invented perpetual contracts.\nJust discovered that Bitmex has also launched a 50x perpetual contract for $ordi. However, the trading volume is currently quite low, and there is hardly any discussion about it. \nIt's nostalgic to see the former king of exchanges in such a state.\n#BRC20"
@@ -2748,7 +3053,10 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 527,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5ozemWacAM9tEK.jpg",
+      "images/pbs_G5ozkxlaAAA8Ir4.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1988958901631648223",
     "text": "@watice555 XBT其实只是一个命名规范的问题： https://t.co/Gl5qFozVOa"
   }

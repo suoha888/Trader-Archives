@@ -39,10 +39,10 @@
     "qualityScore": 75,
     "dryScore": 75,
     "shortNote": "网络安全与自建VPS",
-    "favoriteCount": 10,
-    "retweetCount": 0,
+    "favoriteCount": 19,
+    "retweetCount": 1,
     "replyCount": 1,
-    "viewCount": 2450,
+    "viewCount": 5003,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2103150323359764541",
     "text": "@diamondhandjs 既然意识到这方面重要性，\n那么本就不应该用“vpn”，\n应该自建vps+开源客户端。\n\nhttps://t.co/ZItvzDA4ra"
@@ -66,10 +66,41 @@
     "favoriteCount": 210,
     "retweetCount": 42,
     "replyCount": 41,
-    "viewCount": 45565,
-    "local_images": [],
+    "viewCount": 46226,
+    "local_images": [
+      "images/pbs_HDWedKGa4AAeZTM.png",
+      "images/pbs_HDWgZzoaMAMh-H5.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2032710244221251867",
     "text": "2台Windows PC + 2台 Mac 混搭\n实现一套键盘鼠标，控制4台电脑，剪贴板实时同步\n效果如视频所示。\n\n实现方式：\n罗技键盘鼠标 + 自带的 Options 软件 Flow 功能\n视频中我用的是 ：\nMX Mechanical 机械键盘\nMX Anywhere 3S 鼠标 （MX Master 4个人感觉太重）\n加起来不超过1000元\n（所有支持此功能的罗技键鼠产品可查看此链接：\nhttps://t.co/gpu2YzzlCL）\n\n具体原理是：\nPC - PC - Mac - Mac\n前三者分别插上罗技 Bolt 接收器\n（避免蓝牙延迟，1个Bolt最多同时连6个键盘/鼠标）\n用罗技MX系列键鼠自带的Options软件\n开启Flow功能，如图2\n\n后两者用雷电5线相连 + 登录同一个Apple ID\n设置如图3\n\n这套方案让 Windows+Mac 双持玩家跨电脑打通，\n不再需要多套键盘鼠标，不再手忙搅乱，\n且不用任何额外第三方软件\n（Options 软件是罗技MX系列键鼠本来就必装的），\n是我目前多机玩龙虾摸索下来最佳实践，\n唯一的问题是，罗技MX系列鼠标不适合玩游戏，\n所以还是得不得不多备另外的游戏鼠标。\n\n如果有更好，或更适应其他环境的方案，\n也欢迎在评论区分享。"
+  },
+  {
+    "id": "2116095999433388459",
+    "date": "2026-10-30 09:12",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "香港买MacStudio攻略",
+    "favoriteCount": 196,
+    "retweetCount": 14,
+    "replyCount": 44,
+    "viewCount": 87235,
+    "local_images": [
+      "images/pbs_HV3hAy1aYAAYBpy.jpg",
+      "images/pbs_HV3h6cHasAApvGE.jpg",
+      "images/pbs_HV3h8BZa8AEdxYK.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2116095999433388459",
+    "text": "香港版 Mac Studio 512G 内存，\n比国行便宜 3 万元，再加上闲鱼整教育优惠叠加，\n立省5万块。\n用香港信用卡买，还有约2%返现。\n\n图1：香港版+教育优惠价格 / 香港版原价 / 国行原价\n图2：港卡2%返现\n图3：新款 MacBook Pro 也是一样的逻辑 https://t.co/QJSopei87b"
   },
   {
     "id": "1793239244854681944",
@@ -138,8 +169,12 @@
     "favoriteCount": 202,
     "retweetCount": 21,
     "replyCount": 49,
-    "viewCount": 53891,
-    "local_images": [],
+    "viewCount": 54359,
+    "local_images": [
+      "images/pbs_GktOXFVX0AAiyKL.jpg",
+      "images/pbs_GktOYFxbkAAZOWM.png",
+      "images/pbs_GktOZH6bIAALKMb.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1894694339982623086",
     "text": "推特很多中文博主，应该都有一个痛点，\n但是他们从来没说过，就是：\n用中文关键词搜索自己发的历史推文。\n\n最近发现一个“接近”完美的解决技巧：\n1. 设置-你的账号-下载数据存档（图1）\n2. 得到一个本地数据集 （图2）\n3. 可以用中文准确搜索：自己所有历史推文，甚至私信、历史点赞过的推文etc.（图3）"
   },
@@ -162,7 +197,7 @@
     "favoriteCount": 146,
     "retweetCount": 27,
     "replyCount": 21,
-    "viewCount": 51113,
+    "viewCount": 51290,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2002714746865541457",
     "text": "刚健身时，刷到这篇关于\n《纯棉天条失效：现代服装面料进化》\n略感兴趣，但点进去一看\n好长、好多晦涩词、密度好高，好累\n尤其健身时得不断放下手机\n\n于是灵机一动，手机下载NoteBookLM APP\n复制所有文字，生成音频概览\n\n好家伙，直接变成男女双主持人的科普播客节目\n太适合健身、闭目养神睡前听了： https://t.co/41fmMQ5pn0"
@@ -187,9 +222,59 @@
     "retweetCount": 10,
     "replyCount": 15,
     "viewCount": 34062,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDb55pTaYAAeh3s.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2033087921025409068",
     "text": "我替你们交学费都试了，如照片所示\n罗技支持Options Flow功能的键盘鼠标，\n照片中从上到下分别是：\n键盘\nMX Mechanical / MX Mechanical Mini / K855\n鼠标\nMX Master 4S / MX Anywhere 3S / M750L\n对应京东价格\n7xx/6xx/4xx\n7xx/3xx/2xx\n\n但 K855+M750 键鼠套装却只要300出头，\n一个Bolt接收器同时连键鼠\n（分开独立买4xx+2xx，多一个Bolt接收器），\n只是颜色仅黑色，鼠标是中小尺寸不能选L大手型。\n\n全部试下来的感受是：\n键盘\nMX Mechanical 宽占空间；\nMX Mechanical Mini 太紧凑，大手手指容易打架；\n而K855尺寸合适，既可办公也适合游戏，键程更高。\n鼠标\nMX Master 4S 高端生产力，对我来说重，不敏捷；\nMX Anywhere 3S 生产力定位但它尺寸小，我手太大；\nM750 虽说不是为游戏设计，但重量算轻，还有两个尺寸适配中小手/大手（两个尺寸区别：107x61x37毫米重101克/118x65x41毫米重111克，适合掌根到指尖>19厘米）\n\n以上 MX 的4款键鼠都是TypeC充电，\n介绍写MX键盘背光开/关情况下，续航15天/10个月，\n两款MX鼠标续航都是70天。\nK855 和 M750 分别用7号和5号电池，\n介绍写K855续航3年，M750续航2年。\n\n综合来讲，普通用舒适均衡的还是K855和M750，\n而且性价比又高，黑色套装300出头感觉捡漏。\n有朋友火速入手了反馈也是不错。"
+  },
+  {
+    "id": "2107364115882614890",
+    "date": "2026-10-06 06:55",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "Windows下用批处理文件快速多开微信",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 1169,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2107364115882614890",
+    "text": "在 Windows 下只需要用记事本写一个.Bat文件：\n\n@echo off\nstart \"\" \"C:\\Program Files\\Tencent\\Weixin\\Weixin.exe\"\nstart \"\" \"C:\\Program Files\\Tencent\\Weixin\\Weixin.exe\"\nstart \"\" \"C:\\Program Files\\Tencent\\Weixin\\Weixin.exe\"\nexit\n\n想开几个，中间就加几行"
+  },
+  {
+    "id": "2114714229676634414",
+    "date": "2026-10-26 13:42",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 76,
+    "dryScore": 76,
+    "shortNote": "iPhone自定义快捷指令唤醒特定Grok Bot",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2080,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2114714229676634414",
+    "text": "1. iPhone 操作按钮，直接搜Grok Bot选语音对话，\n只能选跟 主Bot 直接对话。\n2. 如果在快捷指令里，自己自定义一个快捷，\n是可以选择唤醒 Grok Bot 跟任何一个 子Bot 对话的。\n3. 设置-无障碍-人声快捷指令 的好处是可以自定义不同的唤醒词，对应2里的不同快捷指令，跟不同的 子Bot 对话。\n\n4. 完成2的设置，然后设置操作按钮，\n不要直接搜Grok Bot，而是自己创建的快捷指令，\n就能用操作按钮跟对应的子Bot对话。\n\n目前来说是这样，估计后续官方会改进。"
   },
   {
     "id": "2054151593747222922",
@@ -216,6 +301,32 @@
     "text": "@Greta0086 1password 是终极全套全平台解法，不仅个人密码，\n连AI Agent也能优雅独立地用一套保险库\n(Service Account vault)，\n放它用的专用账号密码、各种杂七杂八API key。\n\n把我这段文字丢给AI，它会告诉你怎么做。"
   },
   {
+    "id": "2125500215499301193",
+    "date": "2026-11-25 08:01",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "利用插件自动核查并追踪已删除账号",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1534,
+    "local_images": [
+      "images/pbs_HX9JbzpaMAAPrXv.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2125500215499301193",
+    "text": "@PhyrexNi 以防你们好奇甚至想学习哪些个账号这么牛，\nhttps://t.co/7wv6uu8icP 插件帮我在右侧栏自动核查到ID是：\n@Vivek4real_ \n@Bitcoin_Teddy \n@saylordocs\n但目前这些账号内容已经被清空，也许另有工具可以实现查阅已删除账号帖子内容存档。\n来源：\nhttps://t.co/Ix2idFMwIo\nhttps://t.co/kOLEG2KnCu https://t.co/ZloVZkB5wS"
+  },
+  {
     "id": "1689848821537447936",
     "date": "2023-08-11 03:58",
     "volumeId": "vol-7",
@@ -235,7 +346,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2570,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F3OMhWybcAAR2_A.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1689848821537447936",
     "text": "左边的大窗口还能看到多个推特博主在 https://t.co/SQh7raZ4Uz 上的价格叠加走势...就是数据多加载有点慢 https://t.co/atAgfUd6zj"
   },
@@ -308,8 +421,11 @@
     "favoriteCount": 328,
     "retweetCount": 24,
     "replyCount": 58,
-    "viewCount": 186996,
-    "local_images": [],
+    "viewCount": 187399,
+    "local_images": [
+      "images/pbs_G167Qg3bkAAMLtz.png",
+      "images/pbs_G167SqQb0AckQ5R.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1972221488616157327",
     "text": "为什么这个时候会突然吵微信的存储空间问题呢？\n因为iPhone 17发售了，大家需要迁移微信聊天记录了。\n可以预见的是，往后每年这个问题只会越来越变成焦点。\n\n这应该不属于@Fenng说的“千奇百怪”的问题，\n因为保留自己人生过往的记录，会成为越来越多人的刚需，\n这些数据，未来私人的AI助手模型要用，遇到事情查记录要用，\n更别提，回顾过往，甚至是逝去的亲人...\n等未来个人AI模型普及了，这些聊天记录的含金量会越来越高，\n但大部分人会发现自己的历史数据，因为微信糟糕的存储方式而弄丢了，\n未来我们会发现，微信改进存储方式之前，这一代人就是个人宝贵数据不断丢失的一代人。像是大家的聊天记录献祭给了这改进前的过渡期，以等待引起开发者的重视。\n\n微信就是换手机数据迁移的噩梦，\n问题并不是出在聊天记录的“本地存储”这个点上，\n而是出在“不计其数的Hash命名碎片小文件”这个存储方式上。\n几十G甚至上百G的空间占用，相当一部分是几KB的小文件构成...\n\n没有微信情况下，哪怕1TB的手机数据迁移，哪怕用无线方式，\n也能在10小时内解决，睡一觉就够了，\n一旦有微信长年累月的聊天记录，哪怕只占手机空间的10%~20%，\n也会把整体迁移时间拉长2倍甚至3倍以上，\n比如迁移其他数据时是20Mb/s，迁移微信数据时只能是1~5Mb/s，\n也就是说，20%的空间，却需要80%的传输时间，\n苹果都没考虑到这种情况，迁移开始时显示的预估时间，\n在迁移时会不减反增，就是撞到了“碎片小文件”这堵墙。\n无论用再怎么快的传输方式，哪怕用雷电数据线，\n都很难缓解这个问题，因为瓶颈并不在传输速率上。\n\n一个冷知识：\niPhone旧手机向新手机传输数据时，\n如果是用雷电数据线连接两台手机有线迁移传输，\n不仅插口占用不能充电，\n而且是不允许同时用magsafe无线充电的\n（甚至会显示正在充电迷惑你，但实际是0W），\n也就是说，这个传输时间超过一天，期间不能用手机\n到时候还会因为没电，而前功尽弃..."
   },
@@ -476,7 +592,7 @@
     "favoriteCount": 46,
     "retweetCount": 6,
     "replyCount": 52,
-    "viewCount": 12335,
+    "viewCount": 12554,
     "local_images": [
       "images/tw_2060621712581161051_1610.jpg",
       "images/pbs_HJjMhi8bgAEJMxr.jpg"
@@ -500,11 +616,14 @@
     "qualityScore": 80,
     "dryScore": 80,
     "shortNote": "提升生活品质的小物推荐",
-    "favoriteCount": 225,
+    "favoriteCount": 233,
     "retweetCount": 28,
     "replyCount": 71,
-    "viewCount": 91117,
-    "local_images": [],
+    "viewCount": 97441,
+    "local_images": [
+      "images/pbs_GatH77fboAAtr2w.jpg",
+      "images/pbs_GatH77laAAAdh6_.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1849651173521006969",
     "text": "感觉推特上大家也挺关心怎么提升生活品质的，\n其实有很多并不贵，但是巨影响日常舒适健康度的东西。\n给男生推荐个，我个人感觉这辈子穿过最舒服的内裤，\n穿了就回不去了，感觉抗菌应该是真的，\n因为穿了之后🥚皮肤都明显更好了。\n\n注意是叫500E，80支莫代尔的这款： https://t.co/fFF05DAHfz"
   },
@@ -528,7 +647,12 @@
     "retweetCount": 9,
     "replyCount": 43,
     "viewCount": 38708,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GzvqVsTbQAAfwlM.jpg",
+      "images/pbs_GzvsPJQa8AAsj2b.jpg",
+      "images/pbs_GzvuUeGaAAABmcG.jpg",
+      "images/pbs_GzvuV84bgAAzz86.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1962433530581193166",
     "text": "终于来到有苹果春晚的9月，\n很多人对新 iPhone 早已经没什么期待，要我说，\n硬件上什么升级都不如赶紧把储存从 1TB 升到 2TB ，\n但这估计要等到明年iPhone 18了...\n\n但传言今年这回，貌似有新一代 Apple TV。\n最近我发现，有很多看剧看片、家庭影音爱好者，\n对 Apple TV 有多好是一无所知的。\n我以前一直花不少钱、精力折腾电脑、HTPC接电视，\n对 Apple TV 这种几百一千元的电视盒子不了解也看不上，\n试用后才发现，是自己无知了，走不少弯路也没人告诉我，\n这居然就是家用看片看剧的终极最佳方案必备啊，\n把任何电视机的垃圾内置系统，瞬间变成 iOS、Homekit 智能家居体验的中枢（比如可以去XHS找智能家居团队，把家里的普通空调也接入Homekit），并且和iPhone丝滑打通，Siri 在这个场景下也终于有了实用性；如果你有支持Dolby Vision HDR、Atmos的影音设备，Apple TV真的就是即插即用，不再折腾；用Apple TV 上的 Netflix、Infuse 这些APP看片的体验和电视内置系统，或PC接电视真的是天壤之别；甚至连Apple TV里简简单单一个屏幕保护程序都十分惊艳，画质远超你见过的所有所谓4K内容，离不开回不去了。 \n不胜枚举。\n\n唯一需要多花点时间的是如果在国内用，\n部分服务和内容还是需要一个美区 Appstore 账号，以及\n要么用梯子（比如Apple TV里装小火箭之类，或者在路由器层装Fancyss自动梯），\n要么你会用 NAS （网络存储设备），\n但解决起来都有标准路径不算复杂，可以先从拥有一个Apple TV盒子开始。"
   },
@@ -552,7 +676,11 @@
     "retweetCount": 2,
     "replyCount": 5,
     "viewCount": 7707,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtJvwVhb0AAc4gD.jpg",
+      "images/pbs_GtJvwVmbMAM2SS3.jpg",
+      "images/pbs_GtJvwVibMAIw-rA.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1932730074090123671",
     "text": "@BTCdayu 强烈推荐Bose Ultra Soundbar \n（或者国内型号叫做950），\n玩电脑游戏、主机游戏、看电影，都能拉满Dolby Atmos，\n听网易云音乐，你能开最高的原生5.1环绕声，\n用了之后绝对就回不去了。\n只需要1~2根HDMI 2.1线，解决视频音频所有问题，\n功放、解码都不需要的情况下的高性价比天花板。 https://t.co/cD4LbrQv5o"
   },
@@ -599,7 +727,7 @@
     "favoriteCount": 367,
     "retweetCount": 26,
     "replyCount": 27,
-    "viewCount": 96385,
+    "viewCount": 96534,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2014476391702790363",
     "text": "在 Reddit 上学到的\nWindows 用户日常改善精神健康的小技巧 \n\n如果你有一台大显示器，试试这个快捷键：\nWin + ⬅️➡️⬆️⬇️\n\n如果你有两台或以上显示器，还可以：\n Win + Shift + ⬅️➡️"
@@ -623,8 +751,13 @@
     "favoriteCount": 291,
     "retweetCount": 7,
     "replyCount": 87,
-    "viewCount": 171780,
-    "local_images": [],
+    "viewCount": 171993,
+    "local_images": [
+      "images/pbs_GrNmeTEWQAAvZIG.jpg",
+      "images/pbs_GrNmh3EXcAA6htf.jpg",
+      "images/pbs_GrNmkJuXMAAFSnx.jpg",
+      "images/pbs_GrNmnuuXQAAUGVd.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1923995875728130288",
     "text": "昨天搞了个大工程，装了上海第一台\n海信 UX116 RGB-Mini Led 电视\nHDMI2.1加持下，116寸 4K@165hz 满血HDR\n\n拉到最高亮度，有些HDR内容4米外也能感觉亮到刺眼...\n颜色感觉非常准确，三原色发光无滤光损失，广色域BT2020 95%+，黑色时也真纯黑。\n对比桌面上正在使用的苹果Pro Display XDR也毫不逊色甚至更好...不知道什么时候会有RGB Mini Led的桌面显示器吗？\n用了七八年的激光电视，忍受投影的硬伤，这下终于质变了。\n\n且电视的游戏特性也是挺丰富，可能跟海信之前和黑神话联名那一波有关。\n\n感觉唯一缺点是，尺寸和入户问题之间的矛盾...110寸以上的入户成功率太低了。等可能3年后下一代Micro Led再降降价考虑可搭积木的拼接屏吧。"
   },
@@ -648,7 +781,9 @@
     "retweetCount": 4,
     "replyCount": 6,
     "viewCount": 21455,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDdx7SLaUAACadv.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2033225377695629610",
     "text": "首先 Options+ 不一定要联网，且不需要登录账号也能用，数据收集也可以关闭，这些方面和用显卡装Nvidia App本质上类似。以及官方本来也提供了无网络能力的离线版本（https://t.co/jWzbksL2Pf）。再不放心也可以在防火墙里关掉程序的联网权限。离线情况下功能支持依然远多于第三方软件。例如TomBadash的软件仅支持MX Master 3S一个型号。\n\n简单的逻辑：键鼠硬件设计必然考虑没有互联网连接的用户，官方总不可能让用户没互联网就用不了键鼠上额外花钱买来的核心功能了。\n\n第三方软件主要定位是轻量级，适合的是对功能需求少，想要节省系统资源的用户。像是评论区里提到的 https://t.co/Q2EmE2yJKf 主要作用是安装时可以去除不需要的功能。"
   },
@@ -672,7 +807,11 @@
     "retweetCount": 5,
     "replyCount": 20,
     "viewCount": 61043,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gul-gUcbgAA_ePr.jpg",
+      "images/pbs_Gul-p8tXoAA2WRz.jpg",
+      "images/pbs_Gul-sqkXUAA3L2b.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1939222141150560506",
     "text": "刚上映的 《F1：狂飙飞车》(F1: The Movie)\n关于“P老将”和“P小将”之间的故事，是能让人感觉“有电影真好”的爽片。试听效果的极致，一定要去 IMAX 影厅看，座椅跟赛道氛围声都共振....\n\n这里提供两个IMAX影厅配置参数 在线查询工具：\nIMAX 中国影院分布 https://t.co/GcmSJGB5op\n全球IMAX特效影厅分布实时更新https://t.co/PWiKINQ08D\n可以按荧幕面积排序（图1、2）\n\n一些有意思的点：\n1. 主演 Brad Pitt 片酬 3000万美元，是其职业生涯片酬最高。已经60岁高龄的他，为了真实拍摄，跟着刘易斯·汉密尔顿花了N个月训练赛车。\n\n2. 影片相当一部分是在23~24年真实F1比赛时拍摄，在数字时代，坚持实景，不用绿幕、CG...当时看比赛的观众看到制作组的“虚拟车队、车库”，还以为是一支真新秀车队。\n\n3. iPhone 上 Apple TV 应用里的\n“F1 The Movie Haptic Trailor”\n（F1电影预告片 震动马达触觉版）\n是史上首个在iPhone上实现用手机震动马达来加强沉浸感的视频。体验了一下，手感非常奇妙。不过需要用美区 Apple ID 登录Apple Store 再打开 Apple TV APP 才能看（图3、视频4）\n\n4. 有当年看《灌篮高手》的感觉，影片里 Brad Pitt 饰演的 Sonna 和 Joshua 之间的关系碰撞，像极了《灌篮高手》里赤木刚宪和樱木花道之间。\n\n5. 币圈玩家也许能看出更多味道，“P老将”自己一边是个老赌徒，一边忠告“P小将”说“你大脑前额叶发育不足，不懂分析风险”🤣 其他还有台词诸如\n“我们为什么干这行？难道网球、高尔夫不好吗？”\n“希望不是一种策略”\n“我们用和别人一样的策略，就没机会赢”"
   },
@@ -699,6 +838,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1756564962468839691",
     "text": "Crazy multi-tasking on #VisionPro with PC keyboard & mouse!\nwith the best HDR quality on earth\n\n在VisionPro里可以同时\n玩PC Steam赛博朋克2077\n看腾讯视频\n刷推特\n聊微信 https://t.co/h3bj4Gk5xe"
+  },
+  {
+    "id": "2103151888808259608",
+    "date": "2026-09-24 15:57",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "路由器无感科学上网",
+    "favoriteCount": 28,
+    "retweetCount": 2,
+    "replyCount": 0,
+    "viewCount": 21879,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2103151888808259608",
+    "text": "@diamondhandjs 而客户端，除了手机版电脑版，\n还有路由器版。也就是说，在路由器里安装，\n就实现了家里所有的手机电脑或任何设备，\n都无感自动分流科学上网，\n该直连的直连，该科学的科学。\n\n用惯了之后，\n就会再也回不去没有这个网络条件的环境。"
   },
   {
     "id": "2041122215937429863",
@@ -744,33 +907,14 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 2129,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G_VdT8PXYAAkJf0.jpg",
+      "images/pbs_G_VdT7hbYAAXeHA.jpg",
+      "images/pbs_G_VdT7gbwAAOFar.jpg",
+      "images/pbs_G_VdT7kbAAMTyil.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2014619038220222621",
     "text": "@bearliu 可以再试试旗舰款One Pro，\n量一下瞳距选合适的M/L码，\n或许感觉会有点不一样。\n我专门买了One Pro和新款1S两副来对比，\nOne Pro的防反光能力和1S有质的区别，\n（1S虽然是新款，但其实是在硬件上悄悄减配的更低价走量款）\n也完全没有任何模糊失焦的问题，\n是“尤其是长辈会觉得更惊艳”的效果。 https://t.co/dx0vh6rYm2"
-  },
-  {
-    "id": "2103151888808259608",
-    "date": "2026-09-24 15:57",
-    "volumeId": "vol-7",
-    "volumeName": "行业动态与日常随笔",
-    "domainId": "07_industry_and_daily",
-    "domainName": "行业动态与日常随笔",
-    "topicId": "t-19",
-    "topicCode": "7.1",
-    "topicTitle": "数码效率工具与极客玩法",
-    "roleOrder": 4,
-    "roleLabel": "盘中记录",
-    "qualityTier": "A",
-    "qualityScore": 75,
-    "dryScore": 75,
-    "shortNote": "路由器无感科学上网",
-    "favoriteCount": 2,
-    "retweetCount": 0,
-    "replyCount": 0,
-    "viewCount": 836,
-    "local_images": [],
-    "tweetUrl": "https://x.com/coolish/status/2103151888808259608",
-    "text": "@diamondhandjs 而客户端，除了手机版电脑版，\n还有路由器版。也就是说，在路由器里安装，\n就实现了家里所有的手机电脑或任何设备，\n都无感自动分流科学上网，\n该直连的直连，该科学的科学。\n\n用惯了之后，\n就会再也回不去没有这个网络条件的环境。"
   },
   {
     "id": "1810273906303123777",
@@ -817,7 +961,9 @@
     "replyCount": 1,
     "viewCount": 1643,
     "local_images": [
-      "images/tw_2053184467871871270_4436.jpg"
+      "images/tw_2053184467871871270_4436.jpg",
+      "images/pbs_HH5f5JTaUAAh5-P.jpg",
+      "images/pbs_HH5gHhObMAA4L-z.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/2053184467871871270",
     "text": "@turingou 刚刚操作了一下，发现这个仅限美国的限制，\n居然只是个IP的限制。\n主要用美国IP打开https://t.co/Ybv0eOQnzT - api - voice library\n就能看到了。 https://t.co/gRwiWHbkxI"
@@ -840,9 +986,11 @@
     "shortNote": "",
     "favoriteCount": 519,
     "retweetCount": 56,
-    "replyCount": 46,
-    "viewCount": 75465,
-    "local_images": [],
+    "replyCount": 47,
+    "viewCount": 77494,
+    "local_images": [
+      "images/pbs_G-cu7ppacAA2ipq.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2010634392058970594",
     "text": "强烈推荐这款Steam上的游戏\n《节奏医生》Rythm Doctor\n一种语言很难描述的天才级·真·游戏艺术。\n\n表面上只需要一根手指就能玩，\n但你的心脏、肺呼吸也能参与到游戏里，\n（我甚至一边玩，一边看自己的实时心率数据）\n唯独不那么需要眼睛参与，\n甚至闭上眼睛玩是另一种冥想体验\n\n通过玩这个游戏，\n很可能会对一款独立小游戏，\n能跟人产生什么样的生理、情感连接产生新的认识\n（有玩家评论这款游戏改变了ta的人生）\n真正的心流体验、专注力训练，\n也许真的能治好一些人的“心病”。\n\n都说后ai时代最重要的是审美。\n对于vibe coding爱好者来说，\n这款游戏是个很好的产品教科书，\n它会反复地给你“What?居然还能这样？”的感觉。\n\n这不是国产游戏，但甚至人声音乐都有中英双版。\n也有手机版，但不推荐。\n因为阉割，和缺乏键盘物理反馈，感受大打折扣。\n\n适合睡前玩。\n大约30~60分钟后，你应该会在第2章第3关卡关，\n但睡一觉后，第二天你会发现，\n你居然神奇地自动就能过关了（睡眠产生的效应）。\n然后，来到第2章boss战，\n完成后，你会得到来自这个游戏充分的震撼。"
   },
@@ -865,9 +1013,10 @@
     "favoriteCount": 157,
     "retweetCount": 3,
     "replyCount": 113,
-    "viewCount": 48608,
+    "viewCount": 48731,
     "local_images": [
-      "images/tw_2049718581496336484_8693.jpg"
+      "images/tw_2049718581496336484_8693.jpg",
+      "images/pbs_HHIQLizakAAhYL6.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/2049718581496336484",
     "text": "为什么我没早点知道\n有这样的东西呢\n强迫症好了很多"
@@ -940,7 +1089,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 2823,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F7b4ZjEaMAAHtLc.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1708827028261425355",
     "text": "这推特直播功能相当好用，打开\nhttps://t.co/1BfsnX91Ax\n（好像需要推特会员）\n制作器里面，创建媒体源，用obs推流\n再创建播客，选择媒体源。\n\n直播完直接保留全程回放，还能在线视频编辑器，能截取部分视频发布。\n\n估计很快能看到有币圈项目方用直播功能进行营销。 https://t.co/LS7p0Okq7m"
   },
@@ -964,7 +1115,9 @@
     "retweetCount": 8,
     "replyCount": 1,
     "viewCount": 3000,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fu1QcgGaAAE90ea.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1652104492626870273",
     "text": "今天 https://t.co/pcQFYD2KfE 的 #brc20 市场对500积分钱包（inscribe过500张铭文）开放了，一个小困扰是算sat有点头晕。\n刚找到个好用的usd-btc-sat三向计算器，一下子舒适，分享下：\nhttps://t.co/sLCmkLeO6y https://t.co/K00O6Rbxmm"
   },
@@ -988,9 +1141,40 @@
     "retweetCount": 1,
     "replyCount": 19,
     "viewCount": 36413,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HGknti_bMAAF47Q.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2047211182092902889",
     "text": "这两台机器，是否可以说是\n当今 Mac 界的“卧龙与凤雏”了\n（非GPT Image 2生成） https://t.co/smeOHPXnkz"
+  },
+  {
+    "id": "2123352825568899191",
+    "date": "2026-11-19 09:48",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 30,
+    "retweetCount": 1,
+    "replyCount": 16,
+    "viewCount": 11097,
+    "local_images": [
+      "images/pbs_HXeqH-gbIAEYaYg.jpg",
+      "images/pbs_HXeqH-rbQAAG4S8.jpg",
+      "images/pbs_HXeqH-qbEAAkLk_.jpg",
+      "images/pbs_HXeqH-gacAAmQts.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2123352825568899191",
+    "text": "Whoop 用户记得账号地区改成美区，\n今天黑五优惠一年订阅续期砍 60 美金。\n\n（图3～4: 用 Plasma 信用卡的话还能叠加优惠 20% 再砍几十美金） https://t.co/lxljF0pLY6"
   },
   {
     "id": "2032738920853811685",
@@ -1012,7 +1196,9 @@
     "retweetCount": 2,
     "replyCount": 1,
     "viewCount": 41743,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDW89pPaoAAn1pz.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2032738920853811685",
     "text": "更正，罗技支持Options+ Flow跨屏功能的键盘鼠标\n准确列表应参考这个链接:\nhttps://t.co/HAIR6voD4o\n\n既支持Options+ Flow\n且可能更适合玩游戏的键盘鼠标还有\nSignature K855 TKL 无线机械键盘\n（https://t.co/vpcWq1U9k0）\nSignature Plus M750 鼠标，还有大手型号M750L\n（https://t.co/jNKWBLSIvm） https://t.co/e2CA7m8beK"
   },
@@ -1065,6 +1251,102 @@
     "text": "1. 今天 https://t.co/7o3sREawmQ 维护，提前写的链上数据工具不能完整获取数据，所以处理会慢一些。\n2. 直接铭刻text铭文到我们地址的话无法查来源地址和LBOW余额。这种情况要重新铭刻一个文本铭文到自己地址，再发送过来。\n3. 单微信号加人有上限，明天会让群友分工协助一起加人。所以请耐心等待下。"
   },
   {
+    "id": "2117193029543206956",
+    "date": "2026-11-02 09:52",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1463,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2117193029543206956",
+    "text": "@VIVISTAYGOLD 挺不错，我原来3根环减成现在2根环，\n或者有些人2根能减到1根，肯定是减负。\n甚至本来apple watch的上和下有头重脚轻感，\n现在这样上下手感平衡了。"
+  },
+  {
+    "id": "2105198399826117075",
+    "date": "2026-09-30 07:29",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1907,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2105198399826117075",
+    "text": "@riverleaf88 dot原生就是两者都覆盖了，双电脑：\n除了云电脑，也连接完全控制你的一台本地电脑。"
+  },
+  {
+    "id": "2113543047837573269",
+    "date": "2026-10-23 08:08",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 394,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2113543047837573269",
+    "text": "@zeroxmin 对，就像你手机投屏到显示器上看片、打游戏一样。因为它是usb-c有线输出视频信号，再wifi发送。体感感觉不到什么延迟，甚至感觉延迟甚至比airplay都低。"
+  },
+  {
+    "id": "2112505160446394725",
+    "date": "2026-10-20 11:24",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1743,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2112505160446394725",
+    "text": "@xicha8975772442 这个是通用的，不仅iOS、Android，\n甚至连掌上游戏机都行。\n只要是有usb-c口支持displayport alt信号输出和输入外设的设备都行。"
+  },
+  {
     "id": "1997963544508428645",
     "date": "2025-12-08 09:36",
     "volumeId": "vol-7",
@@ -1084,7 +1366,9 @@
     "retweetCount": 1,
     "replyCount": 33,
     "viewCount": 57304,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G7oxGNiaQAAKwsa.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1997963544508428645",
     "text": "经常有一个需求，就是想把微信里的聊天记录，\n丢给一个AI来分析、总结、补充等等。\n但至今只能通过截图，发到其他AI应用里来实现，\n极其低效麻烦。\n而微信里的“元宝AI”如图⬇️，\n是不支持“合并聊天记录”作为提示词的。\n\n不知道大家有没有这种需求？\n有没有想到什么更巧妙高效的方法来变相实现？ https://t.co/ePvEd0qZTp"
   },
@@ -1108,7 +1392,9 @@
     "retweetCount": 17,
     "replyCount": 2,
     "viewCount": 28854,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKTUsZ-bQAABJ6T.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2064008560070254813",
     "text": "@zengying1107 不应该用VPN。\n很早发过的一条相关推文含金量一直在上升：\nhttps://t.co/ISfANN6UmY https://t.co/zmcEcItr0P"
   },
@@ -1230,7 +1516,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 4239,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HHJXSymaMAABbwx.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2049797113429782678",
     "text": "@vista8 最近玩了《苏丹的游戏》：\n一种游戏AI化底座（玩了才能理解为何）。\n轻量级却巨杀时间，所以非常适合坐飞机的时候玩，\n玩一会儿航班就降落了。\n不过这个游戏用不上手柄，只用鼠标触摸板就行,\nSteam有Win/Mac双版本。 https://t.co/YAQVeblg9i"
   },
@@ -1254,9 +1542,40 @@
     "retweetCount": 4,
     "replyCount": 4,
     "viewCount": 8634,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HR10CeJaoAAMy_7.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2097960593793941619",
     "text": "@junjieBTC 1. 买国行duo，才能用国内esim号\n2. 不能“在国内，激活启用境外esim”（注意：是激活）\n3. 能“出境旅游时，激活启用境外esim”\n4. 在香港激活启用香港esim后，再带回国内可以继续使用漫游。\n\n注意“激活启用”和“使用”的区别。 https://t.co/j6PdAlB9QX"
+  },
+  {
+    "id": "1503989849589645315",
+    "date": "2022-03-16 07:01",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 18,
+    "retweetCount": 5,
+    "replyCount": 10,
+    "viewCount": 0,
+    "local_images": [
+      "images/pbs_FN8-yfqVcAIHUg7.jpg",
+      "images/pbs_FN8-yfqVIAMzAGd.jpg",
+      "images/pbs_FN8-yfrVgAA3GmX.jpg",
+      "images/pbs_FN8-yfrVcAAvwck.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/1503989849589645315",
+    "text": "Best car gadget for #bitcoin trader?\n@RouterA #cyberclock https://t.co/wvOUqy1ItJ"
   },
   {
     "id": "1924087309462573288",
@@ -1326,7 +1645,9 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 2061,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GOLe0-kbYAA5JWC.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1793240654845563309",
     "text": "@0x0b0e 讯飞听见APP，免费就能用。\n进入APP，点“悬浮字幕”。\n然后如果是翻译手机本身发出的声音，打开右上角的直播内录模式更快速准确。 https://t.co/j84fQ7CSFr"
   },
@@ -1350,7 +1671,10 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 4297,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GU1hkRXasAEqGGo.jpg",
+      "images/pbs_GU1hkRYbQAAh10o.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1823220712959852710",
     "text": "@0x0xFeng 估计你对microled不太了解，屏幕的终极方向，再大的屏幕都可以拆分走电梯然后搭积木组合。电丸介绍过还自己做代理。 https://t.co/0yhFVPeKMd"
   },
@@ -1379,6 +1703,30 @@
     "text": "有网友问：\n“当时咋知道发现的问题，是龙虾本身的问题，\n而不是自己使用配置的问题？”\n这确实是一个点。\n我一开始也以为是和其他众多问题一样，是配置问题。\n但当时第一次修好后，\n发现升级新版本后，问题又出现了，所以才反应过来，\n因为用过基本都知道，升级新版本并不会覆盖配置。"
   },
   {
+    "id": "2104558757837508864",
+    "date": "2026-09-28 13:08",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1635,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2104558757837508864",
+    "text": "@LotusDecoder 真的是，同感。我觉得我需要一个，\n自动补充或喂食器一样吐出来+管理+数据汇总\n这种7天补剂弹药盒的智能设备。"
+  },
+  {
     "id": "1752038441817436273",
     "date": "2024-01-29 18:38",
     "volumeId": "vol-7",
@@ -1401,6 +1749,154 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1752038441817436273",
     "text": "@FlagofMuskox 听录音回放、看Youtube也都适用，这个实时字幕， \n兼容所有从你的Chrome浏览器里的音频、视频放出来的英语人声，自动触发。  \n如果人声是中文，或其他语言，它就不会触发，非常智能。"
+  },
+  {
+    "id": "2106376854454370456",
+    "date": "2026-10-03 13:32",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1836,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2106376854454370456",
+    "text": "@lnlyn30566681 外星人新款产品，电解质超能水>外星人电解质饮料"
+  },
+  {
+    "id": "2120099390664888582",
+    "date": "2026-11-10 10:20",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1985,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2120099390664888582",
+    "text": "@op7418 App Store 账号美区+美国IP+地区语言都是繁体中文，这样行不行呢？"
+  },
+  {
+    "id": "2117585582184620187",
+    "date": "2026-11-03 11:52",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 3285,
+    "local_images": [
+      "images/pbs_HWMs2wzbEAAQ40m.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2117585582184620187",
+    "text": "@FuSheng_0306 苹果官方保护壳可以三个方向立起来，也更优雅轻便 https://t.co/ZGSqdPd6Ca"
+  },
+  {
+    "id": "2117548699262042259",
+    "date": "2026-11-03 09:25",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 459,
+    "local_images": [
+      "images/pbs_HWMLTyHbAAADsDz.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2117548699262042259",
+    "text": "@blockinrich 应该没区别，都是静脉，只要避开手腕皱褶处即可。\n另外上下都有配重，手感更平衡了，也更牢固了。 https://t.co/5EHdIrCbhO"
+  },
+  {
+    "id": "2118426171323109561",
+    "date": "2026-11-05 19:32",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 475,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2118426171323109561",
+    "text": "@Miles517176 @bailyLU @Nazarick_eth Google play 地区通常是得到 https://t.co/kuI19NLRTA 加一张信用卡并且账单地址填个美国地址。"
+  },
+  {
+    "id": "2118651398950957348",
+    "date": "2026-11-06 10:27",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 324,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2118651398950957348",
+    "text": "@LinyueBTC meta vanguard运动款的智能眼镜感觉比较轻盈。"
   },
   {
     "id": "2077294602865037394",
@@ -1496,7 +1992,10 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 16943,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HBA5iuubsAE3-qU.jpg",
+      "images/pbs_HBA5jfvbUAAfTAB.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2022181254721048790",
     "text": "@dontbesilent 玩的东西太多，怎么都不够用的\n8k*2 + 6k + 4k 也不够用\n引用推是理想setup\nhttps://t.co/ObCZpDEpND https://t.co/fNUi5JeEjg"
   },
@@ -1546,7 +2045,9 @@
     "retweetCount": 3,
     "replyCount": 5,
     "viewCount": 2527,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvKtV8PasAAWmFB.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1941805270528831633",
     "text": "@JYdmnLFG 虽然不算纯金融类，\n但是推荐这个《初创玩家》WeCrashed，\n适合你的诉求以及跟团队一起看。 https://t.co/JDbDUla5U5"
   },
@@ -1618,7 +2119,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 1890,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GzwOmEFagAAhGte.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1962459591352181065",
     "text": "@0xLaughing 是说手机本地用压缩版照片，原版放在icloud吗？以前我一度这样用的，但是每次在任何情况下用照片时，必须等icloud转圈同步原版高清照片，这个每次都要延迟等待把我逼疯了，所以必须原版照片存本地。 https://t.co/8OeMJygJy5"
   },
@@ -1642,9 +2145,35 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 2228,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FzYxIPMaEAEzlkC.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1672579315702304771",
     "text": "@MayGordon01 steam上有个游戏，叫挖矿大亨模拟器，带你穿越回10多年前，重走比特币历史。\n里面有一个章节剧情很有意思，你是主角，然后未来的你穿越回2010年告诉当时的自己，要去干挖矿，挖矿挖成大亨才有钱能投资研究量子物理，来实现再次穿越回去告诉过去的自己要挖矿，以保持历史循环闭环哈哈 https://t.co/7UYHzgna8n"
+  },
+  {
+    "id": "2105987254774878662",
+    "date": "2026-10-02 11:44",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2642,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2105987254774878662",
+    "text": "@mablejiang @trasiaxyz 这个好东西啊！类似我上次发的：\nhttps://t.co/zW1Ds6wuu7\n但是更精致了。\n我多体会下。"
   },
   {
     "id": "2049723596151681507",
@@ -1666,7 +2195,12 @@
     "retweetCount": 2,
     "replyCount": 1,
     "viewCount": 5273,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HHITQCraoAANb3o.jpg",
+      "images/pbs_HHIUW7ebIAA6D3Z.jpg",
+      "images/pbs_HHIUbMPbcAAsVrY.jpg",
+      "images/pbs_HHIUnDiawAAuDa4.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2049723596151681507",
     "text": "@oniiiall 我先买了两款杂牌试试，\n图1总功率360w，单口最大24w，\n图2总功率288w，带伸缩线，单口12w~100w\n还有些品牌的可能做工好点，但是功率和口数更少，比如图3图4 https://t.co/PRBac2L3QY"
   },
@@ -1714,7 +2248,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1777,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FyXveDSaUAAim_I.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1668002637009272836",
     "text": "@fi56622380 @ZGFTECH 怎么看之前就有的这款Varjo XR3？参数号称行业最高，PPD超过70 https://t.co/xzj3VL2feG"
   },
@@ -1815,6 +2351,54 @@
     "text": "@BTCdayu 这还是PCIE4.0，还不是旗舰级呢"
   },
   {
+    "id": "2110320157562470908",
+    "date": "2026-10-14 10:41",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 846,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2110320157562470908",
+    "text": "@linuz90 Apple should push for even more aggressive standards when it comes to refresh rates"
+  },
+  {
+    "id": "2114264717585981564",
+    "date": "2026-10-25 07:56",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 1,
+    "replyCount": 2,
+    "viewCount": 809,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2114264717585981564",
+    "text": "@zf0211 @BTCdayu 装到浏览器后点登录用 The X Subscription 订阅一键登录"
+  },
+  {
     "id": "1984121109084827695",
     "date": "2025-10-31 04:51",
     "volumeId": "vol-7",
@@ -1858,7 +2442,9 @@
     "retweetCount": 1,
     "replyCount": 64,
     "viewCount": 68332,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvGHKTdWoAAITL3.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1941481537767342284",
     "text": "我突然悟到了\n小米 AI 眼镜的正确使用姿势（一）\n\n应该是全网第一个这么用的吧😎 https://t.co/v2hFgptTjQ"
   },
@@ -1882,7 +2468,11 @@
     "retweetCount": 6,
     "replyCount": 2,
     "viewCount": 20434,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G_b9W-bbcAAGZ1J.jpg",
+      "images/pbs_G_b9W-dbAAAHJ4l.jpg",
+      "images/pbs_G_b9W-caMAAW-yi.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2015076523280392377",
     "text": "@0xcryptowizard 这个京东就能买，是居家旅行必备的，\n再搭配图2自动采血笔，是无痛的，\n再搭配图3甚至连维生素D水平都顺便一起测了。 https://t.co/gEyEESWqC4"
   },
@@ -1930,7 +2520,10 @@
     "retweetCount": 4,
     "replyCount": 8,
     "viewCount": 14252,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G9TZF8sb0AAFh9g.jpg",
+      "images/pbs_G9TZH7UbYAAKVoe.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2005466641245917305",
     "text": "@kurtsunx 不错，ChatGPT设置-账户-管理，\n点击取消订阅，立省$200 https://t.co/dW0L4VOa0q"
   },
@@ -2002,7 +2595,9 @@
     "retweetCount": 2,
     "replyCount": 2,
     "viewCount": 19664,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GrNoMeSX0AA5-7V.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1923996794389967081",
     "text": "5代显示技术的迭代对比，可以看到 RGB-Mini Led 是终极方案 Micro Led 之前的最质变替代： https://t.co/QUs2Mn8oek"
   },
@@ -2026,7 +2621,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 9384,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HEvUGyuaQAAliDK.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2038956474022686866",
     "text": "@Web3Nina 推荐在那之前趁早装上这个软件 https://t.co/G9TbtojFgr"
   },
@@ -2050,7 +2647,9 @@
     "retweetCount": 1,
     "replyCount": 4,
     "viewCount": 25604,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDXCH-baMAEgHS3.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2032744256499273825",
     "text": "而且发现，\n京东上 K855键盘 + M750鼠标套装，\n附带一个bolt接收器，居然只需要300多元？！\n\n这两样，分开单独买可是要600多\n单独键盘就要400多🫪\n\n只是鼠标没法选L大手型，\n键盘也没法选其他颜色了。\n感觉又得买买买了。 https://t.co/bGAJ33GI5q"
   },
@@ -2074,7 +2673,9 @@
     "retweetCount": 0,
     "replyCount": 8,
     "viewCount": 9679,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HGa70V-aEAAKZj1.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2046529661358997759",
     "text": "@PandaTalk8 Asus ProArt PA32KCX https://t.co/OP2HzPZRUZ"
   },
@@ -2122,7 +2723,9 @@
     "retweetCount": 0,
     "replyCount": 11,
     "viewCount": 1534,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FuyhO4XagAE1bvK.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1651872466250383360",
     "text": "@meta_mate8 顶配的话应该是至少要4个eth以上的，含hdr1000显示器的话更多 https://t.co/GXdzE3JALe"
   },
@@ -2146,7 +2749,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 7642,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GnJoUXdawAAlzxq.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1905700465087787120",
     "text": "@Wannianxianju 问AI都没问出这东西叫啥，\n然后在淘宝让我给找着了🤣 https://t.co/fxyEHh8YKd"
   },
@@ -2194,7 +2799,10 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 2851,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HCvWWyfaUAUrYq4.jpg",
+      "images/pbs_HCvWWyiagAAZkgd.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2029951754503344441",
     "text": "@tyhvip @Pluvio9yte 我去京东看了下，\n好像教育优惠也大差不差是85折左右，\n不过我没走过教育优惠流程。\n员工折扣找闲鱼上操作起来挺省心，\n把邮箱告诉对方，对方用你的邮箱下单，\n你只需要在苹果官网，\n输入订单号和自己的这个邮箱，\n然后付款也是给苹果官方。\n甚至也有75折员工折扣，但好像比较难找。 https://t.co/4cxMFIIKET"
   },
@@ -2218,7 +2826,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 2642,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HP59klSbkAApSqd.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2089245352650326199",
     "text": "@Wuhuoqiu 昨晚在小红书上看这个凌教练的很多网球动力链等方面底层讲解感觉很细致透彻。 https://t.co/GzMkmyomZa"
   },
@@ -2242,7 +2852,9 @@
     "retweetCount": 1,
     "replyCount": 3,
     "viewCount": 5846,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F9Oxu07akAAsKJ9.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1716911340919599588",
     "text": "@kaspa003210 比如tradingview里如图这样输入： https://t.co/DhSnFJvCGq"
   },
@@ -2314,7 +2926,10 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1011,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GktQBzWaQAARHMg.jpg",
+      "images/pbs_GktQE5XbIAErLZR.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1894696197719519425",
     "text": "@MMoonbit 大部分情况下，只能搜出来一小部分，命中率是个谜，不像英文关键词搜索是准确的： https://t.co/9pV4XiexWl"
   },
@@ -2338,7 +2953,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 2058,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtKYqfObMAU8dpb.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1932775797728936439",
     "text": "@BTCdayu 接线方式是，比如：\n\n电脑主机，如果接双显示器/电视情况下，\n其中一台显示器/电视不支持HDMI eARC音频输出，\n另一台支持eARC音频输出。\n\n电脑主机➡️显示器1\n电脑主机➡️显示器2 HDMI eARC➡️回音壁音响HDMI eARC\n\n一共3根HDMI线。如图： https://t.co/sXpPlfM9lW"
   },
@@ -2386,7 +3003,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 3124,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G86Zeu2agAE8KVc.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2003707643156922423",
     "text": "@liuren 至少windows下可以： https://t.co/n24mpIy2ih"
   },
@@ -2410,7 +3029,10 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 1267,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G9-1lXwbcAgWhHy.jpg",
+      "images/pbs_G9-1lZRa4AEO0EH.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2008523624618275186",
     "text": "@turingou 昨天买了个，还真是长辈都说好啊。\n迟点试一下出差当扩展屏幕场景的效果。 https://t.co/LtpwDLGeke"
   },
@@ -2506,7 +3128,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 2574,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HMY-urDaAAAfsMI.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2073413656377979059",
     "text": "@Bornakang 赫曼哈兰德电竞椅 https://t.co/TgDbZOCBRu"
   },
@@ -2578,7 +3202,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2539,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gzv7uYZaEAAdko1.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1962438848103039172",
     "text": "@0xBeyondLee 我在淘宝上买了这套改装舒适头套+手柄，还挺贵，但还是架不住它本身还是重和压头发。叹气，还是得足够轻才行。 https://t.co/1QQAFd1X1k"
   },
@@ -2722,7 +3348,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 423,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDd8pUna8AA5LeT.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2033231075733082231",
     "text": "@laocheninusa 说明你没仔细看。按官方申明：\n不仅安装包离线，安装后的软件版本也是“离线版”。 https://t.co/616wfWP4yL"
   },
@@ -2749,6 +3377,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2049720627695910982",
     "text": "@nftbanker 常开的有7块😅"
+  },
+  {
+    "id": "2115690854438584726",
+    "date": "2026-10-29 06:23",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-19",
+    "topicCode": "7.1",
+    "topicTitle": "数码效率工具与极客玩法",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 459,
+    "local_images": [
+      "images/pbs_HVxxnCTbwAA0TZM.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2115690854438584726",
+    "text": "@GDegen 1000人，好像还带自动排队功能 https://t.co/udxQXSylII"
   },
   {
     "id": "1752021253723193504",
@@ -2823,6 +3477,35 @@
     "text": "@NonLinear2022 @ShanghaoJin @digitalcurrcy 不需要，只看tradingview K线都绰绰有余"
   },
   {
+    "id": "1562409292669808642",
+    "date": "2022-08-24 11:59",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "短线标的复盘与日常晒单",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 0,
+    "local_images": [
+      "images/pbs_Fa7KE6EaUAEcbcb.jpg",
+      "images/pbs_Fa7KF2RaQAU_myE.jpg",
+      "images/pbs_Fa7KI1DaUAc8e9g.jpg",
+      "images/pbs_Fa7KJ85acAEqkjE.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/1562409292669808642",
+    "text": "昨晚到今天早上发的 $stg 和 $bend ，24小时不到分别涨10%多和20%多🥹\n#Crypto https://t.co/iyIt4sMMB5"
+  },
+  {
     "id": "1683535983701266433",
     "date": "2023-07-24 17:53",
     "volumeId": "vol-7",
@@ -2842,7 +3525,11 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 17611,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F10dsMUagAERaU5.png",
+      "images/pbs_F10duoyaQAA7vjp.png",
+      "images/pbs_F10d1hzacAAscIa.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1683535983701266433",
     "text": "今天先找些点位撸点 $wld 的震荡小波动找找感觉，明天后天可能有大波动+单边机会。 https://t.co/DizxlqiGvg"
   },
@@ -2866,7 +3553,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 46242,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fu6XxWUaQAA5Kkl.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1652425167929503744",
     "text": "趁半夜gas低挂点单，\n@unisat_wallet marketplace 第一页80%的ordi挂单都是我的...😹 https://t.co/hVRtHVX0cF"
   },
@@ -2890,7 +3579,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 2963,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F2Re_WMaQAAMrSZ.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1685576909454036992",
     "text": "疯，etch og pass下午3点多发的时候才打了200多张，发完推才一个多小时1000张打完了。 https://t.co/LvSIzNOJxA"
   },
@@ -2938,7 +3629,9 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 9402,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFshXKhaIAA7J6m.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2043263817392816346",
     "text": "@geekbb 《普普通通的苹果电脑》\n\n实际上更夸张，\n这6万变16万+不是一年的涨幅，\n而就是短短一两个月的涨幅： https://t.co/HtAmzkAocC"
   },
@@ -2986,7 +3679,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2820,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F3OB814bEAAAVFu.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1689837233002655744",
     "text": "@0xSunNFT @friendtech Racer 的价格走势图 https://t.co/DI4jAKEXP8"
   },
@@ -3010,7 +3705,9 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 1230,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F58EfZnbkAAbCO0.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1702084326454972580",
     "text": "@BitPastor 8月11日 call 的 Racer https://t.co/GyGxVJouCn"
   },
@@ -3034,7 +3731,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 8801,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F6ZcpCwbIAAa3r2.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1704151547607925108",
     "text": "@rcsvio mint太猛了网站崩了...我也不知道打到前10000没\nhttps://t.co/il7T7zvjyz https://t.co/367pDrC6Dy"
   },
@@ -3058,9 +3757,64 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 3782,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FxLrtmmaYAAg1e0.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1662650758691704832",
     "text": "刚卖出了最后一单 $oxbt 在 664 sats (0.18u) https://t.co/VcwlHEVW68"
+  },
+  {
+    "id": "2106673295940547046",
+    "date": "2026-10-04 09:10",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 95,
+    "dryScore": 95,
+    "shortNote": "急救室见闻与濒死体验",
+    "favoriteCount": 230,
+    "retweetCount": 7,
+    "replyCount": 29,
+    "viewCount": 35308,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2106673295940547046",
+    "text": "在急救室才知道什么是生命，\n苍蝇会在身上的污物上盘旋，\n在那里，昏迷的人就像只是一块肉的存在，\n若没有家属在场，无意识排泄也没人理会。\n急救医生​眼里你只是变成一堆体征数字，\n​因为这对他们来说是日常。\n旁观者也只是冷漠地看着。\n\n我几年前因为偶然的一次蹦迪喝酒，\n获得了人生中唯一一次濒死体验，\n什么“隧道远处的白光”“身边的说话全带回响”\n都体验到了。\n\n当时是一个微信群友陪同救护车救助了我。\n而昨晚，变成我陪同救护车救助了另一个群友，\n这传递，甚至像恐怖片/死神来了电影剧情。\n\n酒精中毒的人，独自回家是有风险的。\n呕吐加昏迷可能导致窒息，\n激发心脏急症可能在两小时后才延迟出现。\n在现场以为没事，独自回家后不一定。\n\n我当年甚至是能自己走路，回家觉得还好，\n到家后过了一阵才觉得心脏不行了，\n打语音给朋友，说语音别断，\n如果我不说话了就帮我打120，\n然后我爬到门口把房门用鞋子撑开,\n以防救护车来了需要破门。\n\n昨晚是患者瞳孔缩小，\n在做CT时腹部痉挛，\n需要我作为“家属”穿防辐射服进入CT室，\n协助把腿脚拉住才能进行。\n\n昏迷的人搬起来不易，哪怕只有50多公斤，\n且因为人是一个软体，跟刚性的杠铃不同，\n患者头如果磕到可能导致二次伤害，\n两三个人才能确保安全缓慢搬运，\n跟你们平时把人公主抱扔到床上完全不一样。\n\n只有事教人。\n只有经历过这种“渡劫”，\n人对待生命健康的意识，对“终极风险”的理解，\n才会有质的变化。"
+  },
+  {
+    "id": "1548733845746622464",
+    "date": "2022-07-17 18:18",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 63,
+    "retweetCount": 19,
+    "replyCount": 10,
+    "viewCount": 0,
+    "local_images": [
+      "images/pbs_FX40Q5FakAAOQqG.jpg",
+      "images/pbs_FX40WpXagAAdluS.jpg",
+      "images/pbs_FX40Zi0acAAmYCp.jpg",
+      "images/pbs_FX40qjXaAAAjbZN.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/1548733845746622464",
+    "text": "成功把自己的图片变成Twitter Blue #NFT 六边形头像，分享一下路径：\n1. AppStore切到美区账号\n2. 用美国IP打开推特APP，菜单出现Twitter Blue并且进入后订阅按钮正常出现\n3. 不离开页面，将AppStore切回中区帐号，点订阅20rmb/月可以成功支付\n4. Opensea右上角Create上传图片，生成Collection\n(续） https://t.co/a62HVzzDic"
   },
   {
     "id": "2025470945218232492",
@@ -3078,13 +3832,87 @@
     "qualityScore": 80,
     "dryScore": 80,
     "shortNote": "2025年推文精华汇总",
-    "favoriteCount": 215,
-    "retweetCount": 45,
-    "replyCount": 34,
-    "viewCount": 137005,
+    "favoriteCount": 278,
+    "retweetCount": 47,
+    "replyCount": 36,
+    "viewCount": 193809,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2025470945218232492",
     "text": "前两年2023/2024年推文汇总，分别70/40多条，\n2025年推文，再次按惯例汇总30多条，和回顾感悟：\n\n2025年3月28日\n营养补剂，成功长期执行的关键工具：可视化药盒\nhttps://t.co/IDUM1fWQoB\n\n2025年3月29日\n仓位心理模型：浮亏后把当前价值当作全新现金重新决策（继续持有=当下决定买入）\nhttps://t.co/Y8cAab0G8P\n\n2025年5月19日\n哪怕偶尔减少交易头寸/休息，对最终结果影响远超想象\nhttps://t.co/5aKWTvvAjB\n\n2025年6月5日\n下半年做空Trump币\nhttps://t.co/jEvYnYH1QE\n\n2025年6月10日\n未来AI对异性社交软件的革命性升级空间\nhttps://t.co/dWvuV05ooX\n\n2025年6月12日\n推荐游戏《信任的进化》\nhttps://t.co/PTQlDjGcKJ\n\n2025年7月12日\nBTC快速单边上涨，将在7月18日达到100天\n（此时BTC 119K）\nhttps://t.co/w9t2KyhBog\n\n2025年8月4日\n纳斯达克指数的1000天周期效应（8~10月达到1000天）\nhttps://t.co/0MlGU7C6tq\n\n2025年9月30日\n准确量化自己实际心理承受力，是交易中重要竞争优势\nhttps://t.co/nLToIPs2tE\n\n2025年10月13日\nBTC被华尔街、政府接管后的阶段\nhttps://t.co/OtPIeo90dP\n\n2025年10月17日\nBTC 100天快速单边上涨周期判断方式的回顾分析\nhttps://t.co/uzZCYIcox8\n\n2025年10月22日\nAI做交易的质变奇点，是具备创造性、自主循环迭代性\nhttps://t.co/LfTLeqm34R\n\n2025年10月31日\n对新一代交易实盘平台的想法\nhttps://t.co/9Ifv4WVxJe\n\n2025年11月13日\n公开BTC实盘的想法，Open Intelligence\nhttps://t.co/6gZZS89xyu\n\n2025年11月15日\nBTC中长线的两个角度\nhttps://t.co/1dWjBaNUfF\n\n2025年11月16日\n如何具象理解交易中反身性/克服人性/打败自己的意义\nhttps://t.co/3KYvKinfVf\n\n2025年11月16日\n交易中同时开多个账号作为对照组的Benchmark作用\nhttps://t.co/OXFdJTrO7O\n\n2025年11月22日\n开HyperLiquid账号\nhttps://t.co/Gv5aUcR9as\n\n2025年11月23日\n公开BTC交易实盘Api Key，5年交易数据全部公开\nhttps://t.co/oHVVa3cmEq\n\n2025年11月23日\n推荐Whoop手环\nhttps://t.co/IXLXCm3FOw\n\n2025年11月24日\n分享视频：交易员成长代价，特质，交易“纪律”从哪来\nhttps://t.co/Id7QZjMP6R\n\n2025年11月25日\n公开BTC实盘Api两天内的社区共创成果\nhttps://t.co/O6iIV9KbQ0\n\n2025年12月2日\nVibe coding交易时光机成果，公开BTC实盘Api后续更多社区共创成果\nhttps://t.co/pKjwBUpaTT\n\n2025年12月6日\n交易中的“普通攻击”和“放技能”\nhttps://t.co/e8oetLyQFv\n\n2025年12月7日\n交易时光机，播放5年半BTC合约过程\nhttps://t.co/3lIVpxBfGL\n\n2025年12月11日\n交易历程里，如何从跌入谷底到重新做起来\nhttps://t.co/gki3e12E7H\n\n2025年12月16日\nAI嘴替解释“挂单不为了全都成交。\n没有“止损/止盈”，只有当下应该持有多少”\nhttps://t.co/VhMT8jhncW\n\n2025年12月19日\n不同水平交易员，交易不同周期级别的盈亏分布\nhttps://t.co/BRiyufTFYm\n\n2025年12月23日\nVibe coding成果：批量图片生成器\nhttps://t.co/IQWfNRfjdr\n\n2026年12月26日\nCrypto叙事两大主线“RWA vs 用户Agent化”中的后者，\n“用户Agent化”和DeAI，更具备类似早期BTC自下而上财富效应潜力\nhttps://t.co/Y6b39EEPVp\n\n2025年12月29日\nVibe coding成果：爱情预言机\nhttps://t.co/sTrfC6dpjw\n\n2026年1月3日\n新Alpha大机会从DeAI、Agentic Adoption土壤里来\n现在该做的事情：浸泡在各种各种AI运用里\nhttps://t.co/Xezkzcv5XQ\n\n2026年1月7日\n未来智能耳机可能承载AI摄像头需求\nhttps://t.co/2n4cDLjZtx\n\n2026年1月22日\n李永乐的数学课“三门问题”和交易市场舆情的关系\nhttps://t.co/4XfSCblEkU\n\n2026年1月26日\n关于补钙\nhttps://t.co/mhzFVHUOAp\n\n2026年1月31日\nBTC目前只去中心化了一半（钱），\nDeAI会完成去中心化的另一半（地址）\nhttps://t.co/lIEl4h9aQu\n\n2026年2月10日\n对视频AIGC和流媒体之间关系的非主流看法\nhttps://t.co/A6YQRUg1si\n\n2026年2月18日\nCrypto的未来不需要信仰，需要的只是“我不想用阉割版的AI”\nhttps://t.co/Zd4IV02Ea5\n\n===========分割线===========\n\n从上面2025年汇总可以看到，\n我在2025年上半年的推文产出明显减少，\n5月提醒减小仓位/休息对最终结果影响的重要性，\n7月提醒BTC将结束2023年以来的第5个“100天”。\n\n发推数量少，比如身为纯二级市场玩家，\n对BTC走势的观点表达频率，\n甚至低到几个月一次，包括评论都尽量避免水废话，\n就是我对“输出质量含金量>数量”，“领先全网版本”，\n和方便自己/他人查阅内容历史的低熵便利性，\n有近乎强迫症的追求。\n可以说除了少数玩梗，\n我把推特当做高度结构化的长期上下文来组织构建。\n\n如果用季节来比喻，\n下方串联式引用推里的2023年、2024年推文汇总，\n如今事后看起来更像是春季~夏季的“播种~繁茂”，\n对比之下，2025年更像是“秋收复盘~冬季蛰伏”。\n\n例如，下面这些来自2023年的推文摘录，\n是领先整个Crypto市场一年多，\n深入预言后续2024年市场主题的灯塔级内容：\n2023年6月（当时BTC价格只有26K）\nMeme已经成为了当下时代的价值投资、精神娱乐潮流消费方式、币圈主要流量入口之一(长文）\nhttps://t.co/vQeRGmRNoc\n未来Meme不容忽视的关键：下沉、魔性\nhttps://t.co/lOfiYbhZjJ\n2023年9月\nETH/BTC汇率大周期、大空间看空\nhttps://t.co/tlB0kmbJRA\nhttps://t.co/uhfOXx0kqR\nhttps://t.co/4FbjE45OtT\nhttps://t.co/tKlErNrvv7\nhttps://t.co/ZVBIEssObE\n\n不谦虚地说，这是全网最早，大概率没有之一。\n\n而在2024年1月，\nBTC只有40K时，\n当所有人都在讨论BTC的ETF和RWA时，\n我的推文逆风指出：\nCrypto+AI 会成为“Web4”，但还没人反应过来。\nAI会是Crypto的“新多头”，甚至AI可以雇佣人类。\nDefi已是套牢盘，RWA只是新瓶装旧酒，\nETF也只是抢跑游戏，不是内在竞争力，而是幌子。\n对Crypto来说的重要未来，不是RWA/ETF，而是AI。\n主动式AI是被低估的突破口。\nhttps://t.co/AUTtHetYII\nhttps://t.co/iceMIJHMuv\nhttps://t.co/bYFhnOcuCv\n最早甚至追溯至2023年7月\n对Crypto + Agent to Agent的探讨：\nhttps://t.co/WIDFQzLUaU\n\n这些也是全网最早，很可能没有之一（Grok验证：https://t.co/xkF0xsZ8hU）\n\n或许对当时的人们来说，这些论点还太早、太“奇”，\n以至于发出的时候，没有什么人作出深度回应讨论，\n或者仅当做故事、谈资而已，看过便不会在意。\n但在今天，当初这些领先市场2年的预言，\n忽然变成全网热议的焦点，\n从“奇论”，又反过来变成了普遍的“理所当然”。\n\n大家都说，要做第一性原理思考，\n但是很少会有人告诉你，\n真正有效、有用的第一性原理思考，\n必然伴随、必然要承担的是：\n环顾四周，无人认同，无人有驱动力来有效交流，\n甚至被视为痴人说梦。\n并且哪怕等到思考被照进现实、兑现价值时，\n大家又会觉得“这不是很Obvious、理所当然吗？”\n这些又都会被遗忘，淹没在低信噪比的环境中，\n除非，你自己就是那个把思考部署到现实中的执行者。\n\n那么2023~2025，经历了又一轮春夏秋冬，\n现在面向2026的往后，可能是新范式起点，\n是时候多深入想想，\n怎么样既能把过去的点连接起来，\n又要抛弃过去的某些成见、羁绊，\n既能拿起，也能放下，才能不变成惹人烦的老逼登，\n用更好的上下文，去参与到接下来这刺激的新春季，\n新浪潮生成运动中去了。"
+  },
+  {
+    "id": "2126949383883379152",
+    "date": "2026-11-29 08:00",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "交易比赛现场复盘",
+    "favoriteCount": 106,
+    "retweetCount": 5,
+    "replyCount": 43,
+    "viewCount": 19388,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2126949383883379152",
+    "text": "昨天 BBW 交易比赛全程视频回放：\nhttps://t.co/YoEl7Ox0Yi\n90分钟的比赛，\n在最后2分钟才突然出现前四名的两次翻转，\n真实现实永远比剧本还更有趣！\n\n我在现场的感觉：\nkking2020 是 Be like water，\n小侠 大格局，\n逍遥xtony 是身经百战的具象化。\n老外Abu Cartel 是往届冠军风范。\n还有 天晴Eth 在 Aster 资格赛里20进1冠军也是全凭实力。\n\n还收到了我在现场做评论员的切片⬇️（站着说话不腰疼版）😅\n\n期待未来能有人人可低门槛参与的线上交易马拉松标准化长赛季。"
+  },
+  {
+    "id": "2122435172247425128",
+    "date": "2026-11-16 21:02",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "对股市核心逻辑的吐槽",
+    "favoriteCount": 360,
+    "retweetCount": 10,
+    "replyCount": 18,
+    "viewCount": 34437,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2122435172247425128",
+    "text": "@justinsuntron 更根本的原因是，体制决定cn股市服务于维稳：要在大家有钱的时候，把钱割掉，好让大家安安心心劳动，不能让大家滋生“原来用钱生钱就行，不用老老实实劳动”的资本主义想法。"
+  },
+  {
+    "id": "2125507331312279757",
+    "date": "2026-11-25 08:30",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "参加币安交易大赛旁听",
+    "favoriteCount": 187,
+    "retweetCount": 2,
+    "replyCount": 63,
+    "viewCount": 23918,
+    "local_images": [
+      "images/pbs_HX9RpUzbMAAAOCZ.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2125507331312279757",
+    "text": "11月28日 我会参加 Binance 交易大师赛：\nhttps://t.co/1upfLcjX7w\n和 Aster 交易公开资格赛：\nhttps://t.co/Mvgv2SVFzp\n但是以场边观察评论员的形式。\n现场观摩交易员们几十分钟内手动高频交易决胜负，\n想想就刺激，哪怕不是自己参加交易。\n\n另外到时候也许可以健身网球运动约起来。 https://t.co/T8lF2nMAjp"
   },
   {
     "id": "1771009835703939337",
@@ -3106,7 +3934,9 @@
     "retweetCount": 44,
     "replyCount": 20,
     "viewCount": 403808,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GJPjqdGaEAADohz.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1771009835703939337",
     "text": "我之前计划是4月减半之际就要开始退出一波，\n之后就到时候再看。\n抢跑，像是这一年的关键词，体现在方方面面。 https://t.co/A6h6H31dwX"
   },
@@ -3133,6 +3963,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2079090884512248160",
     "text": "继续观察后续以茅台为代表的一众\n“老登好起来了”的舆情发酵进展，\n和二周级别的强转弱信号："
+  },
+  {
+    "id": "2125175580861890717",
+    "date": "2026-11-24 10:31",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "GTA6的PC版执念",
+    "favoriteCount": 71,
+    "retweetCount": 1,
+    "replyCount": 21,
+    "viewCount": 48524,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2125175580861890717",
+    "text": "估计有很多人舍不得推 GTA6 主线剧情，\n觉得这世界里主线之外太多精彩。\n\n但其实想想，就算速推主线也没关系，\n因为：\n\n1. 反正等 PC 版出了后，\n你肯定又得在 PC 上重新玩一遍的，\n你能忍住不重新玩 120 FPS + DLSS 5 \n加持的 PC 版 GTA6？\n且 PC 版是鼠标射击，甚至能第一人称。\nPS5 上的手柄，\n严重影响沉浸度和操作发挥上限。\n\n2. 有消息称 GTA6 会长期更新，\n不断拓展新地区新篇章，\n不是简单通关一遍就完事的单机作品。\n如果 GTA6 是“生成式游戏”时代，\n来临前的“最后一舞”，\n那么从开发商角度，\n与其冒险早早立项 GTA7 ，\n不如持续更新 GTA6 。"
   },
   {
     "id": "1831773839443005576",
@@ -3178,7 +4032,9 @@
     "retweetCount": 9,
     "replyCount": 12,
     "viewCount": 33646,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fys4Bs6aIAEcSZe.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1669497695290159105",
     "text": "私信收到zangai家族的一封手写信。之前接触国产币圈meme不多，但是感受到这种有心意又不走寻常路的互动方式是第一次。葬爱的人反而更有爱？😹\n\n暂时不是NFT却比一般的NFT社区更有文化属性的感觉，可能因为葬爱这个meme文化自然筛选到了一些真性情跟随自己内心的、珍视自己的过去和过去的自己的年轻人。\n\n无关炒币、币价，只是感受，和对meme到底能带来什么的思考有关。\n\nReceived a handwritten letter from the #Zangai family in DM. This uncommon and thoughtful form of interaction is a first for me.\n\nEven though it's not an NFT for now, it feels more culturally significant than the typical NFT communities. Perhaps it's because the meme culture of Zangai naturally resonates with young people who follow their heart and cherish their past and former selves.\n\nIt's not about trading coins or token prices; it's just a feeling and a reflection on what memes can truly bring."
   },
@@ -3207,6 +4063,32 @@
     "text": "@paok_eth I might look for lower prices to buy back in the next 1~2 weeks, or use half of the funds to just slowly buy back in a linear manner until some new signals appear."
   },
   {
+    "id": "2113615934376362028",
+    "date": "2026-10-23 12:58",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "关于早期中国互联网普及率的观察",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3262,
+    "local_images": [
+      "images/pbs_HVUSaspWYAAjouk.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2113615934376362028",
+    "text": "@siwbanziw 要了解中国的基本盘，和当时的真实社会情况，\n要知道2011年微信才问世，\n2010年之前会上网 ≈ 有电脑，\n当时的电脑比现在贵得多，对家庭是不小的开支。\n2005年时，全国互联网普及率在10%左右。 https://t.co/6kKmpVsfLV"
+  },
+  {
     "id": "1783085778693935612",
     "date": "2024-04-24 10:49",
     "volumeId": "vol-7",
@@ -3231,6 +4113,34 @@
     "text": "在保持执行之前定的4月减仓计划，\n目前大概是我最近一两个月整体仓位最轻的时候。\n\n不过ETH/BTC汇率合约逐渐慢慢在增持。"
   },
   {
+    "id": "2124414146007744734",
+    "date": "2026-11-22 08:06",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 236,
+    "retweetCount": 13,
+    "replyCount": 80,
+    "viewCount": 177232,
+    "local_images": [
+      "images/pbs_HXtqj4tbAAATpjE.jpg",
+      "images/pbs_HXtvOsBbMAEgTL_.jpg",
+      "images/pbs_HXtrPVubYAA_Aa4.png"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2124414146007744734",
+    "text": "今日上海人民公园相亲角的一角。\n我稍微看了下，这一整面，只有2张提到兴趣爱好。\n\n还有复制粘贴带上了网页代码都不管的，\n还有 67 年原来也叫男生... https://t.co/w7Vw2sLC2i"
+  },
+  {
     "id": "1661824759569739776",
     "date": "2023-05-25 20:01",
     "volumeId": "vol-7",
@@ -3249,7 +4159,7 @@
     "favoriteCount": 169,
     "retweetCount": 64,
     "replyCount": 36,
-    "viewCount": 138335,
+    "viewCount": 138385,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1661824759569739776",
     "text": "导出了一个视频，\n\n可能是今年Twitter中文圈里\n关于BTC、Ordinals、经济学最精彩的“辩论”...😹\n\n来自@liujackc和@AresWey\n\n#Bitcoin #Ordinals #BRC20 https://t.co/EKnJfOfsWJ"
@@ -3322,7 +4232,9 @@
     "retweetCount": 3,
     "replyCount": 10,
     "viewCount": 32112,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gky0TCCWIAA__ES.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1895087944907792508",
     "text": "@jason_chen998 去年12月的时候我就是这么回答题目，说多回归生活的：\nhttps://t.co/Objw6cXwc6\n但两个月的震荡市过去后，\n这2月的大波动来了，最近我又开始增加交易了😅 https://t.co/e7hqAfggWA"
   },
@@ -3346,7 +4258,9 @@
     "retweetCount": 10,
     "replyCount": 17,
     "viewCount": 52300,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FwVsewXWIAQb_2h.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1658854042787803144",
     "text": "新 #BRC20 微信群半夜三四点几百条讨论...\n\n为保证群友质量，报名将暂时截止。\n\n以附带微信号的 Ordinals Text 铭文序号800万为截止点（注：切勿直接铭刻到我们地址。要铭刻到自己地址，再发送这个铭文过来）\n\n后续再开放报名时，会增加更苛刻的围绕 $LBOW 的任务步骤3、4...以保证后续新群友的质量。 https://t.co/j7csOmbKha"
   },
@@ -3370,9 +4284,37 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 15386,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G6IBJ0RbUAAs5Pl.jpg",
+      "images/pbs_G6IBOB3a0AA_XPX.png",
+      "images/pbs_G6IBOzBboAAdczY.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1991155443264352420",
     "text": "配合ChatGPT做了个粗糙的数据估算：\n大型场的情况下，\n25~50个包间*每间每天10万收入*365天=一年9~18亿，\n18亿抽水25%的话是有个4亿多，\n所以大型场的话，4亿抽水如果10个妈咪均分的话，\n平均每个妈咪一年小几千万？\n\n新加坡商K总共是100家左右，平均每天接待1万个客户，\n平均每个客户一个月去3次（也就是平均每天去0.1次），\n可得整个新加坡的商K客户总活跃人数是1万/0.1=10万人\n\n新加坡500万人口，假设男性占一半250万，\n适龄的成年~中年男性再对折125万，\n那么也就是说：\n1. 接近1/10的新加坡适龄男性是夜场客户\n2. 在新加坡只要看到一名适龄男性，就有1%的概率他今晚去商K"
+  },
+  {
+    "id": "2131983330702967002",
+    "date": "2026-12-13 05:23",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 22,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 4078,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2131983330702967002",
+    "text": "后背一阵发凉。\n测量体温，排查感染性寒战。\n\n头皮瞬间炸开。\n神经内科就诊，排查枕神经病变。\n\n倒吸了一口凉气。\n完善肺功能检查，必要时行血气分析。\n\n有的浑身的汗毛都竖起来了。\n排查交感神经异常兴奋。\n\n足足愣了三分钟。\n完善脑电图，排查癫痫发作。\n\n有的整个人瘫坐在椅子上，久久不能平静。\n建议留观，持续心电监护。\n\n端起咖啡的手，悬在了半空。\n警惕急性脑卒中，立即启动绿色通道。\n\n揉了揉发酸的眉心。\n建议测量眼压，排查青光眼及额窦炎。"
   },
   {
     "id": "1659714455037517826",
@@ -3394,7 +4336,9 @@
     "retweetCount": 2,
     "replyCount": 6,
     "viewCount": 25119,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fwh9IhAacAAtK3i.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1659714455037517826",
     "text": "你也发现了?\n\n越广为人知的大日子，越可能下次出现恰恰相反巧合结果...\n\n#Bitcoin\n2020【3.12】8000→4800\n2023【3.12】20600→22200\n\n2021【11.10】68000\n2022【11.10】16000\n\nThe more widely known the significant dates are, the more likely the outcome could be the opposite the next time... https://t.co/8SUjxKIn4M"
   },
@@ -3418,7 +4362,9 @@
     "retweetCount": 3,
     "replyCount": 4,
     "viewCount": 4302,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GCP09v3asAAspHd.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1739503297344762370",
     "text": "@HaowiWang 问题：\n1. ftx清算一两亿美金的eth能把eth/btc一年压低1000亿美金市值吗？尤其在清算的btc比eth还多几倍情况下。\n\n2. eth光一天成交能有几十亿美金，这一年里ftx的清算卖货能占到里面多大力量？大于市场其他所有合力？\n\n3. 有钱拉盘sol，就一定等于“钱全部来自卖ETH，并且导致了eth/btc一年跌30%”吗？ https://t.co/mBMuxTeZtG"
   },
@@ -3469,6 +4415,56 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1830180439778345034",
     "text": "看到很多人问是不是更晕了，实际上反而不是。\n晕的本质来自于，视野不是“自主控制”而是“受制于人”，就像开车不会晕车，但坐车会晕车，区别就在你是不是控制车辆的驾驶员。\n黑神话晕的本质来自于，游戏强行锁定你的视野以悟空为中心，且还有自动锁定目标，移动视野还要用大拇指控制右摇杆，你的视野其实非常不自主，而用VR模式完全实现了用脖子和头自然下意识控制的自主视野自由，所以玩的人不晕，看的人是会更晕。"
+  },
+  {
+    "id": "2117156602780463120",
+    "date": "2026-11-02 07:27",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 10,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3541,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2117156602780463120",
+    "text": "@BTCdayu 看老外反响挺好，\n有些已经开始“吹哨” 归唐 Blood Message了，\n再加上后面钟馗，中国3A动作游戏持续折服老外。"
+  },
+  {
+    "id": "2116805185733546381",
+    "date": "2026-11-01 08:10",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 7,
+    "retweetCount": 2,
+    "replyCount": 1,
+    "viewCount": 3964,
+    "local_images": [
+      "images/pbs_HWBmxlwa0AA9ND5.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2116805185733546381",
+    "text": "@CaptainLufei999 动机逻辑是对的，但如果真是这样，链上痕迹得做得非常干净才能隐瞒住，万一有纰漏，而且不是只干一次，而且是连续事件互相关联的话，那就看fbi连带国家是否忌惮这方面的信誉风险了。\n\n关于 \n“Binance此次被盗资金与此前 Bitget 等案件混同”\n的支持证据有哪些： https://t.co/uMYlZ4tEIk"
   },
   {
     "id": "1608439554486468608",
@@ -3543,6 +4539,54 @@
     "text": "@ethereum_yyds 只是提了2个问题，想了解参考你对这2个问题的补充看法而已，怎么变成杠了？\n另外，如果在熊市下，推出一个月市值从0到1亿多美金，持币人数从0到4000，并且其中有1000是最近几天里增加的，并且okx也开始主持讨论并准备钱包支持也不算热的话，那热的标准是怎么定义区分呢？当下哪个新项目比这个更热？"
   },
   {
+    "id": "2122671083937784001",
+    "date": "2026-11-17 12:39",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 86,
+    "retweetCount": 4,
+    "replyCount": 13,
+    "viewCount": 14743,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2122671083937784001",
+    "text": "虽然股币都跌，但后天不是 GTA6 就来了吗？\n\n最近和接下来一段日子， 适合再读再体会这篇⬇️\nhttps://t.co/Ar0qCf05xw"
+  },
+  {
+    "id": "2110912105947807811",
+    "date": "2026-10-16 01:53",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 73,
+    "retweetCount": 3,
+    "replyCount": 34,
+    "viewCount": 29525,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2110912105947807811",
+    "text": "这回又得 2028 年了？\nRoadster2 像 Tesla 的永续无息贷款。\n\n对多年前交了订金的买家来说，\n很难不产生这样的感觉。\n\n它可以一直更新 Demo，却不需要实际生产销售。\n可能也只有 Tesla 能这样做。\n换成其他车企达不到这效果。"
+  },
+  {
     "id": "1698915513437749678",
     "date": "2023-09-05 04:26",
     "volumeId": "vol-7",
@@ -3562,9 +4606,35 @@
     "retweetCount": 9,
     "replyCount": 38,
     "viewCount": 160225,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F5PA55OacAAT_H3.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1698915513437749678",
     "text": "可能很多人忘了，2021年时 @justinsuntron 孙哥公开喊单瑞幸，说瑞幸是“新消费领域的比特币”，后来据说是买到n%得举牌的程度...\n\n（美股举牌制度是指允许股东购买一家公司的股票，并在达到一定股权比例时通知公司或SEC。这通常发生在股东拥有公司股份的比例达到5%或更高时。但实际规则可能有所不同。） https://t.co/VsDqpP4YAw"
+  },
+  {
+    "id": "2109679232955961450",
+    "date": "2026-10-12 16:14",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 40,
+    "retweetCount": 0,
+    "replyCount": 25,
+    "viewCount": 15672,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2109679232955961450",
+    "text": "“20xx年，AI政府通过关于\n向特定年龄段公民提供额外补贴的决定。”\n🤡\n有没有可能未来某一天，\n全球出现一些青年运动，\n发展到围攻数据中心建筑，\n集体绝食要求拉闸数据中心之类的地步？"
   },
   {
     "id": "1851894592721068315",
@@ -3610,7 +4680,12 @@
     "retweetCount": 1,
     "replyCount": 5,
     "viewCount": 10289,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F9LI35caYAARkdK.jpg",
+      "images/pbs_F9LI5p9bcAAQlRN.jpg",
+      "images/pbs_F9LI8JrbAAAIUZQ.jpg",
+      "images/pbs_F9LI-zVaUAA39w3.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1716655466301083951",
     "text": "今天\nBTC 35000\n$ORDI 5.3\nETH/BTC 汇率最低0.051\n\n如图，这一系列提示算服务到位吗 https://t.co/WLchyXnUnR"
   },
@@ -3634,7 +4709,12 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 9870,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fv0sMCEaMAArUZT.png",
+      "images/pbs_Fv0sMr_aUAAIujl.jpg",
+      "images/pbs_Fv0sMsUakAAk1Ja.jpg",
+      "images/pbs_Fv0tswDaEAAD2DN.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1656530525014851584",
     "text": "前两天推荐的 brc20 k线行情网站 https://t.co/eJc6VPOo4V 今天被迫关闭了，官方说原因是 @unisat_wallet 开启反爬虫。你们怎么看？\n\nhttps://t.co/eJc6VPOo4V is forced to shut down today because @unisat_wallet has turned on an anti-crawler service. What do you think?\n\n#brc20 #ordinals https://t.co/i0zl8XaGIy"
   },
@@ -3658,7 +4738,9 @@
     "retweetCount": 1,
     "replyCount": 3,
     "viewCount": 2380,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FuorHJ3aEAAU7mT.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1651179938505187329",
     "text": "刚看到ak在gmx上，\n上周开的3000多万美元的btc+eth空单，前两天赚200万美元的时候不平，\n现在亏20多万美元平了，\n再反手btc 29063开了2000万美元多 https://t.co/MXsG3vqure"
   },
@@ -3706,9 +4788,35 @@
     "retweetCount": 7,
     "replyCount": 32,
     "viewCount": 83078,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GDg-B-baUAA7PZD.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1745213746421907466",
     "text": "咋回事，\n是 $Rats 的 ETF 通过了吗😹 https://t.co/Ckt4jGtyjt"
+  },
+  {
+    "id": "2121606444474855738",
+    "date": "2026-11-14 14:09",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 67,
+    "retweetCount": 7,
+    "replyCount": 28,
+    "viewCount": 22776,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2121606444474855738",
+    "text": "引用帖视频里这位女士，是宫本武藏附身了吗？\n我用 Grok Bot 给原视频加上了特效，\n以便你们观赏她对身体动力链运用如何达到剑豪级别。\n\n以防你们没注意：\n不要只看她的上半身动作，\n盯住她重击前双脚的360°步伐转换，太优美了。 https://t.co/Or4ExxS4MT"
   },
   {
     "id": "1672869461752426499",
@@ -3729,8 +4837,10 @@
     "favoriteCount": 62,
     "retweetCount": 29,
     "replyCount": 23,
-    "viewCount": 2077,
-    "local_images": [],
+    "viewCount": 2080,
+    "local_images": [
+      "images/pbs_Fzc3TabagAEBZqi.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1672869461752426499",
     "text": "@machibigbrother The artist @CryptoJoio inscribed this vector image on a Sat of #Bitcoin a few days ago, and it will exist permanently.\n\n@BoredApeYC #BAYC \nCheck it out\n→https://t.co/K8FpXYJVx0 https://t.co/y8EM3BcIz1"
   },
@@ -3755,7 +4865,9 @@
     "replyCount": 17,
     "viewCount": 43990,
     "local_images": [
-      "images/tw_2042551851636396357_9718.jpg"
+      "images/tw_2042551851636396357_9718.jpg",
+      "images/pbs_HFiZx-AbUAAOWHu.jpg",
+      "images/pbs_HFiZzdZakAAXcRa.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/2042551851636396357",
     "text": "“连续两年荣获香港最佳数码银行”\n\n“XX银行在香港获得稳定币牌照”\n\n“资金来源中数码货币超过X% = 强制销户”\n\n在港开户，做好隔离。"
@@ -3780,7 +4892,9 @@
     "retweetCount": 4,
     "replyCount": 19,
     "viewCount": 62195,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FwFG1JEaAAIJz87.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1657684325268348929",
     "text": "目前来看 @unisat_wallet 又恢复正常了。\n#BRC20 #Ordinals https://t.co/loAawNXMnj"
   },
@@ -3804,7 +4918,9 @@
     "retweetCount": 3,
     "replyCount": 24,
     "viewCount": 40125,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GDyhnRwawAAWruq.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1746448796505215164",
     "text": "1月12日还是\n“人还没有那么多”\n当时1月9日~1月12日特地搜索关键词，看到除了 @PumpLUO @Sam_Crypto666 几乎没人反复发推分析\n\n两天涨了10倍，各路大V就都开始聊了 https://t.co/fWjyHuncXj"
   },
@@ -3828,7 +4944,9 @@
     "retweetCount": 3,
     "replyCount": 8,
     "viewCount": 14583,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gt3WTmhW4AA8qk8.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1935940268156747999",
     "text": "@0xcryptowizard 一周前出的这个新游戏《多重人生》(Alters)，讲的就是：\n\n用量子计算机模拟计算，在自己人生各个抉择点\n做了不同的选择的话，会成长为一个怎么样不同的自己\n再把这些模拟计算出来的不同的自己\n注入记忆→克隆出来，不同版本的自己组成全能团队😅\n\n是《This war of mine》《冰汽时代》同厂牌下的作品。 https://t.co/75hsQ5b14R"
   },
@@ -3876,7 +4994,9 @@
     "retweetCount": 5,
     "replyCount": 52,
     "viewCount": 52481,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fzp5Z1VaIAEz1iz.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1673784561770299392",
     "text": "这9张图有：\n5张Azuki Elementals\n4张Azuki\n\n你能分辨出哪5张是Elementals吗？\n\nAmong these 9 images:\n5 are Azuki Elementals\n4 are Azuki\nCan you distinguish which 5 are Elementals?\n#Azuki https://t.co/1fgU6eiybG"
   },
@@ -3900,7 +5020,10 @@
     "retweetCount": 9,
     "replyCount": 24,
     "viewCount": 22078,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GBZ_UqYaEAMsNlq.jpg",
+      "images/pbs_GBZ-SaebUAAU1XK.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1735714709679247626",
     "text": "刚刚 #BRC20 的 $mice \n突然从2000万美金市值，\n跳涨到5000万美金市值，\n就因为 @elonmusk发了好几个mice，mouse吗😂 https://t.co/vlC5EhDgWY"
   },
@@ -3924,7 +5047,9 @@
     "retweetCount": 0,
     "replyCount": 17,
     "viewCount": 17635,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G9_RPtAbMAAKaoj.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2008557200789455033",
     "text": "@cz_binance 但视频里确实是说55人呢\n然后我数了一下视频里出现的人：\n前台 1人\n产品+移动端（左侧） 10人\n会议室 7人\nDevelopment（右侧）5人\nCEO Sony PM Alan  2人\n前端UI 5人\n市场销售 4人\n财务 1人\ncz 1人\n一共大约36人 https://t.co/agoTApW8BO"
   },
@@ -3972,9 +5097,59 @@
     "retweetCount": 3,
     "replyCount": 13,
     "viewCount": 16660,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GE6gSbhaAAA4uAu.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1751513556481364238",
     "text": "@CXO_no lizzy背上的纹身是数字2形状的龙，\n龙的尾巴是一个数字69形状的♾️（如图）\n\n她在2024年龙年是百大DJ第96，\n2024 96的回文就是69 420 2\n\n然后lizzy来助阵BRC420的音乐盒，\n音乐盒的总量是42069个\n\n然后这个音乐盒来自Elonmusk，\n而他的生日是4月20日后的第69天\n\n结论：世界是个巨大的模拟器🤣 https://t.co/n2D8BqcV4s"
+  },
+  {
+    "id": "2126352153430442198",
+    "date": "2026-11-27 16:27",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 31,
+    "retweetCount": 1,
+    "replyCount": 11,
+    "viewCount": 11768,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2126352153430442198",
+    "text": "刚刚提前去 Aster 交易比赛场地探班了。\n看到场地很酷，选手们都很兴奋， @Ccweb3hub 很敬业。\n\n第一场资格赛上午11点 （UTC+8）开始，\n20 名交易员，分 3 轮角逐出资格赛冠军。\n冠军可进入下午的币安大师赛。\n都在币安广场直播 👀"
+  },
+  {
+    "id": "2115768840357581127",
+    "date": "2026-10-29 11:32",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 28,
+    "retweetCount": 1,
+    "replyCount": 16,
+    "viewCount": 14937,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2115768840357581127",
+    "text": "看了引用帖整个评论区，\n都没人说到重点。\n\n90%+的男性都知道但都不会说，\n95%+的女性从来不知道，\n我来说吧。\n\n其实就一句话：\n手要同时握住配合上下，甚至比嘴更重要。\n\n所谓🔥好不好，\n都是在一些简单但，被忽视的小细节，\n无论男女。"
   },
   {
     "id": "1699269670610874869",
@@ -4020,7 +5195,10 @@
     "retweetCount": 2,
     "replyCount": 3,
     "viewCount": 8806,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GqevOfxaEAAbqp9.jpg",
+      "images/pbs_GqevOf3bcC8hpad.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1920696440055075129",
     "text": "@toupaiwang @0x0xFeng 我也这么认为，eth这种标的更像是多方博弈之下的最终合力主导（笔仙游戏），而不是某一方主导。 https://t.co/mwewfl2KYi"
   },
@@ -4068,7 +5246,12 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FjcX1umVQAAfQTN.jpg",
+      "images/pbs_FjcX1utVQAEkhTj.jpg",
+      "images/pbs_FjcX1ukVUAAd30b.jpg",
+      "images/pbs_FjcX1ujUYAAhTEs.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1600774706306564097",
     "text": "有一个事情可能可以获得不错的流量，就是哪个大学学生辩论队和 #chatGPT 打一场正式辩论，这就会是史上第一次人类vs ai的公开辩论。\n\n对学生辩论队来说可行性很高，没啥成本，ai队伍只要有人负责复制粘贴播放语音就行，完事剪辑下放到b站youtube。再公众号文章提炼些ai金句啥的，自然流量应该都不错。 https://t.co/abrPWKIm5Q"
   },
@@ -4140,7 +5323,9 @@
     "retweetCount": 1,
     "replyCount": 10,
     "viewCount": 9338,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F5KdICubgAAuizl.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1698595073385238991",
     "text": "大家晒酱香拿铁，其实也是“魔性下沉”文化趋势对“正经端着”的反讽体现。\n\n或者说跟00后反而喜欢发秀才表情包的本质类似：\n\n00后发秀才表情包不代表真心认同秀才，\n大家晒酱香拿铁不代表认同茅台所代表的文化，\n反而是借瑞幸用魔性的方式来“消遣解构”反讽茅台所代表的文化。 https://t.co/oPliTHpGLg"
   },
@@ -4212,7 +5397,10 @@
     "retweetCount": 0,
     "replyCount": 8,
     "viewCount": 21869,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F3vrmIJbsAAITTE.jpg",
+      "images/pbs_F3vr8RAaAAAK1Tt.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1692205821353242895",
     "text": "我8月6日发的这条关于BTC大盘风险的推文，\n\n不知道有没有人认真看和思考了呢🧐 https://t.co/luZudimx3l"
   },
@@ -4284,7 +5472,12 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 12564,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fx5F4tragAIRdOz.jpg",
+      "images/pbs_Fx5GCEjagAALk9X.png",
+      "images/pbs_Fx5GDtAaYAE5O6b.jpg",
+      "images/pbs_Fx5GIxFaIAApeZA.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1665847385044467715",
     "text": "大概是BRC20玩多了，看到这个苹果Vision Pro的 $3499 正好是4字符，就容易产生一些奇怪的想法😹\n\nMaybe I've been trading BRC20 too much, but seeing Apple Vision Pro priced at $3499, which happens to be a 4-character value, easily triggers some weird thoughts in my mind.🤣\n#Ordinals https://t.co/6EfXqSuZSR"
   },
@@ -4308,7 +5501,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fa3MScRWAAMhMUY.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1562129997782990848",
     "text": "为什么哭哭呢？\n难道没人觉得这种fud事件可能是开始买的机会吗？\n作为熊市还坚持在圈内的人，等了这么久遇到这种事情不是反而应该兴奋起来才对吗？\n猜测nftfi有机会是nft下一波叙事催化剂，如果有下一波的话。\n#benddao $bend #web3 #NFTCommmunity #nftfi https://t.co/C0n2IJQJ6S"
   },
@@ -4332,7 +5527,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 4799,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDDw2hKaMAQgKkE.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2031388554304373187",
     "text": "@hazenlee 一个传言，腾讯这样的盘子开盘都能这样😅\n那要是传言 \nNetflix 推出 AIGC 订阅套餐的话会怎么样？😅 https://t.co/lB9XHqNZYz"
   },
@@ -4404,7 +5601,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 787,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HEVf0_XbYAI9e6N.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2037139774277116099",
     "text": "@ynonestop 1. \n适宜空气温度、湿度、防晒，\n对热玛吉后两周皮肤恢复重要，\n冬季冷干，夏季易晒易闷，三四月正好在中间。\n2.\n热玛吉后需3～6个月达到最佳状态峰值，如图。\n而5～10月是一年里人类最需臭美社交活跃季节，\n（且臭美高峰期可能推高项目价格），\n所以三四月打正好抢跑低价+将最佳状态覆盖这段范围。 https://t.co/HuZsm7g1q3"
   },
@@ -4428,7 +5627,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 1406,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFHzPLxawAAk8D9.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2040679937607438348",
     "text": "@mrblock X 基于 Grok 的内容推荐算法，\n已经到了用两条推文里的视频视觉元素来互相关联\n（包含引用推文）的程度了吗😳 https://t.co/gBHU0KYVVa"
   },
@@ -4505,6 +5706,35 @@
     "text": "@duncan092021 我还在跟踪观察它形成有效突破的概率，暂时还没看出来足够清晰的信号。"
   },
   {
+    "id": "2107093396053442688",
+    "date": "2026-10-05 12:59",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 929,
+    "local_images": [
+      "images/pbs_HT3mBKFW4AAR7Lw.jpg",
+      "images/pbs_HT3mEysWMAADBbb.jpg",
+      "images/pbs_HT3mLqiXQAAGMzq.jpg",
+      "images/pbs_HT3mPerXoAADRq1.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2107093396053442688",
+    "text": "@justinsuntron 既然都推荐《大侠立志传》了，\n不能不推荐《逸剑风云决》了。 https://t.co/scYofVvnng"
+  },
+  {
     "id": "1594992025404841987",
     "date": "2022-11-22 09:51",
     "volumeId": "vol-7",
@@ -4548,7 +5778,10 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFiY1njakAEnTlb.jpg",
+      "images/pbs_HFiZLw8asAAUf2N.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2042551042890740052",
     "text": "“连续两年荣获香港最佳数码银行”\n\n“资金来源中数码货币超过x% = 强制销户”"
   },
@@ -4618,8 +5851,8 @@
     "shortNote": "",
     "favoriteCount": 90,
     "retweetCount": 1,
-    "replyCount": 206,
-    "viewCount": 93527,
+    "replyCount": 213,
+    "viewCount": 95211,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2101555810732270074",
     "text": "9月18日发售以来，截至目前9月20日下午，\n翻遍整个咸鱼上海区，买不到一台能马上闪送的，\n“香港版2TB” 的 iPhone Pro/Pro Max 黄牛机现货。\n\n去年完全不是这样。\n说明什么？"
@@ -4668,7 +5901,10 @@
     "retweetCount": 2,
     "replyCount": 10,
     "viewCount": 29956,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HBwPI5RaYAACDnD.jpg",
+      "images/pbs_HBwPI5TbMAEwFkF.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2025510584910041123",
     "text": "有没有人\n既用了Evomap，\n又看了美剧《同乐者》的？\n\n蜂巢思维？\n“我”即是“我们”，个体即集体？ https://t.co/0CP1ygMAPt"
   },
@@ -4716,7 +5952,9 @@
     "retweetCount": 1,
     "replyCount": 10,
     "viewCount": 12161,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GXP17OlbMAAaLDU.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1834080821466235266",
     "text": "感觉美图美颜相机这些相机APP，\n应该出一个“老法师”AI功能。\n\n就是在给妹子拍照片的时候，\nAI实时分析当下拍摄的画面，\n用可视化的方式给出范例、建议，\n告诉我现在这个取景构图、背景下，\n被拍的人可以在什么位置，摆什么pose，\n比较好看容易出片。 https://t.co/IlkGLA6FaG"
   },
@@ -4740,9 +5978,35 @@
     "retweetCount": 1,
     "replyCount": 16,
     "viewCount": 46579,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GbCIuOAawAAOAuX.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1851129854349160643",
     "text": "A股价值股换到meme股的短期效果显著，\n但往后接下来怎么卖成了个更难的问题 https://t.co/7o0A6LpPgw"
+  },
+  {
+    "id": "2109670883413704860",
+    "date": "2026-10-12 15:41",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 37,
+    "retweetCount": 2,
+    "replyCount": 20,
+    "viewCount": 17609,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2109670883413704860",
+    "text": "怎么感觉这个ESP32\n像个末日生存必备硬通货？\n这个可以炒吗？流行单品？🤡"
   },
   {
     "id": "2025225903329214725",
@@ -4788,9 +6052,37 @@
     "retweetCount": 1,
     "replyCount": 5,
     "viewCount": 22484,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GMPFWamaAAAXZ42.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1784487000168648866",
     "text": "ETH/BTC汇率也开始给面子了吗😅\nhttps://t.co/4UjEwaTthG https://t.co/8bZsFdQvBY"
+  },
+  {
+    "id": "2115667240712384725",
+    "date": "2026-10-29 04:49",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 29,
+    "retweetCount": 0,
+    "replyCount": 13,
+    "viewCount": 9994,
+    "local_images": [
+      "images/pbs_HVxbw44XoAAg_T4.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2115667240712384725",
+    "text": "X 订阅终于出了个，\n稍微有点实用性的使用场景功能，\n订阅者可以群聊了。 https://t.co/O3eyc2xBuv"
   },
   {
     "id": "1993608485435785402",
@@ -4812,9 +6104,36 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 25797,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G6q4VAZagAIHYjg.jpg",
+      "images/pbs_G6q4U-ya8AA3aeo.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1993608485435785402",
     "text": "@JeffLia12309881 两方面原因：\n1. 一是推特阅读量有极大水分，跟视频那种手机全屏看到单条视频意义也不一样\n2. 我好像是第一个转到推特的？在X上的交易员发出来，受众画像精准，不像抖音那种泛用户池子里算法推荐\nhttps://t.co/VCMLimNkYW\n\n发两张图，这才是真正的播放量数据： https://t.co/5wAsthX4EV"
+  },
+  {
+    "id": "2108737326306512965",
+    "date": "2026-10-10 01:52",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 28,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 7236,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2108737326306512965",
+    "text": "@LeotheHorseman 你不是目标受众，\n信息密度低才有广泛基层流量。\n\n要信息密度高，来参考“硬骨理论”：\nhttps://t.co/6ESjPOctk2"
   },
   {
     "id": "1911701427115987238",
@@ -4839,6 +6158,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1911701427115987238",
     "text": "@liping007 @BTW0205 这论断太粗糙了，还是要看怎么玩的，圈外很多人还认为“玩比特币赚钱的只是幸运的猴子”呢。"
+  },
+  {
+    "id": "2123767821884858670",
+    "date": "2026-11-20 13:18",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 17,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 5756,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2123767821884858670",
+    "text": "@xiexieyixin 这不是 Midsommer 配乐，\n这就是纳斯达克敲钟现场的原声 BGM😅\nhttps://t.co/gU7h0nZw4c"
   },
   {
     "id": "1921821322377560340",
@@ -4908,7 +6251,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 3292,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HErAr5FaYAAzClv.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2038653645974372547",
     "text": "@yuyue_chris @WangNextDoor2 嗯就是说，她家酒店允许用携程积分付房费低至0元，感觉这个为了销量让利真狠。\n我把积分付关掉后看价格感觉也还是便宜的： https://t.co/gmXQCvsuCe"
   },
@@ -4959,6 +6304,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1842180207014514779",
     "text": "@0xKirara @0xSunNFT 好比是，\n你喜欢一个好看的人，这种喜欢是相对脆弱的，\n但你一旦喜欢一个不好看的人，这种喜欢相对稳固。\n另外就是邪教性，cult文化都是表面视觉上令普通人不适的，想想为什么。"
+  },
+  {
+    "id": "2125071051491246438",
+    "date": "2026-11-24 03:36",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1031,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2125071051491246438",
+    "text": "@qzhxjhj 你这是“出世”后再次“入世”，\n经历了见山是山，见山不是山，再到见山仍是山的阶段了😁"
   },
   {
     "id": "1652986701583912962",
@@ -5076,7 +6445,10 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 928,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HD1QOLdboAYIwnR.jpg",
+      "images/pbs_HD1Qy14bkAAsWVr.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2034871626828018134",
     "text": "@Aeon_Pathfinder 实操中只有部分医院提供dicom，比如会在微信公众号系统的检查报告页面，提供“影像下载”功能，可以选dicom/jpeg。而且入口可能不是很显眼。如图。这个就只能试了才知道了。 https://t.co/M6XwbkuKAg"
   },
@@ -5124,7 +6496,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 3966,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FvBuemBaQAANvIP.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1652942700130500608",
     "text": "什么情况？一发完就有人开始打起来了？老师们别这样😅 https://t.co/M0nlCPDs9r"
   },
@@ -5340,7 +6714,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 3669,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5ytAtHbYAAQdLq.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1989655400812335119",
     "text": "@Bitwux 卧槽，这个群聊没有人数限制的吗 https://t.co/UeSMWroHlp"
   },
@@ -5436,7 +6812,11 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 6293,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HF2aYkbasAMZ3XE.png",
+      "images/pbs_HF2bP1CasAApfWf.jpg",
+      "images/pbs_HF2bcPrasAEww7T.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2043960905239769446",
     "text": "如果群里两名人类使用的是真人头像，\n点击输入框麦克风按钮右边的，抽卡按钮（如图1），\n它居然会根据两个人的头像，\n自动生成两个人的合照卡通图，\n这什么彩蛋😂 https://t.co/IMdWzBC39M"
   },
@@ -5463,6 +6843,54 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2096934528350879800",
     "text": "@0xajc @AlanShao111 “这辈子我也练不回薄肌了”\n相信你能收回这句话的。"
+  },
+  {
+    "id": "2125086266941452459",
+    "date": "2026-11-24 04:37",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1360,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2125086266941452459",
+    "text": "@silverfang88 PVE 和 PVP 的区别：\nhttps://t.co/csJNJ2Gyuo"
+  },
+  {
+    "id": "2135404620939993395",
+    "date": "2026-12-22 15:58",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 343,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2135404620939993395",
+    "text": "@CoinHuSays @KuiGas 自己和亲属都有，有一条帖子聊到过相关的经验：\nhttps://t.co/ws4hAq8KWc\n更具体的以后如果有合适的机会可能再说说吧。"
   },
   {
     "id": "1672820657070145537",
@@ -5557,7 +6985,8 @@
     "replyCount": 11,
     "viewCount": 8602,
     "local_images": [
-      "images/tw_2039642783414460811_3723.jpg"
+      "images/tw_2039642783414460811_3723.jpg",
+      "images/pbs_HE5ESo4bcAAhkm6.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/2039642783414460811",
     "text": "ChatGPT 给我指路来看早樱"
@@ -5630,7 +7059,9 @@
     "retweetCount": 5,
     "replyCount": 14,
     "viewCount": 26037,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F5Ajg0ta4AAWMXl.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1697896456433348929",
     "text": "这个套路百试不爽？😅 https://t.co/S7rRpSzFiT"
   },
@@ -5679,8 +7110,10 @@
     "favoriteCount": 289,
     "retweetCount": 44,
     "replyCount": 43,
-    "viewCount": 115423,
-    "local_images": [],
+    "viewCount": 115493,
+    "local_images": [
+      "images/pbs_Gn5syTPbgAAUJtg.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1909082996629778793",
     "text": "大道至简 https://t.co/jwWFlVY2qi"
   },
@@ -5703,7 +7136,7 @@
     "favoriteCount": 268,
     "retweetCount": 37,
     "replyCount": 42,
-    "viewCount": 60047,
+    "viewCount": 60192,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1993623619017302452",
     "text": "Next Level https://t.co/tfr6kvhhqh"
@@ -5727,7 +7160,7 @@
     "favoriteCount": 124,
     "retweetCount": 11,
     "replyCount": 9,
-    "viewCount": 44098,
+    "viewCount": 44187,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2012117706317963633",
     "text": "生得太晚，没能探索大海\n生得太早，没能探索宇宙\n生得刚好，才恰逢拓荒AI"
@@ -5752,7 +7185,10 @@
     "retweetCount": 13,
     "replyCount": 109,
     "viewCount": 98417,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HJjxIxPasAAZdMn.jpg",
+      "images/pbs_HJjx-4aaMAAAVF8.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2060663360014946530",
     "text": "关于存储赛道下注的看法讨论，见引用推（图1）\n你们怎么看？ https://t.co/lekGiHPIcd"
   },
@@ -5776,7 +7212,9 @@
     "retweetCount": 6,
     "replyCount": 30,
     "viewCount": 35731,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gqz3koeXcAA3-Fe.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1922183613916782973",
     "text": "强烈推荐这两天刚出的极致爽游《DOOM: The Dark Ages》\n网友评语 “铁拳、弹爆、冲撞、弹反、电锯、处刑，还有机甲格斗、飞龙炮击，化身杀戮之王用各种科技与狠活爆杀恶魔，血肉横飞，肾上腺素飙升，真是男人的极致浪漫！”到位，是真·爷青回，像10多岁时初尝FPS。\n玩的时候甚至有BTC都不存在了的感觉🤣 https://t.co/q0jekw8SW8"
   },
@@ -5848,7 +7286,9 @@
     "retweetCount": 2,
     "replyCount": 27,
     "viewCount": 46004,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G28xCTwbwAENuFH.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1976854317786358031",
     "text": "今天都在晒仓位剧烈亏钱赚钱的，\n我只能更新下实盘自上次7月没亏也没怎么赚的... https://t.co/nloQeBwpjq"
   },
@@ -5896,7 +7336,9 @@
     "retweetCount": 12,
     "replyCount": 12,
     "viewCount": 82359,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GFPFs9ub0AASUfd.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1752963169121951875",
     "text": "RATS420? https://t.co/ox96eGwjlV"
   },
@@ -5920,7 +7362,11 @@
     "retweetCount": 0,
     "replyCount": 19,
     "viewCount": 29959,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GhVJS4BawAA91Bp.jpg",
+      "images/pbs_GhVJS4IawAAHawO.jpg",
+      "images/pbs_GhVJS3_bcAA-Cvv.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1879489077520789966",
     "text": "纵使外面狂风大作，已近黄昏，\n我也不太懂人情世故，\n但能感觉 @okx 在这个圈是格外有人情味的存在。\n明天就要回了，提前想念各位。\n#OKX年夜饭 @star_okx #OKX @mia_okx https://t.co/E6fsKz3XFR"
   },
@@ -5944,7 +7390,9 @@
     "retweetCount": 2,
     "replyCount": 27,
     "viewCount": 48832,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GeFhZvBaAAAgA4J.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1864879190551728586",
     "text": "一觉睡醒，怎么BTC连90K左右的订单都接到了😅 https://t.co/Goy86mgAZL"
   },
@@ -5968,7 +7416,10 @@
     "retweetCount": 3,
     "replyCount": 24,
     "viewCount": 49510,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HCjXfmaawAMkGvK.jpg",
+      "images/pbs_HCjXfmaawAUPafx.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2029108584693547031",
     "text": "说一个有点好笑的事。\n之前参考⬇️引用推鱼总推荐的定制鞋垫，\n去京东搞了一套，脚底和鞋垫确实贴合。\n\n但就是因为过于完美贴合了，\n加上鞋垫绒面光滑，\n于是，脚底板会和鞋垫产生负压，\n走路时时不时吸住，\n\n结果，就会从脚底板发出放屁声😂 https://t.co/KaextEGqdv"
   },
@@ -6016,7 +7467,9 @@
     "retweetCount": 4,
     "replyCount": 15,
     "viewCount": 15659,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HASdlUqaoAA3eGg.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2018911817658171434",
     "text": "时隔两年，它们来了\nhttps://t.co/rXoGPD3QDV https://t.co/himpWwuXM1"
   },
@@ -6040,7 +7493,9 @@
     "retweetCount": 2,
     "replyCount": 8,
     "viewCount": 14532,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G8CGqZjaIAAg6ic.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1999746304327713116",
     "text": "@TC8880 https://t.co/lmjuU4EW5F"
   },
@@ -6112,7 +7567,9 @@
     "retweetCount": 11,
     "replyCount": 23,
     "viewCount": 46703,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GCcEpkpboAAoQVl.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1740365143635288441",
     "text": "might suggest that this universe is just a simulation\n\n可能说明这个宇宙只是一个模拟器 https://t.co/U24V6zg9jL"
   },
@@ -6136,7 +7593,9 @@
     "retweetCount": 14,
     "replyCount": 12,
     "viewCount": 33032,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GFK32A9bAAAmmV3.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1752665611153645784",
     "text": "看到一张 #BRC420 的猛图😅 https://t.co/D3Jpv7jYyr"
   },
@@ -6160,7 +7619,10 @@
     "retweetCount": 1,
     "replyCount": 18,
     "viewCount": 33624,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Ge7Ob5na4AA7i6p.jpg",
+      "images/pbs_Ge7Ob4jb0AE6Ihz.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1868657880544792680",
     "text": "携程的接机服务，\n从香港机场接到尖沙咀，收费300元，\n来接机的居然是保时捷taycan https://t.co/TIeGU2d5ZQ"
   },
@@ -6184,7 +7646,9 @@
     "retweetCount": 1,
     "replyCount": 8,
     "viewCount": 25189,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4bpVQQbsAEU8au.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1983529400273649782",
     "text": "Our bright future https://t.co/IJjB0JI6SN"
   },
@@ -6232,7 +7696,11 @@
     "retweetCount": 0,
     "replyCount": 8,
     "viewCount": 9828,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gzfan-FacAAWw57.jpg",
+      "images/pbs_Gzfan-BboAAgaIR.jpg",
+      "images/pbs_Gzfan-EawAESp55.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1961276916130091199",
     "text": "来香港待一两天，\n没参任何会，没聚任何会，\n是纯粹二级交易员的style。 https://t.co/OiQY3ue9sy"
   },
@@ -6331,7 +7799,9 @@
     "retweetCount": 8,
     "replyCount": 8,
     "viewCount": 24299,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GApjI74a0AAMY_8.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1732306062232203414",
     "text": "@star_okx 风来了？\nhttps://t.co/8aTH0471Mq https://t.co/1swSVa6zPY"
   },
@@ -6455,7 +7925,9 @@
     "retweetCount": 3,
     "replyCount": 16,
     "viewCount": 26009,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GD4BjJLakAALgGS.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1746835417394299350",
     "text": "仅供娱乐，仅供娱乐，仅供娱乐😹 https://t.co/45y7YXkWR5"
   },
@@ -6479,7 +7951,9 @@
     "retweetCount": 4,
     "replyCount": 8,
     "viewCount": 17333,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gub64CxbEAUJx2N.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1938512609923547438",
     "text": "@BTCdayu Netflix 是下至1岁上至100岁的茅台...🤣 https://t.co/nTjvyBj3T8"
   },
@@ -6503,7 +7977,9 @@
     "retweetCount": 2,
     "replyCount": 17,
     "viewCount": 45857,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GJCJ0QXb0AAmoB_.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1770067042437411017",
     "text": "CZ要办1~12岁学校了，\n瞬间联想到...\n当年初创共享办公巨头Wework危机时，\nAdam和Rebekah用新理念办学校的故事？😹 https://t.co/fG0mHhqbVr"
   },
@@ -6527,7 +8003,11 @@
     "retweetCount": 2,
     "replyCount": 16,
     "viewCount": 49242,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FwlXMnxaQAEf77m.jpg",
+      "images/pbs_FwlXk5daIAA6kkd.jpg",
+      "images/pbs_FwlXmCbacAMeXXx.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1659954306471325698",
     "text": "刚开了3个自动网格机器人撸 $ordi https://t.co/AgeZw95GWP"
   },
@@ -6551,7 +8031,9 @@
     "retweetCount": 1,
     "replyCount": 3,
     "viewCount": 7452,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GrUz39ya4AA-6eF.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1924501459619754221",
     "text": "@0x0xFeng 把这张K线图发过去，\n说比特币今天最高 1071xx 跌到 1019xx ，\n这 5.20K 跌幅，是你用52亿美金给她放的烟花。 https://t.co/rrK9eh9I5s"
   },
@@ -6575,7 +8057,9 @@
     "retweetCount": 1,
     "replyCount": 7,
     "viewCount": 5600,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GoMatpgbYAEitab.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1910400043720515835",
     "text": "@tj_research 技术面没有失效 https://t.co/I8XJ9ntNGD"
   },
@@ -6623,7 +8107,9 @@
     "retweetCount": 2,
     "replyCount": 12,
     "viewCount": 22806,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GFQ4KIJaYAA_LU7.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1753088215345660411",
     "text": "线程中有黄金屋\n#RSIC https://t.co/ZNqKOkwCEA"
   },
@@ -6676,6 +8162,30 @@
     "text": "用 DJI Neo2 调到 GTA 游戏视角跟拍，\n\n再整点音乐卡点，这爽感就来了😎 https://t.co/Ihxw251dgm"
   },
   {
+    "id": "2110007378649530780",
+    "date": "2026-10-13 13:58",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 36,
+    "retweetCount": 0,
+    "replyCount": 16,
+    "viewCount": 16135,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2110007378649530780",
+    "text": "如果这玩意被 AI 逆向？🤡"
+  },
+  {
     "id": "1746317793182756910",
     "date": "2024-01-13 23:46",
     "volumeId": "vol-7",
@@ -6719,7 +8229,9 @@
     "retweetCount": 1,
     "replyCount": 8,
     "viewCount": 40464,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F275olJa4AEfsFd.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1688561698062688256",
     "text": "分形的重复 https://t.co/4smDUbpEa0"
   },
@@ -6767,7 +8279,10 @@
     "retweetCount": 2,
     "replyCount": 10,
     "viewCount": 8817,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GurWJQMawAAV5pd.jpg",
+      "images/pbs_GurW9GgXUAAYa8T.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1939599056172695729",
     "text": "@LuYao_Trader 武侠古装的话，推荐《逸剑风云决》，\n可以说是《歧路旅人》+《金庸群侠传》\n\n以及另一款《大侠立志传》，\n有《仙剑奇侠传》+《金庸群侠传》的味道 https://t.co/a0kNlUtdux"
   },
@@ -6839,7 +8354,10 @@
     "retweetCount": 0,
     "replyCount": 13,
     "viewCount": 26897,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F33plY8agAAi7aU.jpg",
+      "images/pbs_F33plY7bIAAd2_l.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1692765930236088475",
     "text": "居然真的能从推特收到钱… https://t.co/dEomG8AfRQ"
   },
@@ -6868,6 +8386,54 @@
     "text": "回头看12月6日的 “Core开发者‘清退’”...😹"
   },
   {
+    "id": "2112818061413597616",
+    "date": "2026-10-21 08:07",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 31,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 4415,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2112818061413597616",
+    "text": "@AlanShao111 不是好不好的区别，\n但是类似于，同样聊苹果：\n李尚龙户晨风，和影视飓风的区别"
+  },
+  {
+    "id": "2052318039442620494",
+    "date": "2026-05-07 09:22",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 29,
+    "retweetCount": 4,
+    "replyCount": 15,
+    "viewCount": 19131,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2052318039442620494",
+    "text": "《微信鱼塘OS》🎬 https://t.co/ayt5bU3Hh6"
+  },
+  {
     "id": "2095806738733978030",
     "date": "2026-09-04 09:30",
     "volumeId": "vol-7",
@@ -6888,7 +8454,9 @@
     "replyCount": 44,
     "viewCount": 17285,
     "local_images": [
-      "images/tw_2095806738733978030_1318.jpg"
+      "images/tw_2095806738733978030_1318.jpg",
+      "images/pbs_HRXNHjuaMAArP5k.jpg",
+      "images/pbs_HRXNHjsboAA1uOV.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/2095806738733978030",
     "text": "果然是微信小微，这才测试版，\n就有了读取个人朋友圈的权限，\n还做了针对设计？"
@@ -6920,6 +8488,33 @@
     "text": "今天再回头看⬇️引用推里，\n几个月前的这篇文章，会不会感觉又不一样？\n\n故事才开始照进现实，这还只是开始的开始。 https://t.co/3QVJoFMntA"
   },
   {
+    "id": "2105216159205507232",
+    "date": "2026-09-30 08:40",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 28,
+    "retweetCount": 1,
+    "replyCount": 24,
+    "viewCount": 18023,
+    "local_images": [
+      "images/pbs_HTc6Oq7W8AAuC97.jpg",
+      "images/pbs_HTc6T88XIAA1h83.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2105216159205507232",
+    "text": "行吧。但我有个问题：\n如果从 ChatGPT Pro 200 订阅升级到 500，\n那么之前用剩下的重置额度，\n升级后，这些重置也就从每次重置 200 的额度，\n变成每次重置 500 的额度了？ https://t.co/QVgruMLw0L"
+  },
+  {
     "id": "1989242482828407039",
     "date": "2025-11-14 08:02",
     "volumeId": "vol-7",
@@ -6939,7 +8534,9 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 10756,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5s1KpPbEAAJemn.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1989242482828407039",
     "text": "@turingou 这类游戏也非常推荐这款《风暴之城》\n用roguelike实现了一种“流动的探索和运营发展”哲学。 https://t.co/xtm1NnfqxK"
   },
@@ -6992,6 +8589,30 @@
     "text": "@shirleyusy 我的每一任女朋友我都是默许他们去炒币的，和没炒过币的女人过一辈子是很可怕的。 当她玩过合约冲过土狗信仰过eth之后你不知道她会变成什么样，那不如就是确定相伴一生之前，让她看过web3，摸过web3，甚至操遍web3。"
   },
   {
+    "id": "2119802749785358342",
+    "date": "2026-11-09 14:42",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 23,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 4614,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2119802749785358342",
+    "text": "@thankUcrypto 问题是，傻逼看不完这段文字😅"
+  },
+  {
     "id": "1568440245875781632",
     "date": "2022-09-10 03:24",
     "volumeId": "vol-7",
@@ -7011,7 +8632,9 @@
     "retweetCount": 3,
     "replyCount": 5,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FcQ4Ex0agAAA_ON.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1568440245875781632",
     "text": "四季冷暖，虽幅度不一，但节奏永恒\n#BTC #Crypto https://t.co/83PyPP6t3U"
   },
@@ -7035,7 +8658,9 @@
     "retweetCount": 0,
     "replyCount": 22,
     "viewCount": 17406,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GaAuBrLbsAArzKI.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1846526467347460493",
     "text": "真nb啊，\n这年头国内居然还有\n高校区块链联盟😄 https://t.co/I74aAYRfho"
   },
@@ -7059,7 +8684,11 @@
     "retweetCount": 1,
     "replyCount": 10,
     "viewCount": 21781,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G2i5WS0bkAA4fTc.jpg",
+      "images/pbs_G2i5bmPbEAAmrGJ.jpg",
+      "images/pbs_G2i5e0hbEAAhJ7K.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1975032611174224177",
     "text": "明天会有特斯拉新跑车 Roadster 2 的消息？@tesla https://t.co/CfzKqw6jYM"
   },
@@ -7086,6 +8715,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2034692576616579105",
     "text": "@TingHu888 “会跟”没有比“慧根”容易多少"
+  },
+  {
+    "id": "2132381430022070283",
+    "date": "2026-12-14 07:45",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 21,
+    "retweetCount": 0,
+    "replyCount": 10,
+    "viewCount": 15010,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2132381430022070283",
+    "text": "复仇者联盟 x 黑神话: 灭霸 ! https://t.co/7ZHyYEDEyQ"
   },
   {
     "id": "1766364289705873898",
@@ -7181,7 +8834,9 @@
     "retweetCount": 6,
     "replyCount": 12,
     "viewCount": 9198,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FvCzgxraUAIw2GC.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1653018472400699394",
     "text": "真正的meme😹 $nals #brc20 @domodata https://t.co/IwLHNJrpxt"
   },
@@ -7229,7 +8884,9 @@
     "retweetCount": 0,
     "replyCount": 8,
     "viewCount": 28467,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FwPJkLxaMAAfTlW.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1658390838563729410",
     "text": "这个啥意思？是说当年买披萨的那1万个比特币里的聪跑到我钱包里了？ https://t.co/jw7hg4Cj8b"
   },
@@ -7301,7 +8958,10 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 40878,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FwJ70tKaMAAfi5x.jpg",
+      "images/pbs_FwJ76a7akAExufM.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1658024322139840515",
     "text": "这个“哈利波特奥巴马索尼克十柴犬Bitcoin”，距离我引用@0x_Allending 的推才一天多，就翻倍了... https://t.co/ZRCcFfdhI9"
   },
@@ -7325,7 +8985,9 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 12785,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FwbHeW9agAA5LH0.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1659233293684940800",
     "text": "昨天 108u的 $cncl 又变成两三百u了😹 https://t.co/NQZU06XbCx"
   },
@@ -7349,7 +9011,10 @@
     "retweetCount": 1,
     "replyCount": 7,
     "viewCount": 11003,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F2RgHdEaIAANLU1.png",
+      "images/pbs_F2RgJJxb0AAYWi2.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1685578300436176896",
     "text": "下午3点多发这条推的时候@EtchMarket OG Pass才打了200多张（听说昨天也还是200多张的状态），一个多小时后1000张打完了😹\n#Ethscriptions https://t.co/FFYzcdUWHF"
   },
@@ -7373,7 +9038,11 @@
     "retweetCount": 0,
     "replyCount": 13,
     "viewCount": 12611,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F5QIf3kbwAA-9we.jpg",
+      "images/pbs_F5QIf3kacAAT44q.jpg",
+      "images/pbs_F5QIf3lasAA9iQy.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1698992325798801553",
     "text": "好像是2017年初，\n收到的这个火币寄来的\n《数字货币元年典藏集》\n\n里面的收藏证书，\n说可以在2023年9月，\n火币10周年的时候，\n从火币均分兑换1个比特币，\n\n感觉这是不是易主改名了就不作数了😂\n@HuobiGlobal @HuobiGlobalzh @justinsuntron https://t.co/OTmN1n2siq"
   },
@@ -7397,7 +9066,9 @@
     "retweetCount": 0,
     "replyCount": 16,
     "viewCount": 16463,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F5TwidNaAAABcZ3.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1699247536622776707",
     "text": "昨天我发的这条孙哥 @justinsuntron当初买瑞幸的推文，\n居然比孙哥自己聊这个事情发的推文浏览量还要大？\n\n这是为啥？\n\n难道是由于，\n推特的推荐展示算法，\n给到“识别同一张图片是哪个账号首发的权重因子”影响有那么大？ https://t.co/MVfL8qprp4"
   },
@@ -7421,7 +9092,9 @@
     "retweetCount": 0,
     "replyCount": 5,
     "viewCount": 11502,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GAvj_MFa4AABA74.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1732730195034210370",
     "text": "@mindaoyang 其实应该感谢他才对，\n人身攻击确实没必要，\n对事就行，如果对btc这个事情的争论有100万正反方参与，那指不定elonmusk也来评论上一句😹 https://t.co/VnapuOJumP"
   },
@@ -7565,7 +9238,10 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 10584,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GczJ6bya4AATD_X.jpg",
+      "images/pbs_GczJ8mqasAA3QQZ.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1859082853252034777",
     "text": "Netflix 最近涨得不错，持续all time high https://t.co/ED409ib19W"
   },
@@ -7637,7 +9313,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 7394,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gnr3R2NbIAA1ShU.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1908109686144143542",
     "text": "@lidangzzz 推荐这个《小白兔电商》游戏，也是一个讲人类和妖怪共存哲学的游戏，剧情很感人，而且映射现实世界很有现实意义深度，虽然表面上只是萌萌二次元。 https://t.co/z47fPNe87Y"
   },
@@ -7661,7 +9339,9 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 3239,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GrN1dgKWEAAaK48.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1924010624092340366",
     "text": "@FML0072 @0xSunNFT @XXAntiWar 人生第一次做餐厅服务员工作，\n是参加节目第一集在海底捞火锅店比赛服务水平，\n紧张到汗流如桑拿😅 https://t.co/gyCttmMEJF"
   },
@@ -7685,7 +9365,9 @@
     "retweetCount": 0,
     "replyCount": 5,
     "viewCount": 2968,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FrLyvNpagAM7tiF.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1635636523411603457",
     "text": "大奇迹日杀疯 https://t.co/GswtedbzTc"
   },
@@ -7709,7 +9391,12 @@
     "retweetCount": 3,
     "replyCount": 4,
     "viewCount": 13325,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FuhMWZiaYAAFljJ.jpg",
+      "images/pbs_FuhMWZmakAEFSTi.jpg",
+      "images/pbs_FuhMWZmagAAMkvP.jpg",
+      "images/pbs_FuhMWZjaMAA5d-h.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1650653413221474304",
     "text": "Crypto Miner Tycoon Simulator，比特币挖矿大亨模拟器游戏真的有点逗 https://t.co/rUAd7BMRU5"
   },
@@ -7733,7 +9420,9 @@
     "retweetCount": 9,
     "replyCount": 7,
     "viewCount": 4503,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F2v8UyDbYAUhWQF.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1687720573244502016",
     "text": "@domodata 一个半小时前，发这条推的时候，\n\n$dumb 以太铭文地板价还只有10u一张，\n\n此刻已经20u https://t.co/jmkh86roXx"
   },
@@ -7757,7 +9446,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 6417,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GqlakF4WMAATgd_.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1921166481556971847",
     "text": "@cryptopainter 简单点，可以考虑给 btcdom/usdt 合约挂一套金字塔买入单? https://t.co/cGgdwhm1Sg"
   },
@@ -7805,7 +9496,9 @@
     "retweetCount": 1,
     "replyCount": 10,
     "viewCount": 15903,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FvIY1NxakAIfdC2.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1653411357851815936",
     "text": "早安晚安币？ $gmgn https://t.co/XOBrmFs8pp"
   },
@@ -7829,7 +9522,9 @@
     "retweetCount": 2,
     "replyCount": 4,
     "viewCount": 8575,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GFPAQy1bQAAxQNQ.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1752956260453167572",
     "text": "@0xbfun 最懂fuild的社区 https://t.co/Dw9lkoPWFc"
   },
@@ -7949,7 +9644,9 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 4400,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F0roUTqXgAIobsS.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1678409600343633922",
     "text": "Salute to the builders who prioritize changing the world over losing weight. @FatzukiNFT\n\n致敬那些为了改变世界而不惜疏于减肥的建设者们\n#FATZUKI https://t.co/VFm5nAyOzr"
   },
@@ -7973,7 +9670,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fg5a3woVsAAwdGZ.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1589307642417385472",
     "text": "还是闷声新高的世界杯题材比较正能量 https://t.co/jsBDyuHIGU"
   },
@@ -8045,7 +9744,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 3540,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F7rM5bdaEAA2mbS.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1709904430035075253",
     "text": "10月5日，eth/btc 再次新低 0.059 https://t.co/xME4oH0A4i"
   },
@@ -8069,7 +9770,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 3744,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GHVxvpjbMAALsAK.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1762440770924265656",
     "text": "@Alpha_404_ @0xjuu_17 @BitmapTech 那么回到最开始的问题本身，\n评估“理论第一提出者”的标准，\n难道不考虑此理论在推特以外的讨论平台+BTC链上证明的building出现得更早吗？\n\n如果纯粹只考虑推特上更早提出这个词的话，那又可以看看eths社区在8月份聊的了😹：\nhttps://t.co/tcoxEuixHC https://t.co/uPeJh2pRy9"
   },
@@ -8141,7 +9844,10 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1821,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GuB-FaYa4AAN4i6.jpg",
+      "images/pbs_GuB-FkxXkAAWC_b.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1936686549816795579",
     "text": "@python_xxt 酒吧这场封神纯爱戏，\n画面还专门用了抽帧处理，配上颜色，\n是在致敬《重庆森林》了： https://t.co/IAmWtEZmsx"
   },
@@ -8189,9 +9895,35 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 2980,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HC93VfHaYAEjYFt.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2030973396511809566",
     "text": "@turingou 美剧《同乐者》就是\n几十亿人类互相共享记忆的设定，\n每一个个体=集体，“我即我们”。\nhttps://t.co/lofXX023rJ https://t.co/4zJU24ml8q"
+  },
+  {
+    "id": "1567061083722252288",
+    "date": "2022-09-06 08:04",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/1567061083722252288",
+    "text": "Trading $luna & $lunc is like\n#luna #LUNC #LUNCcommunity #binance #BUSD @cz_binance #cryptocurrency #crypto https://t.co/yY5VOM2pKG"
   },
   {
     "id": "1651644270066163712",
@@ -8213,7 +9945,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 21910,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FuvRr1UaQAEHiqq.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1651644270066163712",
     "text": "意淫的 $ordi 剧本..😹 https://t.co/lpP1V8RoHV"
   },
@@ -8237,7 +9971,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2212,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fw-E88gagAAyryL.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1661692976098328579",
     "text": "@CXO_no 需要各种声音来作为指标样本 https://t.co/cd9eoYkfDv"
   },
@@ -8333,7 +10069,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 2595,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GxekBP7acAAHN-j.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1952209769269506459",
     "text": "@bearliu 昨天看了《雄狮少年2》不错，\n不算“大片”，豆瓣8.5分\n动画片但异常“写实”（视觉和内容都是） https://t.co/ZDJCP1XXpQ"
   },
@@ -8477,7 +10215,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 3783,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FxWF9kwakAAYDOY.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1663383198502641664",
     "text": "目前unisat上 10mm 的24小时成交量排名第2，\n排名前10的币种里只有这一个币在快速上涨。 https://t.co/xW9u5G6mpZ"
   },
@@ -8525,7 +10265,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 3186,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F2RVQQVa0AU7fJr.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1685566136698683392",
     "text": "ETCH OG PASS我发完不到一小时突然mint了100张？ https://t.co/eK9uzA6akC"
   },
@@ -8573,7 +10315,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2242,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GbIicAsbIAA7aGv.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1851580374394216465",
     "text": "@jason_chen998 今天涨停板上先止盈了1/3 https://t.co/oESWEtPNhT"
   },
@@ -8621,7 +10365,9 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 5564,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HBFr5GcaQAAzWf1.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2022517004599726222",
     "text": "相关的最新进展：\n迪士尼已向字节跳动发出停止侵权通知函\nhttps://t.co/0UmhkOlt0Y https://t.co/thO7MVAAep"
   },
@@ -8648,6 +10394,80 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2030223383968006229",
     "text": "@bkingfilm 卡牌和3A的体验门槛区别，\n有点像学生做试卷时，\n做ABCD选择题，\n和文章阅读理解问答+800字作文题的区别。"
+  },
+  {
+    "id": "2103735453358956630",
+    "date": "2026-09-26 06:36",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 3659,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2103735453358956630",
+    "text": "@_FORAB 这和微信收款性质还不一样。\n微信收款至少还需要本人公开收款二维码这个动作， \n或者加好友呢..."
+  },
+  {
+    "id": "2108326483043455213",
+    "date": "2026-10-08 22:39",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1772,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2108326483043455213",
+    "text": "@finnvoorhees AGI stands for Airline General Intelligence. Apparently."
+  },
+  {
+    "id": "2112970027704140069",
+    "date": "2026-10-21 18:11",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2002,
+    "local_images": [
+      "images/pbs_HVLHA9JWcAAtdxf.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2112970027704140069",
+    "text": "@Ru7Longcrypto 炒币的女性在变多，居然不只是段子😅 https://t.co/42REMU01ci"
   },
   {
     "id": "1656901781287505920",
@@ -8837,7 +10657,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1221,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gl22ekFXwAAkhLc.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1899875261681983989",
     "text": "@LeotheHorseman 推荐这部相关题材的电影 https://t.co/U2P4vswMmQ"
   },
@@ -9149,7 +10971,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 22947,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HLplsusakAAOI9S.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2070078807420326082",
     "text": "@BitCloutCat 我也买了一堆彩票赔率的哈哈哈 https://t.co/cwjMKPZ2ZF"
   },
@@ -9202,6 +11026,34 @@
     "text": "@MagnusVigso 这个研究结论是相关性，还是因果性？@grok"
   },
   {
+    "id": "2103190738238640292",
+    "date": "2026-09-24 18:32",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 3310,
+    "local_images": [
+      "images/pbs_HTAImcjaIAA1ZOY.jpg",
+      "images/pbs_HTAIn0wa0AAyi5D.jpg",
+      "images/pbs_HTAI0b7aYAAwY9C.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2103190738238640292",
+    "text": "@Ru7Longcrypto 白天为了开Plasma Visa卡才买的XPL😅 https://t.co/UGi07zPbWh"
+  },
+  {
     "id": "1652452267482828801",
     "date": "2023-04-29 23:18",
     "volumeId": "vol-7",
@@ -9221,7 +11073,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 2696,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fu6weY6acAAqCTW.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1652452267482828801",
     "text": "盘口挂单被个别一两个地址扫空了 https://t.co/UCTcQfJeKb"
   },
@@ -9293,7 +11147,9 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 4374,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F2I_kjHaYAAS6LF.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1684979175344807936",
     "text": "@Pauly0x Someone ruined a great opportunity\n有人搞砸了一个巨大的潜在机会 https://t.co/xrWJct9NEW"
   },
@@ -9317,7 +11173,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 2635,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F3PPq_KbIAAYysl.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1689922719155126272",
     "text": "Racer 冲历史新高啦 https://t.co/AZ3dvkxnmk"
   },
@@ -9341,7 +11199,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 2161,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F5Kh84rawAAwlZy.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1698598094198497577",
     "text": "换句话说：茅台没辨认出来瑞幸这个高级黑😹 https://t.co/ecicBraZle"
   },
@@ -9413,7 +11273,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 1319,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gh4F3RnbwAALnI9.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1881948150677831950",
     "text": "@huangdiezi 有时候一小时20%😅 https://t.co/3xrXj5yR8D"
   },
@@ -9437,7 +11299,9 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 1830,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4bzP-_aoAAWWUc.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1983540214212837834",
     "text": "@ZhangLabs 就是Apple Vision Pro的一个梗😅 https://t.co/Cu40YicKFa"
   },
@@ -9557,7 +11421,11 @@
     "retweetCount": 1,
     "replyCount": 0,
     "viewCount": 2516,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HJx8NA8bgAA59Wl.jpg",
+      "images/pbs_HJx8mkMa4AA0bwV.jpg",
+      "images/pbs_HJx8sJnbgAAtMO8.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2061659886480765238",
     "text": "@bearliu 除了《地铁》系列，\n还有潜行者同名游戏《Stalker》 ，也是很够味，哈哈 https://t.co/oFb6A0TTiq"
   },
@@ -9605,7 +11473,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 1177,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HNFvgzbaoAAJxxa.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2076563658155704713",
     "text": "@xikhar probably how it should look in the end: https://t.co/OHs8j2duPX"
   },
@@ -9632,30 +11502,6 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2082144332950417678",
     "text": "@JOY2398802 波动大，且热度焦点"
-  },
-  {
-    "id": "2103190738238640292",
-    "date": "2026-09-24 18:32",
-    "volumeId": "vol-7",
-    "volumeName": "行业动态与日常随笔",
-    "domainId": "07_industry_and_daily",
-    "domainName": "行业动态与日常随笔",
-    "topicId": "t-20",
-    "topicCode": "7.2",
-    "topicTitle": "盘中短评、行业见闻与推友互动",
-    "roleOrder": 4,
-    "roleLabel": "盘中记录",
-    "qualityTier": "B",
-    "qualityScore": 50,
-    "dryScore": 50,
-    "shortNote": "",
-    "favoriteCount": 3,
-    "retweetCount": 0,
-    "replyCount": 0,
-    "viewCount": 3045,
-    "local_images": [],
-    "tweetUrl": "https://x.com/coolish/status/2103190738238640292",
-    "text": "@Ru7Longcrypto 白天为了开Plasma Visa卡才买的XPL😅 https://t.co/UGi07zPbWh"
   },
   {
     "id": "1589893672069652480",
@@ -10138,8 +11984,8 @@
     "text": "@python_xxt 蛤？😅🤝\n所以依赖这个的副作用就是，\n回到正常视野模式就秒变菜鸡了。"
   },
   {
-    "id": "2103735453358956630",
-    "date": "2026-09-26 06:36",
+    "id": "2108709138075406402",
+    "date": "2026-10-10 00:00",
     "volumeId": "vol-7",
     "volumeName": "行业动态与日常随笔",
     "domainId": "07_industry_and_daily",
@@ -10156,10 +12002,10 @@
     "favoriteCount": 1,
     "retweetCount": 0,
     "replyCount": 0,
-    "viewCount": 1063,
+    "viewCount": 381,
     "local_images": [],
-    "tweetUrl": "https://x.com/coolish/status/2103735453358956630",
-    "text": "@_FORAB 这和微信收款性质还不一样。\n微信收款至少还需要本人公开收款二维码这个动作， \n或者加好友呢..."
+    "tweetUrl": "https://x.com/coolish/status/2108709138075406402",
+    "text": "@siki_hl 烤的。南瓜无论煎煮烤我都OK。\n我口味比较淡，实际吃的时候还把辣椒酱给拨掉了哈哈。因为不是我自己做的。"
   },
   {
     "id": "1589935572235489280",
@@ -10181,7 +12027,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FhCV-CIVQAAxbLS.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1589935572235489280",
     "text": "@huajie_meta 有点意思啊，要是早几天看到就好了，11月1日就突破了重要位置 https://t.co/JMnTNltX0b"
   },
@@ -10325,7 +12173,10 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 6130,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HHPGLaEbsAAoxCT.jpg",
+      "images/pbs_HHPGlf6boAAMden.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2050201133327798627",
     "text": "朋友评论：\n“那不小心被看到异常使用记录不是可能会出事故”\n“只能设置一位伴侣吗？避雷了” https://t.co/NloNXgSXKT"
   },
@@ -10373,7 +12224,10 @@
     "retweetCount": 1,
     "replyCount": 0,
     "viewCount": 5311,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F9iQVwhbgAA-WwA.jpg",
+      "images/pbs_F9iQhXkaQAAtLzv.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1718282340148117912",
     "text": "@connectfarm1 之前有一次，一边发dumb的推，一边扫dumb😅\nhttps://t.co/2qtAuJpQeV https://t.co/e9tmMpIPGh"
   },
@@ -10402,6 +12256,30 @@
     "text": "@ohyishi 因为还有其他环境变量。\n恒纪元buff前者，乱纪元buff后者。"
   },
   {
+    "id": "2110007782254735457",
+    "date": "2026-10-13 14:00",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 4798,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2110007782254735457",
+    "text": "赛博恐怖片"
+  },
+  {
     "id": "1755420149321191711",
     "date": "2024-02-08 02:35",
     "volumeId": "vol-7",
@@ -10421,7 +12299,9 @@
     "retweetCount": 1,
     "replyCount": 32,
     "viewCount": 24756,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GFyBUb3bEAAVBz0.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1755420149321191711",
     "text": "一会儿上山滑雪，\n要是能戴着这个 #VisionPro 当雪镜\n用它在推特上开第一人称直播就酷了 https://t.co/7ZMSp3zDiZ"
   },
@@ -10469,9 +12349,36 @@
     "retweetCount": 8,
     "replyCount": 17,
     "viewCount": 18708,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GDKZeGba4AAQ0px.png",
+      "images/pbs_GDKaCE2aEAASiof.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1743627139755262035",
     "text": "看到国外一个博主的周期预测https://t.co/2AR4bIXC0H https://t.co/ZbvudfBHUQ"
+  },
+  {
+    "id": "2118756121045561733",
+    "date": "2026-11-06 17:23",
+    "volumeId": "vol-7",
+    "volumeName": "行业动态与日常随笔",
+    "domainId": "07_industry_and_daily",
+    "domainName": "行业动态与日常随笔",
+    "topicId": "t-20",
+    "topicCode": "7.2",
+    "topicTitle": "盘中短评、行业见闻与推友互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 27,
+    "retweetCount": 0,
+    "replyCount": 12,
+    "viewCount": 8912,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2118756121045561733",
+    "text": "评论区很暖："
   },
   {
     "id": "1596124066016292864",
@@ -10493,7 +12400,12 @@
     "retweetCount": 1,
     "replyCount": 4,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FiaSS3pUoAAnRgF.jpg",
+      "images/pbs_FiaSS3oVUAEbsOk.jpg",
+      "images/pbs_FiaSS3wVUAA-9_j.jpg",
+      "images/pbs_FiaSS3pUcAAW7Is.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1596124066016292864",
     "text": "2023年是火币10周年，好多年前火币发来这个赠送比特币的证书，现在都物是人非了，感觉到时候能兑现的希望很渺茫了？\n@HuobiGlobal @DujunX @justinsuntron https://t.co/PtfzQZVocI"
   },
@@ -10565,7 +12477,9 @@
     "retweetCount": 2,
     "replyCount": 8,
     "viewCount": 11908,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FwPNDGIakAIJUXE.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1658394547670618112",
     "text": "btc 稀有聪新名词：披萨葱... https://t.co/HnU5ZiSZAJ"
   },
@@ -10637,7 +12551,12 @@
     "retweetCount": 0,
     "replyCount": 9,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FhBerjBUAAApPVE.jpg",
+      "images/pbs_FhBeri_UUAAAbmY.jpg",
+      "images/pbs_FhBerjwUUAArQVc.jpg",
+      "images/pbs_FhBerjDVIAAFZYX.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1589874793914183680",
     "text": "🤔\n#ftt #chz https://t.co/rLZCesFYnt"
   },
@@ -10661,7 +12580,9 @@
     "retweetCount": 0,
     "replyCount": 5,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FhEIVQtVUAA7gxp.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1590061312448815105",
     "text": "... 😵‍💫 https://t.co/jw0jul6sua"
   },
@@ -10781,7 +12702,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 4729,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fzn-vONWIAQXCL5.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1673648986807472138",
     "text": "刚出现这个，说明什么🧐 https://t.co/ON7XvpRWQo"
   },
@@ -10805,7 +12728,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 3503,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F1-fLRtaUAA5Yv6.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1684239981169217536",
     "text": "🧐\nhttps://t.co/YuyL2HR509 https://t.co/g8ycskoOhy"
   },
@@ -10829,7 +12754,9 @@
     "retweetCount": 0,
     "replyCount": 5,
     "viewCount": 5395,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F4zO2zaaMAAwlr7.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1696958654279491915",
     "text": "推友们太猛了😹 https://t.co/b6YygXcM2C"
   },
@@ -10901,7 +12828,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 3564,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GJyhsxeakAAFQSt.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1773471589771972840",
     "text": "@gunsnrosesgirl3 Bristleback is OP https://t.co/bTJ7pUNxYJ"
   },
@@ -10949,7 +12878,9 @@
     "retweetCount": 0,
     "replyCount": 31,
     "viewCount": 25600,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GmU8pnxa0AAXJoa.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1901993167978922431",
     "text": "touch some grass https://t.co/nSWYXBJKFu"
   },
@@ -10973,7 +12904,9 @@
     "retweetCount": 1,
     "replyCount": 19,
     "viewCount": 32027,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GTAnAfabMAAY-B4.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1814993553422258426",
     "text": "🏃🏻‍♂️🎾 night https://t.co/lTspmFSQyM"
   },
@@ -10997,7 +12930,12 @@
     "retweetCount": 2,
     "replyCount": 57,
     "viewCount": 42227,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GDExKQ8aQAAakCa.jpg",
+      "images/pbs_GDExKQ-bMAA6jFC.jpg",
+      "images/pbs_GDExKQ9akAAGYzi.jpg",
+      "images/pbs_GDExKRBbgAAj5PM.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1743228595760451909",
     "text": "高位接盘的4090 https://t.co/K7t0ahmXXk"
   },
@@ -11021,7 +12959,9 @@
     "retweetCount": 14,
     "replyCount": 23,
     "viewCount": 31582,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GFaJMKPaMAAYhnJ.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1753740167566041143",
     "text": "《太贵了》 https://t.co/RBJH735BPf"
   },
@@ -11045,7 +12985,9 @@
     "retweetCount": 4,
     "replyCount": 15,
     "viewCount": 24139,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDNA88NbwAA2YOb.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2032039295310282859",
     "text": "来了 https://t.co/hCn2jHEqyW"
   },
@@ -11069,7 +13011,9 @@
     "retweetCount": 0,
     "replyCount": 10,
     "viewCount": 15418,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gvu0bwMaoAE7mtx.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1944346121511305357",
     "text": "也是今日份 练背 https://t.co/TsAPNjgpvE"
   },
@@ -11093,7 +13037,9 @@
     "retweetCount": 0,
     "replyCount": 10,
     "viewCount": 29044,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GL7-gxqbIAA3uu3.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1783142517086761085",
     "text": "BTC这么给面子😅 https://t.co/gNBBbergnh"
   },
@@ -11237,7 +13183,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2152,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HRqiHv4aEAAUSBV.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2097167464316674434",
     "text": "@colinwu 哈哈，忍住一年没打开了。\nhttps://t.co/tI8GujEvOc https://t.co/xh8d4eXD3a"
   },
@@ -11285,7 +13233,10 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2230,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvzI1AkbAAAdBqT.jpg",
+      "images/pbs_GvzI18eWQAAFm6P.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1944650035138114004",
     "text": "@sinkxia168 后来也去缅怀过 https://t.co/SaVVXOj8G4"
   },

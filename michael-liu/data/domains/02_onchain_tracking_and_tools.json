@@ -18,7 +18,7 @@
     "favoriteCount": 1470,
     "retweetCount": 426,
     "replyCount": 201,
-    "viewCount": 309437,
+    "viewCount": 312883,
     "local_images": [
       "images/1839573056383263090_0.png",
       "images/1839573056383263090_1.jpg",
@@ -47,7 +47,7 @@
     "favoriteCount": 1540,
     "retweetCount": 373,
     "replyCount": 290,
-    "viewCount": 455204,
+    "viewCount": 455842,
     "local_images": [
       "images/1855614356240949643_0.jpg",
       "images/1855614356240949643_1.jpg",
@@ -56,6 +56,32 @@
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1855614356240949643",
     "text": "跟链上小伙伴们聊聊如何靠最基础的筛庄钱包去避坑的基础知识吧。最近给GMGN提的不少产品需求陆陆续续的上线了，正好昨天跟认识的几个国外Dev聊天，都跟我吐槽gmgn标记钱包转账过币的功能让他们开盘子又麻烦了一层，我说挺好的，是我提的功能，这样流水盘dev的成本和麻烦会越来越多，让更多有格局有能力 https://t.co/lQaP4ikZvD"
+  },
+  {
+    "id": "1847151182734938474",
+    "date": "2024-10-18 05:42",
+    "volumeId": "vol-2",
+    "volumeName": "链上扒庄、GMGN 工具与二段策略",
+    "domainId": "02_onchain_tracking_and_tools",
+    "domainName": "链上扒庄、GMGN 工具与二段策略",
+    "topicId": "t-04",
+    "topicCode": "2.1",
+    "topicTitle": "扒掉阴毛庄的衣服：筛庄钱包与筹码追踪",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 92,
+    "dryScore": 92,
+    "shortNote": "用阴谋库识别庄家和强庄币",
+    "favoriteCount": 214,
+    "retweetCount": 56,
+    "replyCount": 38,
+    "viewCount": 38603,
+    "local_images": [
+      "images/pbs_GaJky-UakAAtLyt.png"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/1847151182734938474",
+    "text": "还是很多人不会用阴谋caller库的alert，其实昨天在bitget的space里@leochain0老哥已经讲的非常明白了，昨天没有听到space的，建议回去把他的发言录音听一遍，能作为cabal然后还跟大家把这些大实话都讲出来真的难得。我这里再书面跟大家讲一下大家实操上该怎么做：如果你一旦看到某个阴谋caller给一个代币打call了，可以直接把他打call的那个币的ca放进这个bot里来，https://t.co/epgDkskYg3，然后你就会看到有多少caller在他们各自的频道里给他打过call。如果很多caller集中打call，同时这些caller里也包含了不少头部的一线caller，那你就要注意了，第一、说明这个dev至少是圈子里比较核心的dev，因为只有头部的dev才能跟这么多头部的caller合作上，第二、找了这么多caller，一定是花了大价钱做盘子的，太低价格一般不会就砸完的，这种盘子出一些强庄拉飞币的概率就会大很多，你一定要盯住，至少进去看看叙事看看筹码情况，然后决定要不要上。如果你看到一个币没啥caller call，就那么一两个caller打call了，这种很多情况下盘子是不稳的，比如whalefud最近就巨多这种割人的盘子、然后poe也搞了几个，但如果盘子是大家一起call的，那么这些头部的caller同时一起作恶，都在最高点call把粉丝当瞬间退出流动性的概率就比一个人作恶的概率小很多，那这种盘子就相对靠谱一些。\n\n我举个例子来演示一遍，昨天我在频道里让大家关注的那个以太上的kabosu就属于前期没有什么一线的caller call，然后昨天CTM(@CryptoTalkMan), Dogen(@realdogen)，Moneylord(@moneylord), Doge 1$(@DogeSpaceXX)同时出现开始打call kabosu，这几个人都是流量很头部的一批caller了（尤其是那个doge 1$昨晚格外卖力，去跟狗爹Billy在推上蹭了得有十几条kabosu的推文回复），这种他们同时call的盘子你一定要注意，说明这dev是花了大价钱的，换位思考下，你要是有doge 1$这么大的流量，你会找项目方要多少钱才愿意去发这么多条推去狗爹推底下蹭呢？kabosu的池子才500k，而且还要跟这么多一线的caller去分蛋糕，dev在这个位置收网的性价比高吗？这么多一线的caller同时去作恶的概率高吗？你想明白了这些问题，那这个代币是不是就值得你格外关注一下了？ \n\n以上内容不是cx你去买这个币，是拿个最实时的例子来告诉大家怎么用这个工具。还没用上阴谋caller alert的可以来我频道里领，纯属免费分享给大家用的：https://t.co/BpAelq0IMw"
   },
   {
     "id": "1859209605638762797",
@@ -172,7 +198,7 @@
     "favoriteCount": 260,
     "retweetCount": 33,
     "replyCount": 34,
-    "viewCount": 119941,
+    "viewCount": 120190,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1950441761442337203",
     "text": "说说我理解的扒庄本质：“确认庄有投入成本去收回筹码”\n\n庄投入接筹的成本越高，庄弃盘的可能性越低，想出货只能先拉升，之前lam找出来的pythia就是个很好的例子。"
@@ -220,7 +246,7 @@
     "favoriteCount": 400,
     "retweetCount": 76,
     "replyCount": 58,
-    "viewCount": 72345,
+    "viewCount": 72540,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1873733778243572170",
     "text": "如果你不会去抓庄的钱包，那在冲高回落后该怎么知道一个meme币的庄是在出货还是收筹？\n\n最简单的方法就是去找“横盘”，在所有的meme币里，尤其是在solana上，注意力是持续削减的。"
@@ -484,9 +510,10 @@
     "favoriteCount": 320,
     "retweetCount": 50,
     "replyCount": 50,
-    "viewCount": 203873,
+    "viewCount": 203967,
     "local_images": [
-      "images/1857858608756871276_0.jpg"
+      "images/1857858608756871276_0.jpg",
+      "images/pbs_GchwjbfbAAAC-Ub.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1857858608756871276",
     "text": "不知道大家看完这篇以后有没有理解我想表达的交易策略，还不懂的去看rif的线。比如你以为pnut是个自然发酵热点盘，实际上dev为了洗一个内盘用两个钱包买了1.7%的“内幕holder”特地为他洗了两天的澡，直到他识相的出了0.7%才开拉。你以为的和实际真相很多时候是两个世界的东西。 https://t.co/cFlEtJacNz"
@@ -1146,9 +1173,10 @@
     "favoriteCount": 356,
     "retweetCount": 132,
     "replyCount": 45,
-    "viewCount": 45151,
+    "viewCount": 45458,
     "local_images": [
-      "images/1834568338690933048_0.jpg"
+      "images/1834568338690933048_0.jpg",
+      "images/pbs_GXWwopAbwAAv3CH.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1834568338690933048",
     "text": "你们要的干货又又又又来了，之前评论区经常问这个图或者这个数据哪来的，今天我把我在一二级常用的所有工具分享给大家，相当于把我的兵器库全都搬出来给你了，大家记得收藏下，加油用好它，完全够你大杀四方了。\n\n🤠一级的：\n- 主交易的dashboard：https://t.co/lrMojLMV1H\na. Photon: https://t.co/6ojQ5ZWb9t"
@@ -1172,7 +1200,7 @@
     "favoriteCount": 701,
     "retweetCount": 233,
     "replyCount": 203,
-    "viewCount": 302612,
+    "viewCount": 305196,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1841445150490509495",
     "text": "冲土狗一定要上的科技(老粉记得一定要往下看完)：工欲善其事必先利其器，我发现很多小白现在还在用uniswap和raydium冲土狗，稍微懂一点的用ave或dexscreener配个telegram的bot，小白用这样的方法去跟狗庄和大科们pk能赢就怪了。我用过市面上几乎所有的一级交易工具，你可以相信我推荐的东西一定是我自"
@@ -1464,6 +1492,54 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1847230146560102699",
     "text": "@bitfool1 哈哈哈哈 傻哥太牛逼了 私信问了我几个细节 就把这种高科技给做出来了😂"
+  },
+  {
+    "id": "2105100853615223187",
+    "date": "2026-09-30 01:02",
+    "volumeId": "vol-2",
+    "volumeName": "链上扒庄、GMGN 工具与二段策略",
+    "domainId": "02_onchain_tracking_and_tools",
+    "domainName": "链上扒庄、GMGN 工具与二段策略",
+    "topicId": "t-05",
+    "topicCode": "2.2",
+    "topicTitle": "冲土狗必上科技：GMGN / Axiom / 链上工具链",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "Paid模式合规风险与反转逻辑",
+    "favoriteCount": 68,
+    "retweetCount": 4,
+    "replyCount": 26,
+    "viewCount": 34177,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2105100853615223187",
+    "text": "我觉得paid这波反转的机会还是挺大的\n\n暂停但是也没说xpay功能下架，官方也在等消息，说明在跟x的人谈，之前gmgn被封号也是过了几天跟x谈好又恢复了，何况这种连接web2支付的产品，不管怎样都是要过平台合规关的，就看x的人怎么想了。是直接全封？做一些小修改？还是审查完合规继续回到原来方式？\n\n从推动x作为all in one app和推动xpay支付和x金融交易上，paid肯定是非常有利x的，除非是完全不可解决的合规问题，不然我不认为x会去主动封掉paid，paid现在应该也已经是x上转账最多的账户了。\n\n这关过了就是大利好，最大的雷拆了，也说明x官方支持了，如果没过，就是个新的bag平台，叙事也就没那么性感了"
+  },
+  {
+    "id": "2103047920178417927",
+    "date": "2026-09-24 09:04",
+    "volumeId": "vol-2",
+    "volumeName": "链上扒庄、GMGN 工具与二段策略",
+    "domainId": "02_onchain_tracking_and_tools",
+    "domainName": "链上扒庄、GMGN 工具与二段策略",
+    "topicId": "t-05",
+    "topicCode": "2.2",
+    "topicTitle": "冲土狗必上科技：GMGN / Axiom / 链上工具链",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "优质项目方的周报沟通复盘",
+    "favoriteCount": 57,
+    "retweetCount": 2,
+    "replyCount": 33,
+    "viewCount": 43019,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2103047920178417927",
+    "text": "今天看到Paid发的这个第一周的总结，又加仓了一些，我觉得币圈的项目方都该这么去写weekly recap。\n\n我很喜欢可以这么沟通的团队，不仅把哪里做好了，还能把哪些地方没做好？为什么和怎么改的都说明白的。\n\n今天X Pay从x的美国付费用户扩展到了所有美国的x用户。"
   },
   {
     "id": "1834611951986745850",

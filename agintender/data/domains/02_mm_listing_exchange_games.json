@@ -66,7 +66,7 @@
     "favoriteCount": 90,
     "retweetCount": 19,
     "replyCount": 13,
-    "viewCount": 22391,
+    "viewCount": 22449,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2044437258548531595",
     "text": "我们估计也快忘了，从什么时候：合约 = 妖币了？ \n\n这篇文是我花了大力气调研，写的文，里面有好多细节可以单独拿出来说，回过头看对整个行业的发展都有着里程碑式的意义\n\n这篇文可以说是半部币圈进化史，或者这么说，是半部中心化交易所合约交易的演进史，也是binance的合约交易进化史 - 一步步走向。。。\n\n明天找个时间给大家细细说来，里面有好多细节和现象，我猜交易所的工作人员都没发现\n\n本文虽然很长（我也懒得拆），但是不管是对于新人还是老炮，都值得一读，静下心来，对于你了解整个行业的发展脉络肯定很有帮助。别的不说，你看过这篇文后，面试的时候都能多说5分钟\n\n做空，说白了就是币圈合约的来时路；但是大家都不愿意拿到台面上说而已\n\n因为文章很干，所以我预计本文应该会火🔥，大家赶紧来互动刷流量吧～"
@@ -114,7 +114,7 @@
     "favoriteCount": 104,
     "retweetCount": 18,
     "replyCount": 5,
-    "viewCount": 39676,
+    "viewCount": 39714,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2053233274760450092",
     "text": "庄不是Bug，庄是这个游戏的底层结构 \n\n一个Token凭什么涨？拉盘需要两样东西：筹码 + 资金。 这两样东西合在一起，叫做定价权。 筹码不够集中，权益不足，就没有人有动力去拉盘。\n\n筹码集中不是阴谋，是拉盘的前提条件。没有庄就没有行情。\n\n你们这班人真的是暴殄天物啊～～～～"
@@ -282,7 +282,7 @@
     "favoriteCount": 80,
     "retweetCount": 17,
     "replyCount": 4,
-    "viewCount": 17928,
+    "viewCount": 17950,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2042193436921720903",
     "text": "如果你实在是很懒，但是又想玩？\n\n至少动动你可爱的小脑袋瓜把：（该时间段）交易量/holder数 （Vol / Holder (OI) ）稍微➗一下….\n\n24小时成交量 ÷ Holder总数 = 每个持有人平均贡献的交易额。\n\n然后再对比一下今天全网的每个地址的交易量\n\n如果一个只有800个Holder的币，24小时成交量200万美金，平均每人2500u——这大概率是少数几个地址在疯狂对倒刷量，或者是机器人在跑。\n\n… \n\nif true 那有人花钱去刷交易量是为了什么？\n\n文章有详细的快速筛查的方法轮 ，自己去看吧 \n\n文章最底部还有彩蛋哦～"
@@ -307,7 +307,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1934,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GxHEUTiaMAA_FJP.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1950556406849184008",
     "text": "接着这个事情再说一下\n\n即使传统的证券市场，也要有足够的“人头户”来满足操盘要求\n\n《繁华》里的“扶奶奶下楼”，值得可不是一个人呢？\n\n庄，从来就不是一个人，而是一个群体；\n操盘，从来就不止于k线，而是一个链条 https://t.co/GSqgRYwusj"
   },
@@ -451,7 +453,9 @@
     "retweetCount": 1,
     "replyCount": 5,
     "viewCount": 2055,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GxLZybIaAAAHrtc.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1950862704744509882",
     "text": "工欲善其事，必先利其器，链上追踪尤其如此\n\n对于那些正在/想要“扒庄”的小伙伴们 - 用“一般人”在用的工具能找到“不一般”的数据和信息是属于小概率事件\n\n不是说不能，而是说比较难\n因为现在的分散工具都基本cover这些常用工具的指标\n\n如果你真的当回事的话，你最起码要有个专业的链上追踪工具，而且还要花时间学怎么用 —— 追踪不是标记，而是connecting the dots \n\n读出这些转账/交易后的信息才是重点\n好了，只能说到这里了"
   },
@@ -522,7 +526,7 @@
     "favoriteCount": 137,
     "retweetCount": 24,
     "replyCount": 5,
-    "viewCount": 22784,
+    "viewCount": 22807,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1975584868831797348",
     "text": "1. 先把代币经济学搞好 - 弄成高控\n2. 开现货 + 永续合约组合\n3. 通过控制现货的价格波动 + 社区消息发布，吸引交易员到永续合约开对手盘\n4. oi持仓到了之后，关门打狗\n5.  重复3，4，直到无人问津"
@@ -547,7 +551,10 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 7954,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFhcJiubQAAjmb3.jpg",
+      "images/pbs_HFhcJi4bQAAEm9o.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2042483756712538331",
     "text": "印证了那句：最懂你的人，不是亲人，甚至不是你自己，而是你的对手，是跟交手多次的老对手\n\n博弈有限\n人性无限 https://t.co/8Zd66MYvHo"
   },
@@ -643,7 +650,9 @@
     "retweetCount": 7,
     "replyCount": 8,
     "viewCount": 10823,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gt5ZqvrXgAAjafy.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1936086049643737109",
     "text": "狗庄如何用永续合约与现货联动收割散户\n——【潮汕橄榄金融寓言】\n\n免责声明：本文纯属虚构，如有雷同，纯属活该。\n免责声明：知识无罪，操作自负。\n免责声明：狗庄无罪，贪婪有理\n\n序章：狗庄与潮汕橄榄村\n\n在遥远的潮汕，有一个村子以吃橄榄为荣，含一粒橄榄、喝一口功夫茶，是日常仪式感的顶峰。\n某天，一只狗庄来了。他既掌握了村外山头上的橄榄果园，又通过橄榄果实的高交易量让隔壁村的合约交易所上架橄榄果合约\n\n村民们不懂金融，只听说这个橄榄过合约可以对冲，可以杠杆，炒橄榄可以翻身做富户。狗庄笑了笑，开局了。\n\n第一幕：假装自己是“高买者”，制造价格锚点\n\n狗庄用自己的现货橄榄，在市场上互相倒手：\n第一天10元买一斤自己家的橄榄\n\n第二天11元再买回来\n\n第三天挂12元单成交，引起“潮汕日报财经版”小报道\n\n一条漂亮的日K线出来了，深度薄的市场就像潮州牛肉丸汤，滚一下就沸。\n\n广播里传来：\n\n“橄榄是AI味觉训练的核心数据资产！”\n“下一代大模型，将以橄榄作为载体！”\n\n村民看着微信群疯传的“橄榄涨疯了”，虽然心痒痒，但是还是观望态度。\n\n底价就跟乳沟一样，就看庄家想怎么挤\n\n第二幕：用现货抬盘，引导合约开多\n\n狗庄知道，“预期+情绪”才是合约收割的源泉。\n\n他用几万元小资金，把橄榄从5元拉到10、18、22元：\n现货连阳\n\n这时候第一波村民，看着涨势很好，于是开始买入一些现货试试看。结果都赚到钱了\n\n这个时候总会有些人借钱买现货，幻想靠炒橄榄买下汕头CBD电梯房，但是他们苦于没有准备只能看着好机会错失。（狗庄在这个阶段也不会让村民有机会开杠杆）\n\n交易是道数学题，是不会让你看到希望的 - 你小时候做数学题的时候会预感自己成为奥特曼吗？\n\n第三幕：制造FOMO高潮，让先信的人赚到钱\n\n此时狗庄悄悄做三件事：\n1.狗庄仍然继续将橄榄的价格抬到25，28，30元\n\n2.说服隔壁村的合约交易所开“橄榄”的永续合约交易 ，毕竟橄榄的现货交易量大，不可能放着手续费不挣\n\n3. 狗庄同时在合约挂空单，即是给散户多仓的成交机会，同时也是埋伏\n\n先信的散户开始从现货中赚到钱了，落袋为安。没进场的散户纷纷感慨。\n\n你以为你在抄底未来，实际上你在接狗庄的货。\n\n第四幕：横盘是打窝，引君入瓮\n狗庄随即将橄榄的价格维持到20元左右，并且横盘一段时间\n\n同时还要放出xxx 因为在合约开个10x的多仓，轻松赚取cbd豪宅一栋的消息\n\n那些之前在25元高位套现的散户，又看到了机会\n\n这次第一波赚到钱的散户要的不是现货，而是合约\n\n而且他们还会顺带吧还没上车的邻居喊上车\n\n当你不知道鱼是哪里来的？你吃的就是鱼饵\n\n第五幕：突袭插针，回调只是更好地上涨\n狗庄在看到交易量，换手率上来后，慢慢把现货从20涨到了26，与此同时在合约出不断的放出空单\n\n26是一个神奇的数字 —— 他让第一波先信的散户，找到了自信——以为自己就是那个幸运儿，那个天选之子\n\n26元只会让他继续加仓，而不是撤离 —— 一夜暴富近在眼前\n\n某个凌晨，狗庄突然用几笔大空单砸穿价格防线：\n\n橄榄从26元瞬间插针到17元，村民的10x合约仓位没有爆炸，亏损了40%，对于村民来说，这只是一种痛感，一直持续加仓的痛感\n\n而狗庄趁机出货也积蓄更大的能量\n\n痛是身体发出的危险信号；但痛，在交易里是一种瘾\n\n第六幕：V型反弹，重建信仰\n狗庄不急，几小时内又把橄榄价格拉回到23元，并让KOL统一发言：\n\n“只是洗盘，主力没走。”\n“潮汕人讲义气，橄榄终将上100元。”\n村民信了。\n\n这种是一种“肯定式”的嘉奖，对那些忠诚散户“犀利眼光”的回敬，“你看看，我就说嘛，橄榄一定会杀回来的” “橄榄会上etf，届时外部资金一定进来的” “你看我2天前推文就分析过了xxxx\"  “橄榄是下一个btc杀手。。。“ \n\n之后呢？狗庄就找隔壁村的defi协议，说我给你一点橄榄，你就让村民们来你这里做交易，每交易100个橄榄，你就给他们1个橄榄作为交易激励，但是产生的手续费要归我所有\n\ndefi协议一听，这好啊，何乐而不为，免费导有用户；村民一听好啊，可以多得橄榄；于是乎，狗庄就让橄榄会在18-22元震荡，虽然村民偶有怨言，但是毕竟亏的人少，还算ok \n\n你的仓位就如同放大镜，会自发地放大任何一个利好\n\n第七幕：制造资金费率狂热，反手吃空头手续费\n狗庄这时已经通过第2-6幕的操作累计了大量的空单，虽然现货也出去了不少，但是大部分的现货还在手上\n\n他做的事很简单：\n首先用第3和5幕赚到的利润，将合约的价格推上来，同时把现货的价格压低，创造出一个期差，就是现货和合约价格之间有个差价，做完之后放一个超厚的maker单子压阵\n\n这样就把资金费率推到+0.2% /每小时\n\n自己握着空单持续收资金费率\n\n这时村民持有的多单就像个血吸虫，满满的让村民留血，但是他们却浑然不知\n\n当然也有聪明的村民意识资金费率的问题 —— 狗庄就会想办法安抚他们，比如把橄榄从村里运到隔壁村，大大方方地让村民知道，村里“没货”啦，在坚持一会儿，橄榄就要涨了啊\n\n温水其实煮不了青蛙，但回本的希望会\n\n第八幕：控制深度，双杀多空\n眼见日常热度下降，村民开始怀疑自己的决定时，甚至有kol带头质疑，交易所决定缩减仓位逐步ADL，狗庄决定出手了\n\n由于村民的仓位被资金费率消耗，所谓的爆仓价格其实与村民当初的爆仓价格已经大不相同了\n\n首先先把之前压舱的maker order撤出，这时候的order book就是平原；之后开始砸现货，但是狗庄不会一马平川，他会分阶段，因为要时刻看着交易所的穿仓保证金（不能让交易所亏欠是底线）以及迅速提现——以防被交易所冻结资金，\n\n猎杀时刻虽然分阶段的，但是开弓没有回头箭，随着现货越砸越多，合约这里也响起此起彼伏的爆仓声，布置n天的空仓终于拿到了结果\n\n分阶段猎杀并不是因为仁慈，而是怕动静太大打扰到赌场老板\n\n第九幕：撕逼大战\n橄榄的狗庄会把怒火迁怒于交易所、defi、项目、隔壁村、七大姑八大姨、隔壁村的小黄等等\n\n完\n\n尾声：一颗橄榄的命运\n\n后来，村里有个小孩问爷爷：\n\n“爷爷，为什么我们家以前很有钱，现在只剩下一个账号密码？”\n\n爷爷叹了口气，抬头看着天上的云，说：\n\n“因为我们把该含在嘴里的橄榄，放进了合约里。”\n\n那小孩不太懂，但他记住了一句话：\n\n“真正的风险，不在价格涨跌，而在你连自己在玩什么都不知道。”\n\n再后来，潮汕村出了本新书，火遍大江南北，书名就叫：\n\n《我炒的是橄榄，赔的是人生》\n\n灵感和形式来自：dov的芒果寓言故事https://t.co/6EyxFdRMC1"
   },
@@ -667,7 +676,10 @@
     "retweetCount": 1,
     "replyCount": 1,
     "viewCount": 12451,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtffzBeaAAAXjaN.jpg",
+      "images/pbs_GtffzBabIAAoeCt.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1934260641117917370",
     "text": "凭什么觉得你能安安稳稳地撸毛？  - 你以为你交的是磨损费，实际是人家要的是你的本金\n\n事情经过大概是：\nkoge 和zkj的大户们一起把流动性做大，方便大家来刷… 符合alpha的主旋律\n\n为什么要一起做大呢？ 因为 $zkj 是能出货的… $zkj 的合约有大量的oi ，而 $koge 除了bnb chain的声量就是光杆司令\n\n所以大家做了个局 ： $koge 和 $zkj 做了个交易对 （因为router会自动询价路径）\n\n因为apy超高，加上大户们的鼓吹，所以这个池子的流动性也水涨船高. （alpha新规的宣传可能也有点影响？）\n\n与此同时，大户们也在cex逐步建立 $zkj 的空仓\n\n好玩的地方来了- 时机差不多了，大户首先把 lp撤出，并把 $koge 换成 $zkj ，之后再吧 $zkj 换成u\n\n这么一套操作下来， $koge 和 $zkj 现货价格暴跌，对 $zkj 的合约的多仓用户进行收割\n\n虽然不是100%准确，但估计也差不太远q\n\n图是盗 @SEFATUBA3 的 大家看个意思就行"
   },
@@ -837,10 +849,38 @@
     "viewCount": 10564,
     "local_images": [
       "images/2058867514088812772_0.jpg",
-      "images/2058867514088812772_1.jpg"
+      "images/2058867514088812772_1.jpg",
+      "images/pbs_HJKQ9PSbEAAUVAX.jpg",
+      "images/pbs_HJKQ9PYb0AEMl22.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2058867514088812772",
     "text": "一刷推，都在说 $sive  涨爆了…\n\n真的是叙事打开了？要双上市？才不是，人家的AI相关pe到了230x…\n\n今天这轮暴涨我盲猜是因为逼空，有点类似 gamestop当年（不过这次不是期权，而是现货卖空） 有博主说是2sigma开的大仓位，我没去查证，但即使不是它，也是其他人\n\n如果要类比币圈的资产， $myx $coai $rave 那可太多了… 你可以理解就是“机制”造成的 ，空头燃料\n\n长期不好说（我也不懂技术原理）但短期就是博弈之源（多空较量）驱动的，到哪儿都一样\n\n这不就到了我们的舒适区啦？ 🤣🤣\n这玩意儿有了资金费率只会更high\n\n@Binance @okx @bitget @MEXC - 别看了啊，赶紧的"
+  },
+  {
+    "id": "2116765720210227306",
+    "date": "2026-11-01 05:34",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "IRYS复盘：韩系盘口的操盘艺术",
+    "favoriteCount": 43,
+    "retweetCount": 3,
+    "replyCount": 5,
+    "viewCount": 9835,
+    "local_images": [
+      "images/pbs_HWBCIaiacAAydCH.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2116765720210227306",
+    "text": "好像有点晚了，主要是因为这几天一直在找Upbit的数据 🤣 \n\n今天给大家带来 irys:native 这个币的复盘 - 也算是近期一个比较出彩的盘子\n\n利用了韩所现货和合约的时间差，打了一个漂亮的组合拳\n\n好的操盘手知道当退则退，激流勇进，IRYS很好的诠释了这种盘感，在36秒内完成属于自己的华尔兹 （当然还有现货）\n\n想知道他们是怎么做到的？\n《IRYS暴涨暴跌复盘——低位累仓与高位退出的操盘艺术》\n\n全文在substack： \nhttps://t.co/se7cEyKyxH"
   },
   {
     "id": "2044023709795791029",
@@ -861,7 +901,7 @@
     "favoriteCount": 92,
     "retweetCount": 15,
     "replyCount": 6,
-    "viewCount": 27888,
+    "viewCount": 27989,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2044023709795791029",
     "text": "今天看到很多人在讨论 $rave 的庄 （打成这样就不是一个人/一个群体了）\n\n看完这篇文之后呢？\n\n好，你花了时间，确认了有庄，还在xxx阶段。然后呢？换一个？再换一个还是有庄。因为——\n\n庄不是Bug，庄是这个游戏的底层结构\n\n一个Token凭什么涨？拉盘需要两样东西：筹码 + 资金。 \n这两样东西合在一起，叫做定价权。 \n\n筹码不够集中，权益不足，就没有人有动力去拉盘。\n筹码集中不是阴谋，是拉盘的前提条件。没有庄就没有行情。\n\n庄在用什么赢你\n定价权只是入场券。真正让庄稳赢的，是他们做交易的方式和你完全不同。你在凭感觉，庄在用体系。\n\n庄的成本意识： 计算拉盘出货的收益，EV为正就做。散户凭截图冲。\n\n庄的概率思维： 持续修正概率和仓位。散户反复押注。\n\n庄对心理的利用： 制造FOMO、利用沉没成本让你死扛。\n\n最重要的是：你的底牌看得清清楚楚的… 何必呢？\n\n还不如到 https://t.co/HJByC2ahKH 碰碰运气"
@@ -910,7 +950,12 @@
     "retweetCount": 2,
     "replyCount": 19,
     "viewCount": 16818,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GqhK6-WXIAAnN4X.jpg",
+      "images/pbs_GqhM7iTWYAASWf6.jpg",
+      "images/pbs_GqhNSkIbcAQZ1-8.jpg",
+      "images/pbs_GqhN8qybcAQT3as.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1920876161678356596",
     "text": "最近写的东西越来越没有人看了，所以就没什么动力了🤣\n\n文接上文\n先列几个数据：\n1. 从 https://t.co/PHfjjALJbH 的数据来看， $sign 目前的流通量为1.2b (12亿） （12%），然后大部分流通的都在sign的deployer里面（holder list 5），占了9.7%\n\n2. 剩下的2.3%都分布在交易所，其中binance占了接近1.2%（120m左右）在bn挂在盘面上的token数是 14m左右\n\n3. 从转账记录的看，bn对大额的转账都会有延迟/监控，大额资金来进入应该不是很容易，且频率不高（如图显示，应该是mm的调资转账，八卦一句，gate上的价格偏低啊）\n\n4. 今天bn上 $sign 的活期存款利率已经达到年化 42% （bybit是30%） ，然后sign 的合约费率依然是正的，而且是一小时收取一次\n\n5. 链上行为基本 = 0 ， 开盘至今1500+转账记录\n\n6. 从交易所的现货/合约盘口也收得很近，基本没有套路空间。\n\n以上基本可以排除以下原因的借币需求：\n链上/协议的超额收益；跨所所套利；资金费率套利；\n\n从交易挂单来看，bn盘面只有14m+ token 的挂单 - 空间很大\n我们假设大部分的用户都会把闲置的币都放进去earn的话，而earn的收入来源自借贷 - （并且earn最近更新了条款，并不是用户解质押就能获得币，得看当时候的市场借贷情况）\n\n所以，我大胆猜测：\n有人盯上了 $sign 的基本盘，想通过大量借贷来进一步减少市场的流通量 ，至于要干什么？我也不知道？\n\n我此刻只能手动 @thecryptoskanda @0xcryptowizard @LeotheHorseman @broleon 几位老师来分析一下 🤣 \n 🤣"
   },
@@ -963,6 +1008,30 @@
     "text": "我们遗憾地通知大家，韩国的 DAXA 对PUNDIAI 最近发生的安全事件提出了一些担忧（该事件源于 ERC1967Proxy 合约的漏洞，目前已经影响了多个业内项目）\n\n根据 DAXA 的相关要求，目前其成员（即韩国的中心化交易所）无法提供 #PUNDIAI 的交易服务\n\n在事件发生后，我们第一时间修复了相关漏洞，完成了系统升级，并聘请了第三方安全审计机构进行了全面审计。同时，我们已成功追回超过 70% 的被盗资金。此外，我们已承担全部责任，为所有受影响用户及链上流动性提供者进行了全额赔付。\n\n尽管我们做出了积极应对，但 DAXA 表示我们的整改方案在某些方面仍未完全达到其预期。我们对此表示理解和尊重，也将继续努力改进，并与DAXA积极沟通，争取尽早实现重新上线。\n\n另外也欢迎大家持续关注Datapump 产品，新的 #datafi 范式，也会持续给大家带来惊喜\n\n套一句老话，塞翁失马焉知非福\n老兵就是要有把危机变为转机的能力"
   },
   {
+    "id": "2128068818501341394",
+    "date": "2026-12-02 10:08",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 76,
+    "dryScore": 76,
+    "shortNote": "EVAA三天14倍的操盘复盘",
+    "favoriteCount": 32,
+    "retweetCount": 6,
+    "replyCount": 5,
+    "viewCount": 23635,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2128068818501341394",
+    "text": "本周substack 给大家带来一篇新文章：   evaa-protocol:native 是怎么把做到3天14倍的操盘神话\n\n能做到这一点，除了市场环境外，就是要感谢前仆后继的“空头”们 ，是你们一路的真金白银的支持，让 $evva 走到了今天 - os：交易什么不好，为什么非要搞这个标的呢？ 哎～ \n\n另外， $evva 也算是最近操盘中比较有新意的团队，知道了什么叫且战且退 （也符合市场对新庄币的打法） ，也算是对交易所风控手段的一种无声抵抗？！反正能把钱放进口袋的就是好汉\n\n什么？你想知道他们是怎么操盘的？ 全网首发操盘解析～ \n\nsubstack 传送门： https://t.co/yETLsEikie"
+  },
+  {
     "id": "2099502998724710700",
     "date": "2026-09-14 14:18",
     "volumeId": "vol-2",
@@ -981,10 +1050,12 @@
     "favoriteCount": 69,
     "retweetCount": 4,
     "replyCount": 4,
-    "viewCount": 30908,
+    "viewCount": 31217,
     "local_images": [
       "images/2099502998724710700_0.jpg",
-      "images/2099502998724710700_1.jpg"
+      "images/2099502998724710700_1.jpg",
+      "images/pbs_HSLqsgibgAA_nxg.jpg",
+      "images/pbs_HSLrOsAaAAAoz8H.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2099502998724710700",
     "text": "时不时就会被小伙伴问我，做妖币需要花多少钱？能套多少钱？ 这不，前两天又有小伙伴问到 ethereum:0x6033f7f88332b8db6ad452b7c6d5bb643990ae3f 这个盘需要多少钱？赚了多少钱？ \n\n是的，各位猜到了，我要给各位开开眼了\n—— 这应该是ct史上第一个将这个手法一步步拆开来详解的文章\n\n到底9月12日的那17分钟发生了什么？点火/脉冲花了多少钱？有多少人爆仓？是怎么做到的？ 为什么说这6秒是一念天堂，一念地狱？\n\n完整版会发在substack上，大家赶紧订阅 + 关注起来吧～ https://substack.com/@agintender \n\n《合约镰刀侦缉档案：火花、残刃与向日葵》 \n\n🤣 🤣 🤣 明天又是某个大交易所睡不着的一天了"
@@ -1036,6 +1107,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1911619157877219822",
     "text": "这件事情说起来其实大家都有锅 —— 一言以蔽之，就是几个做市商和项目方之间沟通不畅（或者说内斗？）导致的\n\n导火索是这个公告：https://t.co/uMbftD0YXK \n$om 的供应链直接翻倍了\n\n然后几个（主/被动做市商）对于这个新增token部分没谈拢，原来只是一方不爽的，所以在几天前把好几亿美金的币转入ok/bn吓吓大家，然后不知道是怎么一回事，有一个非bn的交易所调整了仓位限制和强平线，因为其他所的order book很浅，所以昨天就引发了连锁反应\n\n详细的我开完会写一个"
+  },
+  {
+    "id": "2133486605373681865",
+    "date": "2026-12-17 08:56",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 73,
+    "dryScore": 73,
+    "shortNote": "Zcash成神之路的七个阶段",
+    "favoriteCount": 31,
+    "retweetCount": 9,
+    "replyCount": 5,
+    "viewCount": 15379,
+    "local_images": [
+      "images/pbs_HZuqu3WbMAAWbro.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2133486605373681865",
+    "text": "《从185美元飙到1,698美元，这局“老外牌局”到底是怎么做出来的？》 \n\n诸位久等了～ zcash:native 在2620年最全的成神之路汇总终于发出来了～ \n\n尤其是写给空军们？你们想知道你们为什么会倒下吗？那这篇文，你要好好看一看～ \n\n我把这段路程分成了7个阶段 （大部分人大概是亏在第3和第4阶段） - 想知道你到底是倒在哪里的？\n\n全文8000字，带你从k线，盘口，流动性深度，oi，链上转账和etf 盘点这部号称老树开花的奇景\n\n正文：\nhttps://t.co/132sH7etuh"
   },
   {
     "id": "1943166695209865571",
@@ -1125,10 +1222,10 @@
     "qualityScore": 70,
     "dryScore": 70,
     "shortNote": "MYX多空对决复盘",
-    "favoriteCount": 130,
+    "favoriteCount": 131,
     "retweetCount": 30,
     "replyCount": 5,
-    "viewCount": 31206,
+    "viewCount": 31227,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1965305844033355925",
     "text": "其实 $myx 这个盘子找了好久的空仓对手盘（也可以是多仓），终于在拉到4u的时候，oi激增— 就是有人愿意做对手盘\n\n之后的事情大家都知道了 一路到14u\n\n多看数据，但不依赖数据"
@@ -1254,6 +1351,81 @@
     "text": "现在的 $rave 就有点像石头剪刀布的游戏\n赢了给你100u，输了你给我10u就行\n\n但是规则是：你先出，我后出\n\n你细品是不是这样\n你的想法：哎啊，它迟早要跌，我就拿10u去试试看，万一赢了就有100u\n\n大户：行，我先看看你赌哪个方向？再看看我手里的牌… https://t.co/0uKuabYEJv"
   },
   {
+    "id": "2131555260254875878",
+    "date": "2026-12-12 01:02",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 67,
+    "dryScore": 67,
+    "shortNote": "拆解诡异的链上操盘循环",
+    "favoriteCount": 55,
+    "retweetCount": 2,
+    "replyCount": 11,
+    "viewCount": 47033,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2131555260254875878",
+    "text": "哈哈哈 ethereum:0x3a63de3572c69a1307ff08394f3ee7702c16d25d 这个盘我是真的没看懂… 出资方难道是无限子弹吗，还是黑灰资吗？\n\n感觉就是一个循环：\n操盘- 资金被冻 - 再开一个新账户 - 再操盘 - 再被冻 - 再开一个新账户 - 如此反复\n\n而且打法还如此单一\n\n被冻的资金 > 操盘所得，你是在为交易所打工吗？ \n\n我甚至都在猜测，最后会不会来个“被黑”的消息来完成最后一舞"
+  },
+  {
+    "id": "2129104689597948410",
+    "date": "2026-12-05 06:44",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 67,
+    "dryScore": 67,
+    "shortNote": "BTW神盘的操盘手法拆解",
+    "favoriteCount": 21,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 7659,
+    "local_images": [
+      "images/pbs_HYwYxZRaUAAEK6-.jpg",
+      "images/pbs_HYwZOAMbEAAeaPc.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2129104689597948410",
+    "text": "你们知道在这个哀嚎不断，尸横遍野的时刻，有哪一个币还在创新高吗？ \n\n🤣 也是BT开头的，但是不是BTC，而是 $btw \n\n算是一个近期一个神盘 - 没有什么花里胡哨的技巧，全是钱堆出来的 - 你能想象一个上百亿fdv的项目的盘口，+/- 1% 只有80k ？ \n\n之前substack发过他们的操盘手法，有兴趣的自己去看看吧：\nhttps://t.co/MQYZKE7PPZ"
+  },
+  {
+    "id": "2132329051134308784",
+    "date": "2026-12-14 04:17",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "",
+    "favoriteCount": 82,
+    "retweetCount": 8,
+    "replyCount": 8,
+    "viewCount": 12532,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2132329051134308784",
+    "text": "最近认真在看FTX和Alameda的操盘手法，觉得现在小币/妖币的操盘手法真的就是小巫见大巫\n\n纯靠财技，以点破面 - 数值全加在k线和oi上了，纯纯的竭泽而渔之法\n\n想要进步的mm，别再去看 $btw $rave ，去看下 $serum $sol ….. 是怎么弄的\n\n钱不只是用来垒oi 还能用来做其他的事情，收益更高\n\n盘面之外，人性之下 - 才是关键"
+  },
+  {
     "id": "2043613410169102703",
     "date": "2026-04-13 08:53",
     "volumeId": "vol-2",
@@ -1273,7 +1445,11 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 7007,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFxeGeRaMAA5xHp.jpg",
+      "images/pbs_HFxeGeLaQAA6FkH.jpg",
+      "images/pbs_HFxeGeJbkAAk04c.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2043613410169102703",
     "text": "给大家用段子翻译一下：\n\n1. 孙哥的币估计还被冻着，这跟当时签的投资合约写的不一样啊。。。\n\n2. 谁能想到号称要去中心化革命的world liberty居然是个中心化的主，都不是多签而是一个eoa就能冻结，说好的理想呢？说好的诗和远方呢？\n\n3. 孙哥虽然这波亏大了，但是孙哥不傻，知道有谁能惹，有谁不能惹 - 大概率这个做冻币决定的人不是孙哥忌惮的人\n\n4. 至于是谁呢？我也不知道\n话说官网居然把team都拿下来了。。也是够狠的\n\n5. 这世界既残酷也温柔"
   },
@@ -1300,6 +1476,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2005070533084463483",
     "text": "@_FORAB 不是因为价格跌，导致被Daxa列入调查、观察名单的\n\n因是 $flow 网络出现安全事故\n果是 交易所暂停重提，进入调查\n\n然后才暴跌"
+  },
+  {
+    "id": "2132866703260524716",
+    "date": "2026-12-15 15:53",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 64,
+    "dryScore": 64,
+    "shortNote": "Zcash操盘之路与东西方博弈",
+    "favoriteCount": 43,
+    "retweetCount": 0,
+    "replyCount": 5,
+    "viewCount": 13189,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2132866703260524716",
+    "text": "最近花了点时间研究了 2026年 zcash:native 的进（操）化（盘）之路\n\n是怎么从西方的喊单，到抗量子先锋\n\n比较有意思的是在研究过程中，发现道西方的舆论主力是 DCG，东方这里居然出现了 @thankUcrypto 的身影 🤣\n\n这几天发出来，可以期待一波哈"
   },
   {
     "id": "2065491499471528308",
@@ -1398,6 +1598,30 @@
     "text": "2️⃣ Stake LP Tokens:\n\nStake those LP tokens to participate in PoL and secure the network.\nEarn block rewards in $BERA while still receiving a share of transaction fees and farming yield from the liquidity pool."
   },
   {
+    "id": "2116893847381012848",
+    "date": "2026-11-01 14:03",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "BTW这个局当事人如何破之",
+    "favoriteCount": 17,
+    "retweetCount": 1,
+    "replyCount": 7,
+    "viewCount": 19048,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2116893847381012848",
+    "text": "哈哈哈 ethereum:0x3a63de3572c69a1307ff08394f3ee7702c16d25d 确实是一个很神奇的盘\n在它涨到2u的时候，我真的是不太看得懂他们要干什么 - 越过山丘，才发现无人接单了\n\n一个前有风控，后无来者的局，且看当事人如何破之·\n\n想看的人多的话，我再写一个"
+  },
+  {
     "id": "1971777922953629706",
     "date": "2025-09-27 03:24",
     "volumeId": "vol-2",
@@ -1446,6 +1670,54 @@
     "text": "@virtuals_io 和 @believeapp 这几天应该会出现好几个捡钱的机会 ，刚开始的数额都不大，但是要能拿住\n\n$pnut 和 $sign 都涨的不错\n\n刚才看 bn的活期利率又有个不错的标的 也是在缓慢吸筹中"
   },
   {
+    "id": "1965303114996871218",
+    "date": "2025-09-09 06:35",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "MYX案例：Alpha与Perp组合",
+    "favoriteCount": 125,
+    "retweetCount": 29,
+    "replyCount": 15,
+    "viewCount": 33872,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/1965303114996871218",
+    "text": "如果你还在奇怪 $myx 这个币是怎么一回事？\n\n又或者你对 @_FORAB 之前说的，为什么现在的新项目都想要alpha + perp的组合\n\n建议你花15分钟看下以下的长文\n\nps：虽然没什么流量，但这篇文章对于新手真的（在我眼里）很有帮助"
+  },
+  {
+    "id": "2131339984863187317",
+    "date": "2026-12-11 10:47",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "BTW合约操盘的账本复盘",
+    "favoriteCount": 20,
+    "retweetCount": 2,
+    "replyCount": 3,
+    "viewCount": 6782,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2131339984863187317",
+    "text": "果然 ethereum:0x3a63de3572c69a1307ff08394f3ee7702c16d25d 又双叒新高啦～ 🤣 \n\n那你们知道 ethereum:0x3a63de3572c69a1307ff08394f3ee7702c16d25d 的操盘方式吗？ \n\n之前写过：《BTW 合约操盘复盘：一笔 1.86 亿枚持仓的 54 天出清账本》 \nhttps://t.co/x9TLjAJ2Hc"
+  },
+  {
     "id": "2091737058415128743",
     "date": "2026-08-24 03:59",
     "volumeId": "vol-2",
@@ -1489,7 +1761,11 @@
     "retweetCount": 1,
     "replyCount": 12,
     "viewCount": 14202,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFS_tFXaAAAupGH.png",
+      "images/pbs_HFTAk70bkAAETWw.png",
+      "images/pbs_HFTBCABbsAA61-I.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2041470395614982332",
     "text": "我就奇怪，怎么notifications这么多，一看，感觉要被骂惨了。。不能再这么抽象了\n\n反正上个帖大概是我说 $freedomofmoney 这个meme筹码很集中，左手导右手 top10占了50%之类  -然后就被网友喷\n\n我一瞬间就傻了。。 这咋回事呢。。结果一问之下原来大家都看的是gmgn的数据。。。。 我去～  （当然这也是我的问题）\n\n都2026年，玩meme还有看gmgn这种工具的免费公开信息玩的吗？！你们认真的吗？！你们这样真的能赚到钱吗？\n\n我随便给你看个图，你自己感受一下吧 唉。。\n\n要不然还是来 https://t.co/HJByC2ahKH 玩吧  - 能随时买多，卖空。。筹码结构还清楚透明\n\n应该就是这两天，发个真·透明·好玩的"
   },
@@ -1633,9 +1909,59 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 1151,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GrjDTwGboAQksWT.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1925503594608173513",
     "text": "应该是oracle接口或者池子的接口出错了\n$sca @Scallop_io 这市值直接上天了 😄\n\n赶紧修一下吧 \n@CetusProtocol \n@BinanceWallet https://t.co/4F0UOefYwg"
+  },
+  {
+    "id": "2112891439915171974",
+    "date": "2026-10-21 12:59",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "妖币控筹与合约上线的节奏",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2871,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2112891439915171974",
+    "text": "好久没看到这么强势的散筹码+上美韩所，还能在300m的…\n\n所以今天是先把现货的指数价格场所都搞定\n\n明天就是binance perp了吧？"
+  },
+  {
+    "id": "2120377625566917031",
+    "date": "2026-11-11 04:46",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "Solana项目方控盘与发币博弈",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1807,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2120377625566917031",
+    "text": "话说11月22日 solana:6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN 还组织了一个token holder的聚会 \n\n如果他们机灵的话，这个时候就要搞点动作了 （网传要再发一个币？！ 不知真假）\n\n毕竟到了明年，就真的不好弄了"
   },
   {
     "id": "1928852796666765663",
@@ -1707,7 +2033,9 @@
     "viewCount": 21185,
     "local_images": [
       "images/2099798256251445362_0.jpg",
-      "images/2099798256251445362_1.jpg"
+      "images/2099798256251445362_1.jpg",
+      "images/pbs_HSP4y7BbMAAAWUS.jpg",
+      "images/pbs_HSP7AeRbwAAJZx5.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2099798256251445362",
     "text": "你觉得需要多少钱来做到20倍？\n\n全网第一篇的合约镰刀复盘指南终于来了  - 这篇文告诉你，庄家是怎么利用你的不相信、不甘心和贪心来收割你的保证金\n\n《合约镰刀收割档案（一）：LSK 四天 20 倍花了多少钱？赚了多少钱？》 \n\n有兴趣的小伙伴，substack见啦～ \nhttps://agintender.substack.com/p/lsk-20?r=8gs9xi&utm_campaign=post-expanded-share&utm_medium=web https://x.com/agintender/status/2099502998724710700"
@@ -1759,7 +2087,8 @@
     "local_images": [
       "images/2047912408124141835_0.jpg",
       "images/2047912408124141835_1.jpg",
-      "images/2047912408124141835_2.jpg"
+      "images/2047912408124141835_2.jpg",
+      "images/pbs_HGulelzaoAEsTg0.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2047912408124141835",
     "text": "今天说一个政治不正确的话\n\n最近有好几个妖币横行 $rave ，市场上有好多传闻，什么交易所与做市商勾结，资金费率被武器化 ，合约机制是收割散户的帮凶等等….\n\n我甚至还在香港大会听到某议员提议要调查交易所的…. \n\n其实不管是资金费率，标记价格，本质上都是工具；就好像水果刀🔪，你切水果的时候就是工具，你拿来伤人的时候就是武器\n\n这些妖币的操纵本质上就不是合约机制的锅，罪为祸首其实是畸形的high fdv low float低流通的数据盘\n\n是代币结构导致的，合约机制就是运行规则 - 给你流通盘0.1%，谁来操做都一样\n\n如果你认真看这篇文，你就会知道交易所比谁都更怕这种妖币，也花了多少钱精力和时间一步步走成这部爆仓血泪史\n\n其实有些交易所本可以赚更多的"
@@ -1783,7 +2112,7 @@
     "favoriteCount": 60,
     "retweetCount": 6,
     "replyCount": 27,
-    "viewCount": 6947,
+    "viewCount": 7009,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2084843447022932158",
     "text": "怎么说呢？ 很多散户觉得所谓的指标，比如链上转账记录，oi，交易频率，价格支撑，聪明钱地址，平仓线，杠杆率等等…\n\n其实有些时候都是庄家故意“做”或者“留”下来的 - 》很多人可能不知道其实很多币从交易所a转账到交易所b其实完全可以不走链上吧？ 在钱包a的资产可以不需要转移也可以完成资产的所有权转移？\n\n就这么说吧，你知道这个是被监控的，是透明的，那庄家有可能不知道吗？事以密成这个道理，难道只有少数人知道？ 肯定不是嘛…\n\n都2620年，币圈发展到今天已经是金融基础设施的一部分… 除了trader，还有n多类型的机构，mm，otc，brokerage 等等\n\n怎么玩meme的时候有阴谋集团，到了cex就没有了嘛？ 不可能啊\n\n操作指标吸引流动性就跟在社区里发鸡蛋的套路是一样的 ，攫取你的注意力，再用你对机制的“误解”来实现收割\n\n你说机制不公平？有没有可能是机制就在哪儿，而你想当然地忽略了\n\n赔了钱，哭爹骂娘是正常的 - 但你说这个机制不公平，这就有点强人所难了，人家只是合理地在用你的知识盲区\n\n我为什么一直让大家不要碰，不要碰 -（我写这类东西都多少篇了） 甚至对一些觉得自己能抓住“妖币”的指标和产品嗤之以鼻，就是因为这tm都是智商税\n\n妖币是一个系统，不是一个指标 - 工具多到超乎你的想象，从舆论到交易，到退出到账号，从链上到cex，真的是太多了..\n\n实践当中，散户看到的就是冰山一角角而已… \n\n哎，再写下去我又要被公关了，先这样吧，我尽力了"
@@ -1857,10 +2186,35 @@
     "replyCount": 2,
     "viewCount": 3023,
     "local_images": [
-      "images/2100589029775589620_0.jpg"
+      "images/2100589029775589620_0.jpg",
+      "images/pbs_HSbKAgMbkAArXyq.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2100589029775589620",
     "text": "不是， 怎么还有人往 ethereum:0x6033f7f88332b8db6ad452b7c6d5bb643990ae3f 这个坑里跳啊。。。 \n我去，，， \n\n虽然文章很长，但值得你花时间来看\n\n这个操盘的经过让你知道你在庄家面前的无奈和渺小 - 然后你们不要相信有什么AI agent，分析框架可以帮你预测什么是顶，什么是底。。 你还不如相信我是秦始皇呢\n\n那你说你怎么说，这就是陷阱呢？ 你自己看现货-永续的价差，连续4天现货的价格 > 永续，为什么呢？\n\n是做慈善吗？"
+  },
+  {
+    "id": "2128157293351202865",
+    "date": "2026-12-02 16:00",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-05",
+    "topicCode": "2.1",
+    "topicTitle": "妖币控筹、多空比收割与庄家识别",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "别碰妖币EVAA的期现双杀",
+    "favoriteCount": 24,
+    "retweetCount": 3,
+    "replyCount": 1,
+    "viewCount": 10053,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2128157293351202865",
+    "text": "不是啊。。 各位。。 我发这篇文，是告诉大家。。 你别碰妖币，别碰 evaa-protocol:native 啊。。\n\n现在的局属于是期现双杀。。以前是你还能够买个现货蹲涨幅。。毕竟没有杠杆，没有资金费率。。\n\n但现在不是了。。你要多少现货有多少现货。。合约除了出货+顶住流动性，还能。。\n\n有兴趣的小伙伴，全文在下面，没兴趣的小伙伴 - 就记得别碰就行：\nhttps://t.co/yETLsEikie"
   },
   {
     "id": "1917130888540000463",
@@ -1929,7 +2283,7 @@
     "favoriteCount": 110,
     "retweetCount": 26,
     "replyCount": 7,
-    "viewCount": 33352,
+    "viewCount": 33364,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1977964605289963658",
     "text": "就近期的几个“神币” $coai $aia $skyai 我就不长篇大论论述了逻辑和背后的机理了\n\n大家看下 $myx 的这篇也差不多\n\n还是那句，建议你看看，不建议你参与"
@@ -2513,6 +2867,30 @@
     "text": "Pre tge项目的kaito使用前说明书\n\n先说结论：kaito 就是美甲店，不是整容医院；只能景上添花，不能改头换面\n\n如果你觉得kaito是所谓的Infofi / AI算法，那你可以划走了. 都2025年，您就别看叙事了，要看谁在付费？谁在赚钱？\n\n一言以蔽之，kaito现阶段就是一个基于x/twitter的media buy的（写手和流量）分发平台，且从支付手段上支持项目token的期权\n\n一般来说，项目需要宣发需要找各种agency去找写手（编辑/记者/kol），然后有了内容需要去找类似prnewswire的平台或者kol自己的渠道（twitter/YouTube）发布并传播相应的内容；然后这些agency再汇总成一个报告告诉金主爸爸们，效果如何如何，触达了多少人等等\n\n这里面有一个最大的坑就在于，impression/触达人群是一个非常模糊的指标，甚至好多博主和kol矩阵都有刷量的习惯，水太深，外行人就只能看热闹\n\nkaito的核心就在于开创了一个“按效果付费”的kol media buy+x渠道众包模式（类似adsense），让项目方能有一把相对公平的“尺”去衡量该博主和推文的推广效果，并为此付费\n\n项目方付费——》 kaito发布任务——》kol接单——〉kaito通过算法审核/衡量价值 ——》 打币给kol们\n\n还有一个事情就是好多agency都会要求项目方直接支付u，或者50%u 50%代币，且该代币附带一个option，kaito也让项目方以代币期权的方式发放酬劳，一定程度上也缓解项目方的资金压力+ kol们have skin in the game\n\n如果\n1.你不差钱（kaito的设置费用不便宜），甚至想展示自己有钱的\n2.计划在x上宣发项目\n3.又没有什么识别kol的经验的话，\n4.又不想找agency的话\n5.有成熟的内容团队\n\n那可能kaito是一个相对保险的路径，而且还能蹭上kaito自带的流量光环（因为好多接商单的博主都盯着呢，就像是一群骑手盯着饿了么的订单推送）\n\n但是如果你说用kaito能上大所？能获得关注度？ ——还真不一定，你看过上了美团外卖推荐榜的商家就大赚的吗？\n\nkaito只是一个基于x的kol众包的media buy渠道 - 它不改变本质，只是换了橱窗\n\nkaito 就是美甲店，不是整容医院；只能景上添花，不能改头换面\n\n再想想"
   },
   {
+    "id": "2112862087232000080",
+    "date": "2026-10-21 11:02",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-06",
+    "topicCode": "2.2",
+    "topicTitle": "做市商协议、上币权与 TGE 镰刀进化",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 84,
+    "dryScore": 84,
+    "shortNote": "对比币安与OKX的上币逻辑",
+    "favoriteCount": 32,
+    "retweetCount": 0,
+    "replyCount": 30,
+    "viewCount": 5957,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2112862087232000080",
+    "text": "接着这个话题，新币合约的关隘不只是在能赚多少，而是在于做恶的成本有多高，而这个成本要能体现在机制上，第三方控制上\n\n在这一点上，你就可以看到 @binance @okx 最近对于新币合约的上币思路是不同的\n\nokx明显对meme是比较不感冒的，但是又不能不上市场上的新玩意儿，所以可选样本有限；所以okx更多的是卡这个tge项目是不是真实存在的？有没有法律意见书 等等的“性质和当事人合规” - 所以也就有了day1 perp\n\n在这个前提下，tge新项目的合约就会偏向“身份合规”，有点类似传统的注册制度，就你符合标准+缴纳费用，你就该上；但是机制/指数价格来源等就没办法要求这么多，或者说交给市场去选择\n\nbinance 属于是对类型百无禁忌，可选范围大，对项目的性质/资质/类型相对不那么紧，但是对于数值/机制的要求就比较严格，就有点像是审核制，不告诉你具体的标准，要观察你的表现再来blablabla\n\n所以上了meme就是不“合规”吗？ 明显不是的….\n\n你会发现道，只是审核的方式和重点不同而已\n\n至于优劣？就见仁见智了\n\n那你说最近有什么新tge的币符合这些条件的？ 还真有哈～"
+  },
+  {
     "id": "1946434268047265807",
     "date": "2025-07-19 04:57",
     "volumeId": "vol-2",
@@ -2561,6 +2939,30 @@
     "text": "看大家对这个话题还蛮活跃的，我再展开说一点\n\n1. 本质上是商业模式决定bd策略，除了一线/1.5线大所外，大部分的所的手续费收入都不够养活团队，或者激励团队\n\n2. 对于这些交易所，他们就需要不断地上新项目，其中最有效的激励措施就是“业务佣金”即你签下一个单子得多少钱（再配合末位淘汰），这类型的交易所就会有很多bd（比如lxxxx，bxxxx)所以你就在各种场合看到他们的身影\n\n3.对于1/1.5线的大所，已经过了温饱线了，更看重声誉和合规，不要因为走错一步把会下金蛋的母鸡杀了\n\n4.离岸的1/1.5线大所，相对来说就比较野一点，花样比较多\n\n5.再说一点，在美国合规的框架下，上币本质上是个中立的上市新闻，不应该在上币之时给任何一方输送利益（包括交易所代币的holder）\n\n6.先说道这里，大家感兴趣的话，我有空再多说一些"
   },
   {
+    "id": "2108394122667254139",
+    "date": "2026-10-09 03:08",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-06",
+    "topicCode": "2.2",
+    "topicTitle": "做市商协议、上币权与 TGE 镰刀进化",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 81,
+    "dryScore": 81,
+    "shortNote": "回购导向的商业模式风险",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2708,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2108394122667254139",
+    "text": "强制性地回购成为了“营销费用”，作用嘛？只是创造了退出条件 \n\n讨论至此，我担心的就不只是钱怎么分，而是整个项目的经营目标会不会被改变：让代币更好卖，更有流动性，逐渐变成比让业务发展更优先的事。对于那些把高回购当成主要卖点、又没有把再投资和风险储备交代清楚的协议，我更倾向于把它们理解为一种以卖代币为导向的商业模式。\n\n当一个协议承诺把大部分收入拿去回购，它向二级市场提供了一个容易理解的购买理由：平台每天赚钱，每天买币，供应不断减少。买家因此可能更愿意接手，交易热度又带来价格讨论、社交传播和更多注意力。\n\n项目获得了一条围绕代币运转的获客路径。从商业效果看，回购支出也承担了营销费用的功能：它既制造买盘，也在宣传为什么别人应该买入。\n\n设计的重心都落在支撑价格、制造稀缺感，让下一位买家愿意接手，而企业的持续竞争力退居其次 - 从墓地来说，这好像也跟high fdv low float好像也没什太大的区别"
+  },
+  {
     "id": "1998229671050461355",
     "date": "2025-12-09 03:14",
     "volumeId": "vol-2",
@@ -2604,7 +3006,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2302,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gs2IQSYaUAEEdB-.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1931349858750972217",
     "text": "输得起，嘛爱知有个来龙去脉，毋通呒目共人信。\n\n有小伙伴说这篇文太长了，那我浓缩一下：\n\n简单来说：\n短期来看，因为各种上所预期 ——参与预售和bn alpha应该是个大毛，但是前期的“数据贡献者”就不一定了；\n\n长期来看，核心业务脱离市场真实需求，需要再探索一下；区块链的token model还不清晰\n\n1. 明星项目 = 现象级的AI\nSahara 拥有顶级 VC 背书、明星团队和高社区声量，具备现象级行情的叙事模板 - 大概率扛起bnbchain的AI 大旗；\n\n2.社区热度红火和上所预期\n各大kol都在转载 @saharaai 相关内容；@buidlpad 的公募可以增加传播度和参与人数倒逼一线大所上币\n\n3. AI 模型痛点早已转向清洗与蒸馏，而非“再来一堆新数据”\n真实世界中，AI 企业面对的是数据筛选、清洗与增强的成本问题，而不是“数据太少”。但现代大模型比的是“高质量、结构化、专业数据”，不是数量堆砌，更不是“谁都能贡献”的。\n\n4. @saharaai 的“众包式数据标注”难支撑高质量大模型需求\nSahara 的去中心化数据模式，本质是鼓励大众打标签、上传数据。这类群众生产的数据在技术上并无稀缺价值，无法驱动模型性能跃迁。\n\n大家根据自己的偏好和对项目的认识，选择自己的参与与投资方式，理性对待\n\n有兴趣的自己去看原文：https://t.co/omnJsunEFV \n\nps：利益相关方，我自己是AI data infra的项目方，Sahara的红火假设能带动整个赛道的起飞，我也是受益者。"
   },
@@ -2627,7 +3031,7 @@
     "favoriteCount": 88,
     "retweetCount": 17,
     "replyCount": 39,
-    "viewCount": 25742,
+    "viewCount": 25991,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2093561904988139652",
     "text": "如果我要为mm开个101的course，第一课就是库存；第二课就是delta，第三课就是gamma\n\n而不巧，这篇文三课都说到了 🤣"
@@ -3084,7 +3488,9 @@
     "retweetCount": 3,
     "replyCount": 1,
     "viewCount": 13168,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GlGqugOWQAA905W.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1896484642074890250",
     "text": "前段时间@cz_binance 说自己一般来说，看人还是挺准的（但是需要长时间接触），结合今天看到的事情 https://t.co/rlGMPZkz7O… ，真的是不明觉厉。\n\n这其中的原委就要追溯到他们前身：MONACO ($MCO) 一个2017年ICO出来的老项目，以crypto card为切入点的payment gateway。17/18年一上市之初风光无限，基本上各大大所都争相上市，包括@binance @Official_Upbit @CoinbaseExch @BithumbOfficial @okx\n\n时间来到了2018年下半年，这一年他们宣布了品牌升级，从Monaco升级为https://t.co/sSsFS90z8x（据说花了大价钱买的，还发了PR），18年年底还以https://t.co/sSsFS90z8x ecosystem为叙事发了一个名为$CRO的代币，上市之初也也是势头很猛，也是上了各大中、韩交易所。（注意，此时的https://t.co/sSsFS90z8x还未宣布他们进军交易所业务。）\n\n我印象蛮深刻的一件事就是CRO在19年的10月份左右分别上了top2韩国交易所，然后在不到一个月的时间里，https://t.co/sSsFS90z8x宣布进军交易所，当时负责CRO上币的负责人别提有多气..... 都差点要掀桌子了   —— 真的是好一招暗渡陈仓\n\n时间快进到20年8月，https://t.co/sSsFS90z8x 宣布把MCO代币并入全新的$CRO体系中，具体的比例我忘了，但是Monaco的holder只是占到CRO总盘子的零头，这件事情也搞得很大（社区一片哗然）。 我自己猜测，此举的目的可能是为了“借壳”让CRO上Binance，毕竟当时的CRO如日中天（市值top20)，日均交易量属于行业前列。上了CRO就相当于是多了一个印钞机一样，谁曾想@binance 完全不吃这套，在21年换币结束之后遂下架MCO。\n\n还有一值得一提的插曲就是在21年2月的时候，https://t.co/OfHDfT6Ge9官宣说就为了拥抱去中心化治理和 @cronosapp 的成立决定烧掉 70%的代币 （可想而知项目手里有多少代币）；然后在4年后的今天，https://t.co/OfHDfT6Ge9官宣因为要支持ETF所以要重铸当年被我们烧掉的代币（当然目前还只是投票阶段，但是从节点的控制情况来看，你懂的）\n\n所以有时你不得不说。@cz_binance 看人还是有一套的，一叶知春秋啊"
   },
@@ -3132,7 +3538,11 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2139,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gtijphxa4AAbM3A.png",
+      "images/pbs_GtijphhawAAHpOl.png",
+      "images/pbs_Gtin0oIbAAAM1tc.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1934503319558672670",
     "text": "哇塞 我还以为这次是双杀... 结果是三杀 .... $zkj 这波神了\n\n当我还以为 koge - zkj - 砸现货 - 收割合约是剧本的时候，但是这个才只是表面.... \n\n我们只是注意到 $zkj 的oi很高，长期保持在100m左右，而且funding rate都是正的 （空仓付给多仓），一天三次，0.3%/天 - 看起来没什么异常\n\n实际上借助alpha大资金池赚手续费的叙事 + 盘面稳定 + $zkj 长期保持稳定的价格 + 上binance spot的预期 = otc的绝佳理由 \n让他们可以把自己的币otc卖/借出去给别人（也有说，otc之后在pancake上做流动性？！）\n\n幸好bybit没有开放 $zkj 作为抵押资产去借出稳定币出来的，要不然这个踩踏更可怕 ，但是一气之下把合约下掉，可见影响之大\n\n有人问，这么多的多仓哪里来的？ \n为了控制好现货与合约的价（“空仓”需求旺盛），有mm去借 $zkj 卖出现货，在合约开空仓接\n\n至于是哪个mm，这不已经很明显了么.."
   },
@@ -3231,6 +3641,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1962352814598050127",
     "text": "今晚就是 $wlfi 开盅的日子啦\n不出意外的话，各大交易所都会争相上市，毕竟谁敢不给总统面子 😂\n\n有几个观察\n1. eth为主，bnb和sol为辅 ；cex为主，dex为辅：前15min应该有差价，有能力套利的，自己组LP（不建议新手搞），以sol和eth为主就行\n\n2.因为初期只有4%的流通盘+ 币股概念 + 总统概念 — 市场普遍的方向性“很一致”，今晚玩合约的要小心\n\n3. 一开始满贯，所以没有后续上所预期的增幅，全靠市场 +sigma买 + mm，然后又要让前期参与的人顶着高位接\n\n但是你也别怕，基金会还有otc这招，只是能找的人都找了，存量市场不多\n\n4. 总统亏钱是不能亏的，出钱也是不可能的，就看合作伙伴有没有格局，不给总统丢脸，不过sigma的经验告诉我们— 格局是没有的，希望 wlfi 能够给我们带来惊喜，顺利施展梯云纵\n\n5. 要claim token的，宁愿慢也不要错，搞了这么大阵仗，不会两下就腰斩的"
+  },
+  {
+    "id": "2116107938633072755",
+    "date": "2026-10-30 10:00",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-06",
+    "topicCode": "2.2",
+    "topicTitle": "做市商协议、上币权与 TGE 镰刀进化",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 74,
+    "dryScore": 74,
+    "shortNote": "PundiX紧急升级合约冻结黑客",
+    "favoriteCount": 18,
+    "retweetCount": 3,
+    "replyCount": 4,
+    "viewCount": 5267,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2116107938633072755",
+    "text": "收到协助的 ethereum:0x0fd10b9899882a6f2fcb5c371e17e70fdee00c38 需求后，团队其实也很纠结，吵了一小会儿，因为 $pundix token合约没有这个“冻结”的接口，要冻结只能升级token 合约\n\n升级合约首先要经过多轮测试.. （也怕升级之后合约被黑啊….）\n\n而且按照内部的流程，升级合约一定要三方审计… 但现在去找审计，就相当于放任黑客… \n\n最后在获得各家交易所支持+外部技术顾问的参与审核之后，决定“破例”紧急升级token 合约来冻结黑客的资产 \n\n人微言轻，虽然挽回的数量不多，但在这个敏感时期，略尽一点微薄之力\n\n在这个时候发这个推，做这个事情，跟钱无关，是想说- 代币有价，信心无价\n\n其实损失的金额其实不大，团队大可以在黑客抛售的时候，在市场上买回即可，不需要冒着未知的技术风险\n\n但作为一个老og项目，我们知道，这个时候做什么，比花多少钱，更能表达对行业和crypto的信心\n\n因为淋过雨，所以更懂得旁人递来的雨伞和相信的眼神\n\n照顾好身体 @heyibinance \n\nps：能快速做token 合约审计的pm我哈 ，该走的流程不能落下"
   },
   {
     "id": "1910323779307463101",
@@ -3443,7 +3877,7 @@
     "favoriteCount": 10,
     "retweetCount": 0,
     "replyCount": 10,
-    "viewCount": 9797,
+    "viewCount": 10044,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2102381791504155005",
     "text": "我还以为我看错了，100m fdv的机器人项目募资？！确实有点不可思议的便宜。。\n\n这个是放在现在，要是放在牛市，根本就是天方夜谭。。100m fdv啊。。 \n\n不过tge的时候给10%解锁，换句话说就是1b 的fdv开盘才能回本，1b按现在的事情行情看起来真的有点难 \n\n所以关键点就在于正式tge的时间点 - 要是能碰上牛初爆发，加上现在市场上没什么好标的，加上一点机制创新（比如19年的IEO），加上一些rwa元素，应该就很好玩了\n\nanyway 这是一个真·看天时吃饭的局"
@@ -3564,7 +3998,9 @@
     "retweetCount": 7,
     "replyCount": 19,
     "viewCount": 67879,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5Z-dLQaIAAajN_.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1987915331743166605",
     "text": "看这张图 ， $mon 一开盘解锁近50%的token ，且估值 2.5b fdv\n\n明摆着就是让你知道这么巨量的盘根本接不住… \n\n聪明的你，这时候就会想要干嘛呢？ 嗯，干就完了 - 这个时候干进去，就完了\n\n想想 $pump https://t.co/c2dyaVYjjU"
   },
@@ -3737,6 +4173,30 @@
     "text": "@day_dream1007 @monad 不用给交易所？不用给mm？不用加资金池？ 我盲猜实际大概流通大概是15%\n\nanyway这不重要 - 重要的是预期 人家巴不得说的越少越好，monad这个…."
   },
   {
+    "id": "2105494358950862958",
+    "date": "2026-10-01 03:05",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-06",
+    "topicCode": "2.2",
+    "topicTitle": "做市商协议、上币权与 TGE 镰刀进化",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 53,
+    "dryScore": 53,
+    "shortNote": "",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 16466,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2105494358950862958",
+    "text": "这几天跟不同的人聊下来之后，发现道韩国市场还真的是有所谓的“上币申请中间人”生意，而且是合规合法的\n\n收费模式也是：基础费用+performance bonus\n\n确实有点意思的"
+  },
+  {
     "id": "1904906279895605723",
     "date": "2025-03-26 14:40",
     "volumeId": "vol-2",
@@ -3803,7 +4263,7 @@
     "favoriteCount": 87,
     "retweetCount": 9,
     "replyCount": 14,
-    "viewCount": 27815,
+    "viewCount": 27839,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2050804838674677798",
     "text": "如果你是项目方，这篇是一篇价值10万u的自救攻略\n\n作为一个在熊市里还在认真做事的项目方，你大概率会碰到：\n\n1. 产品不断在迭代，build ，社媒更新不断，偶尔愚人节搞个prank，得到的是社区问候你的全家人\n\n2. 代币价格已经横盘 60 天，交易量从 TGE 高点掉了 70%，订单簿 ±2% 深度只剩几万美元 - 交易所的运营会发来信息，交易量太低会被下架哦 - 然后发来个活动清单，保护费感满满的\n\n3. 你去问做市商——他的回复是：\"我们按合同放单子。市场环境不好，我们也无能为力。合同里约定的深度可能也维持不住。请见谅。\"\n\n真想是：不是mm没有钱，只是你不配\n\n所以你该怎么办？\n难道只能混吃等交易所发ST，monitoring tag公告，等下架？\n\n还是说你听市场上说什么高控拉盘找流动性？积极找主动的MM来帮你起死回生？\n\n怎么说呢？就凭你？别想太多了…钱从哪里来呢？\n\n也建议你别搞什么交易大赛，刷量激励了… 无利可图的交易只能是昙花一现\n\n不管你是项目方，交易所，如果你想要有机，有逻辑，有自驱力，无激励的交易和流动性 - 建议你花20分钟好好看看这篇文\n\n去他的token loan和OTC deal，这次我们用“机制”来创造流动性\n\n会慢一些，但是稳 — 如果这是你想要的，欢迎pm我"
@@ -3902,7 +4362,9 @@
     "viewCount": 11462,
     "local_images": [
       "images/2056600341131698496_0.jpg",
-      "images/2056600341131698496_1.jpg"
+      "images/2056600341131698496_1.jpg",
+      "images/pbs_HIqDGz_aAAAcBjk.jpg",
+      "images/pbs_HIqDG0AbAAAbwHH.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2056600341131698496",
     "text": "我对粉丝们有点失望啊… 居然没人认出来…. 他们就是：逃跑计划\n\n什么？！ 你没听过？！\n\n那《夜空中最亮的星》你总听过吧？但你听到可能不是他们唱的… 但原唱就是这个名叫逃跑计划的乐队\n\n你如果知道了这个事情，你就会感慨我为什么选这个封面图了（可恶，居然藏的如此之深 😄）\n\n因为：现在大部分的项目方找mm，根本就不是为了“做市”，而是在制定一份“逃跑计划”\n\n歌词是：\n我祈祷拥有一颗透明的心灵\n和会流泪的眼睛\n\n～ 这个不就是retail、交易所和合作机构想要看到的项目方和token嘛？而结果呢？\n\n我希望大家（不管你是正计划发币的项目方）看完本文之后，能够知道市场需要，也期待的是什么\n\n歌词的下一句：\n\n给我再去相信的勇气\noh 越过谎言去拥抱你\n\n全文没写，但全文其实都是围绕着这个中心思想展开的\n\nAI满天的推特，还需要有人味，和一种加密老灯的浪漫情怀"
@@ -3927,7 +4389,9 @@
     "retweetCount": 1,
     "replyCount": 10,
     "viewCount": 11667,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G6Rlkt4awAAWd8O.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1991832928855499151",
     "text": "哎 我真的是要被气笑了 真的是😓\n\n首先感谢 @BinanceWallet 的feature\n\n@PundiAI 的 #datapump 前后大概花了4周的时间沟通、接入、联调，终于接上 #BinanceWallet ，终于能让用户能把自己的dataset发射出去，在这里辛苦各位了\n\n认真的，@binancewallet 官宣的时候都不用市场情绪好，就是普通的市场情绪就行，像我们这种fdv不到20m的项目，不敢说原地起飞，至少会有个波澜还是什么的吧。。。\n\n但是，我们就是能“又”遇上这种行情，又是这种满江红的、情绪差到不行的时候\n\n你们有谁知道对于我们这种被韩所下架的项目要再上去大平台有多难吗。。。需要多少沟通、成本和信任的铺垫吗？\n\n我们要付出的比别人，尤其是tge的项目要多得多，我们知道不公平，但是我们没弃坑，还在坚持，还在build，都希望有个好的结果，而好不容易build好了，就又很无奈遇上这种行情\n\n所以我看着这些新上alpha+perp的项目，真的是很想吐槽 - 你们有这么好的开局，为什么要做坏市场环境？让整个市场雪上加霜\n\n凭什么我们这些还在兢兢业业，经历困难后不弃坑，还想尽办法make a comeback的项目却又得不到交易所和市场的关注和支持，而每每想做点什么的时候，却老能遇上满江红 哎\n\n吐槽完了，继续干活"
   },
@@ -4196,6 +4660,30 @@
     "text": "作为一个上了n个交易所的老灯，上所就是一个流动性渠道+广告效应，这么多年下来都是这个作用（跟ipo效应有点类似）\n\n你信不信你跟人家说你是上了bn项目，比起你跟别人说你在做下一代去中心化AI量子纠缠胜肽酵素协议更吸引市场关注？\n\n商场上没有贵不贵，只有值不值，都是利益权衡；你的议价能力取决于你的溢价能力和供需关系，我反正不信哪个交易所敢收wlfi的上币费/活动费/押金/流动性锁仓？\n\n只要是非标产品，就有议价空间，就会看“实力”下菜；既然是下菜，那就有的选，你要吃大排档还是米其林，任君选择\n\ncj搞这么一出可能获得流量+上币机会，这个咱不知道，也不评价，但是谈着谈着就把别人得罪了，这也是醉了\n\n我要是其他所也怕他啊，一个转身就把聊天记录公诸于众 - 与其说是机灵，正义，不如说这是商业sense或者礼仪的问题（我是老灯，怪我古板）\n\n是的，区块链的新世界急需各路豪杰英雄撑起，但是对抗世界的方式有这么多种，就没有更好的对抗方式吗？\n\n上币真不是pvp的游戏啊"
   },
   {
+    "id": "2105933691029742072",
+    "date": "2026-10-02 08:11",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-06",
+    "topicCode": "2.2",
+    "topicTitle": "做市商协议、上币权与 TGE 镰刀进化",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "",
+    "favoriteCount": 36,
+    "retweetCount": 2,
+    "replyCount": 7,
+    "viewCount": 18587,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2105933691029742072",
+    "text": "一些你在kbw会场听不到八卦和小道消息\n\n1. gopax和coinone 最近基本不上币，不是因为不想干了… \n\n据说是因为有新股东加入，现在在“调整期间”\n\n2. 前两大所（之一）的上币负责团队最近换血了\n\n3. 韩国最近在讨论一个很神奇的交易所规定… 就是单个股东不得持股超20%….\n\n4. 前两大所在明年争取IPO\n\n连着1+2+3看4，这一切就说得通了"
+  },
+  {
     "id": "1950198904328503345",
     "date": "2025-07-29 14:17",
     "volumeId": "vol-2",
@@ -4287,7 +4775,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 2237,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtOdoi6bMAUjsDE.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1933062021421109270",
     "text": "”正在搞测试，投放价值 550 万美元代币当奖励（占最大供应量 3% 、当前供应量 7% ），奖励挺大方“ ——>  \n我们相信，财散人聚\n\n千金散尽还复来\nps：我刷了半天，我自己也没领到 🤣🤣 https://t.co/b8a0MUPtUU"
   },
@@ -4454,8 +4944,11 @@
     "favoriteCount": 261,
     "retweetCount": 47,
     "replyCount": 27,
-    "viewCount": 115109,
-    "local_images": [],
+    "viewCount": 115364,
+    "local_images": [
+      "images/pbs_G6r7Vb5bIAAPLM1.png",
+      "images/pbs_G6r9wogacAAD2vg.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1993689265193054273",
     "text": "来，今天继续接着得罪人\n让大家知道作为一个新手，你真的不应该来做合约交易。\n\n今天跟大家探讨一下各大交易所的平均使用杠杆\n\n算法 ：\n平均杠杆倍数： open interest (OI) / 场内资金\n\n场内资金在长文里面有了，oi的话也很简单，直接看 @coinglass_com （来给广告费了喂～） 🤣\nhttps://t.co/rBoDokbv2j\n\n以 @binance 为例，整个交易所的oi在26b \n资金部分，稍微复杂一点，因为合约交易大部分都是u，所以只看u的部分\n\n然后根据合约交易量占总交易量的占比，估算稳定币在合约交易的占用情况\n\n另外我们假定资金使用率是50% （实际操作肯定不是这样，大家看个大概就行）\n所以调整后的公式就是 oi / (场内合约资金 *资金使用率）\n\n算完之后，是这个样子：\n大家就可以看到，  @binance @okx 的平均杠杆率都< 2,，反而gate的杠杆率 >20 （是不是没想到mexc的杠杆在10 ，不是那么突兀🤣）\n\n大家别着急，给大家两秒钟猜一下 @HyperliquidX 的杠杆率是多少？\n\nHL 是6.24b的OI，归属于合约交易的tvl是4.35b，假设利用率是75%（HL的利用率应当更高） ，平均杠杆率是1.91 ，不到2 \n\n大家要注意，这个是平均杠杆，不是真实杠杆\n\n但是也从侧面应证了binance/ok上有好多机构和做市商；bybit在做市商可能也比较激进？其他在> 10x的我估计都是散户居多，gate这个情况我还没想明白～ 🤣\n\n平均杠杆太高和资金利用率过高也说明，可能有自营做市商的嫌疑\n\n这其实是一个很基础的指标，很容易就算的出来，所以拜托各位别再说什么交易所定点爆破你的仓位了，我简简单单从公开信息就能反推，更别说我直接拿api监控oi和订单簿。\n\n文章结束，给大家留一个作业\n为什么 @HTX_Global 的oi/交易量到了4.55？ 是什么原因？而清算只有7.63m？ 评论区看各位大神的解读啦～\n\n另，如果你觉得这篇长推对你有点启发，又想打赏我的话，binance alpha的 $pundiai 了解一下 🤣"
   },
@@ -4482,10 +4975,37 @@
     "local_images": [
       "images/2075147957771677881_0.jpg",
       "images/2075147957771677881_1.png",
-      "images/2075147957771677881_2.jpg"
+      "images/2075147957771677881_2.jpg",
+      "images/pbs_HMxmf58asAEux7R.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2075147957771677881",
     "text": "说一个好玩的东西，如果单看稳定币和调研的八家中心化交易所的数据的话 （受样本量限制，数据会有误差）- \nBinance 的稳定币数量占了62% ， 是 OKX 的 3.7 倍，是后六家总和的三倍，一骑绝尘的既视感，有没有？ \n\n昨天看到binance发了自己的稳定币研究报告，原来想吐槽一下的，想了一下，可能是身处的位置，有些东西不好说\n\n大家可以理解binance 自己发的稳定币报告更像是是一个行业纵向梳理和比较，我这里按照收集到的q2数据做了一个各cex之间的稳定币横向比较，应该能帮助你对整个稳定币的landscape有一个比较完整的认识  \n\n说一个反直觉的事情：$usdc  从binance“出逃”了18亿 ，但是流到其他所得大概就是3-4亿的量级，那其他的\n$usdc 去了哪里？ \n\n答：被crcl 官方销毁（赎回）了，q2 赎回了近43亿的 $usdc\n\n不要看到余额减少，就觉得资金出逃，信息掉了，用户跑了～"
+  },
+  {
+    "id": "1996993741152997708",
+    "date": "2025-12-05 17:23",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "何一AMA：币安的组织与竞争观",
+    "favoriteCount": 110,
+    "retweetCount": 13,
+    "replyCount": 27,
+    "viewCount": 33285,
+    "local_images": [
+      "images/pbs_G7a_LgaaoAE1dD-.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/1996993741152997708",
+    "text": "我看今天没人发，那换我给大家来个  @heyibinance 在 @BNBCHAINZH @BNBCHAIN 黑客松 上的AMA部分内容\n\n1. 一个企业早期是长板理论，成熟期是木桶理论\n（呼应后面的组织架构）\n\n2. 不会？ 就是勇，就是冲，Just try，就是做，一边做一边学，一边做ab test\n\n英语不会，那就先从敢说；CEO没做过，那就先做着再说 ）延伸8）\n\nJust take the first step, Dont look at the whole staircase \n\n3. 像基业长青一样构建组织架构，建立一个没有CEO不在，仍能运转的企业\n\n有组织，才有架构\n\n4. 对于 startups，Dont follow narrative create your own story 做起风的人\n\n对于成熟企业，尤其是行业第一，你可以通过后视镜看第二名在干嘛，才决定你的行动 （敢为天下后的原理）帆船竞技理论（看5）\n\n5. 关于竞争，就像帆船比赛中，第一名应该看第二名怎么做，然后照抄作业，即可保住第一；\n\n第二名应该看第一名怎么操作，然后做与第一名不一样的操作，才有机会争夺第一。（你们猜我这里想@谁）\n\n6. Fxxk narratives- let’s earn money\n回归商业/生意本质，做有金流的事情\n\n7. 在做5，6的时候注意别做那种让你不能抽身的决定，除非你确定，比如生孩子，那做事的是留一线，留个选择”/反悔的余地\n\n8. 关于解题（人生/事业）就像打牌，会一直给你同一副牌，直到你找到那个在那个阶段的最优解，很多时候时候只有局部最优解，才能走到下一关\n\n要不然可能就是这个事情在那个时候不适合你\n\n9. 所有的商业判断都需要可量化，可追溯，才能评估\n\n10.有了9的基础，先小规模尝试，然后逐步加大力度，复制粘贴\n\n11. 世事如棋局局新，逆境和问题天天有，还不带重样的\n\n你咋办？ 扛啊，真不行，招人啊\n\n12. 好了，我编不下去了，大家看看就好，别太认真\n\nps：有人质疑一姐看过的书，用我有限的知识，整个ama里，我听到了至少10本书的理论和观点（与其说有基业长青的影子，更像是稻盛和夫的风格）\n\n所用的成语和典故让翻译都卡壳了… 😂\n\npps：想到基业长青，突然一瞬间想到这里的“一”原来是知行合一的一 😂😂"
   },
   {
     "id": "2022527932963651909",
@@ -4536,6 +5056,30 @@
     "text": "强如特朗普的总统效应也只能维持n周…\n\n在刷量带来的虚假繁荣褪去后，Aster必须向市场证明，它能够凭借真正的产品价值留住用户，并有效管理其内在的系统性风险和信任赤字。能否成功从一个依赖激励的生态系统，转变为一个由真实收入和有机需求驱动的平台，将是决定其最终成败的关键。\n\nAster的未来轨迹取决于它能否在其“未来债务”到期之前，将人为制造的势头转化为可持续的有机增长。不过作为Binance生态的衍生一环，Aster的好多后招还没打开，比如能从机制上绑定（Aster chain）做市商，或者成为Binance futures的alpha前哨站等等将会非常有意思。\n\n发展中没有完美的解决方案，只有学着与问题共存的勇气和坚韧\n\n人性之下，利益之上，才是机制。"
   },
   {
+    "id": "2108019877743411506",
+    "date": "2026-10-08 02:21",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "回购代币是护城河还是营销费？",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 5,
+    "viewCount": 4484,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2108019877743411506",
+    "text": "每当一个加密协议宣布，把八成、九成，甚至全部收入拿去回购自家代币，然后销毁，我都会想到Bed Bath & Beyond。\n\n市场看到的是代币数量减少，有买入理由，但我更想知道的是：回购以后，协议还剩多少能力把生意做下去？\n\n企业要长期赚到超过同行的利润，必须让自己越来越难被替代，取得越来越多的竞争优势。用户愿意留下，是因为深度更好、交易更便宜、产品更合用，或者迁移成本更高。从企业利益看，接近垄断的位置最舒服，退一步是寡头，至少也要在某个市场拥有别人难以复制的优势。\n\n而你，把大部分的收入都用于回购，试问你要用什么资源来构建自己未来的护城河？难道是爱嘛？"
+  },
+  {
     "id": "2038822505486709213",
     "date": "2026-03-31 03:35",
     "volumeId": "vol-2",
@@ -4556,7 +5100,8 @@
     "replyCount": 0,
     "viewCount": 2585,
     "local_images": [
-      "images/2038822505486709213_0.jpg"
+      "images/2038822505486709213_0.jpg",
+      "images/pbs_HEtaQhJaIAAR8U-.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2038822505486709213",
     "text": "本文的论证逻辑是在同一个市场，相似的受众和标的，资金使用效率应该是类似的\n\n为了怕大家说我偏颇，我用了Hyperliquid作为benchmark （日均合约交易量$68.9亿，对应 $48.8亿 TVL）日均比率为 1.44x - 就有了这张传播颇广的图\n\n注意：这个是合约交易的数据，而且没考虑各交易所的政策/活动\n\n后期调研发现， @MEXC_Official 这个是因为多个交易激励活动和0费率政策所致，所以大家也不用去fud\n\n结论并不重要，记住3个事情就可以，尤其是第三点：\n\n1. 方法论：vol/por 比绝对值更能说明问题\n2. 加密交易量还tm在早期\n3. 欢迎大家来 https://t.co/HJByC2ahKH 开空 😄"
@@ -4725,7 +5270,11 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 539,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GrdqvNlaIAAF3AE.png",
+      "images/pbs_GrdsxP3bkAA4XO5.jpg",
+      "images/pbs_GrdsxPxa8AAr4xY.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1925130022358278295",
     "text": "不是kaito使坏，也不是binance玩阴，而是 Gamefi 本该如此 \n\n#BinanceAlpha 和 @KaitoAI 已经开始重塑了属于web3版本的game \n\n我一直奉行的观点就是，在同样的市场环境下，你老用同样的方式方法是不会出不一样的结果的，毕竟你没有主角光环，结果不会跟统计学开玩笑\n\n上个周期已经证明了n次，套着web3外衣的游戏（不论是轻度重度3A），是走不到对岸的 #gamefi ，因为这个词一打出来受众就不是gamer，而是各种羊毛党、一夜暴富党 - 游戏只是撸毛的载体，打积分的工具 —— 到最后提币变现后，从此是路人\n\n属于crypto的gamefi就不是传统意义上的游戏概念， 游戏是一种在短时间产生正反馈并激发用户持续投入的过程，很遗憾，各种寻路打怪升级并不在其中之列\n\n就如同淘汰马车的肯定不是换一批更快的马，创意和革命是由内而外的迭代\n \n从这个角度来说，我觉得现阶段最值得市场借鉴的 #gamefi 模式就是 @KaitoAI 和 #binancealpha \n\n我今天在看 @KaitoAI  的时候，就觉得这特么就是个 多人版的大型crossword puzzle啊 ！ 你要思考填上什么“正确”的文章/文字进而解锁下一个词条，然后依据有限的前提条件和假设去思考 ，下个词条是什么，大家一起竞争看谁能补上，谁就能获得奖励。不同的是，每次的出题人都不太一样，今天是 @soon_svm ，明天是 @humafinance ，后天是 xxx\n\nbinance alpha就更具象化了，根本就是数字和文字版的Diablo和传奇，主线任务是刷point， 然后point都散落在各个副本里（每个交易对都是一个副本），大家每天就按时、按量的下迷宫去刷道具，偶尔遇上大boss 或者bug（比如项目方撤池子，有磨损啊），大家就去公共频道吐槽，官方就找到项目方“修复”一下；然后周末再来个奖励翻倍（某个交易对的权重增加等等）\n\n然后还会有热心玩家自制分析工具，比如 @litangsongyx \n\n你看大家现在大家玩的都很欢啊，我猜用不了多久就会出现一堆同人作品 （其他交易所/钱包的抄袭）。\n\n当然你说这种方式是不持久的，对啊，你还想一个游戏玩一辈子吗？魔兽世界也是10天半个月一个迭代\n\n不是 #gamefi 在web3没戏，走不通，而是你的方式方法不对而已。\n\n老用同样的方法赶马车，是怎么也开不上小米su7滴！"
   },
@@ -4752,6 +5301,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2002397323050262979",
     "text": "终于有人说出来了，现在的mm都得靠手续费返点 （负手续费），业内叫打量，其他人就更糟了\n\n跨交易所的合约资金费率套利策略也不太有效了，如果是链上的可能还有点戏\n\n另外，熟读 Avellaneda & Stoikov的已经哭晕在厕所了。。。还rebalance吗？还inventory吗？还做reservation price吗？ 🤣"
+  },
+  {
+    "id": "2124116518074232901",
+    "date": "2026-11-21 12:23",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 73,
+    "dryScore": 73,
+    "shortNote": "币安九年进化论与打法演变",
+    "favoriteCount": 29,
+    "retweetCount": 2,
+    "replyCount": 3,
+    "viewCount": 6140,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2124116518074232901",
+    "text": "周末给大家带来一篇 @binance 这九年来的产品演进路径是如何从一个现货交易所，到合约，到贷款，OTC， 钱包，甚至稳定币\n\n有人说这是cz或者一姐高瞻远瞩，料事如神，总能抓住时代的风口  blabla…. 但在我看来，其实这更像是时代在推着bn在往前走\n\n这一路走来，bn也发过超前的产品（19年就有dex了… 你能想象？）也在web3钱包落后的时侯抢滩登陆… 打过阵地战，也打过巷战\n\nbn能做的就是能跟着浪潮并在当中不犯致命的错（或者错的时候，自己能纠正过来）\n\n这过程当中bn逐步进化出属于自己的一套打法：发现需求 - 把门槛打下来 - 把价格打下来 - 用自己的生态/大批用户顶上去（量大管饱）\n\n当你说现在这套打法还有用吗？有，但收效甚微- 是时候改变打法了 🤣"
   },
   {
     "id": "2015424533000327215",
@@ -4872,6 +5445,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1934457378088612012",
     "text": "bn alpha这波把上币预期这个“后手”和“厚势”的价值发挥到极致了 - 打到现在都有点像麦当劳的模式了，你以为我卖汉堡，实际上我是地产商；你以为我让你撸空投，实际上我要资沉做包租公\n\n我觉得还有4，因为3的交易需求进入的资产沉淀，造成中文团队的新产品/玩法都会放在bsc上（至少不会放弃）- 至少要1m的资金池\n\n新产品/玩法的出现，造就了产品博弈和进一步流通\n\ncex的估值对于bnb价格来说是极限了，现在要开拓第二世界- 一个不逊于ethreum/solana的公链生态"
+  },
+  {
+    "id": "2108468502202081434",
+    "date": "2026-10-09 08:03",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 69,
+    "dryScore": 69,
+    "shortNote": "交易所SuperApp是伪命题吗",
+    "favoriteCount": 34,
+    "retweetCount": 2,
+    "replyCount": 25,
+    "viewCount": 8139,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2108468502202081434",
+    "text": "看着好多交易所都在不约而同地在都在往super app的方向靠 - 我就知道这个行业有点飘了\n\n首先市场上的金融（除银行）super app无一例外都是强权国家下的政策性产物（新加坡稍微好点）\n\n另外这个事情非常的讲求规模效应，你没有几个亿的用户，上百亿的资产沉淀真的很难scale （合规成本你都吃不消）\n\n范围越大，loophole越多- 加上crypto转账的追回难度大， 如果安全没跟上，被黑的可能性就越大\n\nsuper app在互联网化时代更像是个口号和融资愿景\n\n另外，你如果相信未来是AI agent的 - 其实是不是都在一个地方，还重要吗？ 🤣"
   },
   {
     "id": "1922861930869596421",
@@ -5138,6 +5735,30 @@
     "text": "2/ What is PoL?\nTraditional blockchains rely on Proof of Work (mining) or Proof of Stake (staking tokens).\nBeraChain? It’s secured by liquidity.\nLP tokens (from providing liquidity in its native DeFi ecosystem) act as both your staking asset and security layer. 🔑"
   },
   {
+    "id": "2113266947794280871",
+    "date": "2026-10-22 13:51",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "零和博弈与排行榜的尴尬",
+    "favoriteCount": 16,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3004,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2113266947794280871",
+    "text": "有些产品就是为了最大化流量而生\n但你却要在这个产品之上添加透明，凸显公平和权威\n\n只要这还是零和博弈的市场，那超额收益这个事情就是少部分人的专利\n\n你让流量来鉴定专业性和超额收益？！ 🤣 尤其是可以量化的标准，这就有点尴尬了\n\n就像是把两个相斥的诉求放到一起，祈求融合，然后相安无事\n\n当排行榜体现不了优越性，就只剩下歧义"
+  },
+  {
     "id": "1967188926982144229",
     "date": "2025-09-14 11:29",
     "volumeId": "vol-2",
@@ -5160,6 +5781,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1967188926982144229",
     "text": "@thecryptoskanda 不是pump招黑，而是人性的路径就是暗黑\n\n如果你赞同流量经济学在当下注意力经济的作用，那么pump类型的产品是这个周期的归宿之一\n\n持续重复博弈才是永恒的主题"
+  },
+  {
+    "id": "2116017436705382720",
+    "date": "2026-10-30 04:00",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "估算交易所资产沉淀收入",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 674,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2116017436705382720",
+    "text": "@bc1qDave @binance 冷知识：rule of thumb 可以按照资产沉淀的 x%来算每月的收入。。 \n\n就算1%的吧。。bn现在差不多1400亿，你觉得是多少 😂"
   },
   {
     "id": "1917617288943133157",
@@ -5278,7 +5923,8 @@
     "replyCount": 15,
     "viewCount": 26397,
     "local_images": [
-      "images/2014008831664153019_0.jpg"
+      "images/2014008831664153019_0.jpg",
+      "images/pbs_G_MwJ1lXcAIxetv.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2014008831664153019",
     "text": "真的是笑死我啦～ 大家真的以为上币 #meme 是家家酒吗？就是上币组看着领导的面子上的吗？！\n\ncome on，这里面都是一组组数据、指标和模型构建出来的体系和框架。\n\n不论审美如何，但是论上币，是否能盈利这个事情，交易所还是专业的。\n\n我坐在电脑前vibe coding都能捣鼓出一个数据模型，你觉得binance是慈善机构吗？okx都是吃干饭的吗？bybit不会看数据吗？\n\n很多时候，拜托不要想当然把你看不懂的东西 = 他人的阴谋论，很多时候很多散户压根儿就撑不到阴谋集团出手的那一刻，自己就歇菜了\n\n回归第一性原理，这就是数学，这就是原理 - 只是你自己下手之前不去研究，或者就是不想承认自己菜而已\n\n我猜有人还会说，你写的这篇文章我看不懂。。你要嘛不看，不然就是看不懂，那为什么还要下去送人头？\n\n图盗得 @heyibinance 的贴文"
@@ -5523,13 +6169,41 @@
     "favoriteCount": 74,
     "retweetCount": 11,
     "replyCount": 6,
-    "viewCount": 44291,
+    "viewCount": 44362,
     "local_images": [
       "images/2040801827046973614_0.jpg",
-      "images/2040801827046973614_1.jpg"
+      "images/2040801827046973614_1.jpg",
+      "images/pbs_HFJemBDakAA11LB.jpg",
+      "images/pbs_HFJhDPVbAAEBI6A.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2040801827046973614",
     "text": "气氛烘托得差不多了（其实是我有空了。。。😂），现在来说第一个CoinGlass没敢说的事情\n\n本文的逻辑是：在同一个赛道里，交易近似的标的，服务同一类人群，相同的交易规则，按理说资金使用效率应该也是近似的。所以我们用了专门为交易而生的Hyperliquid的数据指标作为benchmark。看看哪些交易所的数据有异常？\n\n这里用了OI /PoR的指标\n\n交易所按理说有理财、存款、托管的需求，要是交易/持仓比例超过Hyperliquid会不会有点异常？难道你的客户群还特喜欢建仓？\n\nHL这里是1.23x，剩下的cex各位自己看图理解吧，我就不翻译了\n\n别的不说，要是SBF有这个资产沉淀深度，估计都能trade到月球去了\n\n看到这个图你可能就会明白：别看什么用户基数，资产沉淀，Binance和OKX的护城河其实是“稳健”，对，就这么简单直接\n\n不同的是，Binance是“保守”带来的稳健，宁愿慢一点，也要稳一些（ 敢为天下后）\n\nOKX是“克制”带来的稳健，不是认准的事，宁可不做\n\nvol/por ;oi/por 看似简单的算法其实隐藏了好多信息，别老用AI总结，自己去体会\n\n备注：这里的official PoR指的是从官方披露的核心资产总和（BTC+ETH+USDT+USDC)"
+  },
+  {
+    "id": "2110627931081068992",
+    "date": "2026-10-15 07:04",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "S",
+    "qualityScore": 86,
+    "dryScore": 86,
+    "shortNote": "1011一周年山寨币深度复盘",
+    "favoriteCount": 11,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2754,
+    "local_images": [
+      "images/pbs_HUpz7CBasAA7dIO.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2110627931081068992",
+    "text": "各位久等了，终于把这篇1011一周年的专业版—— 《1011一年后，市场恢复了嘛？》发出来了\n\n这篇文取了23个山寨币的orderbook数据样本 $pendle solana:6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN tron:native hyperliquid:native ethereum:0x0fd10b9899882a6f2fcb5c371e17e70fdee00c38 base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf base:0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691 ethereum:0x58d97b57bb95320f9a05dc918aef65434969c2b2 solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn near:native 等等大家耳熟能详的山寨币～ \n\n你们想知道这里面哪一个山寨币的深度已经回到的灾前水平？\n剧透一下，有些山寨币甚至超过了1011灾前的500%。。 \n\n全文：\nhttps://t.co/tA6K8DSKkA"
   },
   {
     "id": "1996549981956890978",
@@ -5575,7 +6249,9 @@
     "retweetCount": 1,
     "replyCount": 0,
     "viewCount": 1253,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gq_rX6jaAAMCbOd.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1923016464870801829",
     "text": "项目方须知 fun fact 2/n\n\n1. 怎么快速判断交易所的大小？\n用户沉淀资金的规模（尤其是稳定币）\n\n2. 怎么快速判断交易所的真实活跃度？\n看链上转账记录，尤其是稳定币 （我这篇出去之后，有可能会被game）\n\n3. 为什么vc现在对要压估值上交易所也ok？\n既然赚钱无望，那好歹给个“交代”，心照不宣\n\n4.市场的流动性在哪里？\n现货就靠初始流动性；流动性都在合约，没有合约的现货，上了也就这样\n\n5. 听说一些“大所”的现货交易量不行？\n只要你不是天王级项目，一上来1b的估值，300m的mc，那就是你没找对方法；或者专业的说法叫做，社区宣发与流动性错配\n\n今天也够话痨了，再说个小故事就收工\n\n在dubai的时候，跟一个已经在 bybit上币的小伙伴聊天，他就说现在流动性很差，我还特意看了一下，觉得mc不高、产品twitter什么的也不错，不应该啊... 遂问了他的社区在哪里 ——结果他说，他们在xxxx，之前还做了大规模的空投和社区活动\n\n我听完一口82年的雪碧差点吐出来，come on 你稍微花点时间了解一下就知道bybit主要的社区是： CIS (俄罗斯/乌克兰），韩国和土耳其，你的社区不在这些地方，而且压根不针对这几个地方宣发，你这个确实是把钱都用在了刀把儿上.\n\n坐在他旁边的cmo马上脸青.... 再然后就v了我50 🤣\n\np/s：bybit没付我广告费"
   },
@@ -5600,7 +6276,8 @@
     "replyCount": 1,
     "viewCount": 1052,
     "local_images": [
-      "images/1896762820051808705_0.jpg"
+      "images/1896762820051808705_0.jpg",
+      "images/pbs_GlKnuevaAAA5Nhn.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1896762820051808705",
     "text": "Some time ago, @cz_binance mentioned that he generally has a good sense of people (but it takes time to assess them). Seeing what happened @cronosapp  https://t.co/rlGMPZkz7O, I can’t help but be amazed.\n\nTo understand the backstory, we have to go back to their origins: MONACO ($MCO)—an old project from the 2017 ICO era that started as a payment gateway with crypto cards as its core offering. In 2017/2018, it had a glorious debut, getting listed on all the major exchanges, including @binance, @Official_Upbit, @CoinbaseExch, @BithumbOfficial, and @okx.\n\nBy the second half of 2018, they announced a rebranding from Monaco to https://t.co/sSsFS90z8x (reportedly spending a huge sum to acquire the domain, with PR campaigns to back it up). By the end of 2018, they launched a new token called $CRO under the https://t.co/sSsFS90z8x ecosystem narrative, and it made quite a splash, getting listed on major exchanges in China and Korea. (At this point, https://t.co/sSsFS90z8x had not yet announced its plans to enter the exchange business.)\n\nOne thing that left a strong impression on me was that in October 2019, CRO was listed on the top two Korean exchanges, and within a month, https://t.co/sSsFS90z8x announced its plans to launch an exchange. The people responsible for listing CRO on those exchanges were furious—almost flipping tables. It was truly a stealthy maneuver.\n\nFast forward to August 2020, https://t.co/sSsFS90z8x announced that MCO would be merged into the new $CRO ecosystem. I don’t remember the exact exchange ratio, but MCO holders only received a tiny fraction of the total CRO supply, which caused an uproar in the community. I personally suspect that this move was a \"backdoor listing\" strategy to get CRO listed on Binance, since CRO was booming at the time (market cap in the top 20, with one of the highest daily trading volumes). If CRO got listed, it would basically become a money-printing machine. But @binance didn’t fall for it and delisted MCO after the token swap ended in 2021.\n\nAnother interesting episode happened in February 2021, when https://t.co/sSsFS90z8x officially announced that, to embrace decentralization and support the launch of @cronosapp, they would burn 70% of CRO’s supply (which, of course, implies they had an enormous stash of tokens).\n\nAnd now, four years later, https://t.co/sSsFS90z8x has announced that they need to \"re-mint\" the burned tokens to support their ETF plans. Of course, it’s still in the voting phase, but given the node distribution, well… you get the idea.\n\nSometimes, you just have to admit—@cz_binance really has a knack for reading people. A single leaf reveals the coming of spring.\n#cro #Cryptocom"
@@ -5652,7 +6329,8 @@
     "local_images": [
       "images/2041028050612257069_0.jpg",
       "images/2041028050612257069_1.jpg",
-      "images/2041028050612257069_2.jpg"
+      "images/2041028050612257069_2.jpg",
+      "images/pbs_HFMwMDdaIAAVLwZ.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2041028050612257069",
     "text": "再给大家说第二个 CoinGlass没在报告里写的\n\n我们看着Binance在oi 衍生品交易量 btc合约深度 用户资产这四个维度都是第一对吧？尤其是资产沉淀，断崖式领先\n\n你可以这么理解，假设市场有10u，7.35u放在Binance；但是交易量只占35% — 难道是大家来Binance的交易动机都不足？来理财/托管的居多？\n\n如果真的是来理财的话… 那为什么大家愿意来？除了安全原因外，就是福利多/apy高\n\n那收益哪里来？从项目方来 - 这个数据其实也意味着Binance对于项目方的统治力是断层辗压的，项目方愿意给（大额）Binance上贡\n\n不仅如此，项目方和做市商也会把做市资金的大头放在Binance\n\n这也是为啥其他Cex只能再去积极推动rwa tradfi的交易标的… \n\n另外从CoinGlass的数据来看，其实对于Binance是个不太好的信号 - 为什么？ Binance是一家“交易”所啊… 他的估值和Bnb就是靠“交易”，现在的交易动力不足，没有交易量赚什么钱？！\n\n但是各位放心好了 - 都是聪明人，有这么资产，还担心怎么盘活？盲猜类似2019年ieo的机制已经在路上了"
@@ -5844,7 +6522,7 @@
     "favoriteCount": 59,
     "retweetCount": 2,
     "replyCount": 83,
-    "viewCount": 31080,
+    "viewCount": 31504,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2094808127342563672",
     "text": "各位知道 @fomo 的手续费是怎么收的吗？\n买/卖各0.5% - 一个来回就是1%\n\n还有滑点\n\n应该是有一个1u的固定手续费：\n假设是一笔10u的买/卖 - 到手大概是8.8u价值的币（10%+。。。）\n\n50u的话，大概到手是48.5u的币\n1000u的话，大概是995u的币 -所以小额的非常伤\n\n比较夸张的是：提现和存款都要手续费（是的，存款都要收钱。。）"
@@ -5869,7 +6547,9 @@
     "retweetCount": 1,
     "replyCount": 6,
     "viewCount": 41969,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G6v-zvkbsAAJTcR.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1993974203171917957",
     "text": "之前说了一个各个交易所，CATR 资金周转率 :交易量 / 场内资金\n@MEXC_Official 达到了近293x的周转率\n\n@cecilia_hsueh 这里回复了，主要的原因是：MEXC 在 10 月 16 日到 11 月 15 日有主流币合约的免手续费+ 瓜分奖池的活动，社区反映踊跃\n\n这里多说一点\n@Lighter_xyz 的catr是 150 /1.2 = 125x\n@Aster_DEX 的catr是 142/1.35 = 105x\n@edgeX_exchange  catr是 90 / 0.43 = 209x\n\nmexc的刷子们是真狠啊～"
   },
@@ -5898,6 +6578,30 @@
     "text": "well，我冷水一下，我是觉得aster这波暴力拉升就3个事情 \n1. 单机币 + order book开盘 \n\n2. 散户足够给力一开始把筹码交出来（看前2h的交易量），让mm玩爽了 \n\n3. 基本99%上binance的预期 - 所以买高了也不怕，反正后面还有大哥\n\ntge币价表现跟基本面没有太大关系，就看后面怎么来了   \n\n另外从 @aspecta_ai  继承pre tge衣钵来看，@aster_dex 非常可能成为binance perp的前哨站  \n\n利益相关：我持有 $aster"
   },
   {
+    "id": "2130978575386104227",
+    "date": "2026-12-10 10:50",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "流动性恢复的板块轮动观察",
+    "favoriteCount": 7,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 2996,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2130978575386104227",
+    "text": "论流动性和水温的关系\n\n感觉差不多又可以为1205单开一个流动性报告了 🤣\n\n说一个反直觉的：近七天的流动性恢复情况来说，meme > defi ; 非evm > evm ；无回购 > 回购\n\n春江水暖鸭先知\n\n这一轮流动性恢复得最快的地方居然不是 Binance了？！"
+  },
+  {
     "id": "1925478341123219745",
     "date": "2025-05-22 09:06",
     "volumeId": "vol-2",
@@ -5917,9 +6621,36 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 657,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Grip7FWboAE3cGY.png",
+      "images/pbs_Griq2mIboAAPOMR.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1925478341123219745",
     "text": "我手贱去看了一下 $eth 和 $btc 的OI 分布情况\n结果有点出乎我的意料，先说结论：\n首先是，ok这波掉队有点严重的， eth都不在top5，而且跟第四的gate差了53%\n\n其次是，没想到gate的合约这么强.... 有懂的人说一下，gate是做了什么政策吗？还是做什么活动吗？\n\n第三，binance的非btc合约统治力被分散了\n\n数据如下：\n$eth 的oi\nbinance 5.83b\ngate 4.83b\nbitget 3.54b \nmexc 3.27b\nbybit 3.18b\n\n$btc 的oi\ncme 18.11b\nbinance 13.55b\nbybit 7.5b\ngate 7.44b\nok 4.84b"
+  },
+  {
+    "id": "2103050831280927229",
+    "date": "2026-09-24 09:16",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "Hyperliquid上币Binance现货观察",
+    "favoriteCount": 10,
+    "retweetCount": 0,
+    "replyCount": 11,
+    "viewCount": 11290,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2103050831280927229",
+    "text": "终于上spot了，不过这个时候给 hyperliquid:native 加个seed tag…\n这是嘲讽还是挑衅？ 🤣\n\n对面的 @HyperliquidX 不知道是没睡醒还是不care，连转发/回应都没有 - 换做是其他的项目早就爆炸了 😄 \n\n不过这个做法也很hyper liquid\n\n好笑的，这波上了bn spot没大涨，反而还跌了一点（因为大盘的关系）终于没有人骂是老鼠仓了吧 😂"
   },
   {
     "id": "2039180269412835814",
@@ -5942,14 +6673,15 @@
     "replyCount": 9,
     "viewCount": 8787,
     "local_images": [
-      "images/2039180269412835814_0.jpg"
+      "images/2039180269412835814_0.jpg",
+      "images/pbs_HEyb2tNbMAAPXLa.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2039180269412835814",
     "text": "在上一篇报告中，我们用交易量/储备比率（Vol/PoR）来解释交易量和市场份额的。\n\n但交易量有一个致命弱点——太容易受客观条件影响。做市商KPI/rebate、项目方KPI、零手续费、激励交易活动……\n\n这一次，我们换另一个指标：Open Interest（未平仓合约总额） （OI/PoR）\n\n我们用同样的 Hyperliquid 基准法，这次把公式中的分子从\"交易量\"替换为\"OI\"，重新跑了一遍八大 CEX 的数据。\n\n结果有点反直觉\n交易量分析截然不同的画面：有些交易所交易量注水严重，但 OI 却很\"实在\"；有些交易所交易量看似正常，OI 却暗藏着一些不为人知的... 不是OI远超PoR的就有问题，不是OI正常水平就没问题\n\n完整的报告将在今晚发出来的～ 大家期待一下\n\n有鉴于免费的没有人care，还会被骂。。这次就不在公域流量发了，有兴趣的小伙伴可以加群：https://t.co/9C1iCYBj8u"
   },
   {
-    "id": "2103050831280927229",
-    "date": "2026-09-24 09:16",
+    "id": "2103436919170625551",
+    "date": "2026-09-25 10:50",
     "volumeId": "vol-2",
     "volumeName": "庄家控盘、做市黑盒与上币生态",
     "domainId": "02_mm_listing_exchange_games",
@@ -5962,14 +6694,14 @@
     "qualityTier": "B",
     "qualityScore": 67,
     "dryScore": 67,
-    "shortNote": "Hyperliquid上币Binance现货观察",
-    "favoriteCount": 3,
-    "retweetCount": 0,
-    "replyCount": 4,
-    "viewCount": 2716,
+    "shortNote": "",
+    "favoriteCount": 11,
+    "retweetCount": 3,
+    "replyCount": 27,
+    "viewCount": 10922,
     "local_images": [],
-    "tweetUrl": "https://x.com/agintender/status/2103050831280927229",
-    "text": "终于上spot了，不过这个时候给 hyperliquid:native 加个seed tag…\n这是嘲讽还是挑衅？ 🤣\n\n对面的 @HyperliquidX 不知道是没睡醒还是不care，连转发/回应都没有 - 换做是其他的项目早就爆炸了 😄 \n\n不过这个做法也很hyper liquid\n\n好笑的，这波上了bn spot没大涨，反而还跌了一点（因为大盘的关系）终于没有人骂是老鼠仓了吧 😂"
+    "tweetUrl": "https://x.com/agintender/status/2103436919170625551",
+    "text": "有小伙伴问，那要是 bitget要卖自家的保险金里的 $btc 来赔被黑掉的资金，那这不是一笔抛压？\n\n我就说：安心啦～ bitget又不傻\n\n先不说300m对bitget来说并不算伤筋动骨，不需要通过变卖什么来缓解提现的压力\n\n更重要的是保险金的作用并不是拿来真的“赔付”的 ，而是给大众的“信心” ，是一个display only的定海神针 （当年的luna就是太早动用了储备）\n\n我有，而且我可能可以用 - 所以你们放心好了\n\n信心比几个亿更重要\n\n我之前多次跟交易所说por的储备率不用放这么多的原因就在这里"
   },
   {
     "id": "2009628390631129093",
@@ -6015,7 +6747,10 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 6506,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDIXOgAawAAtcBA.jpg",
+      "images/pbs_HDIXOgIaEAAq79g.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2031711928641315108",
     "text": "哎  @wsj 你们这次被人当枪使了啊…\n\n哈哈哈 😂我周日还在说binance给的回复怎么这么不着调… 原来是在准备告@WSJ了….\n\n详细的原因我在下文说了，从交易链条来看，跟Binance的关系不大（自己看吧 我就不复读了）\n\n不过我估计 @wsj 应该不会死扛，应该很快删稿赔礼道歉了\n\n为啥？ 因为战略目的达到了啊 DOJ开始介入了\n\n用脚趾头想都知道是谁（们）了…\n不过眼下要快速解决，这下一步棋可不好走错了哟"
   },
@@ -6066,6 +6801,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1889164329850744970",
     "text": "3/ So, how can you take advantage of PoL?\n\n1️⃣ Provide Liquidity:\n\nJoin native pools (e.g., $BERA / $ETH or $BERA / $USDC).\nReceive LP tokens in return. These aren’t just DeFi yield generators—they’re the key to block validation and earning rewards."
+  },
+  {
+    "id": "2116810511631471077",
+    "date": "2026-11-01 08:32",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "真金白银买出来的段位差",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 5791,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2116810511631471077",
+    "text": "完了，不会就只有我觉得，没必要这么快开提现么？！\n毕竟之前说的48h还没到呢。。 \n\n难道是要打友商们一个措手不及？！ 🤣 \n\n不得不说，binance是真有实力，据我所知的几个渠道。。是真金白银去买，不是借，不是充值， 是真买。。 \n\n段位一下子就拉开来了。。"
   },
   {
     "id": "2000418563304370620",
@@ -6138,7 +6897,8 @@
     "local_images": [
       "images/2041131852782858418_0.jpg",
       "images/2041131852782858418_1.jpg",
-      "images/2041131852782858418_2.png"
+      "images/2041131852782858418_2.png",
+      "images/pbs_HFOMk0zbkAAW5dx.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2041131852782858418",
     "text": "认真的，我第一眼看到报告的时候还以为 @coinglass_com 收了钱了。。\n\n只要你去看官方网站的信息，跑一遍脚本就能追踪到，就这么明显的事，分析师居然没去做？！也导致了 @okx 和 @Bybit_Official 的追踪资产储备情况与官方披露的差了太多了（一个百亿，一个八十几）。。。\n也进而得出binance断层式碾压的结论。。（当然就算加上Binance也还是第一）\n\n首先我看的数据肯定不是准确的，我能想到的解释是分析师的统计口径和方式不同，不依赖于官方披露的数据\n\n有空再说一个细思极恐的事情。。。"
@@ -6163,7 +6923,10 @@
     "retweetCount": 3,
     "replyCount": 3,
     "viewCount": 5433,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gq_H6HRaAAQ9yde.jpg",
+      "images/pbs_Gq_H6ICXkAAdIVW.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1922975375573111072",
     "text": "项目方fun fact 1/n\n\n1. 世界上最大的法币交易所是哪一个？\n答：Upbit （是的，不是coinbase）\n\n2. 世界上最大的altcoin 法币交易所是谁？\n答：还是Upbit （xrp/doge 等币常年霸榜），另： KRW是altcoin最大的法币交易对\n\n3.最多交易所支持的法币交易对是哪一个法币币对？\n答： TRY （土耳其里拉） - 细心的观众们可能会发现，binance上新币都会支持 xxx/TRY\n\n4. 哪个国家是最多离岸交易所支持，甚至为此开分站？\n答：土耳其🇹🇷"
   },
@@ -6190,6 +6953,56 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1972121081495576660",
     "text": "@ch999degen @HyperliquidX @extendedapp 🤣 感谢支持\n对小伙伴有帮助就好 \n\n主要是大家预期 $ff @falconfinance 给 @KaitoAI 的空投会很多，所以导致了一部分去买kaito质押成skaito 或者 购买yt kaito"
+  },
+  {
+    "id": "2103356555886571652",
+    "date": "2026-09-25 05:30",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 19,
+    "retweetCount": 3,
+    "replyCount": 11,
+    "viewCount": 24714,
+    "local_images": [
+      "images/pbs_HTCfoyDaIAAYwWu.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2103356555886571652",
+    "text": "作为一个长期关注各家交易所的POR、OI、volume、 depth等数据的博主，我给大家看一个数据\n\n@bitget 的POR常年是远高于100%的，在6月的POR 的btc 储备率是150% - 这意味着要差不多12000个btc是平台所有\n\n按80000一个，有接近1b的美金\n\n有事是真的，但出事就差远了 https://t.co/VqsOw0MBou"
+  },
+  {
+    "id": "2112559064379236427",
+    "date": "2026-10-20 14:58",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "从TCG卡牌看BNB生态故事",
+    "favoriteCount": 14,
+    "retweetCount": 1,
+    "replyCount": 6,
+    "viewCount": 2868,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2112559064379236427",
+    "text": "今天发这篇文也是凑巧赶上了 $CARDS 的ATH ，先声明哈： 无利益相关，我还在研究TCG 这里面是个啥，大家当个故事来看就好 🤣\n\n我知道TCG这个事情还要从今年4/5月遇到 @Plus_Ultra_715 @renaissxyz 开始… 那时在吃饭的时候听得云里雾里\n\n在SF再见的时候，商业模式已经跑起来了\n\n一直到token2049的时候，在 #bnbchain 的活动（每次见好像都是跟bnb 有关 🤣），他带来了Pokemon 30年庆的卡包，真的看到熟人，就试试手气～ \n\n结果你猜我抽到了个啥？\n（下个推文继续）"
   },
   {
     "id": "1877182511954145475",
@@ -6307,7 +7120,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 3282,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvqaK3sW4AAk3la.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1944036072008429620",
     "text": "不是， @kucoincom 是认真的吗？ 3628个账户（人） 贡献了48m u ?! 人均13k+ u https://t.co/w8QoRRFEEN"
   },
@@ -6334,6 +7149,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1938129430498709751",
     "text": "（广子慎入）\n😄 太好了 恭喜 @saharaai 大满贯了\n\n为什么我也开心呢？\n\n同是AI数据标注赛道， @PundiAI 的市值是 Sahara的 1/10，你要是觉得 Sahara贵的话，上所预期到头的话，不妨看看 #PUNDIAI \n \n请务必做好研究\n不构成投资建议\n\n还有就是，我们这里没有任何可以撸的币，都要真金白银买\n\n不给社区撸毛的机会，就不会出现反撸社区的局面"
+  },
+  {
+    "id": "2132370171939733678",
+    "date": "2026-12-14 07:00",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 56,
+    "dryScore": 56,
+    "shortNote": "钱包地址算法的准确性陷阱",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 2556,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2132370171939733678",
+    "text": "不清楚这个图的算法，但是类似这种读钱包地址的算法的数据最近可能不太准确\n\n因为交易所这段时间都在大幅转移资产到新的地址（抗量子攻击）"
   },
   {
     "id": "2015246093580145023",
@@ -6480,6 +7319,30 @@
     "text": "事到如今，我相信聪明的你们终于知道为啥，我写这种交易所数据文的时候没把 @BitMartExchange 放在里面了吧～\n\n有些事情不提，但已经说出来了"
   },
   {
+    "id": "2129130966572810596",
+    "date": "2026-12-05 08:29",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "",
+    "favoriteCount": 9,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 7159,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2129130966572810596",
+    "text": "有小伙伴问我：都这么恐慌了，你怎么还抄这么点… \n\n我主要抄底的仓位在平台币 binancecoin:native hyperliquid:native ethereum:0x75231f58b43240c9718dd58b4967c5114342a86c \n\n无他，在这种狂暴的市场- 其他人我不知道，但他们两一定在赚钱  （okb主要是okx的icon）朴素的商业逻辑\n\n我甚至还开了 $bnb 和 $hype 的long币本位的网格 \n\n量子不量子暂时还不知道 - 但出事了，超卖了 - Bn大概率会出来兜底，甚至回购；Hype的回购一直在跑着\n\n@heyibinance @cz_binance - 可别辜负我啊 🤣 \n世间安得双全法，不负如来不负卿 \n\nps； @star_okx okb咋没有币本位的合约啊…."
+  },
+  {
     "id": "2084477013931556989",
     "date": "2026-08-04 03:10",
     "volumeId": "vol-2",
@@ -6500,7 +7363,8 @@
     "replyCount": 35,
     "viewCount": 31769,
     "local_images": [
-      "images/2084477013931556989_0.jpg"
+      "images/2084477013931556989_0.jpg",
+      "images/pbs_HO2MBDLawAAsPrY.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2084477013931556989",
     "text": "说个好玩的：\n因为昨天币安一口气下架了6个币，所以今天壳的价格应声下跌了一节 🤣 \n\n硬气的卖方今天就剩下嘴是硬的了 😂 https://t.co/R2ye7BNths"
@@ -6526,10 +7390,35 @@
     "replyCount": 14,
     "viewCount": 12769,
     "local_images": [
-      "images/2044663393777582398_0.jpg"
+      "images/2044663393777582398_0.jpg",
+      "images/pbs_HGAagVUakAAqjHJ.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2044663393777582398",
     "text": "有时不知道是binance造时势，还是时势造binance？\n\n大家可以从图表的数据看到，每次当Binance上了什么产品（aka 机制创新）btc的价格都会上行（交易量也屡次新高）\n\n那这个机制是什么呢？ 无疑就是用各种方式将越多的资产能博弈（可买可卖）起来\n\n从perp/ieo/alpha/altcoin perp - 每次都能精准踩中“风口” - 吃到整段红利\n\n当然你也可以说是币安的体量大，一上来就能引领市场节奏；也有人说是币安敢为天下后的策略，看准了才下注 -都是市场需求明确的情况下进来\n\n还有人说这就是老天爷赏饭吃？ 🤣 \n\n你是怎么看的？\n@cz_binance @heyibinance"
+  },
+  {
+    "id": "2132839315952877952",
+    "date": "2026-12-15 14:04",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "币安题材短剧的江湖推演",
+    "favoriteCount": 16,
+    "retweetCount": 2,
+    "replyCount": 5,
+    "viewCount": 4094,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2132839315952877952",
+    "text": "按照astra6.3的性能\n\n1. 我觉得12月月底前应该会有个从binance视角出发的AI短剧\n\n2. 然后里面会有个桥段专门在说FTX的，从bn视角是怎么看的…\n\n3. 这部剧名大概率会叫 《Freedom of money》？ （币安人生？！）\n\n4. 会引起另一场口水战 🤣"
   },
   {
     "id": "2015012072451707303",
@@ -6578,5 +7467,29 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2079453432713539983",
     "text": "似曾相识燕归来\n不论是西方还是东方，抠字眼发meme就是一个常态\n\n同一个事情，不管是 coinbase的base，binance的bnb chain，还是okx的xlayer \n\n如果人性不是相通的话，那就是背后都是的同一拨人"
+  },
+  {
+    "id": "2104380604242669889",
+    "date": "2026-09-28 01:20",
+    "volumeId": "vol-2",
+    "volumeName": "庄家控盘、做市黑盒与上币生态",
+    "domainId": "02_mm_listing_exchange_games",
+    "domainName": "庄家控盘、做市黑盒与上币生态",
+    "topicId": "t-07",
+    "topicCode": "2.3",
+    "topicTitle": "交易所格局、真实数据与平台币观察",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 36,
+    "dryScore": 36,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 656,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2104380604242669889",
+    "text": "@Boywus bg在一些新的山寨流动性已经超过bn了"
   }
 ]

@@ -1,5 +1,29 @@
 [
   {
+    "id": "1768485553023152555",
+    "date": "2024-03-15 03:53",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-10",
+    "topicCode": "4.1",
+    "topicTitle": "点位、止盈与滚仓三要素",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 95,
+    "dryScore": 95,
+    "shortNote": "交易口诀与节奏",
+    "favoriteCount": 81,
+    "retweetCount": 24,
+    "replyCount": 16,
+    "viewCount": 12470,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1768485553023152555",
+    "text": "不冲高不卖，不跳水不买，横盘不交易\n买阴不买阳，卖阳不卖阴\n高位横盘再冲高，抓住时机赶紧抛\n低位横盘再新低，全仓买进好时机\n早上大跌一定要买\n早上大涨一定要卖\n下午大涨不追\n下午大跌次日买\n早上大跌不割"
+  },
+  {
     "id": "2078776322634170867",
     "date": "2026-07-19 09:37",
     "volumeId": "vol-4",
@@ -18,9 +42,10 @@
     "favoriteCount": 549,
     "retweetCount": 108,
     "replyCount": 98,
-    "viewCount": 1924661,
+    "viewCount": 1927005,
     "local_images": [
-      "images/2078776322634170867_0.jpg"
+      "images/2078776322634170867_0.jpg",
+      "images/pbs_HNlMCrvb0AAx_C7.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2078776322634170867",
     "text": "小资金暴击高倍数就三要素\n一.点位\n1.勤扫链尽量拿到开盘点位。\n2.叙事还在，经历过归零洗盘的死亡点位。\n\n二.止盈\n1.每个市值阶段找到锚定参照物，判断它可以走到哪步，尽量最大化利润。\n2.风险最低化止盈，情绪指标，链上追踪做市钱包，会看顶背离。\n\n三.滚仓\n1.时刻牢记你是来赚钱的，执念太深会让你失去最基本的逻辑判断，你苦苦追求结果，反而会落得一场空。\n2.在找到那枚让你实现资产代际跃迁的币之前，你需要的是攒够足够的本金。"
@@ -140,7 +165,7 @@
     "favoriteCount": 176,
     "retweetCount": 40,
     "replyCount": 31,
-    "viewCount": 55234,
+    "viewCount": 55299,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1620935785469050884",
     "text": "讲一下我二级现货仓位配置吧以及怎么怎么换仓\n1-我一般埋伏短期热点就3000~5000u一个币，通常我会同时埋伏6个币种\n2- $gal 跟 $high 我是长拿\n3-一般那6个币的仓位一般涨了就会分批出仓，寻找下个热点，通常是某天涨20点以上我会小批出仓，每次出仓不超过初始仓位的25％"
@@ -190,7 +215,8 @@
     "replyCount": 7,
     "viewCount": 79748,
     "local_images": [
-      "images/1842084444578201674_0.jpg"
+      "images/1842084444578201674_0.jpg",
+      "images/pbs_GZBmCjRaIAAmomv.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1842084444578201674",
     "text": "3.滚仓标埋伏\n   50u翻倍出本的情况下你就要开始找寻下一个叙事，web3热点轮动太快了，而且你没法保证，你手里拿着的币不会出现黑天鹅 如 官网被黑 多签钱包被盗 社区矛盾 官推被封号等等。\n 所以埋伏下个标就是开始为你分担风险。\n怎么埋伏下个标还是按第一条来找，就比如为什么我会在河马高潮期的时候埋伏fight，因为11月的大选就是下个叙事热点。"
@@ -240,7 +266,8 @@
     "replyCount": 7,
     "viewCount": 29280,
     "local_images": [
-      "images/1836182074598003125_0.jpg"
+      "images/1836182074598003125_0.jpg",
+      "images/pbs_GXtt3KiakAIgsid.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1836182074598003125",
     "text": "这个庄强的有点过头了，官推被封还能这么拉，我现在出完了一个钱包，等下出个教程教大家怎么分仓止盈。 https://t.co/NuKdp4RxmR"
@@ -432,9 +459,10 @@
     "favoriteCount": 113,
     "retweetCount": 50,
     "replyCount": 45,
-    "viewCount": 70936,
+    "viewCount": 71007,
     "local_images": [
-      "images/1620662915878760448_0.jpg"
+      "images/1620662915878760448_0.jpg",
+      "images/pbs_Fn3AU8sacAEbu14.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1620662915878760448",
     "text": "在这轮反弹中我3个月前布局的 $apt $high $gal 都有较大涨幅，可惜我apt 10u的时候就跑了没吃到全部涨幅，所以我简单阐述一下我的二级买币逻辑，但不构成投资建议 https://t.co/BA5cB98shF"
@@ -704,6 +732,30 @@
     "text": "@ximamimi @TingHu888 你要等到无人问津的时候再加仓"
   },
   {
+    "id": "1601231429769183239",
+    "date": "2022-12-09 15:04",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-10",
+    "topicCode": "4.1",
+    "topicTitle": "点位、止盈与滚仓三要素",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1601231429769183239",
+    "text": "@jiujinshan2022 不要当赌狗"
+  },
+  {
     "id": "1811761810527388086",
     "date": "2024-07-12 13:57",
     "volumeId": "vol-4",
@@ -771,7 +823,12 @@
     "retweetCount": 0,
     "replyCount": 8,
     "viewCount": 18385,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GMI6hF0bIAAG9Lh.jpg",
+      "images/pbs_GMI6hGdboAASj2c.jpg",
+      "images/pbs_GMI6hGdbYAAStlZ.jpg",
+      "images/pbs_GMI6hGobYAAWlO7.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1784052745907163371",
     "text": "老是有人说小资金滚仓没法滚啊，这是朋友表哥，从1月跟着买 $vanry 然后上合约那天换成 $cos ，现在1000块变13400 https://t.co/XkLw1Zw4xe"
   },
@@ -962,7 +1019,7 @@
     "favoriteCount": 191,
     "retweetCount": 30,
     "replyCount": 19,
-    "viewCount": 104205,
+    "viewCount": 104312,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1919780423162269991",
     "text": "就是按这个思路来的，双币滚仓"
@@ -986,8 +1043,10 @@
     "favoriteCount": 90,
     "retweetCount": 4,
     "replyCount": 76,
-    "viewCount": 34341,
-    "local_images": [],
+    "viewCount": 36515,
+    "local_images": [
+      "images/pbs_HRMdmrDbgAAlNNJ.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095050808849269139",
     "text": "什么？！你说你忍受了90％的跌幅，结果刚翻倍你就全部jeet了。那没招了bro https://t.co/gYakNrUZVq"
   },
@@ -1202,9 +1261,10 @@
     "favoriteCount": 75,
     "retweetCount": 2,
     "replyCount": 23,
-    "viewCount": 57832,
+    "viewCount": 58251,
     "local_images": [
-      "images/2073348915446075611_0.jpg"
+      "images/2073348915446075611_0.jpg",
+      "images/pbs_HMYD2cOaYAAAbS0.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2073348915446075611",
     "text": "美股还不是有板块轮动，跟AI沾不上边的跟屎一样，消费 保险 医疗保健。更别说币股了，最明显的周期股，就是要看BTC，跟币圈相关你怎么可能不跟BTC，全部都要看大饼脸色。想脱离大饼走独立行情？就算大放水，也是流向板块热点股。美股的币股，你要等BTC溢出。再者又不是只有 $CRCL 一个币股。27年要买也是买 $SECZ 这样的小盘股。"
@@ -1255,7 +1315,9 @@
     "viewCount": 125650,
     "local_images": [
       "images/1796848756421521597_0.jpg",
-      "images/1796848756421521597_1.jpg"
+      "images/1796848756421521597_1.jpg",
+      "images/pbs_GO-wa6ObQAApit-.jpg",
+      "images/pbs_GO-wa9MaUAAibc5.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1796848756421521597",
     "text": "来讲一下 $mtl 现在是什么一个🐶8️⃣情况 。这个月的风险及博弈机会。\n  1.因为 $mtl 要进行l2迁移，把 $mtl迁移到 @Metal_L2  他们自己的银行层l2，但是coinbase技术垃圾不支持空投置换，所以会在6.14号暂停 $mtl 的交易对。后续交易开不开放只能等cb公告。因为cb这个脑残交易所他不置换新代币，但是会继续把老代币留在交易所进行交易。就像 $tvk 置换 $vanry 其它交易所都置换大半年了，cb到现在还留着 $tvk ，有病。所以等mtl迁移成功后，有可能会重新开放mtl交易，但是是老的mtl。\n\n  2.现在mtl主要交易所是binance upbit coinbase（因为代表了三个地区的散户 国人散户 韩国散户 老美散户），这两天的砸盘主要是老美那边散户恐慌，我关注的几个老美的mtl大多头已经公开清仓。所以老美的散户基本跑了大部分，剩下老美那边的风险就是14号之前会有集中砸盘。造成进一步下跌📉（交易所或是项目方自己砸）\n\n  3.upbit这边监控的几个钱包还在加仓，但不排除砸盘的可能性，关于upbit能不能支持置换只能等公告，因为mtl团队应该是同时跟交易所讨论代币置换，现在只有cb发出通告表示不支持。upbit现在是mtl的最大持仓（70%的mtl），所以理论上应该支持置换，不然白吸筹一年多，upbit的成本价在1.8u附近。\n\n  4.国人这边我观察到的推特上基本就我在公开喊mtl，币安广场搜mtl相关信息都是空头，所以国人在车上的应该很少（只是苦了跟了我这么久的粉丝），币安应该是支持置换的。\n\n  5.一般代币置换之前都有不错的涨幅参考tvk置换vanry，tomo置换Vic都差不多在置换前涨了三倍，但是现在的风险就是怕老美那边14号之前还有一波砸盘。6.23号快照6.26号才置换代币，所以有22天的博弈期。\n\n  6.因为mtl这次置换后就是正儿八经的l2了，用的op超级链技术，base用的就是这个。而且是银行层l2接入现实金融，所以还有rwa的概念。所以上涨预期是有的。但是最关键就看这个月了，有风险有博弈，我是因为成本在1.6左右所以我还没出，赌一把。mtl能不能成，就看这个月。"
@@ -1281,7 +1343,8 @@
     "replyCount": 13,
     "viewCount": 14928,
     "local_images": [
-      "images/1783896506745209068_0.jpg"
+      "images/1783896506745209068_0.jpg",
+      "images/pbs_GMGsay1bwAAj0ho.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1783896506745209068",
     "text": "现货分仓，建议都买不同的板块，因为现在山寨季还没到才39（山寨季指标链接在下面），所以二级游资都是错峰拉盘，方便滚仓。\n举例 $polyx （rwa板块十月拉了四倍） $om（cosmosL1公链➕rwa概念11月到1月拉了10倍 。3月到4月中拉了5倍）\n$ckb （BTC L2 一月底到四月中拉了十倍）\n$vanry （元宇宙L1公链2月到3月中拉了7倍）\n$cos （ai流媒体socialfi板块 3月到目前接近四倍）\n虽然月份有部分重合，但大多是横盘时间，具体拉盘日期没多少撞的，你们可以去币安自己对照https://t.co/RbCpaL4sT7"
@@ -1401,9 +1464,10 @@
     "favoriteCount": 285,
     "retweetCount": 25,
     "replyCount": 174,
-    "viewCount": 176589,
+    "viewCount": 176788,
     "local_images": [
-      "images/1888502473150824702_0.jpg"
+      "images/1888502473150824702_0.jpg",
+      "images/pbs_GjVO_Y9bYAAMrbK.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1888502473150824702",
     "text": "踏空没事的，但不可以次次都踏空哦，踏空多了牛市就结束了。\n去看 @toly 推特，他上一个奶的ai是 @griffaindotcom \n另外bnb涨，会辐射整个bsc板块，币安系二级现货有救了，首先就找bsc质押defi系的币（直接从今日涨幅榜里找币，那些老逼登就是盼bnb的大涨行情才拉）。 https://t.co/fbFB94t7Nv"
@@ -1427,8 +1491,10 @@
     "favoriteCount": 148,
     "retweetCount": 12,
     "replyCount": 82,
-    "viewCount": 106699,
-    "local_images": [],
+    "viewCount": 107297,
+    "local_images": [
+      "images/pbs_HKxUkQ_aAAE-RnQ.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2066403607768174631",
     "text": "列入观察 @heyaura  币安现货8.5m，还没上合约。今年4.2号开始转型ai，6.10开启新质押池。33%流通已质押。5.28 5.31 有试盘。 https://t.co/eWHAyZZEge"
   },
@@ -1451,7 +1517,7 @@
     "favoriteCount": 19,
     "retweetCount": 0,
     "replyCount": 1,
-    "viewCount": 6264,
+    "viewCount": 6760,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2093922786058371190",
     "text": "@tianbing1999 Frong还在洗，但 @haydenzadams 多次提及， $pools 已经洗干净了，差个uni的人名牌支持"
@@ -1505,6 +1571,30 @@
     "text": "@jmz013jmz 去买eth的meme"
   },
   {
+    "id": "1818899672179916881",
+    "date": "2024-08-01 06:40",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 95,
+    "dryScore": 95,
+    "shortNote": "赚钱靠复盘，别迷信项目",
+    "favoriteCount": 284,
+    "retweetCount": 23,
+    "replyCount": 34,
+    "viewCount": 74865,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1818899672179916881",
+    "text": "应该很多人看到过《富爸爸穷爸爸》里面一句话。\"Whatever makes you money, keep doing it.\" 这句话的意思是，当你发现某种方法能够让你赚钱时，就坚持下去，继续利用这种方法赚钱。\n   放在币圈，很多人理解错了意思。想着我能在这个项目赚过钱，那我就一直守在这个项目。反而错过了最佳卖点，转盈为亏。\n  按我的理解，罗伯特清崎的意思，如果你在某个项目上赚钱了，你要复盘你是怎么赚到这个钱的，然后量化去复刻这个赚钱方法，而不是误以为是这个项目让你赚的钱，而是你的能力跟认知让你收获的财富。"
+  },
+  {
     "id": "1803317392069763513",
     "date": "2024-06-19 06:42",
     "volumeId": "vol-4",
@@ -1523,9 +1613,10 @@
     "favoriteCount": 249,
     "retweetCount": 22,
     "replyCount": 100,
-    "viewCount": 230308,
+    "viewCount": 230375,
     "local_images": [
-      "images/1803317392069763513_0.jpg"
+      "images/1803317392069763513_0.jpg",
+      "images/pbs_GQarm9paIAMnMK5.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1803317392069763513",
     "text": "我把我该教的全部教给你们了，置顶跟亮点你们好好看完过吗？不要老想着让别人带你们赚钱，只有你们融会贯通形成自己的交易体系后才能真的赚钱。我说过了，你们自己就是最大的Alpha。 https://t.co/LUWdefHqKm"
@@ -1546,10 +1637,10 @@
     "qualityScore": 90,
     "dryScore": 90,
     "shortNote": "复盘炒币者的思维误区",
-    "favoriteCount": 342,
+    "favoriteCount": 346,
     "retweetCount": 35,
     "replyCount": 55,
-    "viewCount": 69788,
+    "viewCount": 75106,
     "local_images": [
       "images/1989886811527942240_0.jpg"
     ],
@@ -1575,10 +1666,60 @@
     "favoriteCount": 228,
     "retweetCount": 37,
     "replyCount": 26,
-    "viewCount": 52706,
+    "viewCount": 52966,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1821762245199880400",
     "text": "怎么最大限度避免 沉没成本效应（sunk cost fallacy）和损失厌恶（Loss Aversion）？\n  当你用1w进行投资，恰巧运气好涨到3w，但是因为不可抗力因素跌回8000块。你不会觉得只损失了2000，而是计较曾经拥有过3w。这就是沉没成本效应跟厌恶损失。\n  不进行心理调整，一直重复这个状态会让你不停内耗自己，反而让你当前的交易出现问题。\n  以下是一些具体的方法来帮助避免沉没成本效应和损失厌恶：\n\n1. 设定预定的退出点：在投资前设定明确的止盈和止损点。\n\n2. 定期评估和调整策略：定期评估你的投资或决策策略，检查是否仍然符合你的目标和市场状况。这样可以避免因过度依赖过去的经验而导致的决策偏差。\n\n3. 复盘投资过程：记录你的投资决策和理由，这样可以帮助你回顾并理解当时的决策过程，减少后悔情绪。\n\n4.使用决策矩阵：建立决策矩阵，列出所有可能的选择及其优缺点，按权重评估每个选择的风险和收益，帮助你做出更加理性的决策。\n\n5.引入自动化工具：使用投资管理工具或交易软件来自动执行止盈和止损策略，避免情感干扰。\n\n6.实践思维实验：当面临决策时，试着从第三者的角度审视问题，想象你在建议他人时会如何决策，这样有助于减少个人情绪的影响。\n\n7. 设立风险管理规则：例如，只投资你能够承受的损失范围内的资金，避免因大额损失而影响决策。\n\n8.咨询专业意见：在重要决策时，向相关领域专家咨询。"
+  },
+  {
+    "id": "1862815264066470048",
+    "date": "2024-11-30 11:05",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "你才是最好的Alpha",
+    "favoriteCount": 185,
+    "retweetCount": 11,
+    "replyCount": 30,
+    "viewCount": 37112,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1862815264066470048",
+    "text": "Most degens lack the ability to conduct research and analysis, but they can choose to learn from experienced individuals. However, this doesn’t mean blindly following others like a tagalong without any self-driven learning or the ability to absorb knowledge and apply it. If you don't develop these skills, you’ll always remain stagnant without making any progress. \nUltimately, you are your best alpha."
+  },
+  {
+    "id": "1875822873191084297",
+    "date": "2025-01-05 08:33",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "提升认知而非自我安慰",
+    "favoriteCount": 150,
+    "retweetCount": 9,
+    "replyCount": 30,
+    "viewCount": 30272,
+    "local_images": [
+      "images/pbs_GghC9mBbYAAqEu3.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1875822873191084297",
+    "text": "If you are unable to generate wealth within the limits of your current cognitive capacity, strive to elevate your intellectual horizon rather than resorting to self-deceptive consolation. https://t.co/09jbCjhZNe"
   },
   {
     "id": "1851170952186564740",
@@ -1599,9 +1740,10 @@
     "favoriteCount": 376,
     "retweetCount": 1,
     "replyCount": 140,
-    "viewCount": 97736,
+    "viewCount": 97832,
     "local_images": [
-      "images/1851170952186564740_0.jpg"
+      "images/1851170952186564740_0.jpg",
+      "images/pbs_GbCuKkxbQAAsBsZ.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1851170952186564740",
     "text": "知行合一是最难的。\n涨的时候什么狗屁逻辑都对，跌的时候什么逻辑都是狗屁。\n如果能重来，你也不会在9.18号 @MooDengSOL 官推被封的时候，抄底河马，你也不会在10.12号 @truth_terminal  $goat 在15m横盘了一天梭哈山羊，你也不会在三小时前 @onsolban  回调到9m的时候抄底 $ban。\n你只会在踏空的时候说 “早知道买点就不看了”\n只会在回调的时候说 “我早就知道是土狗，你们看钻地了吧”\n你最大的问题就是自以为是。"
@@ -1623,11 +1765,12 @@
     "dryScore": 85,
     "shortNote": "减少试错，复盘总结",
     "favoriteCount": 653,
-    "retweetCount": 97,
+    "retweetCount": 100,
     "replyCount": 182,
-    "viewCount": 67540,
+    "viewCount": 84228,
     "local_images": [
-      "images/2087797394641735822_0.jpg"
+      "images/2087797394641735822_0.jpg",
+      "images/pbs_HPlYqTwbMAAzht3.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2087797394641735822",
     "text": "本金越少越要减少试错。你的本金是有限的，不能浪费在无止境的PVP中。\n\n你就跟踪聪明钱,带入他的视角，打开盈亏表，为什么会亏钱，为什么又会盈利。\n\n不停复盘总结,直到形成自己的交易逻辑。\n\n没有人生来就会交易，会归纳总结才是。 https://t.co/sF9GuLvAjQ"
@@ -1651,7 +1794,7 @@
     "favoriteCount": 502,
     "retweetCount": 40,
     "replyCount": 50,
-    "viewCount": 162792,
+    "viewCount": 162913,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1806620496324383087",
     "text": "交易不是天赋，会归纳总结才是。\n   根据八二法则虽然成为有钱人很大程度上需要运气，而且是接连的好运。但你必须具备基本相应的知识素养，才能让你在幸运来临时有机会抓住它。\n    这就跟滚仓一样，如果你不能对一个币有个基本面概括分析，那么运气赚来的钱迟早会溜走。\n  系统的学习和不断的总结才是长久获利的关键。"
@@ -1675,9 +1818,10 @@
     "favoriteCount": 369,
     "retweetCount": 19,
     "replyCount": 105,
-    "viewCount": 40065,
+    "viewCount": 40484,
     "local_images": [
-      "images/2069719241838969177_0.jpg"
+      "images/2069719241838969177_0.jpg",
+      "images/pbs_HLkdvLvWgAAGMLC.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2069719241838969177",
     "text": "在熊市真空期，不管是炒股炒币，觉得自己有能力做交易的就好好记录推特，未来越来越多的早期财富密码会发布在推特上，而不是引向私域小群，创作者收益会激励越来越多的人们在推特发布Alpha信息（就算你不发也有的是人发）记录自己，精进自己，厚积薄发。 https://t.co/oiSNmeERnH"
@@ -1749,7 +1893,7 @@
     "favoriteCount": 193,
     "retweetCount": 14,
     "replyCount": 43,
-    "viewCount": 57855,
+    "viewCount": 57962,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1811778336668135853",
     "text": "我觉得学习能力是最重要的，我翻了翻21年关注的博主，玩NFT的还是只玩NFT，链游打金的还是在玩小游戏。人不要死脑筋，怎么赚钱就怎么玩，币圈你不可能只钻研一个方向，不然会错失很多机会。尤其是那些喜欢乱fud的人。觉得自己在某个领域赚到钱了，就对其他赛道有偏见。你又不是天才。"
@@ -1773,9 +1917,10 @@
     "favoriteCount": 551,
     "retweetCount": 69,
     "replyCount": 217,
-    "viewCount": 60340,
+    "viewCount": 60682,
     "local_images": [
-      "images/2019989600320839852_0.jpg"
+      "images/2019989600320839852_0.jpg",
+      "images/pbs_HAhx1jgasAAn_9u.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2019989600320839852",
     "text": "把变现当成归零。\n我第一次进圈，其实没什么野心。\n只是想换一套好一点的化妆品。\n买到了，就开始想：\n能不能再配一台好点的电脑？\n实现了，又想去看看世界。\n环球旅行回来，想买车。\n买完一辆，又想第二辆。\n再后来，是房子，一套、两套、三套。\n每当实现一个物欲需求后圈内基本留不下多少u，达到所需金额就立马花掉。因为按照我的性格不花掉就会亏掉，当你赚到超出认知范围的钱，人自然会飘。那时候理性最少，野心最大。总以为自己还能更上一个阶级。\n\n要明白，币圈只是让你来改善生活的。并且变现花掉的钱永远不要再提回来。往往你要提回来的时候已经是进入低谷期了，但是低谷期并不会马上过去，反而会持续很久，毕竟你意气风发的时候并没有想到会有低谷。\n\n你要寻求个人目标，达到什么阶级，等你物欲消散后，你就会清楚该怎么去做了，该经历的坎你已经踩过了。"
@@ -1801,7 +1946,8 @@
     "replyCount": 23,
     "viewCount": 33479,
     "local_images": [
-      "images/1934638728687112301_0.jpg"
+      "images/1934638728687112301_0.jpg",
+      "images/pbs_Gtk3q6mboAA7QKx.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1934638728687112301",
     "text": "你是不是时常感觉自己一买土狗就归零? 那就反向追高meme吧\n\n你是不是时常感觉自己输多赢少? 那就多压几个高市值cult吧\n\n有句老话叫做, 尽人事, 听天命。\n\n当我们把能用的技术都用上了, 剩下还能干嘛？\n\n那就手动平衡自身的运势,  输赢可以按照次数来算。 \n\n因此你让自己献祭掉几个反向追高 来提高自己主号抄底获胜的概率何乐而不为? \n\n向能量守恒定律致敬！"
@@ -1827,7 +1973,8 @@
     "replyCount": 12,
     "viewCount": 14549,
     "local_images": [
-      "images/2038107203748651103_0.jpg"
+      "images/2038107203748651103_0.jpg",
+      "images/pbs_HEjPs3gboAAD0ub.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2038107203748651103",
     "text": "熊市会放大“人对解释和依靠的需求\n把“信仰”当成“判断”。\n\n“金融宗教化”不一定真实，但能让人心里有个依托，不至于完全崩溃。减轻“熊市恐惧”。\n\n警惕信仰投机盘 回归交易本质 https://t.co/nvH8YVbwwR"
@@ -1923,9 +2070,10 @@
     "favoriteCount": 898,
     "retweetCount": 70,
     "replyCount": 139,
-    "viewCount": 92119,
+    "viewCount": 92303,
     "local_images": [
-      "images/1969611518196269278_0.jpg"
+      "images/1969611518196269278_0.jpg",
+      "images/pbs_G1V3PH-bIAAFIxI.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1969611518196269278",
     "text": "各位，不要焦虑。\n只有快要达到顶峰时，天赋才会出来看你一眼，剩下的时候都是你和努力两个在互相嫌弃，你嫌弃他不是天赋，它嫌弃你没有努力，而你最终活在没有天赋的影子里，却看不见如烈焰一般的努力。\n  你自身就是最大Alpha。 https://t.co/qpZqHfKwmX"
@@ -1949,9 +2097,10 @@
     "favoriteCount": 376,
     "retweetCount": 26,
     "replyCount": 101,
-    "viewCount": 64955,
+    "viewCount": 65187,
     "local_images": [
-      "images/1977300641430028709_0.jpg"
+      "images/1977300641430028709_0.jpg",
+      "images/pbs_G3DIdBQbkAAEcNx.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1977300641430028709",
     "text": "“……你又哭了 为什么？”\n\n“我梦见了好多次归零。梦见自己在一个又一个循环里，看着资产蒸发，看着希望崩塌。可不知为什么，每一次，我都还是点开了那个交易窗口。”\n\n“那为什么还要继续？明明结局总是一样的”\n\n“也许我真的累了，但我不想在绝望最深处，让希望看见我低头的样子。”\n\n“你总是这样……明明遍体鳞伤，还要往前，如果这次又归零了怎么办？”\n\n“我知道有风险，可我还是想试一试。\n就算又归零，也比什么都不做强。”\n\n“你要是撑不住了可别一个人硬抗哦，说好了炒币的笨蛋下辈子还要在一起呢”"
@@ -2000,9 +2149,35 @@
     "retweetCount": 1,
     "replyCount": 11,
     "viewCount": 37431,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4Uyb7hb0AAW4w-.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1983046669081162221",
     "text": "最快的响应速度就是最快解决问题的速度。 https://t.co/h40JnPCte9"
+  },
+  {
+    "id": "2135260954246181348",
+    "date": "2026-12-22 06:27",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "熊市靠逻辑与复盘沉淀",
+    "favoriteCount": 16,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3683,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2135260954246181348",
+    "text": "@Mudo9453 没事啊，大d也是繁体，你在熊市多赚钱分享赚钱逻辑，优质粉就会越多。到牛市肯定是大v了。"
   },
   {
     "id": "2063233649928180219",
@@ -2047,8 +2222,10 @@
     "favoriteCount": 131,
     "retweetCount": 4,
     "replyCount": 21,
-    "viewCount": 96655,
-    "local_images": [],
+    "viewCount": 97030,
+    "local_images": [
+      "images/pbs_HM6nA95bsAAnZjk.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2075780115628507493",
     "text": "金狗早期往往伴随着高波动性。当不确定性成为常态，它本身就成了一种确定性。 https://t.co/YEx9xxuGmN"
   },
@@ -2071,8 +2248,10 @@
     "favoriteCount": 273,
     "retweetCount": 6,
     "replyCount": 36,
-    "viewCount": 43091,
-    "local_images": [],
+    "viewCount": 43175,
+    "local_images": [
+      "images/pbs_GtMEZeWbMAMlNdI.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1932893502792478850",
     "text": "一根阴线打破幻想，三根阴线粉碎信仰。\n一根阳线重塑立场，三根阳线改变信仰。 https://t.co/JV5f3Jb2Jq"
   },
@@ -2099,6 +2278,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2062370739530224076",
     "text": "@weilele1213 我这时间是2025年1.19喊的到12w开始止盈，2025.106到达12w6，我没说2028年的12w，2028年的牛市20w开始止盈，明白了吗朋友，不要理解错我的意思"
+  },
+  {
+    "id": "2112779763589021879",
+    "date": "2026-10-21 05:35",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 15,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 5302,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2112779763589021879",
+    "text": "@Freeloop118 等我赚钱再发声，没赚钱没资格发声"
   },
   {
     "id": "1955914635464544377",
@@ -2143,9 +2346,10 @@
     "favoriteCount": 396,
     "retweetCount": 34,
     "replyCount": 75,
-    "viewCount": 40341,
+    "viewCount": 40553,
     "local_images": [
-      "images/2000837558927048715_0.jpg"
+      "images/2000837558927048715_0.jpg",
+      "images/pbs_G8RnJTLa4AAq6Q3.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2000837558927048715",
     "text": "雨季教会我们的从来不是如何躲避，而是认清自己本就是会流动的河。\n\n你积攒的每滴泪，最终会托起你漂向新的流域。你忍过的每阵寒，终将化作对温暖更敏锐的感知。\n\n当有天你站在晴空下拧干衣摆，会听见所有潮湿的往事正从指缝蒸发成云。\n\n它们还会落雨，但再也淋不透现在的你。 https://t.co/UaT52SHmPW"
@@ -2169,8 +2373,10 @@
     "favoriteCount": 444,
     "retweetCount": 34,
     "replyCount": 110,
-    "viewCount": 81981,
-    "local_images": [],
+    "viewCount": 82070,
+    "local_images": [
+      "images/pbs_GzQLDIVbAAA08aO.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1960203888914825336",
     "text": "不是看到了希望才去坚持，\n而是坚持了才看到希望。 https://t.co/juUqlzMxok"
   },
@@ -2193,10 +2399,36 @@
     "favoriteCount": 373,
     "retweetCount": 26,
     "replyCount": 67,
-    "viewCount": 50352,
-    "local_images": [],
+    "viewCount": 50435,
+    "local_images": [
+      "images/pbs_G0EFJNLbwAAL6qU.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1963856574440685993",
     "text": "投资从来不是一帆风顺\n你最大的敌人只是时间 https://t.co/HvYBRhOeEN"
+  },
+  {
+    "id": "1878267757403533422",
+    "date": "2025-01-12 02:28",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 50,
+    "retweetCount": 10,
+    "replyCount": 10,
+    "viewCount": 30436,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1878267757403533422",
+    "text": "Every choice has its cost, every decision leaves a mark."
   },
   {
     "id": "2039250895012286685",
@@ -2287,11 +2519,12 @@
     "dryScore": 72,
     "shortNote": "承认自己是菜鸟",
     "favoriteCount": 193,
-    "retweetCount": 33,
+    "retweetCount": 34,
     "replyCount": 45,
-    "viewCount": 118030,
+    "viewCount": 118160,
     "local_images": [
-      "images/1904946128787013823_0.jpg"
+      "images/1904946128787013823_0.jpg",
+      "images/pbs_Gm-6aJmbEAABj-K.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1904946128787013823",
     "text": "I AM HODLING\n\nI type d that tyitle twice because I knew it was wrong the first time. Still wrong. WHY AM I HOLDING? I'LL TELL YOU WHY.\n\nIt's because I'm a bad trader and I KNOW I'M A BAD TRADER. Yeah you good traders can spot the highs and the lows pit pat piffy wing wong wang just like that and make a milliions of bucks sure no problem bro.\n\nLikewise the weak hands are like OH NO IT'S GOING DOWN I'M GONNA SELL he he he and then they're like OH GOD MY BUTT IT WENT UP AND NOW I’M BUYING BACK FML.\n\nYou know what I'm doing? I'm holding. That's right. Holding. Because I'm a bad trader and I can only go up or down.\n\nIt turns out that I only make the wrong decision when it matters. So I'm just gonna hold this until the end of the ride."
@@ -2312,10 +2545,10 @@
     "qualityScore": 72,
     "dryScore": 72,
     "shortNote": "复盘思维转变",
-    "favoriteCount": 187,
+    "favoriteCount": 188,
     "retweetCount": 12,
     "replyCount": 81,
-    "viewCount": 53491,
+    "viewCount": 71636,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095357170183438628",
     "text": "其实想了想，应该在8月初 $MARSCOIN 大热的时候买 $AI 的。既然币股meme这个模式能跑通，说明资金是认可。希望下次做得更好吧，思维转变快一点。 https://t.co/ceCaCuuOBt"
@@ -2340,9 +2573,37 @@
     "retweetCount": 1,
     "replyCount": 9,
     "viewCount": 22088,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gq4PkTebAAMvl42.jpg",
+      "images/pbs_Gq4PkCAbAAAUaeW.jpg",
+      "images/pbs_Gq4PnLnbAAMNeMf.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1922491261455384690",
     "text": "重蹈覆辙欺骗我自己 https://t.co/UoMEwwsAiU"
+  },
+  {
+    "id": "1858429124232245724",
+    "date": "2024-11-18 08:36",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "网络深处的心境独白",
+    "favoriteCount": 376,
+    "retweetCount": 23,
+    "replyCount": 122,
+    "viewCount": 177410,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1858429124232245724",
+    "text": "As the years unfold, I’ve come to understand that sharing one’s deepest emotions with strangers across the vast expanse of the internet is, perhaps, a fleeting naivety. Strangers bear no duty to care for us, for we are but a single grain in the boundless sands of humanity. In a lifetime, we may brush shoulders with 700,000 souls, each a passing shadow. The faces we encounter online are as innumerable as the stars in the night sky.\n\nAnd yet, amidst this infinite sea, crossing paths with all of you feels like a quiet blessing—a stroke of fortune that lingers in the heart.\n\nNow, as I glance back at the journey, I find myself cherishing this serendipitous meeting, a rare glimmer in the endless flow of time."
   },
   {
     "id": "1811760465497981057",
@@ -2483,9 +2744,10 @@
     "favoriteCount": 235,
     "retweetCount": 10,
     "replyCount": 124,
-    "viewCount": 90366,
+    "viewCount": 91493,
     "local_images": [
-      "images/2080573840695112112_0.jpg"
+      "images/2080573840695112112_0.jpg",
+      "images/pbs_HN-u4N2bEAAK1pB.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2080573840695112112",
     "text": "我是21年4月17号进圈的，当时刷到微博热搜 $DOGE 几个月暴涨300倍我就心动了，逛贴吧知乎把狗狗币涨跌历程都看了一遍，刚好那时候他们在推荐 $SHIB ,就到处私信建立信息渠道。反正shib之后这批人也退圈了。\n  很典型知道自己的能力边界，吃到时代红利点到为止。甚至后面 $TRUMP 发币他们也不知道。 https://t.co/9XZdEEpYWy"
@@ -2605,8 +2867,10 @@
     "favoriteCount": 318,
     "retweetCount": 40,
     "replyCount": 46,
-    "viewCount": 67476,
-    "local_images": [],
+    "viewCount": 67532,
+    "local_images": [
+      "images/pbs_GnmTJ2jaMAIwlvw.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1907717717404037559",
     "text": "哪有什么持之以恒，只是不愿认命罢了。 https://t.co/D1gKbjJ0rS"
   },
@@ -2629,7 +2893,7 @@
     "favoriteCount": 68,
     "retweetCount": 0,
     "replyCount": 15,
-    "viewCount": 6396,
+    "viewCount": 6484,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2085988033967644899",
     "text": "@ZhangZToooooo 嘿不要灰心，这个阶段不适合你，那就等到属于自己舒适区。不需要抓住每次机会，你只需要抓住一两次就可以了"
@@ -2653,8 +2917,10 @@
     "favoriteCount": 58,
     "retweetCount": 4,
     "replyCount": 61,
-    "viewCount": 15790,
-    "local_images": [],
+    "viewCount": 16000,
+    "local_images": [
+      "images/pbs_HIz-mqCbAAAwqp9.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2057299073204715638",
     "text": "BTC周期收益推演:\n假设你有100万，假设你还能活16年，假设你严格执行一种策略，假设你可以预测周期。 https://t.co/oM9kEXT3Cp"
   },

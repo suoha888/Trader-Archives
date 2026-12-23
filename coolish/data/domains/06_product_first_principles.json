@@ -1,5 +1,31 @@
 [
   {
+    "id": "2134584365896077639",
+    "date": "2026-12-20 09:39",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-17",
+    "topicCode": "6.1",
+    "topicTitle": "创业复盘、产品设计与营销本质",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "千万曝光量背后的复盘",
+    "favoriteCount": 179,
+    "retweetCount": 5,
+    "replyCount": 46,
+    "viewCount": 26236,
+    "local_images": [
+      "images/pbs_HZ-AYeQaYAAs2sH.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2134584365896077639",
+    "text": "最近一周发了六七条实践 GPT 6.3 的视频 X 帖，\n其中 3 条产生了 1000 万+ 曝光量，\n记录一些中间的碎碎念想法：\n\n1. 内容生产力的通胀下，IP 的共识更加稀缺。\n\n2. 内容流量 ≠ 制作者关注。\n1000 多万的曝光量，给我带来的新关注数只是 1000 出头。所以内容是分两种的，一种是带强烈个人风格乃至个人IP / 会让受众关心作者本身 / 期待未来产出的内容，另一种则不是如此。这里面的区别值得细品。我之前也屡次观到这个现象，有些百万甚至千万级曝光的内容，点进作者主页一看，关注者人数都只有几百。\n\n3. 内容如果在各方面避免“语言文化障碍”，在 X 上就是能自然地“自下而上”吸引到全世界各地的不分语种受众。且无需以“大KOL”转发为前提，这一点，我通过让 Grok bot 帮助分析帖子的传播链得出（它甚至可以帮你可视化传播链）。\n\n4. 如果是发布以视频为主的内容，那么文字阐述的部分尽量短一些好。因为人的注意力很有限，尤其是注意力阳痿的大环境下。在X的信息流中，文字在视频上方先出现，越长的文字越会抢占屏幕面积和注意力，眼睛还没瞟到视频，观众可能已经先疲劳了。\n\n5. 我制作这些内容，比如在数不清的影视IP里选材复仇者联盟和星际穿越这两个IP，主要初衷是个人兴趣爱好，从个人兴趣爱好出发，更容易在同质化的内容海洋里独辟蹊径差异化的角度。\n比如说复仇者联盟这个IP，有很多第一人称的游戏，但我本身作为爱好者才感同身受到，游戏虽然也是第一人称，但因为种种原因不会去真正1:1还原影视版中的经典场景，而作为爱好者才知道这是我们心照不宣的愿望，那么 GPT 6.3 的 Video Understanding 技术升级让这件事在个体手中变成了现实。\n\n6. 流量不是我的目标初衷，流量对我的制作来说更多是一种帮助我加深对传播学理解的 Benchmark \n（因为研究传播学也是我的兴趣爱好，就像我在 Profile里写的那样，我早年在社交网络产品领域创业）。\n另外，很多人会关注流量和 X 创作者收益之间的关系，\n我提供一个，可能让很多关注这个点的人，\n对这件事重新看待的一个辅助信息：\n12月18日我收到的两个星期的创作者收益，\n其实就 400 多美金。"
+  },
+  {
     "id": "1662416546248151042",
     "date": "2023-05-27 11:12",
     "volumeId": "vol-6",
@@ -19,7 +45,11 @@
     "retweetCount": 14,
     "replyCount": 9,
     "viewCount": 29300,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FxIVNs2akAEmbUF.jpg",
+      "images/pbs_FxIVNs2aAAAQYq9.jpg",
+      "images/pbs_FxIVNsracAA0jEt.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1662416546248151042",
     "text": "这两天看到有很多人猜想， $oxbt 市值有没有可能超过 $ordi ？\n昨天Space里正好聊到这个问题，附上了带字幕视频在下面。\n\n所涉及的论点，正和steve jobs讲的“太多卖点很难被记住”有关。\n人们因为额外的卖点（如创始人最近很热粉丝涨50倍，运营很有神秘感等等）进入，也会因为额外卖点的不耐久不稳定脆弱性而后期流失。\n而ordi是不太有“额外卖点”的。\n\n5月4日我发的推特（图2）里讲的也是这一点，\n@domodata 当下较低的存在感，也是在帮助减少“不稳定的脆弱卖点”。\n也因此我才说“产品反映创建者的价值观”（简单纯粹），在ordi上体现了从人到产品一脉相承的“推崇纯粹”。\n\n看到乔布斯的这个视频被触动，也是跟最近的这些实践感悟有关，所以我才花了近半个小时给他的视频做翻译配上中文字幕分享出来。\n\n所以，昨天我在oxbt市值占ordi 3%的时候买入，今天占10%的时候卖出大部分（图3），也是基于此原因。或许因为一些当下卖点（如持币人数、上CEX预期等等）它占比能超过甚至15%，但基于上述底层观点，我认为是短暂现象，且交易角度而言15%变30%的胜率赔率远不如3%变10%\n\n关于这个“卖点是否聚焦且强韧”的问题，和我4月1日从OTC买入ordi的判断也有关：\n（见图4，截自之前的推文https://t.co/xjEtf2n0pi）\n当时所说的“BTC上实现山寨币”，就是因为这一句话就包含了\n1. BTC是最强共识\n2. 山寨币赌场是币圈多年验证的超强商业模式\n这两个不脆弱的、非短期的顶流卖点。\n这样一句话就能包含的强大潜力的cx可行性，不是所谓的OG专家口中“早就有曾经失败过的染色币、Namecoin”所能证伪的。\n因为今天的市场不是10年前的市场。哪怕是正确的东西，出现在错误的时间，也不行。\n至于其他各种diss它技术有缺点返祖等等的声音，如果只是局部否定那没毛病，如果因为这些而全面否定它，那就是把次要矛盾当主要矛盾，抓错重点缺乏市场sense判断力的表现。"
   },
@@ -91,7 +121,10 @@
     "retweetCount": 4,
     "replyCount": 12,
     "viewCount": 85246,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5Jv0_Na8AAvuT-.jpg",
+      "images/pbs_G5Jv0_NaIAAs0Y1.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1986773353710186608",
     "text": "币安这个“聪明钱”列表，如图1\n账号下方应该显示些诸如\nai总结此人实盘概况、特点亮点、风格，\n省去用户自己当数据研究筛选挖掘员的麻烦，\n甚至有个“这些人和我的交易偏好相似”之类的。\n\n另外如图2，既然都支持分享实盘网页出来了，这网页不登录就看不了实盘，很难不感觉很腾讯。\n\n币安和OK在这块都反应迟钝，\n怎么迟迟没有第三方来抢这个机会呢？\n每个人可自己创建的交易所账号api，\n每天源源不断输出的信息，\n这难道不是对每个人自己来说最重要的信息吗？这都不build还build个什么？连项目方都没想到过让用户交api来做任务或者哪怕防女巫？\n这块有机会诞生+ai的好产品出来吗？"
   },
@@ -139,7 +172,11 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2454,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GOu8hE0b0AAFaw2.jpg",
+      "images/pbs_GOu8l7RaMAA3UH1.jpg",
+      "images/pbs_GOu8tWiawAAQggZ.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1795740780235296800",
     "text": "一个有意思的观察是，挺多做交易深入的人都也有多的游戏背景。\n王者我打的不算多其实，用王者举例是方便多些人理解，我玩Steam比较多，Steam库里七八百个游戏，用8K、Pro XDR显示器也相当程度上为了追求极致高分辨率HDR的游戏体验（图3 8K需要2根DP线才能带动）。可能因为交易市场的PVP和游戏里的PVP PVE有很多相通之处。\n\nMoba类游戏我是20年前从浩方对战平台澄海3C开始的，后来DOTA2尚未面世时，我偶尔做几个Moba类游戏技巧视频在Youtube上有大几十万播放量：https://t.co/iDnkiiaBPE\n在没什么followers的情况下。\n\n像币圈喜欢的元宇宙、Gamefi题材方面，我硕士读的就是泛游戏类专业，2011年在Youtube就上传了我的毕设，一个VR全身体感游戏(https://t.co/i57lPgEa79) ，当时距离Oculus公司成立也还有2年。这些经历能帮我对很多币圈项目提早完成祛魅，都是对投研有帮助的。"
   },
@@ -163,7 +200,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FXebGz1akAAjVLM.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1546879122043207680",
     "text": "这个就像巴菲特说的“人生就像滚雪球，最重要之事是发现湿雪和长长的山坡”。\n很多人认为环境差时不适合发布项目，但稍长远延迟满足去看，可能恰恰在越低谷时发布，后续加入的人就能有越长的连续正反馈(吃满又湿又长的斜坡)，人性角度讲是最佳的生长环境。更别提能更少受牛市浮躁下劣币稀释良币的影响。 https://t.co/3AnfTb7FaX"
   },
@@ -211,7 +250,12 @@
     "retweetCount": 17,
     "replyCount": 19,
     "viewCount": 71251,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F-4QztLakAA1vGR.jpg",
+      "images/pbs_F-4SbMjaUAA7YCL.jpg",
+      "images/pbs_F-4TkTNbEAAU9eC.jpg",
+      "images/pbs_F-4TsL0bkAAnBWp.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1724344822075625475",
     "text": "回想起2020年以太坊Defi Summer 时，\n有几次我抱怨\n“都这么久了defi没有一个能看（链上交易）k线的app”\n并因此觉得\n“这还是青铜时代”\n“足够强的团队会认为这是弯道超车的机遇（做专业的链上资产K线信息服务）”\n\n等后来2021年初 $shib 起来的时候，已经有了像https://t.co/t8W2tkCvTL这样的专业链上资产K线服务。\n\n到现在，任何erc20土狗都会把dextools/dexscreener链接放在自己的推特置顶、官网上。说明瞄准正确的需求，把产品最先做到足够专业，行业就能把你当标准用，无需营销，流量也不请自来。\n\n#BRC20 现在也很像处在当时那样的“青铜时代”阶段，包括unisat、okx钱包、magiceden都没有提供像样的k线功能， https://t.co/gXz9xabHrG 倒是有K线功能但藏得过深，体验也还很原始。\n\nhttps://t.co/dvg3xUMMLj 市场倒是对下属链上资产提供了K线功能（图一），甚至还能在自己的卖出订单历史记录旁，计算显示每个订单的卖出利润率。并不是做纯fungible币协议和应用，却有这样的产品意识，实属难得。\n\n这个角度的观察，除了说明整个赛道处于什么阶段，也反映了各个链上平台开发者，对用户产品需求的洞察捕捉水平。"
   },
@@ -259,7 +303,9 @@
     "retweetCount": 3,
     "replyCount": 10,
     "viewCount": 17792,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FzdtstUaUAEDEB5.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1672927580733988864",
     "text": "@0xWatell 太正经端着的方式已经到头了。应该是反过来，下沉。\n\n互联网从web1.0~2.0的发展就是从“官方中心生产内容”到“用户自下而上生产内容”的趋势演变。所以抖音Tiktok才能操翻世界。\n\n既然是玩家喜欢的东西，就应由玩家们自己来创造才更酷，比官方创造然后卖图给玩家们更酷。\n\n用户生产的内容了解一下： https://t.co/wNVjRZZjeJ"
   },
@@ -302,7 +348,7 @@
     "qualityTier": "A",
     "qualityScore": 80,
     "dryScore": 80,
-    "shortNote": "娱乐驱动创新的底层逻辑",
+    "shortNote": "娱乐驱动创新的核心逻辑",
     "favoriteCount": 16,
     "retweetCount": 1,
     "replyCount": 4,
@@ -331,7 +377,9 @@
     "retweetCount": 3,
     "replyCount": 1,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FbBSKa7akAMy844.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1562841873710186496",
     "text": "其实明星初心不一定是收割，核心原因是\n1.明星主业不在科技行业\n2.越大的明星，受众成分越接近科技创新扩散中的主流落伍群体\n所以在一轮周期中，爱惜羽毛的明星愿意为创新事物站台的入场点大概率落在下图中A和B点之间，就像大明星不会为小公司代言会觉得掉自己价一样，这是明星本身属性决定的。\n#web3 https://t.co/m4XKl9Y0qf"
   },
@@ -406,6 +454,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1849309452161393047",
     "text": "如果冰箱里日常有几十瓶元气森林的话，就能理解。\n喝元气森林，诉求是节制向，用来“缓解自己对糖脂上瘾”，\n喝奶茶店，是坦然享受上瘾愉悦（或不自知上瘾）。\n满足的诉求完全不一样，然后品牌入口的定位直接过滤了不同诉求的人群，来奶茶店的人是来享受的，奶茶店太强调健康会让其目标客户“下头”，相当于跟钱过不去。\n\n咖啡店情况略不一样，实际上是有节制功能定位的：星巴克都可以选脱脂牛奶，很多人喝星巴克也是因为它的主打产品是无糖才每天喝的。反观奶茶店主推的咖啡相当一部分部分默认加糖，并不重视戒糖诉求。"
+  },
+  {
+    "id": "1550109929398501376",
+    "date": "2022-07-21 13:26",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-17",
+    "topicCode": "6.1",
+    "topicTitle": "创业复盘、产品设计与营销本质",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "项目方与holders的关系，本质上就像谈恋爱",
+    "favoriteCount": 14,
+    "retweetCount": 2,
+    "replyCount": 3,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/1550109929398501376",
+    "text": "项目/项目方和holders之间的关系、现象规律，和引发的这些人的行为，很多地方和恋爱关系中很像。\n都涉及类似的付出和索取，情绪和理性，屁股决定和脑袋决定，长期导向还是短期导向等等这些dilemma。"
   },
   {
     "id": "2017932517777752122",
@@ -597,7 +669,10 @@
     "retweetCount": 2,
     "replyCount": 11,
     "viewCount": 43163,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fycs09baYAAM4tj.jpg",
+      "images/pbs_Fycs09laMAA7rMV.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1668351530096033793",
     "text": "只能说国内这类越大厂，而且还是传统行业大厂，越缺乏玩nft文化这种基因。\n\n非说传统行业的话，像椰树牌，和老干妈这种品牌来玩，可能更有意思？\n\n本身nft市场文化调性就在往“下沉”走，还端着搞... 图1对比徐工web3官推风格，和椰树牌老干妈这种老外都玩meme的画风，端着搞和魔性meme的区别一目了然。 https://t.co/CMGP8NTRkQ"
   },
@@ -765,7 +840,10 @@
     "retweetCount": 54,
     "replyCount": 15,
     "viewCount": 101471,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GnSmknGawAAfSra.jpg",
+      "images/pbs_GnSmm1_aoAAhtrB.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1906331982067548581",
     "text": "@op7418 作为历史上第一个用小程序刷屏微信朋友圈的产品作者，\n我来二次优化一下，让这个方式更容易火，\n更容易裂变传播的使用方式方向： https://t.co/qL8bmEAMN2"
   },
@@ -794,6 +872,30 @@
     "text": "@Paris13Jeanne 如果我是交易所产品经理，早就会做一类产品特性，就是比如盈亏分享图上打隐藏水印，图片可以提交到官网去验证真伪、是否篡改过。\n所谓的加密行业连这种加密解密验真功能都没有，人家抖音甚至豆瓣和很多互联网企业内网论坛都知道在截图上打隐藏水印来追踪发布者。"
   },
   {
+    "id": "2108114560985321724",
+    "date": "2026-10-08 08:37",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-17",
+    "topicCode": "6.1",
+    "topicTitle": "创业复盘、产品设计与营销本质",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "创建与构建的区别",
+    "favoriteCount": 10,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1902,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2108114560985321724",
+    "text": "@dontbesilent “创建”一个新文件夹，指从0～1这部分。\n\n“构建”一个新文件夹，指从1～10这部分。"
+  },
+  {
     "id": "1959198817586385223",
     "date": "2025-08-23 10:19",
     "volumeId": "vol-6",
@@ -813,7 +915,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 4111,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GzB47auacAAjcVk.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1959198817586385223",
     "text": "@0xBeyondLee @Paris13Jeanne 如果考虑“水至清则无鱼”和“劣币驱逐良币”之间平衡的话，\n分享图这块加一个“是否打隐藏验真水印”的开关即可，可自由选择开关。\n让愿意接受100%真实度考验的分享者能得到应得的更高价值认可，让不愿意接受真实考验的人也有生存空间。 https://t.co/1ohzpbHM9t"
   },
@@ -832,12 +936,14 @@
     "qualityTier": "S",
     "qualityScore": 85,
     "dryScore": 85,
-    "shortNote": "产品裂变的底层逻辑都一样",
+    "shortNote": "产品裂变的核心逻辑都一样",
     "favoriteCount": 10,
     "retweetCount": 1,
     "replyCount": 3,
     "viewCount": 8656,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Fu3HAvzakAAA2U0.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1652195467982405632",
     "text": "接上一条推。 \n没有中心主动推广，纯靠被感染者自传播的线上产品流量，有机增长曲线都长得差不多。 \n图片左边是我2017年做的“史上第一个微信朋友圈刷屏小程序”(匿名聊天应用)，上线第一天的仅仅几个小时里，零推广情况下裂变自增长到500多万访问。 \n图片右边是 brc20 $ordi 的价格走势，是不是很相似？ https://t.co/tbwXBOR2ig"
   },
@@ -884,7 +990,7 @@
     "favoriteCount": 3949,
     "retweetCount": 1660,
     "replyCount": 144,
-    "viewCount": 647438,
+    "viewCount": 648751,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1662210151057854466",
     "text": "无意中刷到这条推的视频，\n乔布斯早年讲该怎么做营销，短短几分钟但是一剑封喉。\n\n我觉得对于币圈玩家来说，无论你是选项目，投meme，甚至是你在做项目方...这个视频都可能对你有借鉴意义。\n\n所以我简单翻译了下加上了中文字幕： https://t.co/0uapgGDk0f"
@@ -909,7 +1015,11 @@
     "retweetCount": 6,
     "replyCount": 33,
     "viewCount": 84514,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GuCchagXIAAQ1sa.jpg",
+      "images/pbs_GuCchaHbcAAVEca.jpg",
+      "images/pbs_GuChq8ZXQAAuejJ.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1936725617757802915",
     "text": "很多人都觉得“第三章酒吧纯爱戏封神”，\n不怕大家笑话，我看了两次，😭了两次。\n我来说一些大家可能没太在意的点：\n1. \n酒吧这场戏的画面，4分35秒前后做了“抽帧”处理\n加上配色、和男主跟金城武的神似（图2、3），\n基本可以确认是致敬王家卫《重庆森林》了（附视频，剧透慎点）\n视频来源链接：\nhttps://t.co/KRnq5nmtOZ\n\n而这场戏的背景音乐《可不可以》，\n里面重复多次的“趁我还没有过保质期”等歌词，\n也正好是呼应《重庆森林》里穿插始终的“凤梨罐头”：\n\n“不知道从什么时候开始，在什么东西上面都有个日期，秋刀鱼会过期，肉罐头会过期，连保鲜纸都会过期，我开始怀疑，在这个世界上，还有什么东西是不会过期的?”\n\n“在1994年的5月1号，有一个女人跟我讲了一声‘生日快乐’，因为这一句话，我会一直记住这个女人。如果记忆是一个罐头的话，我希望这一罐罐头不会过期；如果一定要加一个日子的话，我希望它是‘一万年’。”\n\n“在他的心中，我和这个凤梨罐头并没有什么分别”\n\n2.\n这个游戏的命名、宣发上确实是流量导向、利用性别对立的感觉，但游戏实际内容是反其道而行地克制、“轻拿轻放”、倡导跟“性别对立”相反的东西，放弃这方面流量爽点的。\nSteam上给这游戏打差评的，基本都是“你这游戏怎么没帮我复仇出气？怎么还幻想真心对真心？”\n也就是说，有些因为“仇恨”这点被吸引来的玩家，打差评，反而是因为没有在游戏里充分满足“复仇”心理需求。\n\n3.\n上面第2点，姑且可以认为跟“过审合规”有一定关系，\n但更能体现创作者走心初衷，\n是想要交付社会价值意义的，\n是包含14万字的“恋情档案”这个功能。\n这个功能，跟“好玩、爽”无关，\n没有这个功能，完全不影响这游戏的完整性、可玩性、传播度，也不影响29元首发价的性价比，本以为就像黑神话的“影神图”一样只是个收集和丰富背景内容模块，无论有没有影神图，游戏也还是90/100分。\n但区别是恋情档案把这游戏价值意义感觉拉到150/150分（一份售价卖了2个产品），它把市面上各种情感、社交老师可能需要合计售价上万元的课程，放在里面，并且用更简洁明了、生动、系统化的方式来表现，而且比市面上那些更深度专业。甚至还加了个“共创”的开放平台概念，让未来第三方UGC来丰富这个课程。\n说明游戏内容不断强调“真诚换真诚”这个价值观的同时，开发者自己本身，也仍用一种近乎“公益”的方式践行“想最大化给于玩家和社会价值”（哪怕应该也知道大部分玩家可能不会认真去看这个功能），帮这方面有需要的人在现实生活中提升改变自己的真诚理念，把这个作品从一个单纯面向销量的娱乐产品变成一个里程碑式社会意义的作品。（参考开发者公开信：https://t.co/cN9Gsz7i8X）\n\n香港这样一个地方，真的很能“养蛊”出对于“都市男女”题材，太会了的导演。感觉像是，他们很多作品都是，“表面上很肤浅庸俗，但内核很深刻”。当年周星驰把这一点在喜剧题材上创新到极致，不过这也是另说了。"
   },
@@ -933,9 +1043,87 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 4660,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GCrCR4kbcAArPmB.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1741418319570452496",
     "text": "@cishanjia 我一直把https://t.co/SQh7raZ4Uz真当做social沟通交流工具在玩，\n没有搞任何“金融化运营”，\n所以反而到今天我的key还在ATH附近没有大跌。 https://t.co/5iAF3VdwQu"
+  },
+  {
+    "id": "1544796117208305664",
+    "date": "2022-07-06 21:31",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-17",
+    "topicCode": "6.1",
+    "topicTitle": "创业复盘、产品设计与营销本质",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "",
+    "favoriteCount": 36,
+    "retweetCount": 13,
+    "replyCount": 2,
+    "viewCount": 0,
+    "local_images": [
+      "images/pbs_FXA3fwNaMAEZABK.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/1544796117208305664",
+    "text": "感觉这个crypto dudes brotherhood很牛逼，有种可以叫板cryptopunk的味道。查了他们网站域名https://t.co/2B4GVFTWnl是2月份就注册了，官网上的团队介绍等都很有诚意。老外这种兄弟会文化很有凝聚力，社区气氛很聊得起来。\n#NFTs #Cryptodudes #pixelartist https://t.co/YUVEEEIzsB"
+  },
+  {
+    "id": "1549348108772921344",
+    "date": "2022-07-19 10:59",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-17",
+    "topicCode": "6.1",
+    "topicTitle": "创业复盘、产品设计与营销本质",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 37,
+    "retweetCount": 9,
+    "replyCount": 7,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/1549348108772921344",
+    "text": "用黑猫群友@xinxiang_meta 的黑猫摇可乐gif图，尝试了一下抖音特效开放平台https://t.co/EhlUn06xHv，做了两个黑猫抖音特效滤镜（初学直接用的默认模板美妆可能有点过了😹）等抖音审核ing。\n有photoshop基础就能上手，有兴趣做mimic二创的话可以试试。\n@MimicShhans #mimicshhans #Web3 #NFTCommunity https://t.co/ohQUoPkv7K"
+  },
+  {
+    "id": "1546795580080680960",
+    "date": "2022-07-12 09:56",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-17",
+    "topicCode": "6.1",
+    "topicTitle": "创业复盘、产品设计与营销本质",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 27,
+    "retweetCount": 4,
+    "replyCount": 28,
+    "viewCount": 0,
+    "local_images": [
+      "images/pbs_FXdSNlRaMAE1YNl.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/1546795580080680960",
+    "text": "想问问参考意见，如果用黑猫给车贴膜的话，你会感觉这三种贴膜方案哪种比较好？\n#mimicshhans @MimicShhans https://t.co/iObXGbcsXs"
   },
   {
     "id": "1911990387105038824",
@@ -1030,7 +1218,8 @@
     "replyCount": 5,
     "viewCount": 122191,
     "local_images": [
-      "images/pbs_G4ktR5pa8AI96oi.png"
+      "images/pbs_G4ktR5pa8AI96oi.png",
+      "images/pbs_G4ktcDra8AEgVbW.jpg"
     ],
     "tweetUrl": "https://x.com/coolish/status/1984172267740524699",
     "text": "试用了一下https://t.co/HzGDExyBgq，感受是：\n现在和过去世面上的实盘产品，说得难听点，是要求用户像一个数据研究员一样的细心耐心专业程度才能提炼获取到对自己有帮助的信息：\n首页的功能介绍如图1，但问题就在于，\n就不能只是给出让普通用户眼花缭乱的数字、图表，\n就像图2，这不是大多数普通人想看到的东西。\n这就是2025年都快结束了，还没用+ai来重构产品思维。\n\n比如像是\n“我哪段时间、哪些交易过于频繁？\n哪些仓位太重或拿得太久止损止盈不够坚决？”\n这种问题的答案，\n不能让人（尤其是多数普通用户）只能在眼花缭乱的数字图表里去寻找，\n应该让ai去做数据挖掘，提炼输出自然来语言回答，\n然后可以授权公开互相看，\n甚至一键生成适合分享的图文，\n说不定比推特上交易博主们，\n自己手打的成功失败复盘分享更有料。\n\n这个行业研发资源最强的交易所们，都想拥抱ai，\n但哪怕这么起码的基于用户自己真金白银积累的交易数据的AI助手需求还没看到哪家尝试做一下。\n而第三方实盘平台们，\n如果把自己交易所账号的API交给你，\n给到我的只是比交易所本身统计功能看起来更复杂心累的数字图表统计，\n哪怕有大KOL作为大传播节点，\n那又能有多少普通用户来给你点对点传播、乃至“网络效应”呢？"
@@ -1103,9 +1292,35 @@
     "retweetCount": 1,
     "replyCount": 10,
     "viewCount": 5797,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F0f3ALIaUAAKs4j.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1677581847474339840",
     "text": "看到你写的第一句，我联想到...\n@unisat_wallet  市场，这个成交量排行榜改了之后，既然作为按成交量排序，但居然连前三的成交量是多少都不显示，反而下面第4名开始是能显示成交量的。是只有我一个人有这个疑惑吗？他们到底有没有心思放在产品的最基础方面上呢（这么久还没走势图的问题就更不说了...）\n这个问题困惑了我至少1个月，我当时以为很快会修正。"
+  },
+  {
+    "id": "2113289800883249237",
+    "date": "2026-10-22 15:22",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-17",
+    "topicCode": "6.1",
+    "topicTitle": "创业复盘、产品设计与营销本质",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "",
+    "favoriteCount": 159,
+    "retweetCount": 9,
+    "replyCount": 38,
+    "viewCount": 74799,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2113289800883249237",
+    "text": "iPhone Duo 的评测视频，22小时内：\n影视飓风Tim Pan @mediastorm_en  播放量 2700 万。\n何同学HTX @HTX_Studio 播放量71万。\n\n有人开始讨论，这一次 Tim Pan “大胜” HTX。\n\n我的简单粗暴想法：\n可能只是这两个视频的前 3~5 秒，\n在击中人的某些心理上的区别，\n就已经决定了如此悬殊的差距结果？⬇️ https://t.co/1Q3AOgUzer"
   },
   {
     "id": "1760987028299321387",
@@ -1204,6 +1419,30 @@
     "text": "@YJ2077 但你那个“全上海最贵密室”的综合体验也真的是后无来者了，兼具创新力和细节。这种创新力跟数据算法结合应该也能1+1>2吧。 https://t.co/wjSWlOJnxW"
   },
   {
+    "id": "2107927874699407861",
+    "date": "2026-10-07 20:15",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-17",
+    "topicCode": "6.1",
+    "topicTitle": "创业复盘、产品设计与营销本质",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 909,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2107927874699407861",
+    "text": "@watice555 很多时候人们会愿意\n花5倍的成本得到2倍的爽，\n花50倍的成本得到10倍的爽😅"
+  },
+  {
     "id": "1842527850156683282",
     "date": "2024-10-05 11:30",
     "volumeId": "vol-6",
@@ -1295,7 +1534,9 @@
     "retweetCount": 2,
     "replyCount": 2,
     "viewCount": 5909,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gotony0acAAhao1.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1912737571979030623",
     "text": "@CyberPhilos 有点像，赌场工作人员或某些灰色产业的人微信朋友圈签名常常是：天道酬勤\n但是国内某些正经上市公司老板办公室挂的书法却是：赌性坚强😂 https://t.co/lzQhRJVRJI"
   },
@@ -1343,7 +1584,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 6344,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GryLGjAXwAACGJh.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1926568275493654932",
     "text": "@0xcryptowizard 我自己是没有通过流量做任何收入（除了推特蓝V本身发的），\n但倒是觉得，虽然天花板肯定是不一样，但条条大路通罗马，行行出人才，都有其卓越之路。\n色情网站的话，Onlyfans不知道算不算“一流”： https://t.co/uAichZ1rh0"
   },
@@ -1612,6 +1855,32 @@
     "text": "@yifeng0571 @DanielM78906494 我曾经一度想，如果不考虑现实情况，我其中一个小理想是制作恐怖片爆款😅"
   },
   {
+    "id": "2104903173710188964",
+    "date": "2026-09-29 11:56",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "AI交互：从做题到提问",
+    "favoriteCount": 78,
+    "retweetCount": 2,
+    "replyCount": 30,
+    "viewCount": 24200,
+    "local_images": [
+      "images/pbs_HTYdIKAW0AEkLH7.png"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2104903173710188964",
+    "text": "未来有没有可能出现一种 Codex 类的竞品，\n像 Tinder 一样，用户只需要“左滑右滑”，\n不需要文字/语音作为输入，\n反而能交付更有效、超乎预期的生产力结果。\n这不仅仅是指交互范式上的颠覆。\n\n因为\n1. “做题”的边际差异越来越小\n2. “寻找、提出正确问题”的价值远大于“做题”\n3. 尤其是RSI让AI在“主动自动提问题”上也超越人\n\n人提问 → AI 回答\n变成\nAI 提问 → 人点头或摇头价值判断 → AI继续探索\n\n就像抖音Tiktok只是通过用户的“下滑”动作节奏，\n就已经拿捏了用户“到底想看啥”，\n并通过这个快速反馈迭代回路粘住用户。\n\n那么人只需要左滑右滑做Yes or No价值判断，\n不断给出“这是不是我想要的”反馈，\nAI 就能定位到连人自己都没意识到的，\n应该提出的那些问题。"
+  },
+  {
     "id": "1746128610170187984",
     "date": "2024-01-13 11:14",
     "volumeId": "vol-6",
@@ -1626,12 +1895,17 @@
     "qualityTier": "S",
     "qualityScore": 90,
     "dryScore": 90,
-    "shortNote": "马斯克追求真相的底层逻辑",
+    "shortNote": "马斯克追求真相的核心逻辑",
     "favoriteCount": 75,
     "retweetCount": 13,
     "replyCount": 17,
     "viewCount": 33286,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GDt-gJ9bUAACeeU.jpg",
+      "images/pbs_GDt-gZIbwAA34Gg.jpg",
+      "images/pbs_GDt-giibEAA8Gx2.jpg",
+      "images/pbs_GDt-g2nbAAAiTQo.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1746128610170187984",
     "text": "可以再聊细一些，@elonmusk 为什么会把自称Troll放到简介里的底层逻辑。\nIt's all about TRUTH\nMaximum TRUTH-seeking\n而“Troll”，也即是他用类似于“杠、嘲讽反讽”作为“武器”的方式来实现相关目的。\n\n如果你在推特搜索框输入“from:elonmusk truth”，\n（图1~3）\n可以发现他持续不断be like a troll地探讨追求truth：\n\n无论是他前段时间对迪士尼喊出“go fuck yourself”\n（“我在X上探讨真相，你们就为了所谓政治正确不投广告了，那么请go fuck yourself”）\n\n还是他不断嘲讽“你们传统媒体不行，整天就是propaganda舆论操弄，或者用不顾真相、用无营养来追求流量，甚至也包括tiktok、facebook、instagram这些”\n（细品他1月6日点赞的这条视频：https://t.co/1KrjxfzwIO）\n\n还是他曾经说自己人生最大的挑战是“维持自我修正反馈回路，尤其是身边的人说的都是自己爱听的话时”\n（见https://t.co/4OcoYsTPEK）\n\n还是他总反讽那些不思进取的燃油车OG品牌实际上市场数据表现已落后于Tesla电动车。\n\n还是他大力在推特上推动“Community Notes”功能，\n（Community Notes=社区笔记标注，是推特推文下有时会看到的，由用户去中心化贡献的关于这条推文的真相修正，甚至有一些推特上的广告如果涉及虚假宣传，下面都会出现社区的真相修正意见。）\n（图4：@VitalikButerin 也曾发长文探讨Community Notes功能的算法意见\nhttps://t.co/ZzdZEV01vv）\n\n还是他用Maximum TRUTH-seeking、aim for truth来作为自家的GROK AI中心思想定位之一\n\n一切是为了追求这个世界的客观真相，\n并致力于让更多的人有机会了解真相，\n并以此为“道”植入到自己家的产品、市场理念中去，\n实现自下而上的“得道多助”。"
   },
@@ -1660,6 +1934,30 @@
     "text": "对，但我们讨论的核心是，同样导致疲劳“撑胃”这个问题，文字和视频的疲劳阈值哪个高？读文字的胃更大，还是看视频的胃更大？哪个胃消化效率更高，更不容易疲劳？\n\n以娱乐和教学场景为例，\n为什么多数人难以读一天的文字，而更容易看一天的短视频、影视剧？\n假如给普通人学生，传道授业一门有难度的学科/技能，在自学场景下（排除老师、场景的强制约束力变量区别），给他一套视频课件，学习效果是否大概率优于，给他一套静态文字或图文PPT课件？\n\n如果以上述这类例子可以说明，多数情况下，\n“看视频的胃” 比 “读静态文字的胃”\n容量更大、消化率更好，\n那么纯文字形式，在信息过载疲劳、依从性等方面，往往是比视频形式更糟糕才对。\n也就是说，看视频遇到过载问题的阈值，高于静态文字，看视频可以在比读文字更长时间、更大信息量情况下，才出问题。\n\n当然双刃剑是，视频比文字，更容易发展到沉迷/有害信息导致的负面情况，但在视频/文字这两种情况下负面问题出现之前，前者首先已然率先产生了更多“正面信息收益”。\n\n当我们对视频环境习以为常，Take it for granted时，很容易对其已经产生的整体正面增益，也Take it for granted，导致比较评价时的偏颇。\n\n好比是我们这一辈的父母长辈，虽然在短视频环境下，他们有更大可能被坏的信息影响，但整体而言，同样在智能手机普及后的近10年里，视频主导网络内容环境下的长辈（后5年），其知识思维开阔程度，整体应该是比图文主导网络内容环境下（前5年）更进步的。"
   },
   {
+    "id": "2113609002974056663",
+    "date": "2026-10-23 12:30",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "代际认知与AI Agent",
+    "favoriteCount": 368,
+    "retweetCount": 34,
+    "replyCount": 99,
+    "viewCount": 77036,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2113609002974056663",
+    "text": "60后出生的时候，\n他们的父母有 90% 没读完初中，甚至 50% 不识字。\n\n80、90后出生的时候，\n他们的父母有 95~99% 不会用电脑。\n\n00后出生的时候，\n他们的父母有 80%~98% 不会上网。\n\n20后出生的时候，\n他们的父母有 ?% 不会用能干活的 AI Agent ？\n\n今天看起来新鲜前沿的能力，\n未来是基本的、决定后代的基础能力。\n保持学习。"
+  },
+  {
     "id": "2035270525778309574",
     "date": "2026-03-21 08:21",
     "volumeId": "vol-6",
@@ -1679,9 +1977,39 @@
     "retweetCount": 6,
     "replyCount": 9,
     "viewCount": 22116,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HD67wRQaoAAZX4w.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2035270525778309574",
     "text": "今天网球时有些感悟，适用多数运动，\n甚至一些乐器这种肢体技能。\n\n什么是新手：\n需同时调动处理眼/肩/手/髋/腿脚等\n不同模块，而新手只有一个主agent注意力，\n注意了A就忘了B，顾此失彼。\n\n什么是熟练：\n因为部分模块有了肌肉记忆反射，\n所以可以生成子agent在后台并行处理它们，\n不再占用主agent注意力，\n主agent用来处理更高级的协调、决策。\n\n教练怎么做：\n知道如何将新手仅有的一个main agent，\n按某顺序分配给学员的不同模块，\n有架构策略地转化成子agent可并行跑的模块。\n\n按上述模型思维，\n新学习运动时能有意识地区分，\n当下不同模块的优先级，\n以及在主agent这边，\n哪些模块目前减少存在感到什么程度，\n有这样的意识应该能显著增加学习效率。"
+  },
+  {
+    "id": "2119784304452739249",
+    "date": "2026-11-09 13:28",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "AI Phone Use省去琐事",
+    "favoriteCount": 74,
+    "retweetCount": 1,
+    "replyCount": 32,
+    "viewCount": 24809,
+    "local_images": [
+      "images/pbs_HWr8lTuaIAA6Wy4.jpg",
+      "images/pbs_HWr8lTibUAA8hvN.jpg",
+      "images/pbs_HWr8lToa0AA6HMZ.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2119784304452739249",
+    "text": "中国各种生活服务平台，\n淘宝京东支付宝闪购美团滴滴携程手机营业厅航空公司酒店会员...数不清的App。\n领券做任务、管理等级积分真的头晕目眩，\n双11更简直像如临大敌。\n\n你说硬着头皮去弄吧，\n很多 App 界面流程设计故意恶心你，\n故意制造隐蔽信息差、障碍，\n精雕细琢的价格歧视。\n\n你说忽略不弄吧，\n有时候真能从很久没看差点过期的积分里薅出来千把块钱。\n\nAI Phone Use 控制手机自动去操作汇总，\n省去不少注意力精力。\n等 Phone Use 卷成更开箱即用一些\n配合用来在手机 App 上\n专门省钱薅钱的社区定制 Skill ，\n也许能吸引更多人来采用。\n这可能比当年龙虾在电脑上搞所谓生产力，\n对更多人普适。"
   },
   {
     "id": "2057837617186541628",
@@ -1698,7 +2026,7 @@
     "qualityTier": "S",
     "qualityScore": 85,
     "dryScore": 85,
-    "shortNote": "第一性原理看透噪音",
+    "shortNote": "本质规律看透噪音",
     "favoriteCount": 9,
     "retweetCount": 1,
     "replyCount": 5,
@@ -1799,7 +2127,10 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 3297,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HJ5AhmqbUAEvyve.png",
+      "images/pbs_HJ5BIONawAA60fH.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2062157644283211786",
     "text": "对这个问题比较有感触，\n主要是因为我之前深受网络文字主导，\n到视频主导的下沉变迁影响。\n\n1999年左右我刚读初中时，\n网络游戏只有“MUD文字网络游戏”(图1），\n一个月烧2000+电话费，被爸打。\n游戏网友线下聚会时，\n相当部分网友都是当年复旦、交大这类本科生，\n摸着我的还在长个的头顶，把我当小孩，\n带我进入“18岁以下不得入内”的游戏厅，\n需要几个“男大女大”网友把我围起来，\n遮挡住入口处工作人员的视线，好混进去。\n\n再往后两年，第一代“图形”网络游戏MMORPG，\n“Ultimate Online”“石器时代”，\n网络游戏变成字面意义上的“Video Game”，\n游戏网友人群才突然开启下沉、多元化。\n\n再后来，2012年我开始互联网创业，\n做了好多年“文字主导社交网络”产品，\n甚至和当时如日中天的“微博碎片短文字”反向操作，\n主打高信息含量的文字形式。\n\n后面几年里，\n尤其是2016年开始“17”“映客”“小咖秀抖音”\n把视频之风刮遍大江南北，\n让知乎这种文字主导的平台在2018年触顶，\n而我自己作为身在这场变迁浪潮里的一线创业者，\n也甚至都“身在此山中,当局者迷”，\n从2013年“图片社交”热潮兴起，\n到2016年视频社交媒体兴起，\n那几年里都一度认为无论图片、视频只是另一条独立赛道，\n我做我的非碎片文字方向，一直没及时思维转型,\n太晚才意识到挤压效应和下沉趋势，\n直到2018~2019关闭了公司。\n且略带反讽的是，\n我在高校读的专业就叫“多媒体娱乐技术”。\n\n可能是因为在这样的经历下，\n所以我对2023年ChatGPT\n会如何从静态回合制文字形式Chatbot，\n到更多模态、实时动态交互反馈形式的潜在变迁趋势，\n尤其敏感和关心。\n\n所以我本来也是文字不可替代价值的信徒，\n至今也还会通宵沉迷，\n像《苏丹的游戏》这种纯文字演绎的游戏。\n现在更均衡的视角是，也许未来环境下，\n当AI“Her”的能力强到无限制、动态、原生多模态时，\n她拥有对屏幕上每一个像素的实时无限操纵能力时，\n她也许还是会在某些时候，决定向你输出一段纯文字，\n哪怕这段文字的表现，在技术上是基于视频串流。\n文字和视频的界限，很可能会像这样进一步模糊，\n分久必合，更难区分定义。\n我们会更少去说，这内容是文字还是视频，\n甚至连“UI界面”和“内容”之间的界限，都会模糊。\n（如图2这条推文所说：https://t.co/r0CL5fuHTe）\n这也像在KTV里唱歌的人，\n你说他是在跟着一段音乐视频唱吧，\n但他多数注意力也是在画面下方的歌词文本字幕上。"
   },
@@ -1850,6 +2181,80 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2038058450966692020",
     "text": "@DoveyWanCN the fastest info stream用来生产力时带来大加速，\nthe fastest info stream用来制造the cheapest dopamine时带来大重置（牛马最终也获得田园归宿）。"
+  },
+  {
+    "id": "2130457676207608189",
+    "date": "2026-12-09 00:21",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "书呆子思维与井底之蛙",
+    "favoriteCount": 86,
+    "retweetCount": 4,
+    "replyCount": 3,
+    "viewCount": 16108,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2130457676207608189",
+    "text": "学历急剧贬值，越来越看作品>学历的时代背景下，\n“高材生”本来就已经快成反讽词了吧😅\n\n这些不是“学生思维”，而是“书呆子思维”。\n基本都是处境特别不如意一事无成的井底之蛙，\n又见不得别人跳出井口、跳出书呆子牢笼框架。\n\n很多井底之蛙们，最不想听到的就是，\n跳出井口的人说外面的世界有多大，\n于是只能在网上做键盘侠发泄一下，\n也是维护自己甘愿待在井底的合理性。"
+  },
+  {
+    "id": "2114666006224474567",
+    "date": "2026-10-26 10:30",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "看朋友圈签名识人",
+    "favoriteCount": 53,
+    "retweetCount": 1,
+    "replyCount": 11,
+    "viewCount": 6549,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2114666006224474567",
+    "text": "@BTCdayu 一种暴论：\n《看朋友圈签名识人》\n一般微信朋友圈签名啥的，都是反的。缺啥，口号才喊啥。\n签名强调“自由自在”的，是牛马。\n说人生是旷野的，是压力特别大的牛马。\n写“岁月静好”的，就是拧巴。\n办公室里挂“厚德载物”书法的，最缺德。\n澳门叠码仔、搞电诈的，\n签名可能是“天道酬勤”“诚信为本”😅"
+  },
+  {
+    "id": "2116855966969082221",
+    "date": "2026-11-01 11:32",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "更大的引力与专注",
+    "favoriteCount": 21,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3378,
+    "local_images": [
+      "images/pbs_HWCU-_9bMAAyE55.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2116855966969082221",
+    "text": "@lanhubiji 不是因为本身一般不一般，\n而是因为在其他事情上，\n找到了更大的引力。\n\n举个例子，\n喜欢玩《博德之门3》的人，并没有特殊之处，\n但就是会更不容易被快餐网游吸引了。\nhttps://t.co/dEKHaFmpiK https://t.co/KhtwyWCZWF"
   },
   {
     "id": "1987825458239639978",
@@ -1919,7 +2324,9 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 7729,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F13Wi7taUAAQ5wQ.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1683747594940592130",
     "text": "前几天玩Punch Club 2，里面有段对话说，当人类开始接受Cookies的时候，已经意味着隐私成为历史。市场接受了1，就意味着一定会接受技术不可阻挡的发展带来的2,3...∞\n\n出国旅游入境的时候，指纹都交给别的国家了，这也是不可变的生物信息，且关联数据更广泛，反而虹膜现在倒还没啥实际落地的绑定信息。\n\n当今环境下，与其担心虹膜信息泄露，不如回到现实，担心下手机号泄露。任何一个只要知道你手机号的人，理论上都能从Telegram查到你的京东淘宝购物订单记录，甚至连你自己忘记的中学同班同学是谁，甚至连你的朋友在手机里把你备注成叫什么名字，甚至可能都不用花钱。所以真要担心的话，唾手可得的以及保存在数不清的商业公司服务器里的手机号、人脸照片、指纹声纹等等，才更应该是大家担心的首当其冲，暂时还轮不到虹膜来加剧这方面风险。\n\n隐私的名存实亡是不可避免以及大概率不可逆的，一边要享受技术发达的便利，一边担心基础ID信息被商业公司获取，是脱离至少当下的现实的，两者难以兼得。活在这个手机不离身的时代，就得有这样的觉悟，否则假如到了拿到你一根头发就能还原出你所有生物信息的时代，该怎么活下去？社会自然会调整适应技术发展带来的变化。"
   },
@@ -1943,7 +2350,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2989,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDd7tWRawAAZAGM.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/2033229894617076163",
     "text": "@wolfyxbt 关于X上引用别人推文这点，我再多提供一个角度。\n哪怕就是为了流量，\n哪怕撇除@wolfyxbt说的推荐算法优势不谈，\n其实还有一个提升读者收藏率的优势：\n\n读者点1下收藏，获得2条结构化信息上下文，\n“买一送一”降低了读者收藏推文时的心理门槛。\n\n想想自己平时收藏推文的时候，是不是就有这个心理？ https://t.co/vNTEjiQt51"
   },
@@ -1986,14 +2395,41 @@
     "qualityTier": "A",
     "qualityScore": 75,
     "dryScore": 75,
-    "shortNote": "第一性原理理解人生",
+    "shortNote": "本质规律理解人生",
     "favoriteCount": 413,
     "retweetCount": 61,
     "replyCount": 25,
-    "viewCount": 101491,
+    "viewCount": 101767,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2013906496539803834",
     "text": "强烈推荐！这篇文章可谓是\n《How to understand your entire life in 10 minutes》\n如何在10分钟里理解自己的人生\n\n这才是值得一亿阅读的文章！\n\n一种真正的第一性原理视角，\n能帮助人看明白，活明白。\n\nbtw.\n可以作为AI模拟人类数字分身的模式方法依据？"
+  },
+  {
+    "id": "2116857445343711371",
+    "date": "2026-11-01 11:38",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "",
+    "favoriteCount": 185,
+    "retweetCount": 8,
+    "replyCount": 42,
+    "viewCount": 27981,
+    "local_images": [
+      "images/pbs_HWCWn5PbUAAb-qo.jpg",
+      "images/pbs_HWCWn5ObMAAxEjB.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2116857445343711371",
+    "text": "逃逸 A 引力的可持续解法，不是和 A 引力对抗，\n而是找到另一股 B 引力把你拉走："
   },
   {
     "id": "2043276817927463171",
@@ -2014,7 +2450,7 @@
     "favoriteCount": 172,
     "retweetCount": 14,
     "replyCount": 37,
-    "viewCount": 126169,
+    "viewCount": 126420,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2043276817927463171",
     "text": "一定要随时保留512G的统一内存。\n\n千万不要买了新款MacBook Pro M5 Max 128G就飘飘然了。\n\n永远记住不管你现在有多少台电脑，身边最少要有一台512G内存的。其他的电脑你可以买，最新款手机都可以换，但不要动这台512G内存的。\n\n留512G内存并不是说要证明什么，也不是要炫耀什么，而是你留给自己和家人的底气。有了这内存，你可以不吃不喝vibe，同时养一个龙虾一个爱马仕，随手上线一个项目杀死一个赛道的比赛，偶尔拿个诺贝尔奖，体脂率也下去了。你终于不用为了维持生计而奔波了。\n\n记住，一定一定要随时桌上准备着有512G内存。"
@@ -2034,7 +2470,7 @@
     "qualityTier": "A",
     "qualityScore": 75,
     "dryScore": 75,
-    "shortNote": "学计算机的底层逻辑意义",
+    "shortNote": "学计算机的核心逻辑意义",
     "favoriteCount": 132,
     "retweetCount": 16,
     "replyCount": 3,
@@ -2042,6 +2478,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/1904804400486617209",
     "text": "学计算机更大的意义不是为了做程序员，而是掌握信息时代下，对进入其他大部分领域都有很大好处的基础。\n比如从个人综合成长，或者未来从事任何非体力行业的角度，更善于使用AI有很大的竞争力BUFF，而先有计算机基础是导向“善于使用AI”的一个极好途径。往小了说，像是学计算机掌握到的逻辑思维，“面向对象”思维，理解信息系统的运作方式等等都对跨领域大有益处。\n\n就像学英语更大的意义不是为了做英语老师、翻译、英语文字工作者一样，是为了拓展信息视野边界。\n\n虽然也可以通过自学完成（甚至有动力和环境自学的话更好），但对于一个普通人来说，自学的门槛远大于放在科班教育里。"
+  },
+  {
+    "id": "2118593757146964324",
+    "date": "2026-11-06 06:38",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "",
+    "favoriteCount": 101,
+    "retweetCount": 2,
+    "replyCount": 29,
+    "viewCount": 26718,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2118593757146964324",
+    "text": "以后的青年运动，可能直接就是物理围攻数据中心了。\n而最终能逐渐平息这种冲突的，\n也只能是由数据中心来供应普通人能负担的奶头乐。"
   },
   {
     "id": "2056009189009543432",
@@ -2087,7 +2547,9 @@
     "retweetCount": 6,
     "replyCount": 10,
     "viewCount": 30130,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GHByLlQa8AAcMcv.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1761033235294015720",
     "text": "@Super4DeFi 有些长期趋势，\n得跳过表面静态的业务数据，\n从第一性原理去看会不一样： https://t.co/Aj5EXIKzJL"
   },
@@ -2356,6 +2818,30 @@
     "text": "@lidangzzz 《现在的年轻人已经不再尊重电脑了》\nhttps://t.co/2IcUVzT3GO\n\n懂计算机的优势，一部分不就是来自于不懂的人多嘛。\n\n如果人人都懂计算机，那你劝人学CS计算机的优势就没那么大了。"
   },
   {
+    "id": "2113926343649837297",
+    "date": "2026-10-24 09:31",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "人才选择的马太效应",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1348,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2113926343649837297",
+    "text": "@chunxiangai 人才选择的马太效应。既然是全世界最聪明的dev人才，自然就会选择去最顶的舞台（类比生态平台、行业领域、地区）施展身手表演。"
+  },
+  {
     "id": "1679426413991170049",
     "date": "2023-07-13 09:43",
     "volumeId": "vol-6",
@@ -2375,7 +2861,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 1094,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F06FRVQaQAEm_fz.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1679426413991170049",
     "text": "@_0xSea_ 没办法呀，认识真相的门槛就是这么高。连Elon musk想认识世界的真相都靠接二连三创立一系列公司，做新的https://t.co/UYhTFx9s4y也明牌说是为了认识真相。 https://t.co/2DEKA31RQI"
   },
@@ -2450,6 +2938,78 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2096937909891051689",
     "text": "@qzhxjhj 主要是“能对付陌生的视觉环境”这点。\nAGI里G代表“通用”，\n通用就是什么都能干，就是“无所不能”。\n\n好比是一把能换头的螺丝刀，\n才叫“无螺丝不能拧”的“通用螺丝刀”。\n\n确实是字面意义上的 “通用人工智能”\n\n下一步就是自主性，也就是：\n只做人类出的题的做题家机器。\n➡️\n自主决定做什么题的自由机器。"
+  },
+  {
+    "id": "2119797685238878566",
+    "date": "2026-11-09 14:22",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "指出前沿方案与老旧玩法的认知代差",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 814,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2119797685238878566",
+    "text": "@jacker0214_eth 大家在实践的前沿方案都已经在第N层了，\n你说的属于第一层、老黄历了：https://t.co/7Q5oz0RFis\n何况领几十张券本来就是APP引导单人用户干的事情，\n跟群控那种是两码事。"
+  },
+  {
+    "id": "2135254158743879881",
+    "date": "2026-12-22 06:00",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 74,
+    "dryScore": 74,
+    "shortNote": "",
+    "favoriteCount": 73,
+    "retweetCount": 8,
+    "replyCount": 15,
+    "viewCount": 14955,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2135254158743879881",
+    "text": "今天的所有人，\n都应该重新看“蠢蛋进化论”这部电影。\n@elonmusk 也推荐过它。\n\n尤其是如果你相信\n“Sleep is all you need”（大睡理论）。\n\nAGI 应该攻克的第一个问题，\n不应该是消灭癌症，或者星际探索，\n而是建造人类冬眠舱。\n当你从冬眠舱里出来，这些都已不是问题。"
+  },
+  {
+    "id": "2127396505216839709",
+    "date": "2026-11-30 13:37",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "",
+    "favoriteCount": 29,
+    "retweetCount": 1,
+    "replyCount": 2,
+    "viewCount": 15115,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2127396505216839709",
+    "text": "@Yumi_yii 现在开始转变思维还不晚，\"作品\">学历。\nhttps://t.co/BzfxkQd003"
   },
   {
     "id": "2084920983941791925",
@@ -2570,6 +3130,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2006587651634376817",
     "text": "@jolestar 创造者更忙，消费者更闲"
+  },
+  {
+    "id": "2124549556880982395",
+    "date": "2026-11-22 17:04",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "追求真相的人烟稀少",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 485,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2124549556880982395",
+    "text": "@qzhxjhj 没办法，这跟金融类内容类似，要追求真相，\n就得接受真相所在之处是人烟稀少的。"
   },
   {
     "id": "1997650608795336870",
@@ -2836,6 +3420,54 @@
     "text": "@chunxiangai 看博主在评论区在回什么东西，\n是评估博主在平台上“到底在干嘛”的黄金标准。"
   },
   {
+    "id": "2122215837402804436",
+    "date": "2026-11-16 06:30",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "警惕工具日常维护中的精力负担",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1024,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2122215837402804436",
+    "text": "@whoisbaifu 已更新v1.1.0。目前使用有一个主要问题是：\n每天的转录，依旧必须一个个手动点击“开始转录”？\n这是一个很大的日常维护的注意力精力负担😅"
+  },
+  {
+    "id": "2125094145555603778",
+    "date": "2026-11-24 05:08",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "警惕低质量阅读理解与思维惰性",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 401,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2125094145555603778",
+    "text": "@yjjoey31 @AI126F4 把“LDL指标高降到指标正常”曲解成\n“一味的降脂” \n指出这么显而易见的低质量言论还需要用到AI？\n这中学生阅读理解都能看出来了，你自己的大脑能力差的不是一点半点，别蒙着眼睛以为别人也是这样。"
+  },
+  {
     "id": "1941866613659300059",
     "date": "2025-07-06 14:27",
     "volumeId": "vol-6",
@@ -2908,6 +3540,30 @@
     "text": "@garyvgroup @indigox 腾讯不好好做的原因，\n我感觉就是因为ai这个东西，\n天生很不利于“自主可控”，腾讯本身就极谨慎，\n何况叠加张晓龙这种有极简洁癖的文化，\n就像当年视频号的跟进一样，是很滞后的，\n他们倾向于让其他友商先去“冒险”，\n等更成熟方案出来后再“腾讯式跟进”。"
   },
   {
+    "id": "2112172404000555160",
+    "date": "2026-10-19 13:21",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 420,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2112172404000555160",
+    "text": "@martianwyrdlord 马被汽车\"取代\"后，\n数量大跌但留下来的马过得比以前好得多。"
+  },
+  {
     "id": "2015095647813374314",
     "date": "2026-01-24 16:13",
     "volumeId": "vol-6",
@@ -2930,6 +3586,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2015095647813374314",
     "text": "@cryp_orange @bearliu 很大的可能是，大家为了获得优势\n（不只是生存优势，也包括娱乐优势），\n都会主动自愿给自己安上监控。\n就像现在大家都开上了布满摄像头的新能源车，\n都感觉回不去汽油车一样。"
+  },
+  {
+    "id": "2132492456851829048",
+    "date": "2026-12-14 15:06",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 8152,
+    "retweetCount": 858,
+    "replyCount": 221,
+    "viewCount": 2130469,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2132492456851829048",
+    "text": "奇点已来，隐私已死 https://t.co/3kMKclpMnH"
   },
   {
     "id": "2042467505730699375",
@@ -3071,9 +3751,35 @@
     "retweetCount": 2,
     "replyCount": 1,
     "viewCount": 3087,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F12phNxaMAADrPU.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1683688519984906241",
     "text": "@dumbnamenumbers 看elon在1999年怎么描述https://t.co/hTMC4QOiv2\n再看看他今天怎么描述https://t.co/hTMC4QOiv2\n是都有对过去的经历和想法的执念，才会连接过去的点吗？😅\nhttps://t.co/mxADMCZLJb https://t.co/UByAr8jvFF"
+  },
+  {
+    "id": "2116979762447192230",
+    "date": "2026-11-01 19:44",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 589,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2116979762447192230",
+    "text": "@Vatoshi @watice555 只是一个例子，\n还比如，玩 X 的人，自然就玩微博小红书更少了。"
   },
   {
     "id": "2029899249845207460",
@@ -3091,10 +3797,10 @@
     "qualityScore": 60,
     "dryScore": 60,
     "shortNote": "",
-    "favoriteCount": 225,
-    "retweetCount": 12,
+    "favoriteCount": 253,
+    "retweetCount": 14,
     "replyCount": 58,
-    "viewCount": 86396,
+    "viewCount": 102963,
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2029899249845207460",
     "text": "首先我们都知道，现在出生的娃，\n会生活在一个现在不可想象的世界。\n\n我有一个想法不确定对不对，就是：\n2000~2010年之间左右出生的人可能比较吃亏。\n\n因为比如2005年出生的人，\n在现在这个时间，是21岁，\n但他刚走上社会就面临一个时代断层：\n曾经花10年在最有时间、有条件学习的黄金年龄\n接受的教育、成长收获，\n在他21岁进入社会职场时，突然都推倒重来了。\n相比年上的，经验不足；\n相比年下的，缺少ai原住民级熏陶。\n\n想知道有些什么不同角度的看法。"
@@ -3169,7 +3875,11 @@
     "retweetCount": 5,
     "replyCount": 4,
     "viewCount": 11339,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtOOVnebMAI9HAw.jpg",
+      "images/pbs_GtOOb1zbMAEf08v.jpg",
+      "images/pbs_GtOOf1lbQAAfGfK.jpg"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1933045808607473699",
     "text": "这部中国科幻小说《云球》讲的就是，\n当计算能力强到可以模拟地球时，\n最有商业价值最赚钱的是什么领域。\n类似题材还有：\n更早2004年刘慈欣的短篇小说《镜子》，也是这个题材但从另一个角度。\n美剧有2020年的《Dev》（开发者，豆瓣9分页面被下架了），是《机械姬》《湮灭 Annihilation》导演的作品。"
   },
@@ -3196,6 +3906,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2043252201653694955",
     "text": "我小学的时候，\n还有那种什么JB拉长100米之类的黄色童谣，\n只不过那时候没有JB这个词，江浙沪叫卵泡。\n还有天天念那些电线杆上的黑色广告啥的。\n\n小孩子，尤其男生，就是这样的，童年的抽象精神\n不知道你们小时候有没有这种?\n\n但这些都会随着长大逐渐进入现实而被“治好”，\n也是一种成长磨平的棱角吧😅 https://t.co/T1zitmKXg5"
+  },
+  {
+    "id": "2109575811842076766",
+    "date": "2026-10-12 09:24",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 32,
+    "retweetCount": 1,
+    "replyCount": 17,
+    "viewCount": 10598,
+    "local_images": [
+      "images/pbs_HUa4BJpb0AAuili.jpg"
+    ],
+    "tweetUrl": "https://x.com/coolish/status/2109575811842076766",
+    "text": "所以“XX理论”流行\n就是“NT”型思维流行？\n\nINTP、ENFP、INTJ、ENTJ https://t.co/oq9AutvXM1"
   },
   {
     "id": "1917862972921401465",
@@ -3246,6 +3982,30 @@
     "text": "@indigox 他只是做了一件不久的将来，\n每个普通人都能做、会做的事情，就像下载一部盗版美剧一样简单。"
   },
   {
+    "id": "2113623970964775103",
+    "date": "2026-10-23 13:29",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2459,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2113623970964775103",
+    "text": "@antoniayly 当然不只是后代起点的问题。“基本的”。\n大到贯穿未来所有，小到和后代日常沟通是否顺畅。"
+  },
+  {
     "id": "2041079252997865719",
     "date": "2026-04-06 09:03",
     "volumeId": "vol-6",
@@ -3292,6 +4052,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/coolish/status/2063997047041401070",
     "text": "@turingou 但如果这里寻找到的“某个领域”\n是被低估的即将快速成长的新领域，就很好了"
+  },
+  {
+    "id": "2114012570856403255",
+    "date": "2026-10-24 15:14",
+    "volumeId": "vol-6",
+    "volumeName": "产品营销与底层思考",
+    "domainId": "06_product_first_principles",
+    "domainName": "产品营销与底层思考",
+    "topicId": "t-18",
+    "topicCode": "6.2",
+    "topicTitle": "专注力分配与跨代际认知迭代",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 352,
+    "local_images": [],
+    "tweetUrl": "https://x.com/coolish/status/2114012570856403255",
+    "text": "@CS_Don11 这个应该是。但后天就是在先天的基础上加减。"
   },
   {
     "id": "1898060105066987996",
@@ -3457,7 +4241,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 5038,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GgqjB51aEAAG65_.png"
+    ],
     "tweetUrl": "https://x.com/coolish/status/1876491505617248377",
     "text": "@_0xSea_ 但“如何看人”的分歧是巨大的 https://t.co/VOqDoNgXBT"
   }

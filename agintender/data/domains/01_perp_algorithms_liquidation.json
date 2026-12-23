@@ -16,9 +16,9 @@
     "dryScore": 97,
     "shortNote": "合约算法镰刀系列导览",
     "favoriteCount": 485,
-    "retweetCount": 149,
+    "retweetCount": 151,
     "replyCount": 27,
-    "viewCount": 73572,
+    "viewCount": 74091,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1965664587669213491",
     "text": "《合约算法镰刀》系列文章——阅读导览\n有读者说不太容易找到《合约算法镰刀》系列的文章合集，我这里就写了一个阅读导览（附上链接），给有需要的朋友看看。\n\n希望能给大家对于“永续合约交易”有一个体系化和结构化的认识。\n知其然，且知其所以然。\n\n第一、理论篇\n1. 资金费率\nhttps://t.co/SeHCOYV1dA\n2. 清算与爆仓\nhttps://t.co/6JaQcOlKyL\n3. 标记价格和盈亏算法 \nhttps://t.co/dYbegSonQK\n4. 盘前交易与拥挤交易\nhttps://t.co/KpNE3caSDh\n\n第二、交易所机制篇\n1. Binance与OKX（旧）算法对比\nhttps://t.co/Tu6gKYt96v\n2. Binance与OKX算法对比\nhttps://t.co/vOoRVrs4g0\n3. Bybit与Bitget 算法对比\nhttps://t.co/orWyZ3I6qI\n4. CEX与DEX的算法对比\nhttps://t.co/NYEb5ynpfy\n\n第三、数据讲解篇\n1. 持仓量与市值\nhttps://t.co/6qR2w5S7oG\n2.多空比\nhttps://t.co/lgHME9tYFN\n\n第四、案例分析篇\n1. Jellyjelly\nhttps://t.co/nX6KpvTcPE\n2. Alpaca\nhttps://t.co/GfGooVF6vj\n3. MYX Finance\nhttps://t.co/bVq0u9IZK3\n\n第五、番外篇\n1.Hyperliquid的巨鲸算法\nhttps://t.co/WXuojyWptu\n\nps：我最近也在写一个“考卷”，也给关注我的老粉们做一个“期末小考”，尝尝咸淡。🤣 \n\npps：世事洞明皆学问，只要你深入研究，总能自成体系。"
@@ -68,7 +68,8 @@
     "replyCount": 20,
     "viewCount": 5912,
     "local_images": [
-      "images/2064005568893952498_0.jpg"
+      "images/2064005568893952498_0.jpg",
+      "images/pbs_HKTRzyFa4AAjohq.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2064005568893952498",
     "text": "哈哈哈 我今天还在说世界杯这么大的IP，币圈怎么没有人来做点文章呢？结果就看到 https://t.co/n6PTW0Cinf 的新机制文章\n\n如果翻看crypto的来时路，你会发现每次的市场升级（aka奇点）都是机制的升级带来的\n\n最初eth募资靠社区自发，后来开始有tg，bitcointalk社区发空投激励，然后发币之前要看有多少partnership，再到后来的tvl，tx，hash甚至是points，airdrop的分发也从持币，到做任务，到agency；\n\nico之后有ieo，ido，token也从上spot，上perp的路径一样，前期是社区-现货流动性-到后来靠perp的机制带来流动性；\n\n但我们要记得螺旋的内核并不是单纯的\"加机制\"，而是针对性在做同一件事：给流动性发一份在真实需求到来之前就肯进场的carry，同时把bootstrap的资金成本压低。\n\nperp相对spot，加的是funding。资金费让做市和基差套利有人付钱进场，杠杆让你不用1:1锁本金就能造深度。carry是内生的——多空互付，自平衡。 \n\nTVL是把carry换成代币排放，points是把carry换成预期（把成本递延）。 \n\n但是meme？！well，纯meme本来没有carry，只有注意力反身性，所以脆，而且注意力消失之后嘎·嘣·脆\n\n我看下来four可能要干的事就是给meme装了一个fee flywheel：成交费回购/再分配，持有和交易本身被付钱。bonding curve负责\"低成本、无许可地起盘\"那一半，费用飞轮负责carry那一半。利用纯注意力反身性升级成费用背书的反身性。\n\n设计初衷是很好的，熊市还在想办法变花样争取注意力，不管是资本还是listing，但是在流动性不足的情况，（注意力也是流动性的一种），可能还需要更多的催化剂\n\n有机会的话，可以写一篇长文好好探究"
@@ -116,10 +117,37 @@
     "favoriteCount": 228,
     "retweetCount": 55,
     "replyCount": 38,
-    "viewCount": 75383,
-    "local_images": [],
+    "viewCount": 75487,
+    "local_images": [
+      "images/pbs_G3l0lfWX0AAbmMW.jpg",
+      "images/pbs_G3l5qG3XkAA8LRv.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1979752675265933389",
     "text": "看到大家洋洋洒洒写 $slerf 的战绩回顾\n\n我这里扯一个没什么人关注的细节（我自己觉得这个才是关键！）指数价格 index price 合约交易里“价格自引用”的现象\n\n就是你会看到有一些合约交易里的index price里面，出现一个自己引用自己的奇怪场景？（以 $myx 为例）\n\n什么叫自己引用自己？说白来就是在计算标记价格（mark price）的时候增加合约场内市场价格的权重\n\n一般来说（每个交易所都有点差异，大家看个大概就行）标记价格的公式是取：这三个数的median （合约最后成交价，现货指数价格（与资金费率）的ma价格，指数价格与盘口价的ma）\n（这里以 bitget为例 https://t.co/np7iE6qs1K） \n\n从这个公式可以看出，除了指数价格之外，合约场内价格的影响力已经不小了，再在这个基础之上现货指数价格再加入合约场内的价格，那标记价格受“合约场内价格”的影响就更大了，尤其是在myx这个例子里\n\n举个非常简单的栗子：\na所是10，b所是11，场内价格是15，orderbook的ma是2 \n\n指数价格是a/b/场内各1/3  ，忽略ma计算\n\n指数价格：11.91 \n盘口价：11.91 +2 =13.91\n标记价格：中位数（11.91,15,13.91) = 13.91\n\n场内价格基本影响了所有的参数\n\n一般来说指数价格都会取现货价格，但是如果长期期货-现货价差太大，或者说数据不足的时候，交易所就会退而求其次地抓取合约的场内价格，公允与否就见仁见智了\n\n说完了原理，现在我们来看： $slerf 的指数价格结构\n\n对的，你没看错，60%来自于bn的场内合约价格\n\n这个时候你们还觉得 $slerf 的主战场是在现货吗？\n\nbinance和okx的机制长文：\nhttps://t.co/vOoRVrsC5y\nbitget和bybit的机制长文：\nhttps://t.co/orWyZ3IEgg"
+  },
+  {
+    "id": "2112725313939771761",
+    "date": "2026-10-21 01:59",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "资金费率、标记价与指数自引用",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 87,
+    "dryScore": 87,
+    "shortNote": "新币合约指数价格来源的奥秘",
+    "favoriteCount": 33,
+    "retweetCount": 1,
+    "replyCount": 6,
+    "viewCount": 14510,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2112725313939771761",
+    "text": "token2049的时候，好多朋友问我，怎么看现在的新币合约交易事情….\n\n今天说说新币合约交易中上所的多样化的重要性 aka 指数价格来源\n（也解释了为啥上韩/美所对于上合约的重要性）\n\n对于大所来说，现阶段上啥带来的收益都差不多，所以如果收益都差不多，那有没有风险小一点的？ 有\n\n什么叫风险小一些？就是不太好在交易所实施“操纵” 的（毕竟标记价格来源于\n指数价格，指数价格不好操纵，风险就会稍微降下来）\n\n这个时候你就说了，啊？还有这种地方嘛？ 交易所不都可以随便搞嘛？不好意思… 还真不是这样的\n\n举两个例子\n韩所，一直到今天都不允许机构注册… 你可以试试看一天交易几十亿韩元后会发生什么事…\n美所，🤣 ，连注册和提现都不容易，更别说操盘了\n\n然后你就说了，上了这些所，不是能哐哐卖现货吗？\n\n对啊，但这个“危害”就很小了啊\n1. 新币的现货流动性原来就小，流动性原来就在合约\n2. 现货有floor price押金 + mm协议\n3. 伤不到保险金\n\n从指数价格来源看问题，而不是声量看问题，你或许就会清醒过来 - 交易所风控要的其实并不多\n\n以上，除去看什么产品/宏观/团队，如果我们要玩新币的博弈的话，这个才是现阶段需要看明白的事情\n\n《论指数价格来源分散的重要性》"
   },
   {
     "id": "2045394401061753241",
@@ -143,7 +171,9 @@
     "viewCount": 7257,
     "local_images": [
       "images/2045394401061753241_0.jpg",
-      "images/2045394401061753241_1.jpg"
+      "images/2045394401061753241_1.jpg",
+      "images/pbs_HGKzXE4aEAAHHDL.jpg",
+      "images/pbs_HGKzXE4a0AA8rkm.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2045394401061753241",
     "text": "妖币 $rave $myx $coai 可能更像是事件合约的算法，而不是永续合约\n\n事件合约和永续都是一种合成头寸的延伸\n\n本质都是假设这个标的/事情都是参与方无法左右的 - 然后就这个事情的结果/条件下注，博弈\n\n为什么要有合成头寸？因为这样才能承载超越该标的价值的博弈金额\n\n比如说斗鸡，一只鸡才多少钱？但是押注两只鸡打架的赌注可以是这两只鸡价值的n倍\n\n而且事件合约押注的金额并不不能影响标的本身的结果（除非你说暗杀，打假赛等）并不存在说，你压了100亿耶稣在今天复活，那因为押注价值够大所以耶稣就会真的复活？\n\n永续合约在这个机制上更进一步，因为下注的结果会反馈到标的上（通过套利/收敛），叠加博弈\n\n但是在这些高控的妖币里，这更像是一个内幕版本的事件合约（更像是在赌博网站赌大小，概率都是设定好的），因为在合约博弈的结果并不会反馈到标的\n\n在这个情况下，合约就是一个以标记价格（因为现货价格是多少没什么意义了）形式呈现的prediction market的实验 🤣\n\n所以问题不是20这个价格是不是高/低，而是这个价格的隐含波动率值不值得你入场？"
@@ -409,7 +439,8 @@
     "replyCount": 7,
     "viewCount": 7876,
     "local_images": [
-      "images/1946235266920022090_0.jpg"
+      "images/1946235266920022090_0.jpg",
+      "images/pbs_GwJqmaIWgAAwGC3.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1946235266920022090",
     "text": "为什么说合约交易是交易所的印钞机？为什么有的交易所就敢跟用户对赌？\n\n其实跟赌场类似，因为它们自带庄家优势\n\n每过一局（每走一手）总会有一方要为另一方付出点什么？久而久之，一方的筹码（保证金）就会慢慢减少，而且往往就是这么巧的，就在你保证金见底之时，就会有一根“针”把你的仓位带走\n\n而且交易所是光明正大地把你的钱一点一点的“挪走” ——而这就是资金费率算法\n\n《合约算法镰刀（四）：0.01%的均衡——合约资金费率的机制与你百思不得解的爆仓残念》将在下周一晚上七点与大家见面啦\n\n且看交易所你是如何一步一步落入交易所为你设下的必杀“圈套”。\n\n敬请期待 🤣\n\n0.01%的均衡，在永续交易眼里，就神似0.618的斐波那契数列，那样的精致动人"
@@ -529,7 +560,7 @@
     "favoriteCount": 464,
     "retweetCount": 108,
     "replyCount": 24,
-    "viewCount": 169719,
+    "viewCount": 169978,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1979512916316676576",
     "text": "各位朋友，我认真的，假设你不知道什么是\n1. 最后成交价格\n2. 指数价格\n3. 标记价格\n\n那你去做合约交易就是去送人头的 ，妥妥的\n\n合约交易的盈亏/强平看的都是：标记价格\n\n标记价格是一个综合指数。 ，由指数价格（各大现货交易所的加权平均价）和资金费率基差共同构成，以避免单一交易所的价格波动导致不必要的强制平仓。"
@@ -770,7 +801,10 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2686,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gwg7tCAbEAAL4Ew.jpg",
+      "images/pbs_Gwg75REbEAAlCdn.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1947876679957024954",
     "text": "关于pump的资金费率“异常”的原因（下图），我提供一下想法和思路，最直观的就看“清算”\n\n资金费率为什么异常？说高大上一点就是“分歧”大，博弈空间大；说人话就是，有人想搞事（赚钱）\n\n从pump的发币前后的推文和各种分析可以看出大家对此的褒贬不一。尤其是HI 在7.10开盘资金费率的年化达到700%+\n\n至于为什么在7.18的时候，资金费率打回22%呢？简单来说就是被打得“老实了”，7.18当天的危险仓位达到1b，清算了估计也有200m的仓位吧？\n\n以下是hyperliquid的清算热力图\n\n可以明显看到在7.18号大量清算（0.0005）后，大家就“老实”了，资金费率“短暂地”回到正常值\n\n这两天跌破发行价（0.0004），大家的“分歧”又开始回来了，近24h的资金费率又冲到了年化110%左右，后续如何，我们拭目以待吧 🤣\n\necho @0xNing0x 的分析"
   },
@@ -866,7 +900,10 @@
     "retweetCount": 1,
     "replyCount": 5,
     "viewCount": 6551,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GxlKVRFa0AAqMZB.png",
+      "images/pbs_GxlKVQ-asAAFPzB.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1952676015521796568",
     "text": "没想到这么巧 - 昨天刚发完今天就来了个鲜活的案例 $myx\n\n$myx 目前已经是顶格费率 （每小时空仓要给多仓2%的资金费），24h就是48%\n\n从截图的数据来看，指数价格是$1.60 ，标价价格是 $1.28 ，差了近25% \n\n然后看指数价格的来源：mexc，bitget和pancake （7m的流动性池子，正负10%不到100k的流动性）\n\n截止到发推前，oi已经70m了。mc在24h涨了450%后到了185m\n\n你说谁在亏钱？谁在赚钱？到最后谁会埋单？\n这篇长文都已经写好了 \n只要机制如此，市场总会有下一个 $jelly $alpaca"
   },
@@ -962,7 +999,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 3030,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvexqNbakAQslSb.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1943220890566824143",
     "text": "$pump 这波好玩了\n开盘五小时，hyperliquid上的funding rate已经干到年化900%+ 了 （多仓给空仓）， 30m的OI\n\n市场的看多情绪很可以啊 （ $pump 的预售价是 $0.004，市场价是0.0052 左右，涨了30%左右）\n\n真是有趣，虽然twitter中文上看衰/空的消息比较多，但是市场博弈的时候却是另一番景象 （阻止欧美用户参与也可能是其中一个推动pre tge market上涨的原因） \n\n另外要参与这个资金费率套利的小伙伴也注意下，因为pump还没开始正式交易，目前的oracle喂价是根据HI场内平均标记价格来计算的。容易被大鲸鱼操纵，大家自行判断风险。"
   },
@@ -986,7 +1025,9 @@
     "retweetCount": 4,
     "replyCount": 4,
     "viewCount": 36660,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HEAb0inbsAARbm6.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2035658207478337565",
     "text": "朋友们，这个就是典型的小马拉大车，就是控制现货的盘口（小马），然后控制合约（大车）的价格走向\n\n属于指哪儿打哪儿，因为标记价格大都来自现货，而现货被控制了\n\n担心 $siren 期货和现货价格不匹配，或者怕高资金费率的朋友  \n\nhttps://t.co/VCAbx1q9aL 看一下 https://t.co/eZ7GtplLAk"
   },
@@ -1179,7 +1220,8 @@
     "replyCount": 43,
     "viewCount": 17046,
     "local_images": [
-      "images/2068349825603784787_0.jpg"
+      "images/2068349825603784787_0.jpg",
+      "images/pbs_HLRBM2abYAAkQ8x.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2068349825603784787",
     "text": "这几天刚好刷到类似的事情：大意是xx交易员的账户被“风控”，参与的币是妖币，被操纵了，为什么这么快就清算等等….\n\n反正意思就是，你别管我我做了什么，但是你限制我的账户，就是你的不对，就是你店大欺客，你就应该背锅 bla\nbla bla\n\n下次遇到类似的事情，建议可以用这篇文的内容告诉他，应该比你们的官方faq更结构化更全\n\n@pear_bnb @moonkimbinance @heyibinance @sisibinance @yayabinance 总不能每次连被锅都背得不清不楚的吧，各位拿走不谢\n\nps：如果各位觉得妖币的永续合约问题很多的，那你做美股的，期货的，那个坑更多了"
@@ -1281,6 +1323,32 @@
     "text": "那些在perp上做空 $unitree 宇树的朋友们… 你们真的还好吗？！  尤其在trade xyz上开仓的…\n\n就这个流动性和资金费率吃一壶都算少的\n\n可以看空但不做空的"
   },
   {
+    "id": "2118548133152199019",
+    "date": "2026-11-06 03:36",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "资金费率、标记价与指数自引用",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 57,
+    "dryScore": 57,
+    "shortNote": "深度操盘文在不同平台的反响",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 3390,
+    "local_images": [
+      "images/pbs_HWaWUU6aoAAsQ3m.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2118548133152199019",
+    "text": "哈哈哈哈 对听鬼故事的热爱果然还是分平台的\n\n昨天发了 $BTW 的合约操盘文 - 里面说了很多细节和mark price的不足和风控的规律：\nhttps://t.co/MQYZKE7PPZ \n\n其中我把整体操盘分为了4个阶段，都有点写小说的感觉了。。  然后substack 直接干到了rising #1 \n\n但是发在x的反响就一般般 \n\n从另一个角度来说，我这种文也是一种瓜吧～ 只是稍微晦涩一点的瓜\n\n青菜萝卜瓜果各有所好～\n谁不喜欢喜欢吃瓜呢？"
+  },
+  {
     "id": "1943608092685643924",
     "date": "2025-07-11 09:47",
     "volumeId": "vol-1",
@@ -1301,7 +1369,8 @@
     "replyCount": 6,
     "viewCount": 21794,
     "local_images": [
-      "images/1943608092685643924_0.jpg"
+      "images/1943608092685643924_0.jpg",
+      "images/pbs_GvkQOHVX0AAKg42.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1943608092685643924",
     "text": "我猜90%合约交易员都不知道自己的仓位是怎么被“破产清算的”？甚至不知道为什么有时候清算之后还会返钱？\n\n各位可以盲猜一下，为什么各大交易所dex/cex都要疯狂推合约交易？\n\n或者大家是否会觉得奇怪为什么各大交易所推出的“保险基金”都越滚越大？\n\n难道赚的是手续费？客损（😂）？返点\n\n其实，是破产仓位的清算费用及其差额\n\n我这里就不深入说为什么会触发强制平仓（强平）维持保证金（MMR）等术语和条件了（各大平台都有点差异），直接上机制差异：\n\n1. Binance采用面向市场的清算模型 (Market-Facing Liquidation Model) （因为流动性更好）\n用户的头寸被清算引擎转化为市价单在订单簿上执行。这意味着用户直接承担清算过程中的市场滑点风险。保险基金主要用于弥补穿仓损失，并可能在极端情况下通过“优化订单价格”来辅助清算，以维持市场稳定。\n\n你可能会问“优化订单价格”是什么鬼？\n在市场流动性不足，保险基金可能会被用来补贴成交价格，（比破产价格更优），鼓励其他交易员来交易。Binance的保险基金是一个补充型的资金池，而不是一个执行清算的场所\n\n2.Bybit，Bitget，甚至Hyperliquid）采用系统性吸收的清算模型 (Systemic Absorption Liquidation Model)。\n\n强平条件触发后，用户的头寸被清算引擎接管，并以“破产价格”进行内部结算。这意味着用户的最大损失在理论上被锁定，无需承担后续的市场滑点风险。（听起来还不错哈 🤣）\n\n清算引擎持有了这个被内部化的头寸，并承担了必须在真实市场上将其平仓的任务。如果引擎平仓的实际价格劣于它与用户结算的破产价格，差额由保险基金来弥补。反之，如果成交价更优，则盈余部分注入保险基金 。\n\n聪明的你，是不是注意到了“破产价格”就是保险基金的盈亏来源 - 而这个破产价格来自哪里呢？\n\n是的，就是我之前帖子说到过的指数价格、标记价格的算法以及MMR维持保证金的额度(ps：MMR 要求越低，越容易被清算、破产价格越差）\n\n所以为什么有些平台在指数价格的计算上可以容忍+/- 2%，甚至到5%；甚至不以场内价格做计算，就是因为场外和场内价格是有“差价“的，这样就有“利润”\n\n有时候不是破产清算后，用户看到自己还有剩余价值还沾沾自喜，觉得平台大气... 殊不知只是因为平台“赚的太多”，不太好意思而已....\n\n我之前一直强调的“交易不是一个环节，是一个体系”，它们是一环扣一环的，是不是在这个瞬间具像化了！！ 是不是amazing\n\n最后，ADL的触发\n当保险基金耗尽之后就会触发ADL （自动减仓，社会化仓位）这里面的坑也不少 🤣，值得一提的是，Bitget有个比较神奇的规定，就是当保险基金从峰值下降30%的时候也会触发ADL （而不是耗尽），所以这可能也可以稍微解释一下Bitget近期ADL频发的现象。\n\n最后，合约交易的算法是一套环环相扣的棋盘（这里不得不赞一下 @Bybit_Official 的UTA账户体系，这特么复杂，建议给设计师加个鸡腿），每一步都是几个亿美金的教训。\n\n最后想看细节长文的小伙伴们，多点赞支持一下，超过100点赞的，我周末加班写一个出来 🤣"
@@ -1349,7 +1418,7 @@
     "favoriteCount": 198,
     "retweetCount": 33,
     "replyCount": 24,
-    "viewCount": 164271,
+    "viewCount": 164366,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1978766744220225785",
     "text": "有小伙伴问我，为什么不按照时间点写，一步步的推演，结构不是更清楚吗？而且你就按着 @binance 来写不是更有流量吗？ \n  \n我自己的memo就是按照链上/cex的时间节点来分析的，不这样写主要就是：  \n\n1.  这次出事的山寨币远不止usde/bnsol/wbeth/fil这些，更严重的还没爆出来，或者没得到流量的关注、有些更严重的山寨币的崩盘压根都没在binance上，更没可能获得赔偿  - 全部都放上来结构太乱了 \n\n2. 本次闹出大动静的何止是 Binance 一家，只是他们是房间里最大的大象，大家都盯着他们而已，仅仅盯着binance价格的价格时间线的话根本说不清楚问题，也不太公平  \n\n3. 反映在k线上的都是结果，我更想知道原因，知其然且知其所以然，才知道该如何避免？下次遇到时该怎么办？ \n\n我不做判官，也没能力还原真相，就想着从表象推倒发生的原因及其原理 ，比起悔恨莫及，我想的是如何不重蹈覆辙\n\n4. 网上已经有好多博主写过类似结构的分析了，多我一个不多  \n\n所以我以踩踏事件的起因、机制、原理、环境来写10月11日的过程和逻辑 ，不特别指的是哪家交易所，都是以xxx为例  \n\n因为在这次的“浩劫”中，其实好多交易所，不论是cex还是perp dex，甚至是借贷协议都出了问题，只是它们都淹没在茫茫人海中，无人关注，无人发声  \n\n如果你有机会看到其他交易所/perp dex/协议的处理方式，那你就会知道 Binance 真的是比起其他人做了太多、且承担了太多了\n\n我就是一个小项目方，我也怕被公关，也怕被攻击，能做的就是在我维权的途中，分享一些自己的观察和分析，希望给后来者（不论是散户还是交易所）提个醒  \n\n不是我挺身而出，见义勇为，只是因为老灯觉得为众人抱薪者 ，不可使其冻毙于风雪（希望下次我有困难了，也有人愿意拉我一把  🤣） \n\nps：看我的文章会比较累，里面提到的例子、数字都不重要，重点看逻辑和机制  ，大家出事的原因都差不多\n\n知其然且知其所以然"
@@ -1517,9 +1586,10 @@
     "favoriteCount": 32,
     "retweetCount": 5,
     "replyCount": 14,
-    "viewCount": 161980,
+    "viewCount": 172333,
     "local_images": [
-      "images/2101190056794837444_0.jpg"
+      "images/2101190056794837444_0.jpg",
+      "images/pbs_HSjtLGEaEAAx72N.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2101190056794837444",
     "text": "作为一个过来人，我说一下终止全平 close position on stop 这个设计吧。。 \n\n一般来说，这个设置就是在触发risk control （bot risk ratio < 1）和insufficient margin（保证金不足) 会把仓位全部平仓掉\n\n这里的保证金又可以区分为：维持保证金，开仓保证金，单占用保证金，网格策略运行所需保证金等等等\n\n大家可以看到这个设计的初衷就是为了“”控制风险“，相当于是一个止损点\n\n为什么会有这个设计：是因为网格的计算比一般的合约还难（是一层层累加的），很多人是算不过来的（算得过来也不用这个了🤣） \n\n举个例子啊：按照你设计的网格，122后，将会累积到约5,250+个soxl （差不多是643k）按照20x的要求保证金需要33k左右，要是到118的话，保证金达到了40k左右\n\n这里需要说的是：这个终止全平的设计是一个通用的设计，就我知道 @okx @Bybit_Official 都有类似的设计/选项供君选择 \n\n看你说的情况应该是属于后者：开仓保证金不足，没办法开仓，系统判断为：终止，所以触发“终止全平”，所以系统帮你平仓\n\n为什么开仓保证金不足也被系统认为应该“终止”，这个就涉及到网格策略的核心：连续性 ，网格是吃spread价差的，假设不能连续铺单子（出range）：原本自动循环的策略，开始出现缺单，实际交易行为偏离用户设置，就应该止损/不动\n\n当然出现这种情况并不是一定平仓出局，你可以暂停/等，但是如果你选择了“终止平仓”，那系统就会按照你的设置来\n\n你觉得因为是在上升趋势（从118-122），而系统提前帮你平仓所以你觉得亏了，最终损失1.4w+ ，而且随后价格122-128，你少了更多的预期收益\n\n但你有没有想过，假设价格的路径是118 - 122 -110呢？ 这样看的话，你还能省一点\n\n这个就是网格策略这个【终止全平】机制设置的意义 \n\n而且grid合约的高杠杆网格策略天生就不适合大波动（即使是方向对的）。。。"
@@ -1593,7 +1663,8 @@
     "replyCount": 3,
     "viewCount": 4289,
     "local_images": [
-      "images/2068541016668582303_0.jpg"
+      "images/2068541016668582303_0.jpg",
+      "images/pbs_HLTuTdEaIAAGZW4.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2068541016668582303",
     "text": "同样的杠杆、同样的波动，为什么妖币的仓位总是爆得更快、更早、更惨？！\n\n高 MMR 不过让强平价近一点，资金费磨损不过是慢性失血，薄流动性不过是滑点大些，标记价格失真不过是偶尔的异常。\n\n危险在于当它们“乘”在一起：\n\n1.高 MMR 把所有人的强平价压缩到狭窄区间 → \n2.资金费磨损让这个区间随时间不断上移、安全垫不断变薄 → \n3.薄流动性保证任何一股抛压（比如黑客砸盘）都能轻易捅穿这片密集的强平区 → \n4.强平卖单在薄盘口里制造瀑布 → \n5.现货崩盘把标记价格一起带崩，让瀑布无损引爆所有合约多头 → \n6. 形成刹不住的连环清算"
@@ -1835,7 +1906,8 @@
     "replyCount": 8,
     "viewCount": 20704,
     "local_images": [
-      "images/2038631485318828195_0.jpg"
+      "images/2038631485318828195_0.jpg",
+      "images/pbs_HEqrGSwb0AAM0hM.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2038631485318828195",
     "text": "根据owen老哥的消息，binance将对单个账户的oi进行限制，尤其是在熊市的现在，含金量还在上升\n\n自此Binance的合约操盘博弈将从一对多，到多对多的战略转移\n\nOI持仓上限术\n\n有经验的mm的含金量再次提高\n\nanyway这个事情终于拿到台面上说了 🤣 https://t.co/CINwQl6RcA"
@@ -1907,8 +1979,10 @@
     "favoriteCount": 88,
     "retweetCount": 13,
     "replyCount": 5,
-    "viewCount": 22346,
-    "local_images": [],
+    "viewCount": 22419,
+    "local_images": [
+      "images/pbs_HCK2BBVa4AAJnXZ.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2027384742853873695",
     "text": "这篇可能是26年Q1合约交易黎明前最重要的文章了\n\n操盘逻辑和技法已经换了，不要停留在过去时，这篇文值得细细去品，尤其是10.11之后半隐退的操盘手们，好好补课 ——论在CEX后监管时代，合约操盘的博弈逻辑，我就抛砖引玉一下\n\n即使是韭菜，我们也要做那颗稍微跟得上时代的韭菜\n\n最后，重要的事情说三次：\n$pippin 今天的回落，不是这篇文章带崩的！\n$pippin 今天的回落，不是这篇文章带崩的！\n$pippin 今天的回落，不是这篇文章带崩的！\n\n我说是凑巧的，你信吗？"
   },
@@ -1955,7 +2029,7 @@
     "favoriteCount": 133,
     "retweetCount": 13,
     "replyCount": 8,
-    "viewCount": 24392,
+    "viewCount": 24411,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1977608486054932933",
     "text": "重要的事情说3遍\n合约是用标记价格来决定盈亏的\n合约是用标记价格来决定盈亏的\n合约是用标记价格来决定盈亏的\n\n强平价格的触发总在破产价格之前 - 假设破产价格是100，系统在95的时候就会开始清算了"
@@ -2057,6 +2131,30 @@
     "text": "你们说我写了这么多，有没有什么给币安或者cex的建议？ \n\n有啊，我提了好几个\nb book\napi 参数的修改\n\n还有我去年11月写的熔断机制\n（本质上是让流动性能进来，防止价格因流动性不足造成错配）\n\n熔断机制正是为了在极端市场环境下提供一个足够长的时间窗口，以解决这些技术、运营和风控障碍 —— 为流动性提供一个呼吸通道。\n\n这就像是对一个气胸的病人（流动性真空），临时插入一根导管（接入场外流动性），清除多余的空气（清算能量），让该病人能挺过去。"
   },
   {
+    "id": "2126994656181563844",
+    "date": "2026-11-29 11:00",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "科普ETH的ADL自动减仓机制",
+    "favoriteCount": 25,
+    "retweetCount": 2,
+    "replyCount": 3,
+    "viewCount": 5331,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2126994656181563844",
+    "text": "看着大家都在鬼哭狼嚎 ethereum:0xda5e1988097297dcdc1f90d4dfe7909e847cbef6 的ADL机制\n如果你不知道啥是 adl，为啥会触发清算的话  ，建议你看看这篇文章\n虽然现在算法上有点变化，但是核心还是一样的\n\n拿走不谢"
+  },
+  {
     "id": "2027315701518868682",
     "date": "2026-02-27 09:31",
     "volumeId": "vol-1",
@@ -2079,6 +2177,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2027315701518868682",
     "text": "By far, the most sensible counter argument about the 10am $bitcoin dump \nJane street is not an one way street"
+  },
+  {
+    "id": "2120485408874320076",
+    "date": "2026-11-11 11:54",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "交易所靠清算和对手盘赚多少",
+    "favoriteCount": 28,
+    "retweetCount": 0,
+    "replyCount": 6,
+    "viewCount": 8647,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2120485408874320076",
+    "text": "哈哈哈 看到有人说 @AnthropicAI 靠封号获得的收益占到总收入的7%\n\n这个都是小事了.. 你们知道交易所靠清算费用获得的收益占总收入的多少吗？\n\n什么？！ 你觉得少？\n\n那你猜猜那些交易所靠做用户的对手盘获得的收益占总收益的多少呢？\n\n羊毛不出在羊身上，难道出在我身上？！ 🤣"
   },
   {
     "id": "2001572317584077063",
@@ -2127,6 +2249,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1957010325615804630",
     "text": "今天说个减脂的故事\n\n你知道身体什么时候是消耗脂肪，或者说用“脂肪”来给身体供能的吗？\n\n其实就是我们无时无刻都在做的事情：呼吸（有强度的）\n\n当然这里的呼吸不是说日常的呼吸，而是刺激心肺功能的运动时的呼吸，严格说来就是心率100以上的“呼吸”（这个不是越高燃脂效率越高，心率140+以上就是消耗糖原了）\n\n有氧运动消耗更多的是脂肪（或者说这个时候脂肪供能占多，糖原占少）；无氧运动就是反过来的\n\n人体的供能系统是微妙的 - 根据不同的温度/心率/环境etc因素，切换不同的供能模式，形成一套自反馈机制\n\n就跟合约交易一样，维持/燃烧你的仓位不一定是价格波动，还有资金费，ADL\n\n你要知道维持和推动整个交易体系的能量来自哪里\n\nps：流汗不是消耗的体征哈，更多的是在调节身体的温度…."
+  },
+  {
+    "id": "2130955575504846951",
+    "date": "2026-12-10 09:19",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "矿工关机价格的金融对冲逻辑",
+    "favoriteCount": 7,
+    "retweetCount": 2,
+    "replyCount": 2,
+    "viewCount": 4293,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2130955575504846951",
+    "text": "我觉得就算到了关机价格，大部分矿工也不会关机（或者转而去做别的东西）\n\n1. 因为电费什么的都是约定好的，甚至都是预付的\n2. 都这么多年了，现代矿工利用金融手段来抵御风险的水平都还是可以的吧\n\n这个价格更多的就是一个指标吧\n\n有没有懂行的来给大家说说看～"
   },
   {
     "id": "1949850437148086517",
@@ -2243,7 +2389,7 @@
     "favoriteCount": 326,
     "retweetCount": 74,
     "replyCount": 50,
-    "viewCount": 537267,
+    "viewCount": 539347,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1978655676370182248",
     "text": "结合 @yq_acc @BensonTWN @ltrd_ 关于10月11日流动性真空的事情，我这里从杠杆账户和清算/平仓的机制提出另一个角度的观察\n\n1. 在账户触发强平/清算的时候（以统一账户为例），整个项目将会陷入“僵直状态”，不能发新单子、取消所有的单子\n\n2. bn内的各种杠杆机制和抵押物质押已经将资金效率使用至近乎极限的状态 —— 大户的账户已经濒临破产的状态\n\n双重压力：抵押物 + 仓位价值减少面临双重清算风险\n\n3. mm做市商也是采用抵押山寨币等杠杆的方式放大资金效率，所以在遇到价格滑坡时，也会触发强平程序，进而导致到账户出现僵直状态/取消订单，无法提供流动性\n\n4. 清算机器人收到清算指令之后，会不断地在盘口成交现货，不论订单簿深浅\n\n猜测是：\na、一些大户/巨鲸的仓位已经出现了问题，进入清算程序，抵押物直接现货盘口成交，合约仓位陆续平仓 —— 这个时候还是零星的清算，mm还在线\n\nb、因为价格下跌，越来越多大户的仓位出现了问题，清算机器人不断发taker order，交易量激增 - mm还在继续接单\n\nc、因为现货价格在5分钟内从$3.5降到$2（以ATOM为例），估计是接了太多的货（且atom的价值再不断减少），加上mm账户的抵押品是以ATOM为抵押物 （抵押物和交易品的价值都在减少，效果x2）\n\n注意：清算价格以标记价格为准不是现货价格\n\n所以该账户的权益价值在该时间段内就以非常快的速度减少。进而在5:20的时候触发了强平，进而导致该主做市商账户陷入“僵直”状态，并且依照机制，系统会自动“取消所有执行的订单” —— 这个时候就导致了订单簿出现“流动性真空”\n\nd、怎么会到0.001呢？ 因为这个时候清算机器人还在继续工作，而且很可能除了处理其他大户的抵押物的同时，也在处理该mm账户内的atom，这就造成了ATOM一直往下跌，一直砸出陈年订单的出现\n\n所以我的推测更倾向于是：\n不是binance的机制出了问题，更不是binance恶意抽走流动性，而是在多层杠杆作用下，大户的高杠杆抵押物仓位被触发清算，导致到mm的低杠杆账户的资金被耗尽了\n\n从合约的保障基金也能看出，仅就atom交易对一天内亏损了1.5亿美金\n\n以上\n\n我没有结论、也不站队，只是提供多一个视角看待问题。\n\n详细的论述看：https://t.co/b21Tli20wC"
@@ -2342,7 +2488,9 @@
     "viewCount": 16818,
     "local_images": [
       "images/2048243959760331108_0.jpg",
-      "images/2048243959760331108_1.jpg"
+      "images/2048243959760331108_1.jpg",
+      "images/pbs_HGzTBZmbsAAOn7f.jpg",
+      "images/pbs_HGzTBZgbkAACehp.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2048243959760331108",
     "text": "今天说一个 @Bybit_Official 用机制弯道超车的故事\n\n如果说有什么是机制调整改变行业格局的，类似uniswap 的 x*y=k，那么cex里面 Bybit的 portfolio margin（PM）+ UTA 统一账户绝对算一个\n\n说白了，就是把保证金效率用到了极致\n\n彼时的bybit在22年之前衍生品交易还是第二梯队，恰逢luna崩盘，万物复苏… 机构蜂拥，存量的mm需要以小博大，PM就在这个大背景下实现了超越（比全仓还好用），之后统一账户接入（尤其适合也有现货的mm们）直接让资本效率进一步提高\n\n这一步吸引了n多机构和mm，你估计也记得那时候bybit也疯狂上新资产 \n\n当时主流的mm借贷协议要求项目方提供很多的token，但有意思的是mm们铺单子的时候其实是不需要这么多token的… 而项目方去查库存的时候，也确实有这么多token？\n\n问：要借这么多token干嘛呢？在统一账户里的每一分钱都很好用的啊…\n\n顺带一说，1011这么惨烈的原因也跟PM和UTA的加速螺旋有关"
@@ -2492,6 +2640,30 @@
     "text": "我居然遇到跟你一样的问题，有小伙伴问我为什么之前不是一直帮币安说话的，怎么今天反过来说币安在1011的时候有问题？\n\n🤣😂😂我都要笑晕了。。我一直觉得是有问题的啊，只是不是像市面上大家说的什么恶意当机，插针，抽走流动性，故意清算大家的仓位等等这种阴谋论，他们的问题主要是在比如风控监测不到位（就这个流动性还给人家质押这么多币来开仓），清算算法，质押算法的设计、忽略了双重变量、僵尸单子未及时撤销等等\n\n反正从我的角度，币安在1011存在主观故意的概率太小了，根本不makes sense\n\n至于为啥我这么说？因为我是项目方，同时我自己也在币安交易\n\n我太知道币安在极端情况下是会“压榨”项目方来护用户的周全的，对，你没看错，就是这么毫无人性（当前这个版本的项目方是真的很难的） - 当有大额充值的时候，交易所会来问这是咋回事？你的mm能接得住吗？不够的话，赶紧打钱\n\n所以我倾向于从机制上找原因 -就像是一把刀，平时看着好好的，结果地震一来，这把刀就划伤人了，那你总不能说是这把刀蓄谋已久了吧？🤣\n\n就比如你问我Hyperliquid插针，我也是从这个角度出发去看哪个环节出了问题的 （看过我合约算法镰刀系列的老粉都应该知道）\n\n币安确实要负一定的责任，但是他罪不至死吧～ 这种级别的崩塌谁来都一样，说句不好听的，上了法庭，辩护律师也会说成是“这只是币安没做好，但不是犯错了”\n\nBenson提到了一个点，就是作为“抽水机构”，币安也对每个项目“抽水”来充实BNB holder，这对项目方来说无疑是雪上加霜的（fyi，所有的离所都是这样，数量多少的问题，相较之下韩所和cb基本可以忽略不计）\n\n作为一个项目方来说，我确实很反感，尤其是那些靠着融资撑起估值的新项目，因为估值高，所以给出去的%少，或者meme，直接就能上了，凭啥？！上了之后，表现还不如我们，凭啥不能给草根builder一个机会？\n\n但我后来一想，要是他们不这么做，他们又要如何赋能 $bnb ? 难道要像SBF一样挪用资金去炒币，然后再反哺给FTX用户吗？  两者的经营理念是不一样的，一个是托管，一个是银行\n\n而且从币安的角度，看的项目多了，估计都一个样 - 矮子堆里拔将军，索性就赋能 bnb好了 （从这个角度，binance没亏欠bnb holder）\n\n说到底，币安是一家商业机构，出了安全、流动性、服务，我们老希望他能做得更多，但是却没办法给他创造更高的收益，如果是你，你会怎么办？\n\n说句题外话，为啥英语CT（到现在）还有人崇尚SBF，就是因为他敢于“对抗”，朝圈外对抗，朝政治对抗（这点Brian确实可以），crypto的底色就是要对抗旧的机制，coinbase为啥能扛起大旗，因为他们真敢干（虽然是因为利益相关），告sec，告doj \n\n中文/东方普遍还是崇尚“融合”，最好能以平和、渐近、不冲突的方式介入，但是革命/对抗就是敢起冲突\n\n比起什么拿10b 买btc ，对于我这种老灯来说，为行业尝试争取前进的可能才更让人肃然起敬\n\n直接去告美国/英国政府释放xx，或者资助xx组织推动xx法案\n\n带领行业对抗旧约，这个才是中本村夫希望看到的吧～ \n\n以上"
   },
   {
+    "id": "2126929703621861844",
+    "date": "2026-11-29 06:42",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "质押借贷连环爆仓导致的市场踩踏",
+    "favoriteCount": 28,
+    "retweetCount": 4,
+    "replyCount": 10,
+    "viewCount": 15255,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2126929703621861844",
+    "text": "我说几个观察和推测\n\n1. WLFI 官方钱包没砸在盘面上，各位不用fud\n\n2. 说崩盘是从bn传导出来的- 嗯，你是对的，但这真不是bn恶意砸盘\n\n然后流动性也不是bn的锅\n\nin fact 这一轮bn是最受伤的\n\n3. 问题出在质押借贷上，但不是在dolo（链上借贷协议）而是在场内 - aka 质押 $wlfi 借出稳定币去做交易\n\n4. 背景\n有人在bn质押大量的wlfi 借出稳定币，然后拿来做usd1和wlfi 的流动性\n\n期间还有质押usd1可以拿wlfi的空投活动\n\n5. 事情经过（盲猜）可能是： \n大约48h有人抛售wlfi - 跌过了平仓线 - 因为仓位太大 margjn call了 - 给了一点时间补仓 - 结果那段时间筹不到钱\n\n已知会被强平（抵押物）- 遂把流动性打薄 \n\n流动车薄了之后影响冲击价格- 进而更容易被清算\n\n之后的事情大家都知道了 - 清算开始，带动现货和合约的双螺旋下跌（短时出现了仅减仓）\n\n这波bn是亏钱是我 - 但是不知道坏账能不能跟项目方otc回来，回点血"
+  },
+  {
     "id": "1960587659321205222",
     "date": "2025-08-27 06:18",
     "volumeId": "vol-1",
@@ -2516,6 +2688,30 @@
     "text": "没想到鲜活例子来得这么快…..\n\n我这两周陆续发了多空比和OI的长文… 今天就来了拥挤交易的点火…\n\n专业交易者通常将多空比用作反向指标，其理论基础是“拥挤交易”（Crowded Trade）理论。\n\n当多空比达到极端水平时（例如，远高于3或远低于0.5），意味着市场上绝大多数投机力量都站在了同一边，形成了拥挤交易（OI > MC就是属于这种情况）。\n\n这种市场结构非常脆弱，因为一旦价格朝相反方向轻微波动，就可能触发连锁反应。 \n\n你就想像一下，一件充满煤气的拥挤房间，只要一点火花💥 \n\n原文：https://t.co/ZEQJXrK2XX"
   },
   {
+    "id": "2129478406186348864",
+    "date": "2026-12-06 07:29",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "借贷利率新低：多头杠杆已出清",
+    "favoriteCount": 40,
+    "retweetCount": 7,
+    "replyCount": 4,
+    "viewCount": 11032,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2129478406186348864",
+    "text": "有个不知道是不是给多头稍微振奋一点的消息：\n\n @aave   和 @binance  的usdt 借贷利率降到了3.63%-3.77% ，是近一年来最低点\n\n你可能没什么感觉，给你几个数据你感受一下：\nBinance 在 12月2日–3日 的借贷利率 是4.16% – 4.46%\n12月3日 美元无风险利率 (SOFR) 是3.93% \n\n这几个数据有什么关系，代表啥？\n\n多头杠杆彻底出清：经历急跌清算后，散户和激进资金不敢再借 U 加杠杆抄底，所以借贷需求下跌。\n\n按照清算杠杆的步伐\n1. 先是合约\n2. 期现 cash and carry trade\n3. 借贷的杠杆 （质押币借u）\n\n现在第三步也差不多到位了\n\n场内的杠杆也应该杀得差不多了，现在就看明天美股和etf怎么说了\n\n如果能稳定下来，估计还要震荡好一会儿；\n如果不能稳定下来，这就有得玩了。。    \n\n利益相关：我本人有仓位 dyor"
+  },
+  {
     "id": "2101306668009365670",
     "date": "2026-09-19 13:45",
     "volumeId": "vol-1",
@@ -2534,12 +2730,37 @@
     "favoriteCount": 36,
     "retweetCount": 5,
     "replyCount": 16,
-    "viewCount": 37863,
+    "viewCount": 38314,
     "local_images": [
-      "images/2101306668009365670_0.png"
+      "images/2101306668009365670_0.png",
+      "images/pbs_HSkPQUyaYAAwybe.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2101306668009365670",
     "text": "这是一个美丽的误会 🤣 \n\n主要是持仓保证金 vs 开仓保证金  之争\n\n背景知识：\n1. 网格策略是一个动态的策略 - 它会一直频繁平仓开仓（按照你的设置0.04%（5u的距离）之内放了100个grid，差不多就是每0.05u 一个grid，这非常的密集。。）\n\nbn的grid的规则是，成交的同时会在另一侧给你摆单子（其他人take了就算做是你的盈利 matched trade）；但是如果一直没人take，那么这个东西就会成为unmatched profit / loss\n\ngrid是怎么弄的呢？比如125.5的long成交了，但就在125.55摆一个close long，假设这个close long没有被take，就一直放在哪里，计入unmatched pnl\n\n好处就是，假设价格在一个区间内震荡，那这个价差就吃得很爽；坏处就是，突然单边的话，你一侧的单子都要承压 - 这个会吃掉你的保证金\n\n2. 保证金可以分成几种：持仓初始保证金，开仓保证金，维持保证金， - 你这里的主要问题是开仓保证金耗尽了。。而开仓保证金耗尽按照bn的规矩也是终止的条件之一\n\n3. 网格重启后的的动作：先卖出减仓，再补买单 （这个是重点，后面会考） \n\n在你的案例里 - 反弹时，机器人先执行上方挂着的平多卖单。卖出一格的数量后，再到下面一格挂买单，等价格回落时接回来。\n\n我没看到具体的order flow，所以我猜测是：\n第一次碰到122的时候没事，是因为你这个时候122的单子是之前就开好的。。 （钱已经花出去了） \n\n跌到122，最后一格买入成交\n机器人买入53.79 SOXL，然后在约122.05挂出同样数量的平多卖单。\n\n价格随后跌到118，这个122.05的卖单暂时成交不了，然后unmatched loss就一直在增加 （蚕食你为数不多的开仓保证金）\n\n然后第二次到达122的时候，grid就重新启动 -触发新一轮的买单回补\n\n价格反弹进入区间、平多卖单成交后，机器人会尝试在下方补挂买单。这个动作可能触发新的保证金检查。如果下单因保证金不足失败，策略可能终止\n\n你可以理解成：\n第一次下跌时，122买单可能是此前就挂好的订单；第二次反弹时，平多成交可能触发新的买单申请 aka你需要花钱开单 （注意：开单的保证金与持仓保证金不是同一个体系） ，而这个时候因为unmatched pnl等问题，你的开仓保证金已经不够了。。 \n\n已存在的订单与新申请订单，检查时点不同。这就能解释“为什么偏偏在反弹时暴露问题”。。。\n\n换句话，这时：\n\n1. 不发生新的开仓申请，仓位可以继续存在。\n\n2. 一旦网格申请补挂开仓单，就可能遇到资金不足。\n\n3.如果系统因此终止策略，再执行你开仓时选择的“终止全平” —— 这个就是你看到“是反弹时被全部平仓” \n\n知其然，且知其所以然"
+  },
+  {
+    "id": "2109136596771770418",
+    "date": "2026-10-11 04:18",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "拆解Papertrade的博弈机制",
+    "favoriteCount": 27,
+    "retweetCount": 2,
+    "replyCount": 7,
+    "viewCount": 14563,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2109136596771770418",
+    "text": "远看 @papertrade_xyz 像是一个赢了之后需要排队领钱走（输的给赢的），输了当股东的游戏，然后平台抽水\n\n这个事情的理论假设是：长期来看大部分玩合约的用户会输，而且杠杆倍数越高，输的越快\n\n输的越快，就有钱赔给赢家\n\n对于赢家来说是一个不对称性游戏；对输家来说，就是一个airdrop\n\n不过合约是一个零和博弈的地方，协议拿走手续费和抽水，赢的不知道能不能拿到足额\n\n而且在单边情况（参考之前的jellyjelly）- 高杠杆可能赢得很多很多，而且数量还不少，把lp池子打光\n如果赢得人数+金额太大可能会陷入死循环\n但如果这个情况发生也无所谓，协议可以根据lp的大小触发大规模的adl来保证赔付 😂\n\n现在这个的玩法的设计就有点像拉老虎机 - 直接小额高倍杠杆打进去，赢了赚把大的，输了就拿token- 这是设计者的小心思，大家真的要参与的话，杠杆和金额就稳一点就行\n\n更像是一个新版本的刷积分，亏手续费给项目方的实验"
   },
   {
     "id": "1977026745997180983",
@@ -2588,6 +2809,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2021599665540510155",
     "text": "我帮haiteng翻译成段子吧\n\ntldr版：\n这个就是有人要利用分摊规则（类似adl）来穿仓市场来牟利，想的是把大家（以及okx）收割了，结果被我们发现了还冻结了账户，偷鸡不成蚀把米，现在不知道受了什么刺激来闹。\n\n我原来都不想理的，但架不住群众的人情和友商的注视，只能把你的丑事再公之于众，你闹也没用\n\n复杂版本：\n当时候的盘口很浅，有个自以为很聪明的家伙时开了巨额仓位（应该是同时开了多仓和空仓—— 且应该是高杠杆的多仓），然后因为仓位很重，直接市价单（market order）一砸，流动性不足，所以就会穿仓。\n\nwell什么叫穿仓？就是输的那一方（多仓）的保证金不够赔付给赢的那一方（空仓） \n\n高杠杆 = 低保证金 = 价格偏移后，就更容易出现保证金不足够赔付的情况\n\n穿仓之后，就会触发（当时的）分摊原则 +okx自己的保险金赔付\n\n但是呢？okx英明神武，很早就发现，并且“友好”劝说无果，那我们只能take over你的账户了。。。 too bad\n\n不是你不能闹，但是你闹了也没啥用"
+  },
+  {
+    "id": "2110206038154813722",
+    "date": "2026-10-14 03:08",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 77,
+    "dryScore": 77,
+    "shortNote": "订单簿深度：蓝筹DeFi的复苏信号",
+    "favoriteCount": 43,
+    "retweetCount": 2,
+    "replyCount": 7,
+    "viewCount": 9787,
+    "local_images": [
+      "images/pbs_HUjzwpDa4AARY6K.png"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2110206038154813722",
+    "text": "这篇文就 $btc $eth $uni 在25年10月与26年10月的的订单簿深度做了个统计\n\n您猜这么着？\n1%的深度基本恢复了75%-86%;\n2%的深度恢复情况基本回到了10.11的水平；\nethereum:0x1f9840a85d5af5bf1d1762f925bdaddc4201f984  已经全面超过了此前的深度水平\n\n这轮受到宏观环境和政策的影响：可能一些蓝筹defi/山寨会先于 $btc ATH\n\n春江水暖订单簿先知\n\n更多细节在长文里～"
   },
   {
     "id": "2000151416128573676",
@@ -2704,8 +2951,10 @@
     "favoriteCount": 171,
     "retweetCount": 29,
     "replyCount": 26,
-    "viewCount": 109749,
-    "local_images": [],
+    "viewCount": 109788,
+    "local_images": [
+      "images/pbs_G8vww04bQAAV-1j.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2002959192559432060",
     "text": "如果你想分析今天暴跌的 $light 线为啥长这个样子？\n\n可以看这篇长文，分析一下，哪一根是自然/受迫清算？哪一根是ADL？ 哪一根是点火？\n\n图盗的 @ai_9684xtpa 的 https://t.co/upfS6Wdkdd"
   },
@@ -2782,6 +3031,30 @@
     "text": "每天都有新鲜事，币圈真有意思\n\n1. 我一揽子做空meme的合约全部被adl了，是全部…. 我反正第一次见\n\n2. 现货价格真的会归零\n\n3.  wbeth与eth的价差可以有8x…."
   },
   {
+    "id": "2126573170371199044",
+    "date": "2026-11-28 07:05",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "暴跌与ADL清算的避险逃生",
+    "favoriteCount": 13,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 17535,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2126573170371199044",
+    "text": "随着 ethereum:0xda5e1988097297dcdc1f90d4dfe7909e847cbef6 的暴跌 空仓都被ADL了…\n\n好多之前接WLFI的广告KOL 都赶紧撇清自己的关系\n\n哎"
+  },
+  {
     "id": "2027296387562684503",
     "date": "2026-02-27 08:14",
     "volumeId": "vol-1",
@@ -2830,6 +3103,30 @@
     "text": "这根针更像是被清算（爆仓）导致的\n\n被接管的话 估计会twap vwap出清\n\n另，这件事好像还有隐情\n\n主动做市商最近被cex追缴了，可以有波动，但是别当大割\n\n预防的方法我之前写过了 大家有需自查一下"
   },
   {
+    "id": "2103514643423776812",
+    "date": "2026-09-25 15:59",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "XRP借贷市场的流动性博弈",
+    "favoriteCount": 7,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 10214,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2103514643423776812",
+    "text": "哈哈哈 这个别太担心啦\n除了安全原因之外，现在就是在协调这么大量的xrp从哪里借？利息算多少？让大户暂缓提xrp等事宜\n\n目前看样子是抵押btc/eth去借，但是利息谈不妥\n\n几个大的prime brokerage估计都在忙，但是有几个大户要趁火打劫，所以闹到现在还没有个结论"
+  },
+  {
     "id": "2047671007323009236",
     "date": "2026-04-24 13:36",
     "volumeId": "vol-1",
@@ -2850,7 +3147,8 @@
     "replyCount": 4,
     "viewCount": 12110,
     "local_images": [
-      "images/2047671007323009236_0.jpg"
+      "images/2047671007323009236_0.jpg",
+      "images/pbs_HGrI86fbUAAzox9.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2047671007323009236",
     "text": "这篇文的随便一张图表都是满满的回忆，也是多少亿美金的教训\n\n今天给大家说一个老韭菜们闻风丧胆的312 ，2020年的3月12日，在数小时内 btc从7800到3800，基本没有回头的迹象\n\n那时候的情况其实有一点10.11的影子，币本位螺旋（类似1011的质押token借出稳定币去开头寸，遭遇抵押品和头寸的连环清算） + 头寸的清算 + 套利实效"
@@ -2878,6 +3176,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1998971788722843907",
     "text": "我的观感倒还好，1011事件的报道和传播度也很广\n\n我大概为1011写了3条长文吧，我没细数，但是x上曝光超过1m是有的\n\n你可能指的是，bn需要为1011事件负上很大的责任吧？ \n\nwell 我不敢说我多中立，但至少我敢说我没拿bn的“保护费”\n\n我还是觉得1011是一个多重因子的结合体，你说oracle有问题吗？bn有问题吗？aws有问题吗？区块链网络拥堵吗？统一账户有问题吗？全仓杠杆有问题吗？质押借贷有问题吗？清算机器人有问题吗？\n\n在极端环境下，大家肯定都有问题的，也需要承担相应的责任，但是如果单说只是pin point到bn身上，我现在回过头来看还是觉得不太合适的\n\n“会走到这一步，你和我都改负责”"
+  },
+  {
+    "id": "2111421054849806787",
+    "date": "2026-10-17 11:36",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 53,
+    "dryScore": 53,
+    "shortNote": "VARA基金清算传闻辟谣",
+    "favoriteCount": 4,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 3115,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2111421054849806787",
+    "text": "昨天市场谣传的VARA基金（260亿规模）没有被清算\n各位不要想太多\n\n但是呢？按昨天这个跌法，你说有家对冲基金被清算，倒也不出奇 😄"
   },
   {
     "id": "1977342016150511801",
@@ -2970,7 +3292,7 @@
     "favoriteCount": 136,
     "retweetCount": 23,
     "replyCount": 15,
-    "viewCount": 61590,
+    "viewCount": 61636,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1977605874287071311",
     "text": "啊哈哈哈 我翻译一下（段子来的，别当真）\n\n 1. 是个人都知道，perp最赚钱的部分之一就是清算费用 liquidaition fee，一般是2%  \n\n按照名义价值来的，比如你的10000的仓位（实际是1000 ，10x） 10000* 2% = 200的清算费  \n\n别看我们赚的多，那些cex赚的更多\n\n2. cex很坏，他们不想告诉你，他们在什么价格触发清算、按照什么价格清算，然后从中赚了多少钱  \n\n3. cex 和某些披着dex的cex 其实赚了很多钱，赔这么一点算啥？都给我去干它们  \n\n4. 你看其他的perpdex也是黑箱，不公开收入、清算数据，也不咋地，都坏淫，都过来我这里交易  \n\n5. 我们的adl会被触发都是大多是取cex的价格（做标记价格），我们都开始adl，没有理由cex的爆仓比我们少？\n\n6. 市场不是我们带崩的，找其他人去\n\n对清算不清楚的可以看这篇： https://t.co/6JaQcOmioj"
@@ -3043,7 +3365,9 @@
     "retweetCount": 3,
     "replyCount": 5,
     "viewCount": 4273,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GxHPjQBbkAAMB55.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1950569865980575808",
     "text": "这篇长文不知不觉也快100k浏览量（比我预想到的少一点）🤣，但是其实这篇文章其实是我觉得是这个系列截至目前最重要的文章\n\n虽然不能让你多赚钱，但是它能让你少亏钱 —— 尤其是第二部分：维持保证金率的部分（这个部分真的超重要的）\n\n我原来是想写的容易一些，跟用户相关一些的，但是又觉得这样体现不出“交易所”的不容易\n\n大家都说合约交易所赚钱 ——确实是，一般可以到资产沉淀的20～30%，但是大家也要看到这其中的风险。 （前提是认赔）\n\n我其实很希望听到有人说：按照现有的清算机制在目前的市场下，交易所出事（穿仓）是迟早的事情，很可惜没有人提出这个观点。🤣 \n\n不能看到狼吃肉，不看狼挨打"
   },
@@ -3187,7 +3511,9 @@
     "retweetCount": 8,
     "replyCount": 27,
     "viewCount": 53317,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G66CUpbaoAAtgR-.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1994676013272633719",
     "text": "写给perp dex提个醒\n按照现在市场的流动性和你们场内的oi （如果是真的话），遇到市场闪崩的话，清算将会是血流成河，你们场内的流动性在短时间内完全就不足够支撑这些清算的持仓\n\n再说一次，各家场内流动性完全不够承接（不要把刷量当成流动性），这个时候就会出现：场内的结算价格与场外的价格的价差较大\n\n如果能的话，稍微写个熔断机制做个后手吧"
   },
@@ -3282,7 +3608,7 @@
     "favoriteCount": 79,
     "retweetCount": 16,
     "replyCount": 9,
-    "viewCount": 19508,
+    "viewCount": 19527,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1980482009089892684",
     "text": "各位，认真的，假设你不知道什么是仓位的\n\n1. 维持保证金\n2. 强平价格\n3. 破产价格\n\n还不设止损的\n\n那你来做合约交易，就是来送人头，妥妥的\n你没被爆仓就是纯运气好\n\n强平价格的触发总在破产价格之前。\n强平条件触发后，用户的头寸被清算引擎接管，并以“破产价格”进行内部结算。"
@@ -3523,7 +3849,9 @@
     "retweetCount": 5,
     "replyCount": 26,
     "viewCount": 55009,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HEzZYHMbkAAf_7g.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2039244115288990178",
     "text": "经小伙伴的提醒，目前 #btc 的OI 已经到了89k，6b\n跟去年10月 #btc 12万的时候的OI差不多了，当时候90+k btc\n\n之后的事情大家也知道了 - 10.11 就来了\n\n这次还会不一样吗？ https://t.co/SixhlDKvzo"
   },
@@ -3595,9 +3923,35 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 3499,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G28WYVpb0AAeUn3.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1976823520601768189",
     "text": "不是吧 一觉起来 $wbeth 最低430u.... 仓位全爆了。。。 没有人管管的吗\n\n@binance https://t.co/SWNxdFjtjU"
+  },
+  {
+    "id": "2109146886573818024",
+    "date": "2026-10-11 04:59",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "强平清算、ADL 与 10.11 流动性真空",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 30,
+    "dryScore": 30,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 515,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2109146886573818024",
+    "text": "@0xanonnnn 应该还需要考虑一下adl的存在\n如果我是协议的话，会再加一个根据lp的大小做一个adl\n这样协议就赚的更多了 😂🤣"
   },
   {
     "id": "1939532768964485247",
@@ -3620,7 +3974,8 @@
     "replyCount": 16,
     "viewCount": 188585,
     "local_images": [
-      "images/1939532768964485247_0.jpg"
+      "images/1939532768964485247_0.jpg",
+      "images/pbs_GuqZl7JbgAEjMuq.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1939532768964485247",
     "text": "接上文，不知道大家是否会对为什么老有巨鲸，比如 @JamesWynnReal 能在 @HyperliquidX 上开出天量的仓位单子感到好奇？为什么在 @binance 和 @okx 基本就没有传出这类的新闻？\n\n难道是因为Cex不想做生意？还是说 Dex为了手续费豁出去了？\n\n其实这是各大交易所的底层算法和规则所决定的 —— 极限交易者（超大仓位+高杠杆）天然地就适合Hyperliquid的模式\n\n归纳起来，主要有以下几点：\n1. 订单规模限制：Hyperliquid 从机制上是允许用户直接开出上亿美元的头寸，而 CEX 通常设有限制或会主动限制此类订单 —— 从下单机制上 @binance @okx @bitgetglobal @Bybit_Official 等交易所就做不到“极限交易”\n\n这是为什么呢？\n\n2. 管理哲学：Hyperliquid追求波动性（因为主动做市的特性，越波动越能赚钱）；CEX更追求系统的稳定性（不崩塌为原则）\n\n3. 风险偏好：HLP vault是Hyperliquid的核心，相当于是一个“主动做市商”，去承接流动性和清算的头寸—— 它是欢迎巨额头寸冲击 HLP Vault （随之而来的就是资金费率算法上对HLP Vault的倾斜）；而 CEX的保险基金更多的是一个被动的“保护层”，避免cex的利益受损，所以会尽可能避免此类冲击。\n\n4. 盈利能力：中心化交易所保险基金不足时会触发 ADL，削弱极限交易者的盈利空间；Hyperliquid 用 HLP Vault 吸收清算，交易者收益不被“社会化”。\n\n5. 成本考量：Hyperliquid 上开巨额单子所需保证金通常比 CEX 更少，资金使用效率更高。更符合极限交易“以小搏大”的理念\n\n6. 账户安全与自由：Hyperliquid 上资金可随时充值、提现，没有中心化交易所常见的风控或冻结账户风险，赚了钱之后可以“安心”提现；margin不足，可以随时充值到账补保证金\n\n小结\nHyperliquid 通过其高性能 Layer 1 区块链、去中心化风险互助金库（HLP）、以及无 KYC 的设计，实现了对巨额交易者友好的架构。这一体系允许更高风险敞口，同时吸收个体失败的潜在冲击，从而建立了一个鼓励流动性与大胆策略并存的生态。\n\n相比之下，币安与 OKX 则采取了更为保守的风险防控路径。通过不断提升大额头寸的维护保证金率、设立保险基金和自动去杠杆机制，它们有效地限制了个别交易者可能带来的系统性冲击。这种“强监管 + 强对冲”的模式，虽然限制了个人极端杠杆的发挥，却换来了更高的系统稳定性和合规信任度。\n\n以上都是一些精简的概述，想看完（精）整（彩）版论述长文的，记得打开小铃铛🔔 ，不日就会发表啦\n\nps：\n1.这个版本足够简单明了了吧.... \n\n2.为了适应不同的读者群体，老登我也算是操碎了心啊 🤣\n\n3. 信息量这么大的长文（https://t.co/NYEb5ynX56），居然连个10w+都没有，太可惜了"
@@ -3644,7 +3999,7 @@
     "favoriteCount": 81,
     "retweetCount": 11,
     "replyCount": 7,
-    "viewCount": 24752,
+    "viewCount": 24826,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1999750896599867554",
     "text": "为什么说 @HyperliquidX 推出 Portfolio margin （PM)功能是个重大的升级和迭代\n\n我就不写长文了，直接写成7个知识点\n\n1. 背景：机构交易员的刚需：如何做到资金效率最大化\n如果一个基金在 Binance 持有 1 亿美元的 BTC 现货，并在合约市场做空 1 亿美元的 BTC 进行套保，在组合保证金模式下，交易所识别出其净风险极低，可能只需要几百万美元的保证金即可维持该组合。\n\n而在 DeFi 中，由于缺乏这种机制，同样的策略需要数千万美元的抵押品，导致链上套利的ROE显著低于CEX。这就是所谓的“链上资本效率折价”。\n\nHyperliquid 的组合保证金Portfolio Margin 功能，将 DeFi 的Permissionless与 CEX 的Capital Efficiency融合在一起\n\n2. 现货与合约的深度融合\nHyperliquid 将其底层架构允许现货资产直接作为合约抵押品。在大多数 DeFi 协议中，现货交易和合约交易往往发生在不同的流动性池或甚至不同的 L2 网络上，状态无法互通。\n\nHyperliquid 基于其定制的 L1 链，将 Clearinghouse逻辑直接写入链共识层。这意味着：\n\na 用户持有的 HYPE 或 HIP-1 标准代币，可以直接被风险引擎识别。\n\nb 当用户做空 HYPE-USD 永续合约时，系统会自动检测到用户钱包中的 HYPE 现货，判定为“兑现对冲”（Covered Short），从而大幅降低保证金要求 。\n\n3, 自动化Portfolio内的借贷与收益\n相当于 PM 账户内嵌了一个“借贷市场”。\n\n供给侧：如果 PM 账户中有闲置的资产（例如用户存入了 BTC 但只开了一倍杠杆），系统会将这些资产视为“可借贷库存”提供给市场 。\n\n需求侧：其他用户如果需要进行杠杆现货交易（例如做空现货），会自动借入这些资产。\n\n收益：借贷产生的利息将直接分配给 PM 账户持有人。\n\n这一机制将 Hyperliquid 从单纯的交易场所转变为一个具备生息能力的资产管理平台。对于持有大量现货的大户而言，具有很大的吸引力：他们可以在持有资产待涨的同时+进行套利（比如资金费率）获得借贷利息，实现单个系统内的一鱼多吃\n\n4. 对套利（Arbitrageurs）：释放资金枷锁\n这是 PM 功能最大的受益群体，也是市场流动性的主要提供者。\n\n场景：期现套利（Cash and Carry）\n旧模式：假设资金费率为年化 20%。交易员持有 $100,000 的 BTC 现货，需要在合约账户存入 $100,000 USDC 才能安全地开设 $100,000 的空单进行套利。总资金占用 $200,000，收益率被分母稀释了一半。\n\nPM 模式：交易员存入 $100,000 BTC 现货。系统识别出 BTC 现货与 BTC 空单的对冲关系。交易员可能只需额外锁定极少量的资金（甚至由 BTC 现货本身的折算价值覆盖）即可开设空单。总资金占用接近 $100,000，资金效率提升 100%，收益率翻倍。\n\n结果：这将吸引大量寻求“低风险高收益”的机构资金进入 Hyperliquid，因为这里的套利效率将与 Binance 持平，但没有中心化托管风险 。\n\n5. 对做市商（MM）：库存管理的革命\n做市商需要在现货和合约市场同时提供双边报价。库存风险是MM头疼的地方之一。\n\n旧模式：做市商在现货市场接了买单，变成了多头。为了避险，他需要去合约市场做空。如果没有 PM，他需要从现货账户提币、兑换成稳定币、转入合约账户、开空单。这个过程繁琐且资金分散。\n\nPM 模式：现货成交的瞬间，该资产立即成为账户的有效抵押品。做市商可以直接在合约端开空单进行对冲，且因为风险对冲，保证金占用极低。\n\n结果：做市商敢于提供更窄的Spread和更厚的深度Depth，因为对冲成本大幅降低。\n\n6. 硬币的另一面\n在 PM 模式下，用户的杠杆倍数可能极高。一旦市场出现极端黑天鹅（例如现货价格暴跌导致流动性枯竭，而合约价格尚未反应），基差瞬间脱锚，可能导致连环强平。 \n\nHLP Vault 充当了系统的最终对手方和清算兜底者 。如果 PM 账户发生大规模穿仓，亏损将由 HLP 承担。这要求 HLP 必须有足够的深度来吸收极端波动。如果 HLP 规模增长跟不上 PM 带来的杠杆规模增长，系统的安全性将受到挑战。\n\n7. 其他dex跟了有意义吗？\n其他的perp dex也做PM? （可能目前也就aster做了，才有点意义吧？） \n\n现阶段可能还是看看就好，看看就好 🤣"
@@ -3741,7 +4096,11 @@
     "retweetCount": 2,
     "replyCount": 4,
     "viewCount": 20427,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G1lQxa8aoAED9yq.jpg",
+      "images/pbs_G1lSPG9akAAdUza.jpg",
+      "images/pbs_G1lTCtmaoAEOCnU.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1970699178222461351",
     "text": "给perp dex刷分/刷量说句废话\n\n1. 首先刷量刷分在perp dex是很正常不过的事情， @HyperliquidX 也有机刷的（cex也有），有激励就有行为，不要觉得这是什么不好的事情 - 海纳百川才是dex 该有的姿态\n\n没有羊毛，何来的羊毛衫？没有羊毛衫，孔乙己何来的长衫？没有长衫，皇帝何来的新衣？\n\n2.刷分的主要收益alpha是哪里来的（pre tge）？本质上就是预期这个token在tge的时候会高开\n\n已知项目方会把x%的token散给积分持有人，币的数量是固定的，只能拼币的价格，而币的价格取决于上所、流动性、控制筹码、爸爸、拉盘、市场预期等等 - 目前因为 $aster 夸张的涨幅，打开了想象空间，所以各路人马才纷纷涌入 （edgex和lighter的perp vol都已经快到火星了）\n\n但是大家要能分辨 - 这个版本里币价能涨？能涨多少？跟基本面/叙事的相关性已经越来越小了，是筹码/爸爸喊单/机制/燃料 etc\n\n大家细品一下：是币价涨了，才有叙事？还是叙事有了，才造成币价疯涨？\n\n3. 第二个刷分收益的考量就是分母——你自己的积分在哪个位置？已知项目方给的币的激励是固定的，那么个人能分到多少就取决于自己的份额\n\n随着越来越多的人来刷，分母只会越来越大，那么每个积分平摊到的就会越来越少（低保的除外），这其实项目方非常愿意看到的，就相当于是鲶鱼效应，不断促进大家往前走 - 交易量越高- 收入越高 edgex的24h收入接近2m了\n\n另外，能做到这种大规模“交互”的都是专业的api，普通人根本搞不了（perp的刷量跟spot还不一样），刷刷低保参与一下就好，不要真的觉得自己能刷出单笔a7/a8\n\n4. 如2所说，这个版本“高开”的核心之一是控筹 —— 很难一开始就把大量token散出去的，即使散给你，也会有针对“大户”的一对一辅导\n\n5. 不是撸毛不好，更不是perp dex没有想象空间 —— 但是这种热到不行的ktv 厢房，跟普通人没什么大关系，适当参与一下，了解一下市场热点就行，别all in\n\n认知之内，但是又有意料之外的机会才是睡的着觉的。"
   },
@@ -3812,7 +4171,7 @@
     "favoriteCount": 69,
     "retweetCount": 5,
     "replyCount": 7,
-    "viewCount": 16810,
+    "viewCount": 16838,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2047573764515475692",
     "text": "这是一篇cex从业人员必读的文章\n算是关于合约算法镰刀机制的历史性回顾吧～ \n\n这篇文应该是全网唯一一篇把永续合约的机制按照历史脉络如何一步步地从最初的设计走到今天这幅天地的体系化文章，需要有一定的基础才能理解里面的概念，不止硬核，门槛还高 🤣 但是真的有用\n\n起因是因为上次有个okx 50000btc的远古维权事情，加上最近的限价机制，我看 @Haiteng_okx 都要被搞死了，就觉得应该写一下这些机制的来时路\n\n后来前几天在香港跟几个跟交易所的闭门小会聊到这些，才发现道，不只是交易员、推上的小伙伴，其实连从业人员和kol们也不知道永续合约交易机制”今夕是何年“。。\n\n当你了解背后的逻辑和演进路径后，其实真的没有这么多阴谋诡计，交易所比你还担心这些\n\n多懂一些，下次遇到问题的时候，你能一眼看出是fud还是false\n\n多一点常识，少一点阴谋，还币圈一个干净的时间线"
@@ -3932,7 +4291,7 @@
     "favoriteCount": 41,
     "retweetCount": 11,
     "replyCount": 8,
-    "viewCount": 16286,
+    "viewCount": 16299,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2052816996404994456",
     "text": "又来给大家喂细糠了\n\n当我们在说 @binance @okx @coinbase 开赌场的时候？ 非常赚钱的时候？它们到底是通过什么“机制”和方式赚钱的？\n\n一般人都会说“割韭菜”/”开赌场“？ —— 那到底是怎么割的呢？\n\n其实秘密就藏在”撮合引擎“  —— 不同的品类，不同的逻辑，不同的响应方式，不同的算法得出的结论都会天差地远，比起什么庄家edge还可怕\n\n即使你有着神一样的判断，但是价格始终不撮合，你还是那个卑微的第三者\n\n本文应该是CT少数几篇结构化探讨不同交易类型撮合机制的深度文章了，大家且看且珍惜 😂 \n\nps：又是一篇从业者应该要看的科普文章"
@@ -4010,6 +4369,30 @@
     "text": "Perpdex 的可持续流动性和可防御的市场份额，并非通过被动的Farming、喊单、刷量来实现，而是应当通过主动构建一个极致竞争性的心理环境来达成。\n\n这里的“PVP”不仅是化学稳定剂的缩写，而是Player-vs-Player。\n\n通过精心设计的机制，让交易者们相互对抗，协议的机制应当是用来激发人类最强大的内在驱动力——贪婪和不甘心——来创造一个自我延续的交易活动飞轮，从而摆脱对通胀性代币释放的过度依赖，最终实现真正的市场稳定性。"
   },
   {
+    "id": "2122714519772565683",
+    "date": "2026-11-17 15:32",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Hyperliquid、Perp DEX 与撮合引擎之战",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 74,
+    "dryScore": 74,
+    "shortNote": "美国用户玩合约的几条路径",
+    "favoriteCount": 16,
+    "retweetCount": 0,
+    "replyCount": 7,
+    "viewCount": 6356,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2122714519772565683",
+    "text": "美国用户用上perps这个事情越来越好玩了\n@RobinhoodCrypto 是一条线；\n@coinbase 是一条线；\n@HyperliquidX  + ICE + @okxchinese 是一条\n现在又多了 @Backpack \n\n当然各家的逻辑和拿得牌照都有一些差异，业务上也有些不同。。但是条条大路通罗马，能服务美国用户的合约交易就行\n\n目前看来每一家的优势都不同\n\n@Backpack 比较有意思的是price oracle的优势来充实自己的流动性 - settlement 都有的话，估计现货的牌也快了（指的是美股/债）\n\n现在就看能不能把握好时机 ～ 但千万别抄亚洲的打法 🤣🤣"
+  },
+  {
     "id": "1972150905555636711",
     "date": "2025-09-28 04:06",
     "volumeId": "vol-1",
@@ -4076,7 +4459,7 @@
     "favoriteCount": 26,
     "retweetCount": 3,
     "replyCount": 8,
-    "viewCount": 12237,
+    "viewCount": 12263,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2053523329009496479",
     "text": "看不懂为什么 $spacex pre stock 各大平台差价这么大？\n\nomg 撮合不重要？！有没有可能只是没人提而已\n\n如果你把cex看成是赌场，那么现货/合约/期权/预测就是游戏项目，百家乐/转盘/blackjack \n\n那么撮合引擎就是那个发牌规则（包括发牌顺序/切牌/能不能拆牌/加注等等）\n\n你自己判断重不重要吧？🤣\n\n看懂了这个，你再接着看 $spacex 的定价规则就会清晰很多"
@@ -4126,7 +4509,8 @@
     "replyCount": 36,
     "viewCount": 30628,
     "local_images": [
-      "images/2086366185143316794_0.jpg"
+      "images/2086366185143316794_0.jpg",
+      "images/pbs_HPRBZn2bQAA2CuX.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2086366185143316794",
     "text": "无人期待的 $SNDK 在币圈的合约交易量遥遥领先的秘密，已经发在substack啦\n\n原来想周一发的，但是感觉周一韩股这里会有大事，想想还是今天赶出来吧，我懒得去调整了，大家就中英文将就点看吧\n\n应该是ct里独一份，我按照天时、地利和人和三个维度来写\n\n对于之前就懂的人，这篇就相当于是从理论到实践梳理了一下；对于之前不懂的，可以当成科普文看看 \n\n有兴趣知道更多细节的交易所，欢迎付费咨询 🤣\n\nhttps://t.co/2NRUO8s75J"
@@ -4199,7 +4583,9 @@
     "retweetCount": 3,
     "replyCount": 3,
     "viewCount": 4542,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GxFZGV7bUAInQjv.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1950438986813755574",
     "text": "我猜可能有人不知道 - 在中心化交易所里：大仓位都是杠杆倍数低；\n而 hyperliquid的要求则比较宽松 - 所以为什么那些30x/40x的大仓位“极限交易”一般都发生在hyperliquid\n\n这倒不是cex怕 -而是不同的风险管理\n\n中心化交易所对于保证金率的要求与持仓量是线性反比增长的。\n\n以bitget为例：\n\n当交易者的BTCUSDT仓位价值超过150,000 USDT时，其最大可用杠杆将从125倍降至100倍，同时维持保证金率也从0.40%提升至0.50%。"
   },
@@ -4420,6 +4806,30 @@
     "text": "如果出入金没什么限制？那为什么要多账号/地址\n\na，扰乱对手，分散/转移注意力\nb，制造假象\nc，埋伏，掩盖真实战略目的/军力\nd，逃避监控，不引人注意\ne，以上皆是\n\n谋攻篇：用兵之法，十则围之，五则攻之，倍则分之，敌则能战之，少则能逃之，不若则能避之\n\n你看到的只是对手想让你看到的；\n你没看到的才是关键的 \n\n问题是：总有一个人能透过数据库看着你的任何小动作…\n\n不是perp dex更优，而是cex的螳螂捕蝉 黄雀在后的戏码时有发生…. 这是一场即使战术上全对，但是仍会满盘皆输的战役\n\n这个才是dex的精髓"
   },
   {
+    "id": "2131639309682004041",
+    "date": "2026-12-12 06:36",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Hyperliquid、Perp DEX 与撮合引擎之战",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 64,
+    "dryScore": 64,
+    "shortNote": "",
+    "favoriteCount": 20,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 6105,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2131639309682004041",
+    "text": "有朋友跟我感慨，感觉所有产品的归途都是perps\n\n是啊 - 因为是现成的版本答案，基建成熟，量大管饱，立竿见影\n\n区别在于是你自己做一个，还是你接一个\n\n但是你别看到别人做，你也去抄- 没用的，接他人的流动性能成的核心是你自己也有分发能力，不管是之前积累的流量还是通过后期激励手段\n\n以后的模式要嘛是基于大流动性池子的broker模式；要嘛是新商业模式下的（不是靠手续费和持仓）\n\n至于上什么标的，有什么功能，已经不是关键了"
+  },
+  {
     "id": "1904936922256204267",
     "date": "2025-03-26 16:42",
     "volumeId": "vol-1",
@@ -4607,9 +5017,37 @@
     "retweetCount": 5,
     "replyCount": 7,
     "viewCount": 15321,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gu5_ZLbX0AAlGj9.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1940628619900211506",
     "text": "论HLP vault TVL怎么在数月时间达到500m？ 且月交易量220b 一骑绝尘其他Perp dex\n\n文中提到HLP vault对于极限交易（高杠杆+ 超大头寸）起到的关键作用 -HLP主动做市和清算机制\n\n但其实HLP只是表象，或者说只是其中一环\n\n关键点在于Hyperliquid底层的资金费率算法和Oracle算法\n\n我们先看 @HyperliquidX 乃至 HLP的逻辑：\n\nHLP tvl越大 —> 吸引越多交易 —> 越多交易产生更多的费用 —> 费用吸引更多的tvl —> 高tvl产生更多交易 —> 如此反复螺旋上升\n\n聪明的你估计也猜到HLP就像是一个飞轮，在只有几百万tvl的时候是没有意义的，tvl必须要能起来，达到亿万的数量级才能吸引巨鲸\n\n所以机制上要怎么做到让HLP的飞轮转起来呢？ — 让 HLP 有倾斜的庄家优势（house edge）\n\nHype的团队很聪明，从一开始的机制上就把握住三个关键点\n1. 建立信心 ： 预防市场操纵，用的外部oracle price，让早期的参与者敢参与（Jelly事件对HLP反而是好事，显示团队保护HLP）- 你就算控制场内价格也没用\n\n2. 资金费率： 在绝大多数情况下 HLP都是收取资金费率的一方，而且因为默认借贷利率是0.3%（bn是0.1%）且每小时收取（1/8） — 就类似风筝打法，慢慢地放你的血，久而久之优势就越来越大； 在极端情况下资金费率可以到4%/h\n\n3. 下单限制：最大杠杆数是按照HLP来计算的- 你就想象赌场为了控制风险会根据金库的资金来限制赌客的下注金额\n\n所有的机制都是围绕着增加HLP的“庄家优势”  - 底层算法要为机制服务，这个才是关键点\n\n而不是所谓的什么增加暗池交易、增加隐私保护、去中心化、资产安全、手续费返点、积分 etc 这些都是次要的\n\nPerp dex拼的就不是产品功能，而是算法！！！\n\n不是其他链造不出下一个Hyperliquid，而是他们连“抄”的方向都是错的\n\n知其然而不知其所以然，危哉\n\n最后，建议其他dex的同学深入看下 https://t.co/WXuojyWXj2，一定对你有你有所启发的\n\np/s：这篇文章好可惜的，关注度就这么点"
+  },
+  {
+    "id": "2118253455399964985",
+    "date": "2026-11-05 08:05",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Hyperliquid、Perp DEX 与撮合引擎之战",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "BTW复盘：操盘手与算法的博弈",
+    "favoriteCount": 36,
+    "retweetCount": 6,
+    "replyCount": 2,
+    "viewCount": 18796,
+    "local_images": [
+      "images/pbs_HWWIIZzbIAAEjsw.png"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2118253455399964985",
+    "text": "substack终于迎来了重磅上新了\n\n这期内容的主角是 $BTW  - 说的是操盘手在54天内与散户、交易所和项目方的多线博弈 - 是一部爱和勇气的故事）））不是啦～ \n\n全文长1.7万字，认真看完需要45分钟，整体内容虽然硬核，但加入了好多图表，非从业者也能看个大概\n\n本文直接聚焦精彩瞬间，直接从9月份操盘开始说起（8月的累积oi就不说了）- 怎么进攻，怎么防守，遇到突发情况怎么应对 —— 如果是一部连续剧的话，这篇文展示了：\n\n主人公对算法和机制敏锐的嗅觉、沉着与稳定的心性、面对突如其来风险的韧性、迎难而上的勇气、被逼到墙角爆发后的刚毅和果敢。。 \n\n当然，也暴露出目前永续合约算法的薄弱之处- 也是被合约玩家操纵的地方，以及交易所的无奈之处 （里面也说了规避之法）——没办法，算法和机制使然\n\n看完这篇之后，你就会明白为什么 继 $BTW 之后，tge的新币再难上perps了。。 \n\n强烈建议从业者们付费读一下 ， 50u真的太便宜了。。（交易所内部都不一定有这么详细的讲解）\n\n完整版文档：\nhttps://t.co/R5pVdz11SS"
   },
   {
     "id": "2027215267814940927",
@@ -4630,8 +5068,12 @@
     "favoriteCount": 131,
     "retweetCount": 12,
     "replyCount": 12,
-    "viewCount": 41831,
-    "local_images": [],
+    "viewCount": 41874,
+    "local_images": [
+      "images/pbs_HCIdiMKbcAEJaa7.jpg",
+      "images/pbs_HCIdiMNaIAAojMd.jpg",
+      "images/pbs_HCIdiMKbcAAXuZ3.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2027215267814940927",
     "text": "刷推的时候看到 @thankUcrypto 分享了 @Vida_BWE 在他tg频道的分享，说他也注意到 $pippin 在 @Aster_DEX 上巨量oi的事情\n\n先说一下，我们事前是没有沟通过的，我在上周周中的时候注意到，然后开始交易，然后就发现到 aster居然成为了 binance perp的“衍生战场”，用我的原话就是OI蓄水池 （不只是Pippin，Bulla也是一个）\n\n然后就开始观察他们的操盘手法，如何控制差价，如何战略性亏损给资金费，如何控制深度etc\n\n如果follow我的推文的话，就知道我原来现在周一发的，但是当时他们正在累计oi我就不好发出来，所以大家看到的数据就不是这么“新鲜”，毕竟是几天前写好的。还被一位大佬说我是“讲究人” 🤣 \n\n怎么样？我够意思了吧？  $pippin 的操盘手\n\n昨天看到oi到了新高也开始在派发，应该也差不多了，所以就发出来了 - aster也开始限制杠杆和开仓了\n\n发出来不是要你们继续参与，而是告诉你们背后的故事，远离就好\n目前里面的oi够给庄家过个大肥年了\n\n比起lighter，hyper，Aster这波只要能做到文章里的几个事情，新世界的大门就在眼前\n\nps：aster上的oi是双算的，如果要跟binance对齐的话，需要除2"
   },
@@ -4654,7 +5096,7 @@
     "favoriteCount": 127,
     "retweetCount": 6,
     "replyCount": 42,
-    "viewCount": 37938,
+    "viewCount": 38027,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1996812368668729795",
     "text": "我要是@HyperliquidX 的Jeff 我看到这个roadmap 我做梦都会笑醒\n\naster差的是产品功能吗？差的是chain吗？builder code？\n\n就好像我和巴菲特中间差的是一顿牛排吗？\n\naster现在一点陷入了一个产品功能堆叠的循环中，别人有什么我也做什么，大哥，你们要做的是一个perp dex，是一个dex，是一个单点突破，你得堆流动性，你得堆无许可，而这些都是底层的机制问题，不是功能问题\n\n巨鲸会因为有“隐私”来你这里开单？用户会因为你有自己的链作质押？别傻了，孩子\n\n现在aster的策略就像是堆人力做一个大而全的系统，但是忽略了更底层的事情：流动性不佳，撮合机制不匹配（aster的现行撮合对toxic flow是无抵抗的，上面一堆bot），激励劳动不激励交易等等\n\n很多人都说dex的人效比很高，其实不是dex想这样的，只是因为他们没钱没人，所以才做出“无许可”“机制激励” - 这个才是dex要去努力的方向\n\n其实我更希望aster能花点时间去重构底层框架，去做一些机制创新的事情（真的没有头绪的话，去抄cex的返佣玩法都可以）\n\nbn可以敢于天下后（可以堆人力/资源/流量/有上所预期），但aster你除了背靠bn你啥都没有啊，得敢于天下先啊…."
@@ -4680,7 +5122,8 @@
     "replyCount": 8,
     "viewCount": 36330,
     "local_images": [
-      "images/1971842755413660152_0.jpg"
+      "images/1971842755413660152_0.jpg",
+      "images/pbs_G11fklRb0AARsvK.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1971842755413660152",
     "text": "现在 $aster 的热度稍微降了一点，可以稍微说一点关于正资金费率的玩法\n\n图是 $aster 在各个交易所的年化资金费率，人话就是你做多的话，按年需要给空方交多少钱的意思\n\n这张图最有意思的是，各家cex之间的费率可以差个2x - 这明显就是一个可以套利的机会，那为啥还会出现这个情况（就是合约价格 > 现货价格）？是道德的沦丧？还是勇气的缺失？ ）））不是啦。。。\n\n1.先说原理，一般来说基于对冲的原则，mm是不会裸多/空的，说人话就是mm会持有/卖出一定的现货，才会在合约市场开对应的仓位\n\n2. 资金费率为正，理论来说就是看多的人更多，所以合约的价格 > 现货的价格； 在多方给空方交钱的情况，mm需要扮演空方收取资金费，而为了对冲风险，mm需要去购买相应的现货来对冲 \n\n3. 这个时候好玩的就来了，因为各式各样的理由（cz喊单，看好perpdex whatever），越来越多的人进来开多仓，而mm为了持续开空仓赚这个资金费率就会去买现货对冲\n\n4. 然后散户看到价格一直涨，就fomo一直开多仓，然后mm看到你们这么疯狂，也一直买现货开空仓，oi就真～水涨船高了。\n\n项目方 @Aster_DEX 也是喜闻乐见这种情况\n\n5. 为什么不直接买现货，这个分几个阶段说：\n初期，因为一开始买不到，你还记得aster最开始就是单机币嘛？ 大家要参与就是买apx或者开合约\n中期，现货的流动性比合约的流动性要好 （现货的流动盘很少）而且好多人都囤着不卖\n现在，加上perpdex 的叙事 + 杠杆的作用+价格相对稳定 （有说刷量的刺激，但我觉得影响不大） - 索性就在合约市场里面玩耍\n\n6. 至于什么时候，或者说什么情况下会崩，请听下回分解啦 🤣🤣 \n\n））我先发给订阅号"
@@ -4902,6 +5345,32 @@
     "text": "hhh 不知道大家有没有留意这个长推里，我用了几次“机构”？例子用了什么角色？\n\n说的在直观一点：portfolio margin 主要是给机构（aka 大户）用的，普通人基本用不到的\n\n为什么PM这个功能在 @HyperliquidX 上能起到乘法的作用，其他perp dex还是小cex基本没啥大用\n\n因为HL上全是mm，要不然就是类似James/内幕哥这种超级牛散，你的平台有吗？\n\n你看的是PnL，机构/mm要的是ROE"
   },
   {
+    "id": "2110740368576950510",
+    "date": "2026-10-15 14:31",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Hyperliquid、Perp DEX 与撮合引擎之战",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "Pendle等山寨币的链上数据",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 2754,
+    "local_images": [
+      "images/pbs_HUra6EdbUAAiYBY.png"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2110740368576950510",
+    "text": "在substack的专业版里，取了 $pendle solana:6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN tron:native hyperliquid:native ethereum:0x0fd10b9899882a6f2fcb5c371e17e70fdee00c38 base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf base:0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691 ethereum:0x58d97b57bb95320f9a05dc918aef65434969c2b2 solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn near:native 等等大家耳熟能详的山寨币～ \n\n剧透一下：  ethereum:0x44ff8620b8ca30902395a7bd3f2407e1a091bf73 near:native solana:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn 的数据吧～\n\n有小伙伴说，这篇都是满满的alpha 🤣 \n\n全文：\nhttps://t.co/tA6K8DSKkA"
+  },
+  {
     "id": "1969636929991033037",
     "date": "2025-09-21 05:36",
     "volumeId": "vol-1",
@@ -4950,6 +5419,30 @@
     "text": "@dotyyds1234 你说会影响信心？ 别傻了….会用hype的还是接着用的\n\n还是市场上目前最利于交易者的perp \n\n你在其他地方别说这种操作赢钱了能否拿回来？ 甚至连账户余额都给你封了\n\nhype至少还能让你把钱包余额提走"
   },
   {
+    "id": "2112023698714845658",
+    "date": "2026-10-19 03:31",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Hyperliquid、Perp DEX 与撮合引擎之战",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "周末合约交易数据的研究价值",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2925,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2112023698714845658",
+    "text": "其实周末这两天bn上的合约交易数据，尤其是 $sndk $mu $skhynix 还有几个光模块的交易，有很多值得研究的地方啊\n\n除了是订单簿深浅之外，还有ewma的平滑处理\n\n有空给大家发一个分析"
+  },
+  {
     "id": "1969695064969597177",
     "date": "2025-09-21 09:27",
     "volumeId": "vol-1",
@@ -4968,7 +5461,7 @@
     "favoriteCount": 153,
     "retweetCount": 13,
     "replyCount": 29,
-    "viewCount": 36752,
+    "viewCount": 37124,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1969695064969597177",
     "text": "再给perp dex降降温\n\n1. perpdex的预期因为aster已经开天门了，之后的几周可以遇见各种冲刺tvl，刷交易量- 我们将见证各种数据逆天的pre tge perp dex \n\n但各位不要觉得tvl/数据越高期望就越高- 这就像是上个版本各公链pre tge前的deposit刷空投操作，tge之后除了各种“反撸”维权之外，就剩下一地鸡毛\n\n难题是从刷量/空投的获益者中找到留存用户，tge之后还会有多少人会留在这里继续做交易。让空投赚到钱的人还愿意留在这里（像潮汕人一样，把水留在自家后院）\n\n2. perp就是一个零和游戏，不管你是amm/clob/zk/L2/亚秒级/链上撮合/to pool /vault etc，重要的是让一批人找到（误以为也行）赚钱/套利的方法（不管是staking还是交易）\n\n不是越快/订单隐藏/无滑点就是好，而是让一部分人先富起来才有意义，而怎么让一部分人先富起来才是核心，才是这个版本的竞争优势\n\n3. .市面上有好多相对成熟的perp dex - dydx gmx syn 等等，他们没在这个版本获得关注，难道是机制不够好？跟不上mindshare？你认真去看的话，aster会比他们更好吗？也不见得\n\n不是AMM的滑点高限制了大额交易（这个模式可以避免穿仓），更不是独立链的流动性不行，而是原生token的筹码分散后没有野庄爆拉带来的fomo\n\n说白了，HL没有持续新高，还会有这个mindshare吗？\n\n4. 高性能，丝滑，0/低手续费等等只是明面上的门槛，甚至在预期管理加持下，都不太重要  — 有个好爸爸很重要，不管你是背靠大mm，cex，公链生态，大v - 现在perpdex的竞争已经进入“预期管理”（这让原教旨的defi情何以堪），怎么用数据赋予token生命力才是主旋律\n\n各位可以尝试理解一下：\n0手续费不等于0收入\n100手续费不等于100收入\n100收入都拿来回购不等于做慈善\n\n5. 新的perpdex的对标物不应该是已有的perpdex，有些perp dex是perp，有些是dex，有些只是cex的延伸，有些甚至只是个混币器；\n\n道路虽然不同，但不妨碍各自开花"
@@ -4996,6 +5489,34 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1967931191543337457",
     "text": "给perp dex 降降温\n\n声明：我不针对任何一方\n\n现在的perp dex就像是18年的cex （跟21年的AMM也有点类似，但是AMM门槛低，都是为了发币）\n\n火热得不行，理由也很简单 — 看着老大Hyperliquid赚的盆满钵满，每个生态，基金都在攒局，使劲搞\n\n而且大佬们都相信合约交易市场容量是足够大 - 你瞅瞅现在cex不也是几大交易所林立吗？\n\n但真的如此吗？\n1. 对于perp dex交易来说 - 马太效应（较之现货）极强（HL/gmx完成了cex到dex的交易转移，算是蚕食了一部分交易；其他的都是cex流动性的延伸而已）\n\n2. cex林立的原因是因为不同类型的cex的商业模式，盈利方式不是不同的，有的真的是交易、有的就是营销平台、有的是赌场混币器，有的就是个出入金的场所….. dex如果服务交易目的的话，能找到愿意来玩的人吗？\n\n3. 现在大多perp dex的结构（抄cex）是有问题/隐患的，出事情只是迟早的问题，出入金刷量刷积分刷空投混币器还行，真的到了拥挤交易的时候，k线都不知道咋显示呢…\n\n而且你真的觉得perp dex能不被监管？出事了能走得掉？😂\n\n扪心自问吧，大多数人去perp dex交易（交互）是为了交易吗？就是刷积分的（有些dex为了方便你刷，还贴心地准备了api和注释）\n剩下的都是套利（就类似bn alpha的交易对）和盯着保险金的“赏金猎人”\n\nTGE之后就尘归尘 土归土 江湖再见👋 - 而且这可能都是好的结果\n\n坏的就是各种被狙击（之前说过机制的问题）\n\n当然我也很希望看到下个HL，给生态带来更多的流动性和玩法\n\n再喷就要被公关了"
+  },
+  {
+    "id": "2103790693630284118",
+    "date": "2026-09-26 10:16",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Hyperliquid、Perp DEX 与撮合引擎之战",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "A",
+    "qualityScore": 76,
+    "dryScore": 76,
+    "shortNote": "美股Perp盘口的撤单陷阱",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 4115,
+    "local_images": [
+      "images/pbs_HTIp8tUb0AAi1Hy.png",
+      "images/pbs_HTIp8tja4AEWl3A.png",
+      "images/pbs_HTIp8tzaoAAXwwr.png"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2103790693630284118",
+    "text": "为什么不是很建议大家去玩pre ipo的stock perps\n因为散户总是容易被orderbook depth牵着走，即使成交了也是有滑点\n\n而这个orderbook depth有很多只能看看纯属 display only - 实际根本成交不了\n\n你一碰到就撤单，或者在价格变动时，就撤单了\n\n那你说假设你直接10万u的taker order下去会怎么样？ 大家有兴趣的话，下次跟大家唠唠\n\nhttps://t.co/UxXYubENa1"
   },
   {
     "id": "1879417454696550778",
@@ -5112,9 +5633,10 @@
     "favoriteCount": 47,
     "retweetCount": 4,
     "replyCount": 24,
-    "viewCount": 20083,
+    "viewCount": 20120,
     "local_images": [
-      "images/2060952204895514702_0.jpg"
+      "images/2060952204895514702_0.jpg",
+      "images/pbs_HJn2yQbaEAAurD3.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2060952204895514702",
     "text": "不知道各位是什么时候开始关注到这个帐号的～如果是《合约算法镰刀》系列的话，那么各位有福了～\n\n这几天花了点时间做个了《合约算法镰刀》系列重制版，基本上就是把之前发在x上的算法长文修改，增删一些细节（时代和算法也在进步），尽量让算法更符合实际运行的情况\n\n这些重制版会发在substack上 （https://t.co/oWfm2IKoZs ），有兴趣的朋友可以去订阅/关注\n\n第一期的内容就是：合约算法镰刀—Binance 和 OKX 旧算法的永续合约之战  （好消息是，第一篇相当于回馈给老粉了——72h内是免费订阅的🤣～） \nhttps://t.co/qDOmM5kSbx"
@@ -5284,7 +5806,8 @@
     "replyCount": 7,
     "viewCount": 8468,
     "local_images": [
-      "images/2000966325255201126_0.jpg"
+      "images/2000966325255201126_0.jpg",
+      "images/pbs_G8Ta9goaYAALFc1.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2000966325255201126",
     "text": "哎呀 大家伙可能没理解交易和交易比赛的区别\n\n交易的话，是赚的每一分钱都有意义；\n比赛的话，如果不是第一，就没什么意义了\n\n所以比赛的话，策略上都是很激进的 （你看 @Web3Feng 之前的风格）\n\n另外要对冲出货的话，也不是不行，但是这是个技术活儿，举个例子，在bn和aster的跑 aster的策略都会有延迟，更别说套了\n\n不是不可能，就是说有这个力气，还不如多发几个广子，做空几个小币更容易（当然这些被邀请的交易员也不太能这么做）"
@@ -5310,7 +5833,8 @@
     "replyCount": 3,
     "viewCount": 3690,
     "local_images": [
-      "images/1937536415992332526_0.jpg"
+      "images/1937536415992332526_0.jpg",
+      "images/pbs_GuODGRWagAMjbfs.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1937536415992332526",
     "text": "我去… 难道真的要如 @OwenJin12 老板说的，我要转型做合约赛道博主啦？！但是说好的广子呢？！ 😂😂\n\nanyway我其实要说的接近160k的浏览量，700的bookmark，你们真的会后续翻回来看么….\n\n我其实在写的这篇的时候，也“顺便”看了其他家交易所的算法… 有几家抄的一模一样、有几家在前人的基础上优化了不少、有几家就改的非常坑爹（自己）、还有的就差把“割你”刻在脑门上了…."
@@ -5599,7 +6123,9 @@
     "retweetCount": 4,
     "replyCount": 7,
     "viewCount": 17822,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HF7xgM-bQAAUmHc.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2044339378101879059",
     "text": "经历了去年的 $alpaca $myx $coai 到这几天的 $rave ，整个市场都知道了“做空”的好处\n\n说一个反直觉的事情，做空听起来很可怕，但是从数据来看，做空机制的引入，带来的不是市场的崩溃，而是繁荣（aka 膨胀） 看图\n\n但是目前能够到“perp做空门槛”的币种少之又少 - 百家乐都能买闲庄，为什么到了token只能买入？！ 是被什么限制了？\n\n为此我们希望能做一个让所有币，不论meme，alpha，社区盘子，矿币 etc都能“做空”的协议 —— 把“做空权”还给市场，为此我们做了这个协议 ——  https://t.co/HJByC2ahKH \n\n至于为什么叫 you can short it - 看文章封面就知道了🤣\n\n这篇文洋洋洒洒写了9000字，改了近20个版本，终于发出来了\n\n作为一个老韭菜，我一直深信每次的牛市才不是什么减半叙事、xx的共识也是xx共识的结果，而是交易机制进化的成果\n\n这一次的机制变化的主旋律是：把做空权还给市场，you can short it \n\n是为序"
   },
@@ -5646,7 +6172,7 @@
     "favoriteCount": 67,
     "retweetCount": 6,
     "replyCount": 3,
-    "viewCount": 17020,
+    "viewCount": 17053,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2051133643498901917",
     "text": "已知mm一般不会裸多裸空（除非识别到是smart/dumb money）而永续合约对冲逻辑有两个\n1.   开空仓，持有现货\n2.  开多仓，卖掉现货\n\n这个机制能让你：\n1. 抵押自己的token借出u去开空仓\n2. 抵押U去借token卖出，并在合约开多仓\n\n把最基本的流动性撑起来，让套利/mm看到有利可图的机会\n\n这篇文的立足点就是让项目方自己吸引外部“mm”的活儿，自己创造利息差资金费率差，进而让交易员来铺合约的流动性，自己做自己的“庄” - 有基础的流动性转起来\n\n咱们不要想着靠这个事情发家致富，这个规模不会很大，但这个是流动性的基础 \n\n为什么这个事情可能可以成？\n因为altcoin的盘口原来就薄，容易击穿；资金费率动辄年化几百%的apy；资金费率和贷款利息差\n\n这三个因素相互作用下，会是一个非常有意思的角斗场\n\n铺单子的人或许在合约输了，但是现货赚了，反之亦然；资金费率或许大出血，但是贷款利率赚大发了\n\n机制差带动套利机会，套利机会带来博弈空间，博弈空间创造流动性\n\n而你只需要做那个给市场“第一推”的人"
@@ -5694,10 +6220,36 @@
     "favoriteCount": 132,
     "retweetCount": 20,
     "replyCount": 8,
-    "viewCount": 24113,
-    "local_images": [],
+    "viewCount": 24144,
+    "local_images": [
+      "images/pbs_Gwd8J3xbEAIJyVa.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1947664351843831899",
     "text": "怎么利用“资金费率机制”完成收割？\n\n这个版本的市场流动性现在都集中在永续合约上（这也是为什么好多项目方都抱怨，上币之后的流动性都不咋地），所以这也催生出新的庄家“玩法”（比如alpaca）\n\n“资金费率”在这其中扮演了一个非常重要的角色\n\n这个版本都有一个“共识”，就是暴涨或者上线之后“无脑空”，这就给操盘手机会了\n\n本质上就是通过合约和现货的价差，创造了“资金费率”倾斜，让做空的一方需要给做多的一方每隔一段时间交“持仓费”（反之亦然）\n\n而且随着价差越来越大，这个持仓费用就会越来越高，收取的频率越来越快 —— 估计很多散户都没注意到这个细节\n\n就这样依靠资金费率机制的“定向刮刀”逐渐把对方的保证金消耗殆尽，最后只要“轻轻一推”，仓位就锅干碗净 —— 这些强平的仓位进而形成所谓的“空军燃料”，进一步助推价格，让操盘手得以脱身。\n\n不得不说，操盘手很好滴利用了这个机制给自己创造了优势，进而转化为胜势"
+  },
+  {
+    "id": "2130608460307816895",
+    "date": "2026-12-09 10:20",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-04",
+    "topicCode": "1.4",
+    "topicTitle": "新币套保、结构化套利与做空权实验",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 84,
+    "dryScore": 84,
+    "shortNote": "为什么BTC借贷利率这么低",
+    "favoriteCount": 25,
+    "retweetCount": 1,
+    "replyCount": 6,
+    "viewCount": 4881,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2130608460307816895",
+    "text": "答案：其实就是btc的借贷利率会低一些\n\n但这是为什么呢？\n\n答案就藏在：资产的远期forward price 价格的公式  \nF = Sr(T−t)  \n\nF：远期价格（使远期合约在签订时价值为零的合理交割价格）。\nS：标的资产当前即期价格\nr：无风险利率（连续复利年化利率）\nT：合约剩余期限（年）\n\n假设银行或者交易所自己是没有btc的，他们为了借给你就要自己去市场买，然后借给你\n\n然后为了对冲btc的这个下跌风险，他们再把btc给你的同时，就会把btc按照远期价格卖出去\n\n这个时候，交易所/银行已经通过远期把btc的本金+无风险利息赚到了 （如果是黄金的话，还要有个仓储费用）\n\n你别忘了，银行/交易所还要再跟你收一道利息 - 两边都赚，你就说要是利息不低一点，他们的良心可能都不过去～  🤣 \n\n看得人多的话，下一期跟大家讲讲用期权对冲的玩法"
   },
   {
     "id": "1974156412252295504",
@@ -5766,7 +6318,7 @@
     "favoriteCount": 373,
     "retweetCount": 96,
     "replyCount": 8,
-    "viewCount": 50324,
+    "viewCount": 50419,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1984159243889786945",
     "text": "本文有点硬核，建议先看过以下文章再来：\n1.  DeFi循环思路https://t.co/Z13qPfCePr\n\n2.  Pendle https://t.co/bTlrwi3t7P\n\n3.  资金费率https://t.co/fhVcFFHCiO\n\n4. Poly基本机制https://t.co/m3XGCkBhRL\n\n开胃菜吃完之后再来，效果更佳哦"
@@ -5814,7 +6366,7 @@
     "favoriteCount": 89,
     "retweetCount": 23,
     "replyCount": 6,
-    "viewCount": 15928,
+    "viewCount": 16030,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1984256337585590777",
     "text": "本文有个很重要的概念：合成头寸\n\n你能把这个东西想明白了，DeFi的东西就是看你怎么拼接组装而已\n\n如果你还能想明白怎么有序地拼接组装各个协议，比如文中说的 Pendle - Polymarket - Perps - Boros，并且还能想清楚各个环节之间会如何（多变量）联动\n\n那么恭喜你，解锁新成就 - 一鱼多吃"
@@ -5910,7 +6462,7 @@
     "favoriteCount": 214,
     "retweetCount": 47,
     "replyCount": 8,
-    "viewCount": 29235,
+    "viewCount": 29270,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1947296732876067010",
     "text": "如果说币圈有什么深层次的金融创新，AMM算一个，永续合约交易也算一个\n\n永续合约的核心之一就是“资金费率”的设计\n\n就是这个简单直接的公式让多少交易大神折戟、早就多少个暴富神话、甚至还给大家贡献了精彩的盘面攻防战\n\n这个机制体现了一种巧妙的治理思想：交易所并不直接干预市场价格，而是建立了一套激励规则，让市场参与者（尤其是套利者）通过自身的逐利行为来主动修正价格偏差。这使得整个系统更具弹性、且具有自我调节能力\n\n因为资金费率的机制，让永续合约不再是一个“赌大小”的游戏（近战肉搏），而是一个充满博弈、策略的交易战场，因为这些特性衍生出各式各样的交易策略，有些真的是让人叹为观止。\n\n以这篇长文为起点（https://t.co/SeHCOYVz38），让大家先看点基础的背景知识。如果反应热烈的话，我再解构几个案例和操盘手法。 🤣  \n\n如果大家觉得这篇文章对大家有帮助的话，还希望大家多多转发，点赞哈"
@@ -5982,8 +6534,10 @@
     "favoriteCount": 247,
     "retweetCount": 46,
     "replyCount": 18,
-    "viewCount": 60463,
-    "local_images": [],
+    "viewCount": 60518,
+    "local_images": [
+      "images/pbs_GwYo61Pb0AQ_1zx.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1947289823427142122",
     "text": "所以“套保”到底是个啥？为什么交易大神都爱用？\n\n你可能之前会刷到 0xsun yuyue还是龙王等等交易大神在前段时间做 $pump “套保”的交易策略\n\n一言以蔽之，就是你在购买现货的同时 （参与 $pump 的打新），然后同时在交易所开空单做对冲，这样的话，你就可以“锁住”本金，然后同时赚取因为开空仓的“资金费”（一般都是多仓给空仓），pump资金费率当时候的年化可以到100%左右 （非常不建议新手尝试）\n\n操作方式和细节可以看：https://t.co/SeHCOYVz38"
   },
@@ -6156,6 +6710,30 @@
     "text": "@nina_rong @BNBCHAIN 万物皆可meme的源头是博弈，是赚钱，就像个没有oracle报价的cfd\n\n那就把万物皆可cfd化，只要能博弈，炒什么都是炒 😂"
   },
   {
+    "id": "1981386562018705690",
+    "date": "2025-10-23 15:45",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-04",
+    "topicCode": "1.4",
+    "topicTitle": "新币套保、结构化套利与做空权实验",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "Polymarket机制与策略解析",
+    "favoriteCount": 371,
+    "retweetCount": 98,
+    "replyCount": 13,
+    "viewCount": 65045,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/1981386562018705690",
+    "text": "有可能是中文CT里为数不多讲polymarket的机制和策略的长文\n\n这里面好玩的东西，可以联动的东西有好多\n\n大家且看且珍惜"
+  },
+  {
     "id": "1877349488492441753",
     "date": "2025-01-09 13:39",
     "volumeId": "vol-1",
@@ -6295,7 +6873,10 @@
     "retweetCount": 8,
     "replyCount": 21,
     "viewCount": 55398,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDhZB0ybwAADsYJ.jpg",
+      "images/pbs_HDhb__VaoAAEyfC.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2033477865803841661",
     "text": "传说中的short所有 #bnbchain token的产品终于上“删档beta测试”版了\n\n产品名字也非常接地气（aka 俗）就叫 https://t.co/HJByC2ahKH \nyou can short it，就是这么的长，这么的朴实无华\n\n基本原理就是margin trade，用户可以来这里借币-卖空来达到做空的效果（锁着稳定币），测试阶段是0.8x的杠杆，之后会逐步开放\n\n而镰刀们则可以来这里存币（stake with risk）来跟这些看空的交易员们做对赌\n\n既然是对赌就有edge，就是借贷方需要向资金提供方支付利息\n\n有人就问了，假设借出去的币涨爆了咋办？那不好意思，就相当于存款方卖了一个covered call，拿走相当于当时价格的180%，说人话就是赚少了，但是肯定还是赚的\n\n我们目前主要针对 #bnbchain 上了一定体量的 #meme 和那些上了alpha，但是还没有perp交易对的，需要对手盘的项目方和meme，欢迎来聊\n\n也应该是少数几个让 #meme 也有存款利率的地儿了\n\n另外如果大家有什么想short 但是市场上找不到标的，欢迎留言，只要你想short，我们来找对手盘 —— 让bnbchain的pvp浓度到下一个level\n\n有兴趣来做白老鼠的，评论区留言，我发邀请码给大家\n\n友情提示：shortit的算法非常的不新手友好，是一个极致的pvp斗兽场，非常的血腥，建议大家就充值个10u 50u来玩玩就好"
   },
@@ -6322,7 +6903,8 @@
     "local_images": [
       "images/2050125087320490227_0.jpg",
       "images/2050125087320490227_1.jpg",
-      "images/2050125087320490227_2.jpg"
+      "images/2050125087320490227_2.jpg",
+      "images/pbs_HHN6onhaYAA5_93.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2050125087320490227",
     "text": "有朋友问， $pundiai 这个市值不到5m的币，怎么上了 @Aster_DEX 之后的表现还可以啊，都在问这个是怎么在没有交易激励下做到的。。。。这个熊市有谁还愿意来玩。。\n\n其实方法很简单 - 用机制，让套利者/mm进来陪你玩\n\n已知：\n1. 现在是负费率：short pays long ，现在aster的持多仓的年化大概是217%，而持多仓要对冲的话，就需要在其他地方借贷开空仓来对冲\n\n聪明的你，是不是联想到了 @youcanshortit \n\n对的，目前在 https://t.co/HJByC2ahKH 的借贷开空利率年化是2.7% \n\n所以收益是 217% - 2.7% = 214.3% 的年化收益 ，是你的话，你会来薅这个羊毛吗？ \n\n有机制代替mm和交易激励才是时代正解，你学会了吗？\n\n给那些上了 @Aster_DEX 的alpha项目方，你其实不需要额外花钱给mm，也不需要做什么token loan，这里有一个对于项目方来说近乎无成本的机制，你只需要把token stake进来协议就行，剩下的，让时间和市场来完成\n\n$xcn @Onyx  $pros @pharos_network $blend \n\n@youcanshortit 的妙处还不止于此呢～"
@@ -6371,7 +6953,9 @@
     "retweetCount": 7,
     "replyCount": 17,
     "viewCount": 69072,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFwahBzbkAAGNYk.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2043539600690528743",
     "text": "嗯 各位在 $rave 轧路机前捡钢镚的小伙伴注意啦。。\n已经连续12小时都是负费率了。。（short pays long）\n\n打到现在这个程度，比较有这两个可能：\n1. 大户自己是多头，想通过负资金费率来消耗对手\n\n2. 大户要建立空头，通过负资金费率来吸引对手建仓\n\n从cb和kraken的现货交易量放大的情况来看，我更倾向于是第二种。现在就看大家要怎么操作应对了？毕竟哪个方向都有得玩\n\n我的这个普通人系列主要是针对链上的，合约的要去看合约算法系列，或者我找个时间来写一个"
   },
@@ -6395,7 +6979,11 @@
     "retweetCount": 3,
     "replyCount": 2,
     "viewCount": 6547,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFeXWwfaEAABN8S.jpg",
+      "images/pbs_HFeXWwZbAAANv6H.png",
+      "images/pbs_HFeXWwibAAIrLMq.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2042270867988811942",
     "text": "哈哈哈 有小伙伴问我，文章彩蛋里面说的 $walk 和 $go 是什么情况？！\n\n这两个“dataset token”是由 @pundiai 的 datapump 推出来的dataset token \n\n这两个token的筹码结构非常清晰 - 近乎40%在shortit（供大家来short），还有60%在pancakeswap （供大家来买）\n\ndev：0% 是的，dev没有币，纯纯就是打出来之后放在pancake和youcanshortit来博弈\ndev没有任何token，没有人有token - 全都在“现货”和“做空池”\n\ndev没有任何token，没有人有token - 全都在“现货”和“做空池”\n\ndev没有任何token，没有人有token - 全都在“现货”和“做空池”\n\n为的是就是要让各位来感受最直接，最透明的pvp 博弈 - 当散户一上来除了有”做多权“，更重要的事还有“做空权”，会发生什么事情？\n\n这个是第一次，一个mc只有15k /300k /1.6m 的token有开空的权利？大家不想尝试看看嘛\n\n要做多：直接去gmgn搜ca\n要做空：https://t.co/HJByC2ahKH \n\n细节自己看文章吧，我就不贴ca了 😂 \n\n请大家务必小金额尝试一下就好，非常血腥\n新人务必小心，或者还是看看就好\n我们模拟的经验是40分钟有200%return的，也有15分钟归零的"
   },
@@ -6419,7 +7007,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 865,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GsfbVvEb0AYVxLP.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1929759051719889338",
     "text": "这是什么情况？！ $soph 的活期apr已经到了 260%， 这都比大多数的defi收益还夸张了..... \n\n仔细一看\n现在资金费率打到了 -0.05% （每小时结算一次），24h就是1.2%，年化到432% ， oi在31m左右，目前大户持多仓，散户持空仓\n\n看起来应该是各位大神冲进来借币对冲开多仓吃费率了\n\n市场有风险，波动很大 —— 大家看看就好\n\n如果真的真的真的想消费一波的话，可以在资金费率结算后的1-2分钟挂个远一点的单子碰碰运气"
   },
@@ -6444,7 +7034,8 @@
     "replyCount": 4,
     "viewCount": 13286,
     "local_images": [
-      "images/1991058241787486295_0.png"
+      "images/1991058241787486295_0.png",
+      "images/pbs_G6Gnmy7akAAp0GG.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/1991058241787486295",
     "text": "可能有细心的小伙伴注意到，这不就是期权里面的straddle吗？\n\nbingo，就是的，只是改良了一下用在永续合约\n\n为什么文中反复说“预期收益要足够大”+ “择机”（不同的entry price）—— 这个策略才有意义\n\nps： 各位熟知的妖币 $aia $coai 其实也有类似的影子，只是他们有点玩脱了 https://t.co/MX4yDKU8CZ"
@@ -6469,7 +7060,10 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 2391,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GwIvKcYacAEo4Wi.png",
+      "images/pbs_GwIyIQVXkAAMrWy.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1946176817758601484",
     "text": "我在想要不要给大家周末加更一下 —— 说一下最近比较流行的“小资金费率期现双杀”的玩法\n\n事情大概是这样的：\n我前天开始做空 $cross \n连着4-5天上涨，明显就是后面有人（跟前几个项目相似）\n\n然后一看现货与期货居然没什么价差，而且alpha的数据（除了刷量之外）也比较一般\n\nmc也来到100m，fdv 大概300m左右，oi也差不多10m，感觉应该差不多了，就打算空进去赚点零花钱\n\n哪知道....\n\nxx.... 差点就被埋了，回调后亏了一点就跑出来了\n\n有100个赞的话，我周末加班写一个“心路历程” 😂"
   },
@@ -6493,7 +7087,9 @@
     "retweetCount": 2,
     "replyCount": 3,
     "viewCount": 4736,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvPQoUmbIAAt952.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1942126922328371618",
     "text": "哈哈哈 等来了 $vic\n\n很典型的现货和合约差\n\n有人控制了现货（市场没多少现货），mm没办法靠套利搬平价差了，所以会出现-2% 资金费率\n\n目前 $vic 30m mc，就看庄家的格局了，毕竟盘不轻\n\n现在还是4h收一次funding，还不到资金费率收割的时候\n\n有意思的一点，mexc的现货交易量是binance的2.5x https://t.co/SQQ4ByFHIL"
   },
@@ -6519,7 +7115,9 @@
     "viewCount": 6963,
     "local_images": [
       "images/2037449010999624075_0.jpg",
-      "images/2037449010999624075_1.jpg"
+      "images/2037449010999624075_1.jpg",
+      "images/pbs_HEZ3RzhaYAAnplY.jpg",
+      "images/pbs_HEZ47hBacAANTCY.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2037449010999624075",
     "text": "前两天说到 $freedomofmoney 这个 #bnbchain 的meme的apy爆表了。。\n有小伙伴说，流动性太少了。。\n\n经过这两天的不懈努力，我终于说服一个 freedom of money的大户答应把 up to 1% 的筹码拿过来 https://t.co/HJByC2ahKH 给大家玩玩 （目前是20k，这两天看情况再添加）\n\n大家如果觉得这个由cz写的新书的meme就是个笑话的，目前接近12m的市值（已经上了alpha）- 我们这里给大家一个机会来short （全网性价比最高的方式）\n\n你要是觉得 freedom of money包上perp的，也欢迎你把token stake进来赚利息，反正放着也是放着\n\n还有 https://t.co/HJByC2ahKH 是一个无许可平台，任何人都可以来这里创建交易对，添加流动性，自己做庄家 permissionless and self service\n\n你添加流动性，我来找对手盘"
@@ -6592,7 +7190,10 @@
     "retweetCount": 1,
     "replyCount": 7,
     "viewCount": 15989,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HHEvroOaMAAUVJz.jpg",
+      "images/pbs_HHEvxt5aoAAqm9p.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2049472359997038897",
     "text": "如果你想空 $skyai ，但是你不知道怎么操作合约？想要简单点？又或者觉得盘口深度不行，这里有6k的市价单给你\n\n又或者，你看好 $skyai 觉得还能再涨，想赚点利息～ \n\n@youcanshortit 你了解一下，这个仓位已经又吃又拿了一轮了，吃了利息 + 涨幅 -真爽\n\n另外，如果你还想尝试 $beat 这个标的，拿走不谢\n\n关注 @youcanshortit ，比别人更早“操纵”妖币 🤣"
   },
@@ -6616,7 +7217,11 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 15424,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gqb7vT7WQAAB7Qm.png",
+      "images/pbs_Gqb8kEXWoAEFdTf.png",
+      "images/pbs_Gqb8s4KXcAAM6sC.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1920502371119215073",
     "text": "今天看到binance 关于 $sxt 的公告，里面有个存三天 apr 66%的 earn活动介绍\n\n不小心点进去earn的页面，就看到一个很神奇的现象：就是好多token的活期年化利率居然都到了50%（换句话说借贷利率更高），而且都是额外存款活动的加持，要知道作为新币 $sxt 的年化66% * 3/365\n\n作为一个职业套利韭菜，我马上去看了这些币的合约，一看基本都是负费率，大意就是：你去借币卖掉之后，同时开多仓 （因为是负费率，所以你每x个小时可以吃费率） \n\n但是这里面有一个特别亮眼的存在，就是 $sign （除了logo很醒目之外），因为他的活期年化达到了 31%， 然而它的合约的资金费率居然是整的：即多仓给空仓\n\n那这些人顶着这么高的借贷利率（而且已经售罄）借 $sign 是为了干嘛呢？ 是开多仓嘛？ 还是看空，单纯卖掉？还是拿去质押？ 还是去其他交易所套利？还是有什么不可告人的秘密..... \n\n与之后续如何，请听下回分解\n\nps: 利益相关，我有 $sign 的仓位\npps:  @ethsign 没给我广告费"
   },
@@ -6713,7 +7318,8 @@
     "replyCount": 4,
     "viewCount": 7196,
     "local_images": [
-      "images/1972659518493397150_0.png"
+      "images/1972659518493397150_0.png",
+      "images/pbs_G2BKsrtaQAA7vME.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/1972659518493397150",
     "text": "活久见了 开盘不到10分钟， $FF 的资金费率打到了-2% ，期货和现货相差了近7%，各位真的是拼命给面子啊。。。\noi也快到20m了\n\nDWF 天时地利有了，剩下的就看你能不能把握了，期待一波反打 https://t.co/rsf17NGADs"
@@ -6791,6 +7397,56 @@
     "text": "前两天有个做妖币合约套利亏损严重的推文。。 因为不太想蹭，加上亏损已经很难受了，当时候就不发\n\n现在看流量下来了，稍微聊一下：\n\n严格说来，妖币的套利就不不是传统意义上的套利\n\n套利的本质是在一个相对受控制的环境/条件下，基于特定的条件（可以是时间/价差等）下的价格错配而进行的操作 ，手动或者脚本，但是是有一套算法（spread小+频次多；spread大 +频次少）\n\n算法操作的前提是什么呢？ ——稳定，就是这个结构需要稳定可控\n\n而这个条件指的是什么？可以是标的，环境，算法，步骤，环节等等（假设不稳定也能做，那就把参与的时间减少（频次少）\n\n最好经过的环节、路径、场所越少越好 - 因为每一层都是风险\n \n现在回来说妖币的套利 - 这个就不是套利，而是主观交易。。因为这个标的就是极其不稳定（详细的理由可以看substack：https://t.co/YmXC8NSKCb ）每一个环节都是有风险的\n\n很多人可能不知道，单笔套利交易这个事情的收益是加法（每一个环节的spread的总和）；但是每经过一个环节+时间的风险是乘法"
   },
   {
+    "id": "2118001363640889573",
+    "date": "2026-11-04 15:24",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-04",
+    "topicCode": "1.4",
+    "topicTitle": "新币套保、结构化套利与做空权实验",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "A",
+    "qualityScore": 74,
+    "dryScore": 74,
+    "shortNote": "别瞎碰复杂的跨平台套利",
+    "favoriteCount": 31,
+    "retweetCount": 4,
+    "replyCount": 0,
+    "viewCount": 10083,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2118001363640889573",
+    "text": "哎呀，我的意思就是：\n\n这种横跨多个平台之间的信息+机制套利差，一般人就别做了啊。。一般人算不过来的啊。。\n\n这是结合信息差+机制理解+ 流动性+承销商+sec同意的释放+bn的态度 等等等\n\n你就想一下，这些华尔街大鳄 jane street， jump ，citadel谁手上没有点ant的原始股。。如果是简单的套利，他们为啥不干进来\n\n你说是1亿股还是1.2亿股，承销商都还不知道呢。。要是还有绿鞋呢？你要是连原油的展期都算不过来。。要不还是算了吧。。 \n\n但是你要是有全面的监控，看了ant的prospectus和股东名册、sec对于万亿市值ipo的规定、研究了xyz的机制，bn的流动性，有多的资金，相信自己的判断 - well, u have my blessing \n\n但在之前，千万dyor - 你看似赌的是收敛，其实是这条链条的各位玩家都要依照你的既定剧本来\n\n这个是乘法，不是加法，一项是0就无了"
+  },
+  {
+    "id": "2117852888957661278",
+    "date": "2026-11-04 05:34",
+    "volumeId": "vol-1",
+    "volumeName": "永续合约算法与清算博弈",
+    "domainId": "01_perp_algorithms_liquidation",
+    "domainName": "永续合约算法与清算博弈",
+    "topicId": "t-04",
+    "topicCode": "1.4",
+    "topicTitle": "新币套保、结构化套利与做空权实验",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "A",
+    "qualityScore": 73,
+    "dryScore": 73,
+    "shortNote": "Anthropic盘前交易套利陷阱",
+    "favoriteCount": 16,
+    "retweetCount": 2,
+    "replyCount": 3,
+    "viewCount": 11732,
+    "local_images": [
+      "images/pbs_HWQffe5bQAAqIxk.png"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2117852888957661278",
+    "text": "刷到好多人在 @binance 和 @tradexyz 上做 @AnthropicAI ant的pre ipo套利\n\n我这里就不说太复杂的分析，比如股数是多少，会怎么rebase，两个venue的差价来源自哪里的分析了 ，推上有好多，自己dyor吧\n\n大家只要知道两个事情：\nxyz是不会rebase的\nxyz是不会rebase的\nxyz是不会rebase的\n\n第二， 目前 pre ipo的订单簿非常的薄\n\n全文在substack：\nhttps://t.co/lRz6PmsJzH"
+  },
+  {
     "id": "2034111103555539147",
     "date": "2026-03-18 03:34",
     "volumeId": "vol-1",
@@ -6810,7 +7466,10 @@
     "retweetCount": 1,
     "replyCount": 6,
     "viewCount": 5896,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDqcal3aAAAn3uh.jpg",
+      "images/pbs_HDqcalubEAACS6A.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2034111103555539147",
     "text": "经小伙伴提醒，今天新上的一个meme $surge\n纯纯的cabal，阴谋集团\n\n市值17m（ath mc是160m），24h的交易量760k，top10 hold93%的币。liq差不多400k。。。\n\n怎么说呢？你明知哪里不对，但是以前苦于没有机会，你没办法做空？\n\n但是现在给你机会了，你敢不敢？\n\nhttps://t.co/HJByC2ahKH - 你不看好，可以卖空啊"
   },

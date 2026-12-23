@@ -1,5 +1,31 @@
 [
   {
+    "id": "2106155392359362754",
+    "date": "2026-10-02 22:52",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "硬件钱包、资产隔离与链上防盗",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 92,
+    "dryScore": 92,
+    "shortNote": "账号安全配置：Passkey与硬件密钥",
+    "favoriteCount": 44,
+    "retweetCount": 5,
+    "replyCount": 24,
+    "viewCount": 14136,
+    "local_images": [
+      "images/pbs_HTqRKYtbQAAUo9Z.jpg"
+    ],
+    "tweetUrl": "https://x.com/KuiGas/status/2106155392359362754",
+    "text": "我自己的做法：\n\n重要账户不会只依赖短信验证码。\n\n这种账户都配置Passkey ，相比只靠短信验证码，安全性会高很多。\n\n除了手机，也可以用 YubiKey这种独立硬件安全密钥，也可以利用手上的硬件钱包自己设置下，比如OneKey ，也好用...\n\n最好准备两把硬件密钥，一主一备，这种设备可以用于多个账户，多个平台。\n\n↓图来自@cherria_okx  @okxchinese"
+  },
+  {
     "id": "1557192543557005312",
     "date": "2022-08-10 02:30",
     "volumeId": "vol-5",
@@ -66,9 +92,10 @@
     "favoriteCount": 671,
     "retweetCount": 511,
     "replyCount": 511,
-    "viewCount": 151909,
+    "viewCount": 151971,
     "local_images": [
-      "images/1810573036770463836_0.jpg"
+      "images/1810573036770463836_0.jpg",
+      "images/pbs_GSBx32xawAADBuH.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1810573036770463836",
     "text": "最高端的产品往往只需最简单的设计，简单的背后却是不简单。\n\nOneKey Pro 搭载4颗国际认证的 EAL 6+安全芯片，提供前所未有的安全级别，QR扫码，指纹解锁，触屏体验，同类产品中最高配置，最高颜值。\n\n抽1个亏友赠送OneKey Pro-KuiClub特别定制款全球首发私藏版1台。100%真实抽赠，官方直发，确保安全。\n\n要求：关注@KuiGas @OneKeyHQ+点赞+转发\n33小时后开奖\n另外感谢@OneKeyHQ @OneKeyCN @keenz_eth的全流程高效无缝支持，有定制需求的直接找他们，"
@@ -218,6 +245,30 @@
     "text": "@chainweave 多签使用gnosafe"
   },
   {
+    "id": "2112528297406169319",
+    "date": "2026-10-20 12:56",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "硬件钱包、资产隔离与链上防盗",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "养成每日核对资产流向的好习惯",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1361,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2112528297406169319",
+    "text": "@ZF_lab 我倒基本没有，我过去都是1-1，每日的进出都会核对，比如从交易所提币-留存链上-充回交易所都会确认。"
+  },
+  {
     "id": "1904375091372445938",
     "date": "2025-03-25 03:29",
     "volumeId": "vol-5",
@@ -237,7 +288,9 @@
     "retweetCount": 9,
     "replyCount": 16,
     "viewCount": 22616,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gm2ycGHbsAA1tQ7.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1904375091372445938",
     "text": "量身定制：\n有开工作室的老板，推荐一下 OKX Wallet 哈@OKXWeb3_CN @okxchinese，不用自己去阉割 MetaMask 的助记词备份了，懂得都懂。\n\n我的理解是这样：okx有一堆黑科技，但是是慢慢释放的。像及了当年尼康的产品运营策略。产品功能与技术领先市场20年，但是需要根据市场酌情调整。也给竞争对手一些勇气来挑战。\n\n不做跟随，只做引领。"
   },
@@ -332,9 +385,10 @@
     "favoriteCount": 305,
     "retweetCount": 215,
     "replyCount": 21,
-    "viewCount": 67685,
+    "viewCount": 67755,
     "local_images": [
-      "images/1657965098718330889_0.jpg"
+      "images/1657965098718330889_0.jpg",
+      "images/pbs_FwJE-WAagAA60nz.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1657965098718330889",
     "text": "对新手非常实用、友好的“杀毒软件”，集成了zkSync Era \n项目：@DeDotFi    \n 🔗：https://t.co/Rrh0nAWzhq\n一句话：Web3 防病毒软件、超级APP\n3大用途：\n• 仪表板：-追踪钱包Defi资产，支持zksync\n• 扫描器 ：扫描任何智能合约、代币或 NFT，了解威胁和漏洞。\n• 盾🛡️：评估钱包风险，直接取消授权 https://t.co/eSUffLBeiv"
@@ -384,10 +438,61 @@
     "replyCount": 21,
     "viewCount": 0,
     "local_images": [
-      "images/1539871111852474368_0.jpg"
+      "images/1539871111852474368_0.jpg",
+      "images/pbs_FV63YyZaIAAeyqm.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1539871111852474368",
     "text": "关于imToken钱包一肉多吃\n在 imT 上使用并完成Arb 奥德赛活动，可以顺带多撸一套特殊 NFT。\n银河：https://t.co/DGQHGSXF2U\n官方：https://t.co/tGEqmXmzWM\n\n我是imt的冷钱包用户，defi挖矿最早的笨办法是一个钱包对应一个蓝筹矿，虽然都亏完了，但真没被盗过，受益imt，此推致敬🫡@imTokenOfficial https://t.co/KsK8ZQorOR"
+  },
+  {
+    "id": "2108946469973819770",
+    "date": "2026-10-10 15:43",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "硬件钱包、资产隔离与链上防盗",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 83,
+    "dryScore": 83,
+    "shortNote": "OneKey硬件钱包的Passkey妙用",
+    "favoriteCount": 49,
+    "retweetCount": 11,
+    "replyCount": 24,
+    "viewCount": 13995,
+    "local_images": [
+      "images/pbs_HUR7on6bYAEBw_J.jpg"
+    ],
+    "tweetUrl": "https://x.com/KuiGas/status/2108946469973819770",
+    "text": "分享一个OneKey钱包妙用方法👇\n\n10月8号，OneKey 发布新品 Pro2\n\n10月9号，Ledger 用户被盗事件曝光，初步估计损失超过8600 万\n\n这时间点，真是巧了！所以，这事跟北韩有没有关系？哈哈😃\n\nOneKey Pro 2相当牛逼，芯片更新就不说了，居然可以定位，掉了也不怕，通过apple find可以找回....\n\nOneKey钱包妙用方法（不要说丰密说的，答应我）👇\n\n如果你跟我一样，在OKX、Binance等多个交易所放了资金，可以考虑把硬件钱包当成 Passkey安全密钥。账户密码是一层保护，硬件设备又是一层保护。\n\n即使密码泄露，别人没有你的硬件设备，也很难通过相应的身份验证。\n\n这是一个钱包多用，也属于一鱼多吃，除了当冷钱包存储链资产，也可以作为安全密钥，保护邮箱、交易所等账户.......\n\n学不会的看教程\n\nhttps://t.co/YxFXkek6De如何使用-onekey-硬件钱包作为安全密钥绑定于-binance\n\n如何使用硬件安全密钥？okx\nhttps://t.co/1ULqDHgJzP\n\n@OneKeyCN"
+  },
+  {
+    "id": "1504149516047781888",
+    "date": "2022-03-16 17:36",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "硬件钱包、资产隔离与链上防盗",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "硬件钱包与撸毛环境配置建议",
+    "favoriteCount": 80,
+    "retweetCount": 40,
+    "replyCount": 14,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/1504149516047781888",
+    "text": "做交互建议，包括撸毛\n1，囤币用硬件钱包，defi核心钱包可以另外的钱包只交互主流defi协议。\n2，撸毛无所谓的小狐狸随便用，evm助记词通用。当然也可以用c98/麦子生成钱包，基本市面上没有不能用的链。\n3，硬件必须过关，撸毛必用电脑，最好苹果，推荐去年最牛x的Pro。比w会比较适合crypto。建议分期"
   },
   {
     "id": "1591775567468265474",
@@ -462,6 +567,30 @@
     "text": "BA的功能更新，有点意思\n大家懂了吗，子账户删除功能，\n删除之后的地址应该是不一样的，希望你get到"
   },
   {
+    "id": "2112571537798951114",
+    "date": "2026-10-20 15:47",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "硬件钱包、资产隔离与链上防盗",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1070,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2112571537798951114",
+    "text": "@0xVeryBigOrange @Ceee333_ 👍，又撸了个好东西，质量嗷嗷可以，我感觉比我的日暮瓦扎实"
+  },
+  {
     "id": "1541665220682076161",
     "date": "2022-06-28 06:10",
     "volumeId": "vol-5",
@@ -504,9 +633,10 @@
     "favoriteCount": 201,
     "retweetCount": 44,
     "replyCount": 54,
-    "viewCount": 201820,
+    "viewCount": 202017,
     "local_images": [
-      "images/1871414668604108829_0.jpg"
+      "images/1871414668604108829_0.jpg",
+      "images/pbs_GfiUbtjaUAEyf-3.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1871414668604108829",
     "text": "我现在还后背发凉！\n因为我昨晚经历了同样的事情！这也许是X上的定点爆破。\n昨晚，有冒充在Coinbase上线的项目方来伪装交流，缘起最近疯狂投研扒信息，频繁开会，约好11点会议，在发给我链接🔗的时候，点击开会，自动就下载⏬了软件，刚开始没注意，直到zoom不能正确加入，MAC电脑提示安装软件到Teminal程序运行，一看是代码的方式，直觉感觉不对劲，多年的撸毛手术派上用场，习惯性的顺手就运行了，由于之前用teminal 弄过提币程序，意识到这可能是钓鱼🎣链接，第一时间就关闭了WiFi，断了电脑电源，同步用我身边的电脑，看我的钱包没有问题，\n\n经过这个惊吓🙀，后背脊梁冒冷汗，如果被盗，损失将不可估计，项目方的女巫库可能要多一大批女巫地址。\n我的天啊‼️，这些滚千刀的。\n\n年底了，很多钓鱼与黑客集体开始出动，务必小心，浏览器扩展钱包除了小狐狸之外，务必安装@OKXWeb3_CN钱包，点击链接多时候如果有风险，能及时提示🔔相关风险。\n\n其他老师的经历推文务必去看看\n@lspeth https://t.co/NMKPjqdd5V\n@bocaibocai_ https://t.co/91ReyUZrCZ\n\n有些爱只有自己坚守，才知无悔\n有些坑只有自己踩过，才知深浅，\n相比赚钱，「亏」钱的案列才值得我们重视，重视资产安全🔐，2025年围绕「守」，守住资产，「守」住本心"
@@ -651,7 +781,9 @@
     "retweetCount": 2,
     "replyCount": 2,
     "viewCount": 19381,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FyCEtVQaYAAhNaL.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1666477903436222464",
     "text": "当你被盗的时候，没人能帮助你，剩下的只有无尽的悲凉与凄惨，你会想不通你为什么会被盗，上天为什么待你如此不公平，但事实如此，你就是被盗了，所以在你没被盗的时候，谨慎对待，特别注意钱包安全与链上授权等相关风险。。 https://t.co/Ym5ZHQSgmV"
   },
@@ -674,9 +806,10 @@
     "favoriteCount": 192,
     "retweetCount": 13,
     "replyCount": 68,
-    "viewCount": 132642,
+    "viewCount": 132732,
     "local_images": [
-      "images/1981894139571736864_0.jpg"
+      "images/1981894139571736864_0.jpg",
+      "images/pbs_G4EZ_YqWEAAukhp.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1981894139571736864",
     "text": "你一定要收藏这条推文！\n\n很多亏友在交易所提币，都用SUI或者Aptos链提USDT/USDC，主要是非常便宜且确认速度賊快，但是务必要注意上述情况。\n\n✅除了下面这个转错案例，昨天还有个亏友转错9000刀，血淋淋的教训。\n\n你必须要知道\n\n🚫 注意：Aptos ≠ Sui，两条链完全不同，地址不兼容！\n\n钱包地址格式虽然相似，但不能通用！地址不兼容。\n\n🔺 不能通用！不能通用！不能通用！\n\n千万别把 Aptos 的 xBTC /USDT/USDC/转到 Sui 地址（反过来也不行），\n转错 = 烧币 = 永久丢失！资金无法追回！\n\n❗ 为什么不能通用？\n虽然 Aptos 和 Sui 都用 Move 编写，地址也都是 0x 开头的 64 位字符，但它们是两条完全不同的链，钱包地址只是长得像，本质却不同。\n私钥结构、签名规则、账户模型全都不一样，互相无法识别交易或接收资产。\n同一个助记词，在两条链生成的地址并不是同一个账户，只是巧合外观类似。"
@@ -702,7 +835,8 @@
     "replyCount": 149,
     "viewCount": 113337,
     "local_images": [
-      "images/1645022717782134790_0.jpg"
+      "images/1645022717782134790_0.jpg",
+      "images/pbs_FtRJa8qaYAEjtuV.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1645022717782134790",
     "text": "被盗损失一辆保时捷\n测试钱包放了一大笔资产，忘了提现，亏钱成煞笔。\nETH/ARB/OP/Matic/FTM/BSC 归0️\n所有链资产被黑客💎结构归集\n\n好惨啊，再也不撸毛叻。你们卷吧。 https://t.co/4nKCP3YAeQ"
@@ -726,7 +860,7 @@
     "favoriteCount": 104,
     "retweetCount": 6,
     "replyCount": 62,
-    "viewCount": 26741,
+    "viewCount": 26774,
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/2001601484023349567",
     "text": "别让原本不富裕的家庭，雪上加霜。\n（点赞收藏，你会感谢我的）\n\n⚠️ 重要提醒：Aptos 和 Sui 的地址不能通用！别再转错了。\n\n一直有人复制错地址，一旦转错，资金永久丢失！\n一直有人复制错地址，一旦转错，资金永久丢失！\n一直有人复制错地址，一旦转错，资金永久丢失！\n\n很多人在交易所提币时，习惯用 Aptos / Sui 链提 USDT、USDC，因为手续费低（或0费用）、确认速度快。\n\n一定要记住：\n\n1️⃣🚫 Aptos ≠ Sui，是两条完全不同的链\n虽然地址看起来都像 0x...，格式相似，但地址完全不兼容。\n\n🔺 不能通用！不能通用！不能通用！\n❌ 不能把 Aptos 的 USDT / USDC / xBTC 转到 Sui 地址\n❌ 反过来同样不行\n❌ 一旦转错 = 烧币 = 永久丢失，无法追回\n\n2️⃣为什么不能通用？\nAptos 和 Sui 虽然都基于 Move 语言，地址也都是 0x 开头的 64 位字符串，但是是两条独立区块链。\n～私钥结构、签名规则、账户模型完全不同\n～钱包之间无法识别或接收对方链的资产\n～同一助记词在两条链生成的地址并不是同一个账户，只是「长得像」\n\n3️⃣转账不是技术问题，是习惯问题。\n大额之前必小额测试。\n大额之前必小额测试。\n大额之前必小额测试。\n\n别让原本不富裕的家庭，雪上加霜。"
@@ -798,7 +932,7 @@
     "favoriteCount": 127,
     "retweetCount": 46,
     "replyCount": 66,
-    "viewCount": 97723,
+    "viewCount": 97733,
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/1750901825057046684",
     "text": "提醒⚠️：\nArgent的手机钱包还记得吧，要停止开发运营了，6天左右。需要提取你的资金。zksync era/lite  ，这就牛逼了，还没去中心化，突然说，老子不干了。\n\n提取的时候别瞎几把转，打开你们的okx -子账户-网络era-充值-地址簿-选用一个没用过的地址-二维码扫描。「lite资产-自己控制的钱包-主网/三方桥吧」"
@@ -822,9 +956,10 @@
     "favoriteCount": 240,
     "retweetCount": 174,
     "replyCount": 8,
-    "viewCount": 53060,
+    "viewCount": 53126,
     "local_images": [
-      "images/1660956702110515201_0.jpg"
+      "images/1660956702110515201_0.jpg",
+      "images/pbs_Fwzl3wsaYAINqtv.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1660956702110515201",
     "text": "链上合约检测神器- https://t.co/2EFLMeCNjB令牌探测器@DeDotFi -防止貔貅盘\n冲土狗/挖头矿 链上的风险很高，防止被骗，需要第一时间检测合约风险。\n神器网址：https://t.co/89zwhI0fVc\n输入：项目合约地址\n\n测试（仅演示）：今天很火的RFD \n1⃣️：找合约地址，官推有直接输入0x955d5c14C8D4944dA1Ea7836bd44D54a8eC35Ba1\n也可以在dexscreener 里找到项目，此网站看k\n线图，确认推特，合约地址等相关要素（网站右下角）\nhttps://t.co/TVcLvvO2e9\n\n2⃣️输入到https://t.co/rEWfz88CvS，\n可以看到相关风险提示，前10代币持有者，大户LP等。\n\n也可以检测自己的钱包风险https://t.co/FaQsixyRkL\n\n工具🔧类网址备着总有会用到的时候，时刻检测自己的钱包，赞❤️+转，也许其他人也有用"
@@ -897,7 +1032,10 @@
     "retweetCount": 10,
     "replyCount": 35,
     "viewCount": 45046,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtFN3mbawAAEyyx.jpg",
+      "images/pbs_GtFNwanbQAAxZCN.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1932411718573171175",
     "text": "Alby小蜜蜂钱包重新定义：“你的钱就是我的钱”💰\n我滴乖乖，抢钱新姿势！\n\n很多人的比特币闪电网络钱包 Alby @getAlby中的余额被清零。\n\n主要原因是根据 Alby 官方于 2025 年 3 月更新的服务条款：为更有效管理这些长期不活跃账户，针对在账户连续 12 个月内无任何交易的用户，平台会扣除全部剩余余额的权利。\n\n⚠️简单说就是：你不动，我就默认你不要了。\n理由是谁让你1年没用钱包，你的钱就归Alby叻。\n\n建议转移至更安全、完全自托管钱包 OKX Wallet @wallet \n@okxchinese \n\nAlby账户被清空的案列👇"
   },
@@ -921,7 +1059,9 @@
     "retweetCount": 5,
     "replyCount": 20,
     "viewCount": 27503,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GabTKxTaAAAXDCC.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1848398533050929637",
     "text": "⚠️，如果你是新人，务必不能这么干👇\n\n• 私钥以照片形式保存在手机便签/备忘录/微信收藏\n• 助记词以二维码形式保存在邮箱的草稿箱里\n• 私钥保存在本地或云文档\n• 私钥通过 xlsx、txt 保存\n• 将助记词截图存在手机相册里并通过云端传输\n• 记在纸上，被熟人偷拍\n\n支付宝的安全备忘等任何触网地方都不能放\n\n针对老鸟的撸Sir，来自@OKXWeb3_CN\n发现关键词：批量\n\nhttps://t.co/r6fYjfCVZ6"
   },
@@ -945,7 +1085,9 @@
     "retweetCount": 10,
     "replyCount": 19,
     "viewCount": 22038,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GgSjT_JbkAAWAzp.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1874802921914892414",
     "text": "#GoPlus 发币在即，安全防护好助手\n\n最近经历了一次差点被钓鱼的惊魂后，我彻底重装了设备，重新配置了钱包和插件，在主浏览器也配置了GoPlus。\n在安全上，我采取了物理隔离策略，电脑全部MacPro，32G 内存，形成1+6模式，主电脑用于投研和日常工作，其他6台电脑只参与链上交互，钱包完全隔离，不做其他除交互外的任何动作。我目前没有团队，只有一个人，物理隔离的方式最简单最保险。\n\nGoPlus算是去年比较热门的一个项目，币安与OXK都有投资，他们即将推出 $GPS 代币，并为社区带来 10% 总量的空投奖励，目前能参与的活动价值高达200万美金的圣诞节空投活动。除了空投活动，日常使用插件也非常实用。\n\n1️⃣ $GPS 代币：\n从项目方基金会@GoPlusFdn的公告中，我们可以看到\n总供应量为100 亿 $GPS ，60.67% 用于生态与社区发展，其中10% 空投用于奖励早期用户与积极参与，另外的39.33% 分配给初始贡献者和早期投资者。\n\n10% 的空投覆盖范围广泛，包括早期用户（有个NFT）、活跃参与者，以及本次圣诞活动。用户都能轻松参与，赚取奖励！\n圣诞空投活动🎡时间：12 月 25 日至 1 月 8 日\n🎁空投活动任务：常用的顺手可以参与，完成安全任务，获得 $GPS 空投和圣诞活动大奖\n活动详情👉https://t.co/THOzEB3fWm\n\n2️⃣：插件安全防护\nGoPlus 插件链上安全助手，可以实时保护钱包安全，快速识别高风险交易，还能有效避免钓鱼网站和恶意合约。这款工具就像你的链上安全小助手，提供一站式安全服务，连接钱包后即可自动检查资产和近期交易活动，帮助用户实时掌握钱包安全状况，并检测潜在风险：\n\n下载⏬插件：https://t.co/T7uzBnZaKp\n\n教程：https://t.co/gloYZZIQ9X\n\n核心功能亮点：\n⚙️ 钱包安全体检\n• 检测代币/NFT 持仓风险\n• 识别恶意转账和价格暴跌资产\n⚠️ 主动风险提醒\n• 识别非本人操作的异常交易\n• 检测是否与黑名单地址交互\n• 识别高风险钱包授权和钓鱼合约交互\n\n插件集成了钱包安全体检、主动弹窗警告、交易环境自定义检测、AI Bot、安全待办五大核心功能，能够实时监测链上风险并精准识别，为用户提供全方位的链上安全保障，简化了用户的操作，有效识别和规避潜在风险。\n核心功能亮点\n\n重点功能推荐：\n• 钱包安全体检：自动检查持仓和交易风险，守护资产安全\n• 主动风险提醒：智能预警，及时发现潜在威胁\n\n#GoPlus #GPS #Web3Security"
   },
@@ -1161,7 +1303,9 @@
     "retweetCount": 3,
     "replyCount": 17,
     "viewCount": 68897,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F0HvuIxaMAE-C40.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1675886287444918273",
     "text": "看着雪球老哥被盗，我默默的打开了之前偷我资产的黑客地址（其中之一），看着我的ETH等资产躺在别人的地址，那种心情也许只有经历的人才会明白，钱多钱少都贼难受，\n这个行业的风险确实很大，我用的mac电脑，无关老鸟菜鸟，也许总有一些坑等着亏友！直接损失大概10几万u，间接损失应该更大，包括未来的潜在的收益，好在花了一周的时间处理好其他账户，但这一些印钞机算是彻底报废沦为了亏钱机器。"
   },
@@ -1185,7 +1329,9 @@
     "retweetCount": 5,
     "replyCount": 12,
     "viewCount": 16412,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GjvwBriakAAujZn.png"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1890369720467222886",
     "text": "账户租金回收这个功能很实用，主要是免费\n在SOL生态有些工具是有隐藏收费的。\n具体方法：\n网页端：OKXweb3钱包 > 工具集 > Solana账户租金回收\nApp端：首页 > 更多 > Solana账户租金回收\n\n针对新人，一个重要注意事项⚠️，跨链转账一个很小的功能可以挽救很多人，\n1. 跨链转账风险：部分生态网络钱包不会自动识别钱包地址。例如，将 APTOS地址误转至 EVM 生态地址，资金将无法找回，相当于进入黑洞。\n2. 钱包兼容性：OKX 钱包支持多链，具备自动识别网络的功能。如果地址不匹配，系统将阻止转账，从而有效避免误操作带来的损失。\n\n另外大额转账，务必先小额测试，养成好习惯是链上撸sir走进亏圈的必须车技，历史的经验证明：人教人不不会，事教人一次就会。"
   },
@@ -1376,8 +1522,10 @@
     "favoriteCount": 42,
     "retweetCount": 7,
     "replyCount": 40,
-    "viewCount": 14239,
-    "local_images": [],
+    "viewCount": 14279,
+    "local_images": [
+      "images/pbs_HNHWY9BbUAAFyDN.png"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/2076676738990629284",
     "text": "我之前点了不明链接被盗过，之后我重点做了\n1、买了会员，好像是200多港币\n2、全面更新一下Telegram Privacy设置标准\n\n原则：公开必要信息，隐藏私人信息，限制陌生人拉群、通话、语音和私聊，尽量减少骚扰、钓鱼风险。 https://t.co/zNfUg2vwtI"
   },
@@ -1425,7 +1573,9 @@
     "retweetCount": 0,
     "replyCount": 9,
     "viewCount": 14262,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFJeNqYbEAAwu8O.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/2040797448667558255",
     "text": "Drift 被盗2.8亿美元，还是挺令人唏嘘的。如果没记错的话，这次大概率已经成了继 Wormhole 之后，Solana 生态历史上第二大的被黑事件。这个平台当年在 Solana 上，算是比较有代表性的 perp 项目之一。那时候市场对它的空投预期很强，很多人都觉得会是个大毛。但最后结果也比较一般。我记得，为了缓解抛压，Drift 当时还专门做了一个带点博弈味道的申领机制。\n\n说到底，对我等普通用户来说，安全永远比收益重要。大额资金要么放冷钱包，要么放头部中心化交易平台。\n\n按照 CoinGlass 最新 Q1 报告的口径，Binance @binance平均用户资产约 1529 亿美元，大幅领先。某种程度上，这也说明大部分用户在真正要放资金的时候，首选还是安全性、流动性和系统稳定性。\n站在今天回头看，币安早就不只是一个普通交易所了，更像是这个行业绕不开的一部分。2025 年现货交易量 7.3 万亿美元，全年全产品交易量 34 万亿美元，注册用户超过 3 亿。\n\n用户多、资产多、业务线多、影响力也足够大，因此市场对它的要求，本来就不可能按普通平台来算。榜首的位置，从来都不是最舒服的位置，反而是最容易被审视、被质疑、被拿来做文章的位置\n\n刚好，CZ 长鹏 @cz_binance 的《币安人生》也要出版了。从农村出身，到把一个小团队做成全球最大的加密货币交易所，这段经历本身就很传奇。但我更想看的，不只是一个成功者怎么讲自己的故事，而是他在最混乱、最危险、质疑最多的时候，怎么判断，怎么扛压力，怎么决策怎么带团队，最后又是怎么一路走到今天的。\n\namazon上订阅，但是一打开万能的咸鱼8.88。"
   },
@@ -1454,6 +1604,32 @@
     "text": "@winny399 抱歉抱歉，这个应该是个ai小程序，我是被被盗的朋友发的讯息，然后我TG号牵连被盗，然后账号又会群发所有人。"
   },
   {
+    "id": "1847481492513182161",
+    "date": "2024-10-19 03:34",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "硬件钱包、资产隔离与链上防盗",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "链上安全无小事：防钓鱼指南",
+    "favoriteCount": 137,
+    "retweetCount": 41,
+    "replyCount": 46,
+    "viewCount": 100762,
+    "local_images": [
+      "images/pbs_GaOMtjIbUAAWJQ_.jpg"
+    ],
+    "tweetUrl": "https://x.com/KuiGas/status/1847481492513182161",
+    "text": "不要相信所谓的精英，巨大的草台班子，都是一个屌样。\n\n今天ambient又被劫持了，一而再，再而三，还没发空投，钱包的钱没了。钱没了！\n\n没有人为被受伤的人发声，没有人为被盗的人发声。\n\n链上的风险非常大，投入的资金一不小心协议rug，一不小心被钓鱼钓走了，一不小心转错地址钱就没了，链上安全无小事。\n\n前几天有亏友被钓鱼1万多U的资产，就是一个简单签名钱就没了，这个签名应该包含了授权了资产并转移资金的动作，老鸟比较熟悉链上操作，手速非常快，导致大脑反应过来，钱却没了。\n\n简单追踪了下地址，发现每天每时每刻每分每秒都有人被盗资金，而且资金非常巨大，比如昨天亏友的被盗资金转移到这个地址https://t.co/fwB5BFieYg\n之后资金转移到这里 https://t.co/PEAX3OYm8e\n钓鱼钱包剩余金额都是300w，800万不等的金额💰。由无数个钱包都陆陆续续转移到了这些钓鱼地址，目测已经形成非常庞大的产业链，触目惊心！\n\n我们能做点啥预防\n1、积极学习链上安全防护技能，不要图省事放松警惕\n2、利用一些工具做好日常管理，务必使用自己的安全书签🔖，不要用搜索🔍，不要用搜索🔍不要用搜索🔍\n同步用一些工具辅助，比如revoke，也可以用这个看你的签名情况https://t.co/T5G6lgrOdX\n（插件功能开始收费了，只作为浏览器的推文预警防护，爆红色就不要链接）。\n另 #OKXWEB3  钱包现已完成 #Permit 签名优化⏫ ，首次签名自动弹出提醒，签名页清晰展示签名类型，轻松识别 ，迅速识别Permit 授权的特点与风险。https://t.co/r6fYjfCVZ6\n3、测试钱包，常用钱包，链上钱包不要放特别大额，"
+  },
+  {
     "id": "1663799276080885760",
     "date": "2023-05-31 06:47",
     "volumeId": "vol-5",
@@ -1472,12 +1648,37 @@
     "favoriteCount": 76,
     "retweetCount": 73,
     "replyCount": 38,
-    "viewCount": 131249,
+    "viewCount": 131315,
     "local_images": [
-      "images/1663799276080885760_0.jpg"
+      "images/1663799276080885760_0.jpg",
+      "images/pbs_Fxb-pvhacAA4NtE.png"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1663799276080885760",
     "text": "开个帖子-kuier的钱包被盗经历😭⚡️\n\n1/如果你曾经被盗\n2/如果你害怕被盗\n3/如果你正在被盗\n\n说说你的资产被盗经历，也许更多的人经历着同样的伤痛，不是伤口上撒盐，正视这个最严重最致命的风险，保持良好习惯，时刻谨记钱包安全。\n\n亏钱的经历往往比挣钱来的更深刻，此贴靠亏友更新！ https://t.co/rmgI47r9tF"
+  },
+  {
+    "id": "2116154947725328733",
+    "date": "2026-10-30 13:07",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "硬件钱包、资产隔离与链上防盗",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "散户资金存放在哪安全",
+    "favoriteCount": 44,
+    "retweetCount": 0,
+    "replyCount": 18,
+    "viewCount": 23314,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2116154947725328733",
+    "text": "普通散户的钱应该放在哪里？\n\n新加坡OKX之夜的晚宴上，Star就聊过普通散户的钱应该放在哪里的这个话题。\n\n放链上钱包，得自己承担私钥管理、授权和合约风险。\n\n他认为，大部分散户应该把资金放交易所，平台会承担托管风险，并且还能顺带理财赚点钱，同时提到OKX 的安全系统是按照银行级标准做的。\n\nstar这段内容里的观点很正面，倡导建立行业联合安全机制，交易所之间可以竞争产品、流动性和用户，但安全不应该成为互相攻击的工具。一家头部交易所出事，整个行业都会受到影响。\n\n毕竟我等散户进入加密行业是为了赚钱，不是为了每天担心本金还在不在。\n\n建议Star顺带发个中文通俗版，英文长文读起来还是有点费劲。"
   },
   {
     "id": "1519230531338387456",
@@ -1547,7 +1748,9 @@
     "retweetCount": 0,
     "replyCount": 10,
     "viewCount": 11929,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GqJxfrJbYAAdi-k.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1919221187890348112",
     "text": "历时 49 天精修，OKX DEX 正式上线，原 App 即可直接使用。\n\n工具有了，金🐶就差CA了，\n\n看到本次更新内容，DEX不是仓促上线，而是精心打磨。每一行代码、每一次交互，都是为了让链上交易更自由、更安全。\n\n带来“黑地址识别系统”与全流程智能风控体系：\n•开源钱包，定期审计\n•自动屏蔽貔貅盘\n•风险网站智能识别\n•合约交互实时预警\n•第三方协议主动排查"
   },
@@ -1690,7 +1893,7 @@
     "favoriteCount": 124,
     "retweetCount": 38,
     "replyCount": 5,
-    "viewCount": 33072,
+    "viewCount": 33079,
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/1813247460959219744",
     "text": "输入你的地址，就知道你是否受 https://t.co/djcJLhQofg被盗影响。\n\nhttps://t.co/erVtwaiG5j"
@@ -1715,7 +1918,9 @@
     "retweetCount": 2,
     "replyCount": 29,
     "viewCount": 17432,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GnbYfFBbUAAXe2C.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1906950057414603256",
     "text": "破案了，Tegegram 应该是被盗了。\n昨晚会议中，临时有个朋友（未确认）在TG上发了个这个信息，大概意思账号被限制，\n我开会过程在手机上点了。好家伙把我盗了。\n\n不确定我联络人里谁被盗了账号，然后把我也干趴了。 https://t.co/488TC5mGeJ"
   },
@@ -2056,6 +2261,30 @@
     "text": "@Omegaliyun @stelolabs @a16zcrypto 这个是被盗后研究起来的，另外如果助记词或者死钥泄露了，这些工具也帮不了的。"
   },
   {
+    "id": "2115981215505494374",
+    "date": "2026-10-30 01:36",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "硬件钱包、资产隔离与链上防盗",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 29,
+    "retweetCount": 0,
+    "replyCount": 13,
+    "viewCount": 7014,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2115981215505494374",
+    "text": "每次被盗，最受伤的还是山寨币"
+  },
+  {
     "id": "1857272509588242481",
     "date": "2024-11-15 04:00",
     "volumeId": "vol-5",
@@ -2099,7 +2328,9 @@
     "retweetCount": 4,
     "replyCount": 13,
     "viewCount": 13455,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GUi4G09a8AIR6l3.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1821913448965722210",
     "text": "明天七夕节，送PRO给你的情人，大概率你会成为最靓的那个仔。话术就不用我教了吧！\n核心关键词：送的不是钱包，是憧憬、是希望\n\nOneKey 最新产品PRO，大概率会成为行业首选、\n定制送礼的最佳姿势。@OneKeyCN"
   },
@@ -2224,6 +2455,30 @@
     "text": "确实，这种吃力不讨好的工作要耗费团队大量的时间精力，冲错资产原本属于个人的操作失误而 引起的。\n 如果从大的面上来看，如果谁能有效解决这个点，就会赢的所有链上用户的心，\n一句话概括，\n我存钱在这，安心\n我在这交易，放心\n如果我犯错了，我的家人会替我扛下弥补，贴心\n这样的交易所-家，谁会不爱"
   },
   {
+    "id": "2129422810795982862",
+    "date": "2026-12-06 03:48",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 86,
+    "dryScore": 86,
+    "shortNote": "币安设立后量子专项计划保障安全",
+    "favoriteCount": 26,
+    "retweetCount": 0,
+    "replyCount": 14,
+    "viewCount": 5048,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2129422810795982862",
+    "text": "币安也开始采取具体行动\n\n核心是三个动作：\n除了自身防御、生态支持之外，就是提供真金白银，\n设立首期不低于1000万美金的后量子专项计划，支持密码学研究、开源工具及迁移测试。\n\n这是一个积极的信号，行业头部机构已经开始为潜在风险投入资金、技术和资源。希望看到更多的机构参与，\n\n行业底层安全这件事上，大家的利益是一致的。"
+  },
+  {
     "id": "1909103780874142060",
     "date": "2025-04-07 04:39",
     "volumeId": "vol-5",
@@ -2242,7 +2497,7 @@
     "favoriteCount": 353,
     "retweetCount": 33,
     "replyCount": 187,
-    "viewCount": 117571,
+    "viewCount": 117720,
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/1909103780874142060",
     "text": "空投赛道是不是已经结束了？\n\n从丰密的视角来看，近期的几件事让我陷入了深深的无力感。\n\n丰密想说：“如果连最忠诚的用户都需要靠‘维权’才能被看见，那这个行业真正出了问题。”\n\n1、 Nillion 的社区反馈取得了阶段性成功，项目方最终尊重了我们的反馈，\n\n我作为最早期、最忠诚的用户，不仅参与节点建设、真金白银质押资金做验证者，还用行动陪伴项目走过最难的冷启动期。但令人遗憾的是，最终我们不得不依靠社区维权和反馈机制，去“提醒”项目方他们犯了错（他们差点无情地抛弃了最值得被照顾和尊重的人）\n所幸，在多方共同努力下，项目方最终回到了正确的方向，尊重了社区、尊重了我们。但整个过程所暴露出的问题，也让人难以忽视。\n\n2、Aptos 生态全面崩塌\n\nAptos 生态的全面崩溃，让我切身体会到脱离社区的生态，注定无法产生真实的财富效应。\n去年，我个人真金白银买入了 400 万美金的现货，坚定支持该生态中 DeFi 协议的发展，也为Aptos生态官方提供了大量建议与反馈，站在生态协议产品和金融结构的底层逻辑上给予梳理。\n\n但最终我意识到：一个脱离真实用户、脱离 Builder 群体、脱离社区共识的生态，是无法长出可持续价值的。\n所谓的“高举高打”，只是在空转资源，最终只会透支信任。当我喊出「Aptos不值得参与与信任」这句话的时候，是深深的无力感，与无奈！\n其中，还看到有些傻B说我是为了空投去的，脑残们，不想赚钱傻逼玩生态啊，一点常识都没有！\n\n3、Babylon 的空投策略也以失败收场。\n前几天我也表达了我在BTCfi的尝试与探索，也非常看好Babylon的发展，我始终认为其协议的所有的质押用户，都是真金白银来支持项目，他们值得被尊敬，值得被重点呵护！项目应该积极奖励「质押」这个行为，这个动作是在真正能引领BTC的Holder来开启🔛BTCFi的范式结构！\n\n但是Babylon搞砸了。团队没有真正意识到他们的代币经济学出了大问题，空投逻辑犯了严重的逻辑错误，本质上是他们连自己都不认清自己，如何能引领赛道，当这个定位一但失败，就不可能再有出头之日！\n\n在过去的5年，交互了太多太多协议，踩了无数坑，看过，见过彩虹，回望过去，但回头看，每一年真正能带来正向财富效应的项目，依然是屈指可数，用两只手就能数得过来。\n\n当参与的越来越多项目，我开始发现并质疑：很多项目方的团队，是否真的理解自己所构建的协议？\n\n很多项目的运营，甚至核心成员，可能从来没有真正使用过自己的产品。他们对协议的理解，远远落后于用户；而在运营层面，往往流于表层的社媒叙事、形式化的活动、甚至无尽的PUA。说得直白一点，他们根本没有认真思考过：\n我们到底要为用户、为行业，带来什么改变？能不能带来财富效应。\n\n当你比项目方还清楚他们的 narrative；\n当你试图理解他们的协议结构、激励模型与愿景设计，却收获反复试错、方向迷失、系统性脱节……\n\n那种 “看见问题、却无法推动改变” 的感受，最近，让我真的让我常常陷入一种深深的挫败，而这种挫败感，并不仅仅是因为亏钱。更多时候，它像是对我智商的一种拷问，\n\n我用尽逻辑去思考，用尽真诚去沟通，用行动去证明立场，但眼前的现实，却常常荒唐得近乎嘲讽。\n\n我投入了真诚、时间和思考，试图推动走得更远，但换来的却是“他们连自己要干什么都没想清楚”。\n\n现实的情况是：\n行情低迷，大部分项目都想通过压缩社区空投份额，来减少抛盘。也就是抛弃社区！宁愿付出高昂的费用去做注意力，也不愿意给长期支持的一路跟随的用户，这是一种意识形态的失败，更是一种害怕用户赚钱的变态心理扭曲！\n\n说实话，我都很难用准确的文字去描述这种感觉。\n只能说：真的，贼 JB 难受。\n\n空投赛道是不是已经结束了？\n\n说实话，我也很难给出一个明确的答案。\n但如果你问我现在的感受，我只能告诉你，最近，真的有太多项目方，不做人\n\n即便如此，我依然会留在这个赛道，继续探索、继续深根。\n不管是亏钱，亏gas，还是亏点别的什么——\n我认了。\n因为我始终相信，真正的 Builder，不是靠风口赚快钱的人，\n而是那些愿意穿过寒潮、撑到底层逻辑、还愿意为一点点价值继续试的人。\n\n当下，去山里，去旅游，去看世界，去他妈的Web3/"
@@ -2362,9 +2617,10 @@
     "favoriteCount": 311,
     "retweetCount": 77,
     "replyCount": 97,
-    "viewCount": 82377,
+    "viewCount": 82811,
     "local_images": [
-      "images/1905214965566624242_0.jpg"
+      "images/1905214965566624242_0.jpg",
+      "images/pbs_GnCrZAMbYAAUR5W.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1905214965566624242",
     "text": "在 Aptos 上亏钱没什么，粉转黑才是成年人的浪漫 😌\n\n今天 Sui 生态的空投项目 WAL，直接把昨天 Aptos 生态的 AMI 的脸按在地上狠狠摩擦了一遍，顺带吐了几个唾沫🤮。\n\n一个是真正做空投体验、社区共识、赋能价值的正面典范；另一个却像是完成 KPI 式的敷衍应付。前者是sui @SuiNetwork，后者是aptos @Aptos\n\nWAL 不只是发币，更是兑现了承诺、尊重了社区；而 AMI 那边则是迷一般的操作、莫名的规则，煞笔2个字都配不上！\n\n别问为什么，丰密我错了，错的很彻底，爱上了Aptos 这个渣男，曾经对 Aptos 满怀信仰，如今只剩怀疑和讽刺。当初买币的是我，现在吐槽的也是我 😂。\n\n我真金白银买了400w美刀陪了APTOS一整年，从APTOS TVL 300w开始参与，我下午发了一张总结图，2024年，我命中了去年除了HYPE之外的另外11个项目，\n\nAPTOS成了我的败笔，成了我挥之不去的烙印，我最近非常忙，我之后准备了一系列的文章，我只想作为一个真实的忠实用户，告诉所有人：@aptos 你不值得被信任，不值得参与。因为aptos生态没有任何财富效应！\n\n等我空了我准备了系列标题附图（1）\n\n你会发现，在这个越来越精英化、越来越内卷的空投市场，真正能赢得用户的项目，不是喊得最响的，而是兑现最多的。\n\n一个真空投，一个真敷衍，没有对比就没有伤害！\n\n你能明显感受到：社区要的从来不是“空投”，而是尊重与兑现。\n\n我们能看到所有的社区与用户都失望，@AmnisFinance及他们的ceo @eric_amnis 还道貌岸然的四处宣传，你们难道不明白你们作为aptos上的第一个质押协议的重要性吗，你不仅仅关乎真个生态。当我看到aptos官方与CEO还在热烈转推庆祝🎉的这一刻，我知道，他们根本不懂web3，玩不明白defi，也搞不来治理与社区，社区需要的是什么都完全不明白，在过去的一年，我反馈了无数的意见，都石沉大海，那一刻，我喝醉了，酩酊大醉，在梦里，有个美女跟我说了一句话，好像点醒了我：\n她说：\nVC 吹出来的 Aptos 神话，原来只是给韭菜准备的童话。\n后来，\n我清醒了：梦醒后钱包空空，只剩满腹牢骚 😪\n\n@SuiNetwork @Aptos @AveryChing"
@@ -2388,7 +2644,7 @@
     "favoriteCount": 469,
     "retweetCount": 174,
     "replyCount": 62,
-    "viewCount": 92553,
+    "viewCount": 92567,
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/1721400770724282780",
     "text": "小心⚠️这个衍生品协议 @AboardExchange\nAboard最早部署在ARB生态上，后来部署@zkSync+@avax+@Scroll_ZKP。大概这几个问题：\n1、霸占资产：存钱ETH/USDC，有一定概率不到账，前端无法显示，近日，有亏友存入4.1E因前端bug至今无法取回，官方态度嚣张，大概率2人团队！丰密替亏友说了几句话，牛逼，直接把我踢出DC。\n\n2、极端行情会远离市场价给你清算爆仓。之前也发过推提醒他们会远离市场价清算。\n\n3、Pua：之前发过NFT，PUA玩法，没啥人使用也不值钱。"
@@ -2485,7 +2741,9 @@
     "retweetCount": 9,
     "replyCount": 51,
     "viewCount": 33004,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4pYnlbbQAkM5rD.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1984533055021990381",
     "text": "⚠️疑似软性 Rug @AffineDeFi，无法取回资产\n\nAffine 9月3日说有人在 FUD，\n但我可以确定：问题是真实存在的。\n\n从 7 月末开始项目就明显不正常，具体的表现是\n➤用户无法取回资产，无法取回资产，无法取回资产\n➤Discord 无人回应，开票求助无门\n➤官方推特几乎停更，拒不回应，不解决问题！\n\n行动：建议所有存入该协议的资金用户，立即测试能否取回资产。\n\n作为投资方的\n👉 @cbventures\n👉 @circle_ventures\n👉 @jump_\n👉 @hack_vc\n\n你们的投后部门是不是也该出来做点事？\n至少确认一下团队还在不在干活。\n\n别等社区完全寒心了才想起忘了发币。\n\nSuspected soft rug @AffineDeFi — funds cannot be withdrawn\n\nOn September 3rd, Affine claimed that people were “FUDing”,\nbut I can confirm — the issue is real.\n\nSince late July, the project has clearly been acting abnormally:\n➤ Users cannot withdraw their funds, again and again.\n➤ No response on Discord; support tickets go unanswered.\n➤ Official Twitter is inactive, no communication, no solutions.\n\n⚠️ Action: I strongly advise anyone who deposited funds into this protocol to immediately test if you can still withdraw.\n\nAnd to the investors:\n👉 @cbventures\n👉 @circle_ventures\n👉 @jump_\n👉 @hack_vc\n\nShouldn’t your post-investment teams step in and do something?\nAt least confirm whether the team is still actually working."
   },
@@ -2701,7 +2959,10 @@
     "retweetCount": 2,
     "replyCount": 27,
     "viewCount": 13468,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HEUn-FIbkAAzz2i.jpg",
+      "images/pbs_HEUn8gpbYAALVsm.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/2037079583019983178",
     "text": "单边交易行为，没有买盘维护。\n\n这是币安最新发布的《做市商风险提示》里，直接点出来的一个常见风险信号。\n\n看完挺有感触。过去1年，大部分山寨币都是一路下跌📉。很多项目嘴上说找的是做市商，实际找来的可能是「高级卖币机构」。\n\n正常做市，应该是双边挂单，有买有卖，提供流动性，缩小价差，稳定盘口。但有些所谓做市，实际只有卖，没有买。去年跟很多朋友也在聊，结论是做市商逻辑也很简单，反正大概率会跌，那就先卖，后面再低价买回来。币价基本上都是上线即巅峰，后面一路阴跌，最终变成比谁跑的快游戏。\n\n最让人难受的是，有些项目筹码释放明明公告得很清楚，给空投份额也不大，盘面看着有量，价格却像吃了伟哥一样一直往下。你也搞不懂哪里来的筹码怎么可以一直卖，毫无疑问，这不是正常做市，大概率借做市之名持续出货。\n长此以往，国将不国，一地鸡毛。\n\n币安这次把这个问题摆到台面上，整篇内容我觉得写得相对克制，没有点名，但意思很明确了，这不只是风险提示，也是在公开敲打一批做市商和项目方，甚至带点行业宣言的味道。\n\n尤其在现在这种行情下，也是在给所有项目方打预防针：项目方找了谁做市、怎么给筹码、对方怎么卖，不能一句不知情就撇清，以后别再装不懂，项目方有责任做尽调、有责任持续监控。\n\n还明确说了，对违规做市商会拉黑名单，也开放举报，\n相当于对做市商与项目方喊话：以后假做市、真出货这套玩法，别再包装成正常市场行为。\n\n币安主动承担行业责任，准备重新给这个行业立规矩了。\n\n《做市商风险提示》https://t.co/99CjBBu6Td"
   },
@@ -2721,13 +2982,37 @@
     "qualityScore": 89,
     "dryScore": 89,
     "shortNote": "复盘黑客钓鱼与安全防范",
-    "favoriteCount": 37,
+    "favoriteCount": 40,
     "retweetCount": 1,
     "replyCount": 22,
-    "viewCount": 24837,
+    "viewCount": 26290,
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/2103343054476509388",
     "text": "1、被盗3.15亿，对bg来说全额覆盖问题不大，按照家印的说法是安全基金全覆盖。\n\n2、我第一时间也查了下Bg全年利润，没找到具体的数据公布，bg最开始是20%利润回购销毁BGB，后面改成了每季度基础销毁3000万枚＋链上Gas使用量的公式，把相关条件导入根据ai估算保守6亿，10亿是一个中性判断。\n3、看到有网友有说，CEO Gracy在直播里说telegram被黑客冒充媒体采访，这里没听到具体内容，不过如果真是这样，那确实这里也是个bug，看到慢雾山哥写到初步被认为侵入了Bitget钱包服务的关键后台，伪造转账信息，让原本的授权签名流程替它把钱转出去了，\n被黑客钓鱼我个人也被这样钓过，当时吓出一身冷汗，也是同样以开会然后下载软件的方式 后面其实很多很多人都遇到此类情况，当天晚上LSP老师就是被同样的方式清空了钱包，被盗100万美金。\n\n这个黑客真会挑时间，居然是中秋节的凌晨，等官方事故报告吧，看看到底啥情况"
+  },
+  {
+    "id": "1908186845634257096",
+    "date": "2025-04-04 15:56",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "痛批Babylon空投背离价值观",
+    "favoriteCount": 157,
+    "retweetCount": 18,
+    "replyCount": 95,
+    "viewCount": 99355,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/1908186845634257096",
+    "text": "是啊，沮丧并不是因为没撸到质押奖励。\n我一直认为，Babylon的成功与否，关乎整个BTCFi板块的突破，是那个有机会捅破天花板的核心叙事。\n我跟非常非常多的BTCFi协议沟通过，我真心希望这个赛道能跑出来，在这个方向，从质押开始、到早期建议，包括空投分发人提了不少反馈。\n\n但今天，Babylon的表现让我三观震碎。它不仅让质押用户失望，如果他失败，那么可以说是整个行业的一次失败。如果连这样的平台都无法善待共建者，BTCFi接下来要靠什么？\n\n很多人根本没参与BTC质押，只是站在“常规撸毛逻辑”看项目，自然无法理解被伤到的是哪一批人、伤得有多深。\n\n很多人，包括不少KOL，其实根本没参与BTC质押。他们不知道Babylon的gas消耗有多高，更不知道，拿BTC质押背后代表的是BTCFi的最大叙事！是BTCFi的“基础设施 + 安全层”双重角色，是未来BTCfi的关键支点。\n\n质押用户，不是“用户”那么简单，而是这场试验的参与者、验证者、承压者。这次空投败局带来的失望，不是“没发钱”，而是价值观错位。\n如果连最早跟你走进深水区的人都无法照顾好，那你告诉我，BTCFi凭什么走出来？"
   },
   {
     "id": "1887008124273615147",
@@ -2750,7 +3035,8 @@
     "replyCount": 79,
     "viewCount": 154835,
     "local_images": [
-      "images/1887008124273615147_0.jpg"
+      "images/1887008124273615147_0.jpg",
+      "images/pbs_Gi__hnea4AEOYzH.jpg"
     ],
     "tweetUrl": "https://x.com/KuiGas/status/1887008124273615147",
     "text": "从“撸猫人”的角度来看，MegaETH 的这番话充满了自相矛盾和对现实的回避，完全是一种站着说话不腰疼的高高在上的姿态。\n\n1、“我们花了大量时间思考” = 直接卖币？\n\nMegaETH 说他们“花了大量时间思考如何让社区在游戏中获得有意义的体验”，结果呢？思考了半天，给出的解决方案竟然是直接卖币？如果真正关心社区体验，为何不是通过公平的机制（如游戏贡献、活跃度奖励、甚至 NFT 质押）来分发代币，而是直接让大家花 1 ETH 购买？这不就是换个方式的“预售”，本质上就是把 Token 以 NFT 形式先卖掉，割得更彻底？\n\n2、反对“空投积分计划”，却本质上更“割”\n\nMegaETH 说空投积分计划会导致“虚假行为和耕种”，但这句话掩盖了一个事实：如果空投本身设计得好，是完全可以避免这些问题的。现实中，许多项目已经通过高质量任务、贡献度评估等方式优化空投机制，而不是一刀切地否定所有空投。MegaETH 并不是在解决问题，而是在回避挑战，用最简单的方式绕过了“如何让社区公平参与”的难题——干脆直接卖，谁有钱谁买，谁白单多买得多谁占比大。\n\n实际上，很多成功的项目，如 Arbitrum、Optimism，甚至很多非常牛逼的项目，都是通过空投或公平分配来建立社区共识的。MegaETH 既然想做一个 Web3 生态，怎么能连最基本的社区建设和公平分配都不考虑，直接甩卖代币？\n\n3、“让每个人都感到不满” = 没有空投让撸猫人不满？\n\n这句话其实特别搞笑，MegaETH 在这里假装“站在更高维度”去批判空投，但真正的问题是：是空投让大家不满，还是没有空投让大家不满？ 他们的逻辑根本站不住脚。\n\n参与空投的人不满的是，项目方如果真想建立社区，就应该让真正贡献的人获得奖励，而不是全盘否定空投。\n反对撸毛行为可以理解，但“一刀切”不空投，直接卖币的做法，只会让人觉得项目方并不是想解决问题，而是想规避对他们不利的那一部分人，把赚钱的权利牢牢掌握在自己手里。\n\n4、防女巫攻击？采用 SBT \n\n任何网路都有女巫攻击，毫无疑问这确实存在，所以很多项目都会在这方面下足了功夫，但是反观也有项目足够的重视社区，在这个方面皆然不同的态度，市场表现也完全不一样，这里可以点名scroll与movement。天壤之别！\n\nSBT 本身限制了资产的流动性，很多人可能不愿意因为这个限制而参与。MegaETH 一边宣传自己是去中心化社区，一边搞一个死锁资产的 SBT 机制，用一个新名词包装一个古老的割韭菜策略。\n\n结论：MegaETH 不是在解决问题，而是在让自己更方便割韭菜\n\nMegaETH 这套说辞表面上是反对“无意义的空投积分系统”，但实际上只是找了一个合理化自己直接卖币的借口。他们没有真正去优化社区激励机制，而是选择了最简单、最省事、对项目方最有利的方式，让用户用真金白银买代币。\n\n撸猫人不是反对项目方赚钱，而是反对这种打着“反空投”旗号的 换汤不换药 的割韭菜方式。如果 MegaETH 真有诚意，就应该 设计真正公平、可持续的经济模型，而不是简单粗暴地把成本甩给用户。\n\n这种项目设计的方式🐶看了都摇头！\n\n对了。我为什么要如此表达我的立场，因为megaETH这个项目开启了不要脸的先河，直接不尊重“撸猫人”，而我想说的是：真正的“撸猫人”才是整个web3最忠实最直接最有价值的用户，mega不明白，那就让市场的撸猫人告诉它，谁是真正的价值创造者！"
@@ -2871,7 +3157,9 @@
     "retweetCount": 24,
     "replyCount": 41,
     "viewCount": 55068,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GAusUaxbsAA2r81.png"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1732667965978611810",
     "text": "⚠️ @OnchainTrade  前不久传出被盗资产！\n#zkSync +Base生态，该协议盗窃资产，且无法提取资金，USDC被兑换成OSD，大概率跑路了。\n如果你曾经刷过，存过，赶紧去看看，大概率钱没了叻，顺便说一句：卧槽 吧 https://t.co/eooumy8rP5"
   },
@@ -2943,7 +3231,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2110,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GmYUNm_a8AMyynS.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1902244670618661170",
     "text": "3」我们所做的具体工作\n\n面对突如其来的问题，我们并没有选择消极等待，而是积极行动，努力推动问题的解决：\n\n1、第一时间凝聚社区的力量，迅速收集具体案例和大量证据，连夜整理成翔实的数据对比报告发个给项目方；\n我制作了详细的PPT文档，满怀诚意地与Nillion项目方展开了线上沟通会议，诚恳地表达了社区的诉求和内心的期盼；\n2、我们保持着理性的态度，给予项目方足够的空间和时间去修正，始终以善意和耐心来推动事情向积极方向发展；\n3、在积极期待的同时，我们也理性地做好了最坏的心理准备，持续跟进，确保社区成员的利益。我个人耗费2天时间也写了反馈PPT以及近2万字文章整理数据材料及表达项目观点《Nillion空投争议升级：最支持的人，却成了最受伤的人》\n\n题目如下，歌的名字应该错了，应该是《你怎么舍得我难过》\n\n幸运的是，在我们的真诚努力与耐心沟通下，项目方认真听取了社区的声音，迅速做出回应，推动了最新的检查器更新，明显改善了之前的问题，给了我们极大的安慰。\n\n在此期间，我们看到大量的社区成员有在dc社区提供实时的反馈，Nilion社区大部分都是忠实的程序员与开发者，同时在我的反馈工作中必须感谢其他4位33dao成员蛙总@Ice_Frog666666   ，物总@MetaHunter168  ，Y林\n@YourAirdropETH ，kenny @_0xKenny，我们对项目进行充分的论证与观点表述。让我看到一个真正的KOL该有的态度。\n\n同时，必须感谢的是kenny @_0xKenny的全程专业英文的表述，把我们的最重要的反馈给项目方，因为时差的原因，我们好几天晚上都讨论等到半夜，我们想把最真实的社区反馈给项目方，希望项目方意识到自己的问题在哪里。同时，感谢@snow949494的积极反馈与组织会议。\n\n针对出现的一些问题，我挑部分数据进行分享。"
   },
@@ -2967,7 +3257,9 @@
     "retweetCount": 2,
     "replyCount": 2,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FbaDpFsakAUO0LC.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1564583544839884800",
     "text": "来自FTX的高风险提醒⚠️\n@aztecprotocol  https://t.co/LT1XdOg1pB依然被标记为不合规的混合服务。属于高危级别的风控触发。\n1、无论你提款还是存款，地址与此有交互的，都会被第三方交易监控工具监控到，自动触发提醒\n2/需提供完整的证明文件，核心是资金属于你，地址属于你。\n3/FTX目前非常注重合规 https://t.co/Uw8wDHLgE5"
   },
@@ -3020,6 +3312,30 @@
     "text": "@rubywang 是啊，这个细思极恐，聊天跟真人一样，一不小心就掉坑里了"
   },
   {
+    "id": "2104221931096662276",
+    "date": "2026-09-27 14:49",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "会议钓鱼防骗与Mac安全警示",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 376,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2104221931096662276",
+    "text": "是啊，我写过几次了\n\n这类套路我见过不少。很多黑客借着会议名义实施电脑钓鱼。我自己去年就踩过这个坑，当时吓得一身冷汗，手段一模一样：假借开会，诱导下载软件。我在X上看到不少人都中招。之前windows容易，mac难，现在是mac也已经攻破了。 我记得去年当晚 LSP 老师就是被同种方式盗走钱包资产，损失 100 万美金。"
+  },
+  {
     "id": "1726805692596867438",
     "date": "2023-11-21 03:32",
     "volumeId": "vol-5",
@@ -3063,7 +3379,9 @@
     "retweetCount": 5,
     "replyCount": 41,
     "viewCount": 26039,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G7OWbIgbcAAZ2kH.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1996106395230633988",
     "text": "4.5 亿美元可是一大笔钱啊，在有钱的孙哥估计也肉疼。假如用于救助贫穷国家每人 2000 美元的标准，这笔钱足以救助整整 22.5 万人。\n\n之前只是零星知道一点轮廓，这次完整看完吴说的专访，才真正意识到这已经不是一起普通的资金纠纷，而是一场关于稳定币托管制度的系统性塌陷。\n\n核心事件其实并不复杂，但冲击极大，TUSD 约 4.56 亿美元的法币储备金，在“信托托管”名义下，被香港托管机构FDT及其关联方在未经授权的情况下转移，随后被分流、造假，并被刻意掩盖真实用途。\n\n理论上，TUSD 是一个 1:1 美元储备、可随时赎回、由合规托管机构管理的标准稳定币模型，但现实却是，本应作为最后安全垫的储备金，并未进入合规的开曼受监管基金 Aria Fund，而是通过一系列骚操作被直接导入迪拜的私人控制实体 Aria DMCC。这些原本属于用户的赎回资金，被包装成“关联贷款”“基金投资”，通过伪造文件隐藏真实资金流向，最终变成了高风险、不可立即变现、且不受监管的私人资产。为了不让 TUSD 当场崩盘、引发用户恐慌，孙哥拿自己的钱，先行把这 4.56 亿美元的黑洞补上。\n\n全文信息量极大，为了更直观理解，我还丢进 Gemini Pro 画了一张流程图。涉及的关键机构包括：稳定币发行方 Techteryx（TUSD）、托管机构 First Digital Trust（香港）、资金接收方 Aria DMCC（迪拜私人实体），司法辖区则横跨香港与迪拜。\n\n从结构上看，整个案件的四个核心问题：欺诈手法、系统漏洞、司法博弈与资金去向。\n\n1、表里不一的资金流向，迪拜法院已明确认定，被挪用的资产并未进入合规的 Aria Fund，而是被转入犯罪团伙控制的私人实体 Aria DMCC，相关转移行为同时违反投资协议、托管协议与授权指令，账面是“基金投资”，真实却是“私人挪用”。\n\n2、隐秘的回扣链条，调查已确认涉及高达 1400 万美元的利益回扣，并被法院采信为核心犯罪动机证据。一个决定案件“定性”的关键问题是为何要绕过合规基金，而刻意转入私人公司？答案实际上只有一个——为了让回扣与私下分赃能够低成本、低风险地流动。\n\n3、孙哥提出了一个极具行业警示意义的观点：外界长期严重高估了香港信托账户的安全性。用户资金一旦进入信托账户，在法律上信托公司即成为资产的名义持有人，一旦存在主观恶意或风控失效，理论上可不经客户再次确认直接划转资金，这正是近 5 亿美元储备金能够在单点操作中被转走的制度性根源。\n\n4、资金追回现状方面，目前第一层账户已被冻结，但资金已被分流至第2、第3层外围账户，正依托全球冻结令逐层追踪回收。由于涉案资产几乎全部为法币，从司法视角看这是时间问题，而不是概率问题。作为 TUSD 救助资金的出资人，孙哥也已低调参与了 3 月 17 日的聆讯，希望了解案件及资产冻结令申请的最新进展，并实地出席了迪拜聆讯。\n\n更重要的是，迪拜法院已在冻结令判词中明确采信“欺诈行为”与“回扣链条”，这相当于在司法层面对整起事件的犯罪性质给出了关键定性。这也就是说这场危机的影响早已超出 TUSD 本身，而是彻底击穿了市场对稳定币托管安全和信托账户天然安全的认知。\n\n针对这件事，还是希望有个好结果，看看后续如何解决的"
   },
@@ -3087,9 +3405,37 @@
     "retweetCount": 6,
     "replyCount": 17,
     "viewCount": 18617,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gs1nLeyakAECx1N.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1931313311087534554",
     "text": "100%赔付\n\n24小时内重启LP池\n\nCetus 正在全力重建，坚决重振信心\n\n昨晚，我作为社区代表，受邀参加了由 @TechFlowPost 发起、@CetusProtocol 团队参与的首次中文 AMA。\n\n在这场持续100分钟的深度交流中，面对众多嘉宾的问题，@henrybuild 代表团队坦诚且系统地回应了多个关键问题：\n\n事件怎么发生？\n资金缺口怎么补？\n用户资产如何赔？\n安全怎么加强？\n治理往哪走？·············\n\n全场 AMA，一个词贯穿始终：“道歉”。\n\n从“对不起”到“我们错了”，从“我们承担”到“我们不会逃避”，团队的态度可以说是真挚的、坦诚的、毫无回避的。\n\n简单来说，用一句话概括这场 AMA的态度就是：不回避、不甩锅、不摆烂的公开承诺。\n\n作为社区代表，我必须说，这种正面回应、积极认错的态度让我非常欣慰。但对我来说，真正关心的，从来都不是情绪表达得有多真挚，而是问题怎么解决···\n\n我在意的只有2个问题：\n\n👉怎么赔？拿什么赔？赔得起吗？赔完之后，还有没有未来？\n\n👉Cetus 是不是在为用户兜底，Sui 生态是不是还能站得住，这才是我更在意的答案。\n\n所以我提出的第一个问题就是：团队现在士气还好吗？有没有内部动摇的情况？这次事件之后，会不会考虑放弃、转型，还是继续扛下去？\n\n毕竟，在币圈，技术失误可以修，但信心垮塌就再也扶不起来。\n\nCetus给出非常肯定的答复：不跑路、不躺平，继续看好 Sui，也看好自己能挺过去。\n\n通过嘉宾的追问和 Henry 的回应，我逐渐能感受到，Cetus 已经在搭建一整套清晰、可执行的危机处理框架：\n\n正视问题 → 明确路径 → 制定方案 → 细化执行。\n\n其中最打动我的一句话是：\n\n“团队自持的所有代币、协议收入、现金储备，我们都会拿出来补偿用户。我们会把能赔的全赔出去，把用户放在第一位。”\n\n所以我特别梳理了下面这些核心内容，供大家参考：\n\n📍赔付安排五点总结🌱\n\n1️⃣：赔付比例：85%~95% 的资产可直接补偿\n•  第一阶段赔付覆盖绝大多数用户；\n•  因部分资金已被跨链转出，当前无法做到 100% 一次性赔清；\n•  无法一次性赔清的部分将通过追缴、协议收入、持续运营等方式，逐步 100% 补足；\n\n2️⃣：赔付对象与计算方式：\n•  所有事发前参与 LP 的用户；\n•  不分地址身份、地域或参与渠道，统一赔付标准；\n•  所有赔付金额将按事发时 TVL 快照比例进行计算（好像是这样的，我的理解）。\n\n3️⃣：赔付方式：多资产混合发放\n•  SUI/USDC/USDT + CETUS 混合赔付；\n•  CETUS全来自团队100%自持份额，包括未来未解锁部分；\n•  部分赔付资产可能设有锁仓或分期释放机制（细节没讲）；\n•  优先赔付资产清晰的用户部分，初期赔付将覆盖大多数用户，其余将按节奏逐步执行；\n•  所有赔付不增发新币、不引入通胀资产；\n•  项目方预计将搭配运营策略如协议重启同步推进赔付进度；\n\n4️⃣、 赔付资金来源：：团队100%代币及贷款\n•  团队持有的 100% $CETUS 代币（含未来未解锁部分），全部用于赔偿；\n•  运营现金储备：未公开具体金额；\n•  协议未来收入：历史月均约 $1.5M（年化 $18M）；\n•  Sui 基金会的贷款支持（没说，估算约 $3000 万），但需偿还。\n\n5️⃣、赔付的影响：\n•  xCETUS 用户保留基本权益，但在债务清偿前，利息将极度有限；\n•  由于赔付中包含 CETUS，短期内存在一定代币抛压风险；\n•  项目方将通过收入调节、协议回购减缓市场冲击；\n•  治理机制将重构，暂不新增 CETUS 激励。\n\n💬我的观察与判断\n\n说实话，Cetus 面对的根本不是“要不要赔、赔不赔得起”的问题，而是明知道代价巨大，也必须咬牙赔下去。这不是选项，是生死线。如果这一步不扛下来，后面也没资格谈未来。\n\n团队已经把能拿的都拿出来了：100% 的自持代币、全部协议收入、现金储备，甚至还有来自 Sui 基金会的贷款支持。团队毫不犹豫地把所有能动用的资源都砸下去，这不仅是一次资金止损，更像是一次「信任赎回」。\n\n因为他们心里清楚，如果 Cetus 崩了，Sui 整个 DeFi 飞轮就要停滞，Sui 的 DeFi 很可能就得重头再来。\n\n但也正因为这种“赔到底、扛到底”的态度，让我开始重新审视：支持一个项目，不是因为它完美，而是因为它敢于负责，是它在最难的时候选择承担，没有逃避，也没有甩锅、也没有摆烂。它值得再被信一次。\n\n当然，我并不盲目乐观。\n\nCETUS 会面临抛压，xCETUS 收益会大减并边缘化，TVL 短期内肯定波动，治理机制还得重新搭建。\n\n但关键是，它还在，还活着，还在努力还债，试图修复。这很重要很重要。\n\n而且其实细心的人可以发现，现在的 Cetus，其实早就不是一个单纯的 DEX 了，更像是Sui 生态上不可或缺的“系统级基建协议”。熟悉我的人都知道我常用词「基建协议」的重要性。\n\n在 Sui 整个 DeFi 架构里，它的位置真的很关键：\n\n→出事前，Cetus 占了 Sui 生态的头部协议，占据80% 的交易量；\n→是绝大多数协议默认对接的流动性入口；\n→是 LP 做市的主战场。\n\n所以你说它“大而不能倒”，其实一点都不夸张。换句话说，Cetus 倒，Sui 的 DeFi 就断层，这不是观点，是结构性事实。\n\n在我看来，从Sui基金会出手一系列操作就能看出，其实也释放了三个信号：\n\n1、核心基建不能倒，这是生态底线。\n\n2、Cetus 已默认为“生态扶持优先对象”。既然兜了底，那后面资源、流量、生态合作项目，都会更偏向 Cetus。\n\n3、Sui 乘势构建“有信用兜底能力”的公链形象，一旦出问题，它愿意出面，也有能力出面。抛开去中心化这个话题不谈，这对于机构、开发者，是一个很强的加分项。\n\nCetus 能不能走的更远，我不知道，但我知道，愿意负责、愿意赔钱、愿意硬扛的人，在 Web3 里不多了。\n\n真心希望一切能快点修复、资金能追回。"
+  },
+  {
+    "id": "2106757426309714385",
+    "date": "2026-10-04 14:44",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 86,
+    "dryScore": 86,
+    "shortNote": "曝光Opinion Labs黑心套路",
+    "favoriteCount": 116,
+    "retweetCount": 7,
+    "replyCount": 63,
+    "viewCount": 484942,
+    "local_images": [
+      "images/pbs_HTy0siia0AAA0re.jpg"
+    ],
+    "tweetUrl": "https://x.com/KuiGas/status/2106757426309714385",
+    "text": "惊叹 ❗\n\n惊闻Opinion @opinionlabsxyz  取消了所有批评项目不作为的KOL投资分配。\n\n我去看了下，确认属实！\n\n啥意思呢，就是投资了Opinion的kol并且批评了他不作为，项目方把你拉黑了，你的投资款没了，代币也没了，官方不交流不回复。\n\n其实早rug了，只是还偷偷的盯着X，而投资的很多人包括kol碍于面子敢怒不敢言，项目方估计也认为自己上线了币安，软rug得了，早期参与撸毛的都亏麻了，之前扒项目方数据，tge前至少收了至少3000万，上了币安之后一顿砸盘， $OPN 较开盘价已跌近90%。\n\n而很多人以为kol赚麻了，其实但凡投了的kol，开盘没卖的都亏钱，陷入漫长的回本路！我猜他的底气大概率源自 $OPN 已经上线了币安，官方不怕你维权。但是 @binancezh @yzilabs 能不能做做投后管理！\n\n刚刚看到jason @jason_chen998 说这项目是狗操的畜生，其实，我觉得大可不必，畜生是没有良知的～！\n\n还是@PhyrexNi倪大说的好：\n\n维权，维个jb，小肚鸡肠的人鸡鸡本来就小\n\n@ForrestOLAB @ForrestOLAB"
   },
   {
     "id": "1862004261535846780",
@@ -3111,7 +3457,9 @@
     "retweetCount": 7,
     "replyCount": 42,
     "viewCount": 44391,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gdcq_0QaYAAZIFP.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1862004261535846780",
     "text": "scroll的设计与团队运营确实问题大了去，规则设计简直无法直视，满足了部分用户却失去了整个江湖，部分用户也不会替他发声，有无奈也有必然，我觉得3年内应该是不可能能逆转颓势。失去了口碑,失去了民心，失去了他原本可以拥有的席位，现如今，独自在风中凌乱，苦的是撸sir，还有部分无以言表的VC，有苦说不出，一杯酒🥃干了吧，哽咽的话就不说了，过去的就让他过去"
   },
@@ -3303,7 +3651,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FiRDqA-aMAE_sZz.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1595474690872856576",
     "text": "@getmilk 币安在2020年中，上线了《BNB反黑洞计划》，冲错地址，如果损失超过1000刀，可以去申请。\n不过我建议，都亏完了，币安可以稍微降低降低门槛，造福亏友 https://t.co/9nQM90uPby"
   },
@@ -3354,6 +3704,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/1962137694731145538",
     "text": "此处应该@baby_fisherman @xinshudong @dntse \n\n1、Babylon 的失败，不是失败本身最可怕，而是缺乏一次真正的道歉。失败可以被理解，但逃避责任无法被原谅。15万用户都被埋了，官方好像至今为止没有一次像样的说明！\n\n2、大家投入了时间、金钱、信任，结果最后没有一句负责任的交代，真正的生态成长，建立在信任与负责之上，而不是一地鸡毛。\n\n3、babylon原本是有希望引领一个时代的项目，无数btcfi项目寄予厚望,最终留下的却不是创新的火种，而是沉默与失望。\n\n4、我喝酒了，我怕谁说多了，亏友们补充….."
+  },
+  {
+    "id": "2116010991381303777",
+    "date": "2026-10-30 03:35",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 84,
+    "dryScore": 84,
+    "shortNote": "黑客事件与行业安全反思",
+    "favoriteCount": 27,
+    "retweetCount": 0,
+    "replyCount": 9,
+    "viewCount": 9048,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2116010991381303777",
+    "text": "币安已经宣布承担所有损失\n\n安全问题没有赢家，这笔钱有点多，好在币安的完全可以应对。\n\n黑客把大部分山寨都卖了换成了ETH，那这些山寨还会要被买回来的吧。\n\n好奇的是为什么都选择10月动手，bitget才刚经历被盗，这次在币安，难道是为了1024这个程序员日子吗？"
   },
   {
     "id": "1838865027069366563",
@@ -3716,6 +4090,30 @@
     "text": "@thecryptoskanda 给了护照看一下，到里面还需要办会员卡，会员卡需要护照，需要人脸拍照，需要提供住址。会员卡有根据交易量给积分，积分可以换一些福利。每次换桌都要刷会员卡，会员卡就相当于kyc。 借了朋友的卡，连赢五把，大姐一看会员卡发现我是女巫 ，把我ban了"
   },
   {
+    "id": "2106023903919542740",
+    "date": "2026-10-02 14:10",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "Cosmos生态空投缩水与钱包导入",
+    "favoriteCount": 17,
+    "retweetCount": 0,
+    "replyCount": 15,
+    "viewCount": 12215,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2106023903919542740",
+    "text": "这个gno 可以看到了。可惜啊，傻逼项目方啊，不值钱了，可以用用keplr的钱包助记词导入到Adena这个钱包。。。\n\n想当年，刚开始cosmos生态一个地址airdrop就几万美金的时代过去了。册那，拼音：Cena"
+  },
+  {
     "id": "1845361788570763654",
     "date": "2024-10-13 07:11",
     "volumeId": "vol-5",
@@ -3759,7 +4157,9 @@
     "retweetCount": 11,
     "replyCount": 17,
     "viewCount": 34691,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GBOkTVTa4AAlbz7.jpg"
+    ],
     "tweetUrl": "https://x.com/KuiGas/status/1734912004928971115",
     "text": "既然你这么说，那丰密给你 补一刀：\n协议产品的设计是自己设计的吧？是不是先要存款才能跨链及使用协议。\n你就直接说中文不是更好，为什么要特意提及：刷空投人士对协议的滥用！虽然我不太用你们，但这次词汇貌似以及肯定对刷空投的人不友好！\n最后，不可能理解，你们也别努力了，白费功夫！谁还会用！"
   },
@@ -3803,10 +4203,10 @@
     "qualityScore": 75,
     "dryScore": 75,
     "shortNote": "币安上币项目吐槽与排行",
-    "favoriteCount": 82,
+    "favoriteCount": 85,
     "retweetCount": 0,
     "replyCount": 93,
-    "viewCount": 70078,
+    "viewCount": 75516,
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/2098419283814695265",
     "text": "26年所有上币安的项目里最恶心项目排行\n\n我觉得@opinionlabsxyz  代币 $OPN 是最无耻的\n要不接龙一下\n1、 $OPN"
@@ -3834,6 +4234,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/1699307924978532466",
     "text": "好吧，我就提醒一下下：\nstark上的很多应用（dex+借贷）貌似都会吞钱。\nswap的对应金额偶尔滑点能理解，存贷也会少鬼见愁。\n别问咋知道的：没有规律可循。"
+  },
+  {
+    "id": "2107063577500897452",
+    "date": "2026-10-05 11:01",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "Safe基金会治理争议",
+    "favoriteCount": 54,
+    "retweetCount": 3,
+    "replyCount": 19,
+    "viewCount": 22718,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2107063577500897452",
+    "text": "没想到再次看到 $Safe的消息是以这种方式\n\nsafe是一个多签钱包，21-23链上用户应该都很熟悉，当年这是一个融资1亿美金的大项目，行业基建，很多项目方也都在用，当年safe在我kuigas的资金流转过程也是一个重要的一鱼多吃项目标的。\n\n后来tge的时候safe代币要4年线性释放，大收益机会也就变的可有可无。\n\n现在发生了什么呢，\n大白话意思是Greenfield这个投资方从 2022 年起投了Safe，但是代币一枚没卖。现在整个项目市值也就一亿多美金，属于亏到神经麻痹的那种，\n\n这个时候他们发现Safe的业务数据没有跟上时代的发展，份额与相关数据掉的很惨，币价也这个吊样，于是他们私下要求基金会换人换懂事，但是没啥用，于是他们向瑞士基金监督局投诉，矛头直指safe基金会董事会，并公开了这封信。\n\n其实不复杂，就是早期投资人，并且还是长期投资人亏了个大的，指责项目方不作为。"
   },
   {
     "id": "2098459436318912978",
@@ -4189,8 +4613,8 @@
     "shortNote": "曝光劣质归零项目方与拉黑事件",
     "favoriteCount": 62,
     "retweetCount": 0,
-    "replyCount": 48,
-    "viewCount": 21480,
+    "replyCount": 52,
+    "viewCount": 21846,
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/2102433657898307917",
     "text": "我过去几年为数喷了为数不多的几个项目，至今还拉黑着我，但是在我喷的时候，其实他们各种渠道找我.....\n\n我刚刚在巴厘岛喝酒，不禁打开他们的b价，\n卧槽，要么归零，要么跌没了，一点骨气都没有。\n更无语的，拉黑还在持续中，册那，\n\n我想🤔是这些个项目方的小编被开除前忘记解除了，"
@@ -4532,6 +4956,30 @@
     "text": "@KiloEx_perp kiloex才TGE 3周就被黑了。"
   },
   {
+    "id": "2114717649267798316",
+    "date": "2026-10-26 13:55",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 958,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2114717649267798316",
+    "text": "@BTCdayu 还真有，我也碰到了，做各种牛逼的业务，认识谁谁谁"
+  },
+  {
     "id": "2022329012723593280",
     "date": "2026-02-13 15:16",
     "volumeId": "vol-5",
@@ -4580,6 +5028,30 @@
     "text": "@yumi_web3 我之前也差点这对每个损失惨重，主要是半夜或者忙到飞起的各种会议，特别注意⚠️"
   },
   {
+    "id": "2106979815740043325",
+    "date": "2026-10-05 05:28",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 521,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2106979815740043325",
+    "text": "@CryptoSociety42 @Joensmoon 踩踏式崩盘项目"
+  },
+  {
     "id": "1641949760503566342",
     "date": "2023-03-31 23:45",
     "volumeId": "vol-5",
@@ -4604,6 +5076,30 @@
     "text": "@zapper_fi 做的很好，但zapper与zerion的同质化越来越严重，是不是产品经理都在2家公司工作过。\n另外我想问：前年zapper让大家拼命卷的2季NFT一点价值没有，设计这个项目的负责人还在吗？麻烦你们开除一下"
   },
   {
+    "id": "2106773504700084520",
+    "date": "2026-10-04 15:48",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 678,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2106773504700084520",
+    "text": "@Joensmoon 啊，亏不少，为项目方添砖加瓦了"
+  },
+  {
     "id": "1827767299786588579",
     "date": "2024-08-25 17:57",
     "volumeId": "vol-5",
@@ -4626,6 +5122,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/1827767299786588579",
     "text": "@poyincom @AlpacaFinance 是合约里，很多人估计都忘了。"
+  },
+  {
+    "id": "2106760371797475782",
+    "date": "2026-10-04 14:56",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1143,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2106760371797475782",
+    "text": "@qinbafrank @jason_chen998 @PhyrexNi 但凡批评的，都被取消了"
   },
   {
     "id": "1461946784360640513",
@@ -4674,6 +5194,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/KuiGas/status/1609418375129886720",
     "text": "@sunlc_crypto 老孙悬赏捉拿窃贼项目\nRug的风气在web3务必遏制"
+  },
+  {
+    "id": "2103322109229600890",
+    "date": "2026-09-25 03:14",
+    "volumeId": "vol-5",
+    "volumeName": "链上安全、硬件钱包与避坑曝光",
+    "domainId": "05_security_and_anti_scam",
+    "domainName": "链上安全、硬件钱包与避坑曝光",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "黑心协议曝光、假盘与防骗预警",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 345,
+    "local_images": [],
+    "tweetUrl": "https://x.com/KuiGas/status/2103322109229600890",
+    "text": "@cathy_que @thecryptoskanda @bitget 这种很常见的，被冒充，被安装软件，"
   },
   {
     "id": "1904894460103975178",

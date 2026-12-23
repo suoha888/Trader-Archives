@@ -18,7 +18,7 @@
     "favoriteCount": 688,
     "retweetCount": 47,
     "replyCount": 73,
-    "viewCount": 115802,
+    "viewCount": 127240,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2102616973683147136",
     "text": "我以前觉得，搞量化你能打的Jane Street，能打的过Jump吗？\n\nA股你打的过梁文峰吗？\n\n后面我发现，有非常多的长尾市场，他们没发掘，由于市场容量的问题，他们不做。但是对于绝大部分人是可以做的。\n\n也许Jane Street评估一个套利空间一年要有几个M甚至10M+的利润，但是对于我们来说，500K一年都是非常肥美了。\n\n水浅者，大鱼不游.\n\n古人已经告诉我们了。"
@@ -96,6 +96,30 @@
     "text": "@wilsonng2019 @HyperliquidX 哥们，hype背后顶级高频量化，项目成功原因就是在于他们自己做的mm不用给钱别人赚。"
   },
   {
+    "id": "2133604181382705396",
+    "date": "2026-12-17 16:44",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-04",
+    "topicCode": "2.1",
+    "topicTitle": "长尾市场容量优势：避开巨头卷死区",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "量化规模见顶与主观交易",
+    "favoriteCount": 356,
+    "retweetCount": 38,
+    "replyCount": 45,
+    "viewCount": 78407,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2133604181382705396",
+    "text": "量化这玩意，国内连梁文鋒的幻方今年都大回撤，做Deepseek很大一个程度，量化规模到天花板了，而且策略同质化，因子衰减了。\n\n公开的，非公开业内常用的因子基本在现在都是非常拥挤的。\n\n在AI发达的时期，反而做量化更难了。\n\n为什么？\n\nAi的发达让所有人产生的一个幻觉是：一套量化系统降低了门槛，你拿个20$订阅的Claude都能搓一套出来。\n\n但是头部量化公司万卡起步，一堆数学和计算机博士，全是名校最聪明的人。咋打啊？\n\n挖掘出有效因子太难了，即使挖掘到，可能没等你跑出复利来，就被大公司发现了，做成因子拥挤了。\n\nTony老师说的对。\n\n只有主观才能赢，因为主观是反人性的。"
+  },
+  {
     "id": "1967852192687353877",
     "date": "2025-09-16 07:24",
     "volumeId": "vol-2",
@@ -139,7 +163,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 430,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F4wi5R5akAAjr9y.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1696770005990527475",
     "text": "@hyx763 哦，对了1毫秒是0.001秒，然后1400万美金只是为了提升0.00007秒，但是没错你的0.01秒只能射精了。 https://t.co/X32UTtyUdC"
   },
@@ -331,7 +357,9 @@
     "retweetCount": 2,
     "replyCount": 5,
     "viewCount": 8707,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F_zZ5ctbEAAwEHo.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1728496800636785004",
     "text": "TeleportDAO今天被黑客攻击，TeleBTC池子被掏空了。因为之前叫群友刷过跨链桥，然后被攻击之后，评估了下损失，大概就小几十万U吧，然后项目方在Coinlist刚发了活动，然后种子轮融了250万$.综合评估，可以抄！\n\n在3000的价格钱包刚好有Matic就买了300个Matic，然后又提了2000u，只在TeleBTC  价格7000U的价格又入手了2000U。然后全部在28000U左右的价格的时候卖出，获利7000U了解。\n\n但是，狗群友一路买，有个群友直接买成No.1 Hodl了，非要等开跨链桥。其他群友3-7X全部在3w左右撤退。\n\n只能说，每次被攻击，有些人看到的是区块链真危险，而有些人看到的机会。\n\n关注我的人应该知道，我非常喜欢这种刀口舔血的抄底跨链桥，到USDC脱锚，只能说，别人恐惧我贪婪，别人贪婪我恐惧。"
   },
@@ -354,7 +382,7 @@
     "favoriteCount": 230,
     "retweetCount": 44,
     "replyCount": 20,
-    "viewCount": 67142,
+    "viewCount": 67199,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1980302781861986627",
     "text": "海外套利和Farm里算Top级别的CBB写的不错的文章，差价套利一直是我想进入的市场，但是苦于手上缺乏天才😥\n\nCBB之前在Blur上也是非常优秀，他的借贷Bot是市场最强的。虽然被国人的勤奋加手松经常砸到破防🤬\n\n虽然一般人很难有CBB这样强的套利策略研究+执行力+资金实力击垮对手。\n\n但是，手动也不是不可以逆天改命，我就认识不少。"
@@ -427,7 +455,9 @@
     "retweetCount": 1,
     "replyCount": 29,
     "viewCount": 14161,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKQZN83aUAAH2w1.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2063803753330033056",
     "text": "Bybit也出了认购Spcx的股票了。目前是按135的价格认购。\n\n不过目前是最高上浮20%，也就是162的价格。超过可以选择不认购。不过不一定上浮20%，具体目前最终认购价格还不好说。SPCX是固定认购价格模式。最终认购价格不一定上浮。不过在Bybit认购应该是和市场认购价格一致的。\n\n目前盘前合约普遍是170+。\n\n完成KYC的VIP用户就可以参与了。还是有些利润的，毕竟这么大个公司拿点券商认购的价格的额度分给用户也问题不大。\n\n传送门：\nhttps://t.co/zyqvnI9UPj\n@benbybit"
   },
@@ -478,6 +508,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2094343596279537874",
     "text": "国内聪明钱是真挺他妈多的。\n\n周末 Microduck 刚火，芯片用的芯原微，周一直接高开 8 个多点，然后被量化狠狠封死🤡\n\n700 多亿市值因为一只鸭子封涨停，而我买了 RB 的 Microduck 才赚一点。"
+  },
+  {
+    "id": "2104644052914438563",
+    "date": "2026-09-28 18:46",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-04",
+    "topicCode": "2.1",
+    "topicTitle": "长尾市场容量优势：避开巨头卷死区",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1810,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2104644052914438563",
+    "text": "@akitabtc 可以理解低中频的机会更多。最近的一些观察。"
   },
   {
     "id": "1934858495247175957",
@@ -618,7 +672,7 @@
     "favoriteCount": 270,
     "retweetCount": 24,
     "replyCount": 81,
-    "viewCount": 90912,
+    "viewCount": 91019,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1874768165466759219",
     "text": "BN,OKX包括Bybit在WEB2投入海量钱，海量的人，返佣，拉人头。才铸就了他们的流动性。\n\n尤其是币安，散户是最多的，为什么币安牛呢？\n\n因为散户多，是的，散户多才是最牛的。\n\n散户多，大户才愿意来，顶级MM才愿意来。\n\n本来我也没有这个观念，直到深谙DEX和CEX的一位资深投资人给我聊了这个观点。\n\n所以，25B的Hype，只有几万用户，我凭什么认为他可以去100B或者更高？\n\n凭什么认为他的山寨流动性可以做起来？我觉得很难做起来。毕竟，其他几家CEX的用户数，公关市场费用是Hype的千倍，活跃用户数是百倍以上。\n\n高控盘筹码的游戏，Hype是可以很贵。\n\n可是我买来博什么未来呢？指望一个几万用户的平台超越甚至赶超几亿用户的币安？\n\n那也才四倍，BNB才100B。\n\n重视赔率思维的我，不会参与这场游戏。"
@@ -690,7 +744,7 @@
     "favoriteCount": 893,
     "retweetCount": 51,
     "replyCount": 156,
-    "viewCount": 321795,
+    "viewCount": 322158,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1929480908643631434",
     "text": "泡泡玛特的有个Labubu盲盒隐藏款，我听我女朋友和我说，概率是800分之一，她抽了很多次没有抽到。\n那我就好奇，隐藏款是多少钱呢？\n\n隐藏款2000块，盲盒本身99元。\n\n也就是你800分之一概率换来的东西价值20倍赔率。\n\n这EV负到姥姥家里去了。\n\n所以官方手下的黄牛，只要拉盘隐藏款，就能让那么多不懂EV的小女孩乖乖掏出零花钱。\n\n太可恶了！！！\n\n然而，我说你直接买一个不好吗？她说抽出来的成就感，没办法比的。\n\n是的，我还记得，有次我帮她拆了一个盲盒隐藏款，她跳起来开心的拍视频像小孩。那是她第一次拆到隐藏款。\n\n也许她们不懂赔率，懂的只是成就感和快乐，也是幸福的。\n\n我们职业交易员，事事都计算赔率，凡事都权衡利弊，谁更幸福呢？\n\n最后，那个隐藏款盲盒和女孩都远去了，算作回忆。"
@@ -907,7 +961,9 @@
     "retweetCount": 2,
     "replyCount": 5,
     "viewCount": 6718,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F8yTFgTasAAPBwO.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1714907698653958472",
     "text": "What is the difference between TOMO and Friend Tech’s Bonging Curve?\n\nLet’s start with the conclusion. When holdings grow, the price of FT will grow faster than TOMO. That is, as n grows, the price growth of FT will be steeper than that of TOMO.\n\nCalculation formula\nFriend Tech\nbuying price of ETH = n ^ 2 /16000\nTOMO\nbuying price of ETH = n ^ 2 /39432\n\nFor example:\nWhen 100 supply\nFT is: 0.6 TOMO is: 0.24\nWhen 200 supply\nFT is: 2.4 TOMO is: 1\n\nFor investors, price changes in FT have a greater impact on the volatility of their investment portfolios. If they expect n to grow significantly, then FT may offer higher returns, but comes with higher risk.\nIn contrast, TOMO's price changes are relatively smooth and may be more suitable for investors looking for stable returns.\n\nWhen both projects have a 10% handling fee, TOMO is less suitable for speculation and more suitable for long-term buying and holding. Moreover, when the price rises, TOMO can reduce price fluctuations in the face of selling of 5-10 KEY at the same price. Under the same circumstances, the fluctuation of FT is much larger.\n\nLet’s take Fp of 2 ETH as an example.\nFriend Tech requires a net buy of 120 ETH.\nTOMO requires a net purchase of 188 ETH.\nIf the TVL of both parties is similar in the future, in terms of the head KEY, TOMO's head FP will be slightly lower than FT, but the fluctuation of the holder will be smaller.\n\nSummary: FT’s price fluctuates more and is more suitable for frequent trading. TOMO's price fluctuates less and is more suitable for long-term holding.\n\nLast：Finally: calculated tables and graphs\n\nhttps://t.co/oGgz0tD8Bw"
   },
@@ -1242,7 +1298,7 @@
     "favoriteCount": 54,
     "retweetCount": 1,
     "replyCount": 66,
-    "viewCount": 20556,
+    "viewCount": 21612,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2101634317067890937",
     "text": "我发现，以前用过非常多大便一样的WEB3项目，经常会卡成麻花一样。\n\n换做现在，找个高中生写，都不会比以前的Shit项目差。\n\n写个Fork UniV3的项目，感觉现在一个人一周都够了。\n\n回想以前用过那么多屎一样的SWAP。\n\n现在随便丢给Fable或者Astra进行下UI流畅度和内核优化，都不会卡成麻花了。\n\n所以现在没有什么Defi项目了，因为现在高中生都能搓个仿UNI V3了。"
@@ -1318,6 +1374,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2005929686677770407",
     "text": "我有一个原则是，不会相信一个骗子第二次。\n\nLighter就是一个典型，当他开始欺骗社区和用户的时候。\n\n你指望这种道德的人是什么好人呢？\n\n也许会涨，也许会跌。\n\n但是不重要，不和骗子打交道是我的风控和底线。"
+  },
+  {
+    "id": "2117080871933296977",
+    "date": "2026-11-02 02:26",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-05",
+    "topicCode": "2.2",
+    "topicTitle": "正期望值 EV、赔率计算与反收割",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "骗子比小偷更可怕",
+    "favoriteCount": 74,
+    "retweetCount": 6,
+    "replyCount": 16,
+    "viewCount": 35575,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2117080871933296977",
+    "text": "朝鲜黑客再厉害，其实也没啥用。整个区块链被盗也就100多亿刀。\n\n看似对于币圈很沉重，很大。\n\n放到国际互联网，AI行业吹起来的泡沫和浪潮，就一根毛都不如了。毕竟，在硅谷Whoop这种卖个手环贩卖下焦虑都能市值百亿了。\n\n南韩的LUNA市值巅峰加UST市值，足够币圈被盗个三四次了。\n\n足以证明，骗子比小偷更可怕。\n\n创造比毁灭更有价值。"
   },
   {
     "id": "1981669742479089689",
@@ -1464,6 +1544,30 @@
     "text": "@MetaHunter168 发牌没中不知道怎么打，Raise出去把问题交给别人."
   },
   {
+    "id": "2104595305664811346",
+    "date": "2026-09-28 15:33",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-05",
+    "topicCode": "2.2",
+    "topicTitle": "正期望值 EV、赔率计算与反收割",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 490,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2104595305664811346",
+    "text": "@BTCGM1911 玩具厂，这玩意没一点盈亏比。"
+  },
+  {
     "id": "1629389958346862593",
     "date": "2023-02-25 07:56",
     "volumeId": "vol-2",
@@ -1603,7 +1707,10 @@
     "retweetCount": 3,
     "replyCount": 90,
     "viewCount": 65669,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HJklLq6aUAA-G34.jpg",
+      "images/pbs_HJklMo9acAA4hIv.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2060719287023652954",
     "text": "单场1000万刀豪赌阿森纳的巨头出现了。\n\n今晚阿森纳大决战巴黎圣日耳曼。去PolyMarket下了10K的阿森纳Win的Shares。\n\n结果意外发现个超级大赌怪。\n\n这个Lovelystuff在阿森纳冠军这里直接下了220万押冠军，如果赢了它会赢500万刀。\n\n而在PSG和阿森纳正赛的比分上，压了400万刀NO，也就是判断正赛90分钟，PS平或者负给阿森纳。\n\n如果PSG在90分钟内输给阿森纳，这个哥们，将赢取1000万刀的奖金。堪称我见过历史上最大的豪赌之一。\n\n为什么他会这么猛呢？原来他之前在联赛上，押阿森纳赢了400万刀的Shares。52胜率买的，净利润大概是200万刀的样子。路径依赖了属于是狂热Rich粉丝了。\n\n好吧，虽然我在阿森纳联赛上，赢了10万刀的Shares。\n\n但是，这种欧冠决赛确实太难判断了，联赛有趋势性，伤病，球队赛程，状态这些可以做一个评测。\n\n但是决赛这种势均力敌的比赛，太吃临场状态和发挥了，买个10K Shares娱乐下问题不大，支持下娜娜。\n\n娜娜太难了，天天被你们娜咋了，娜又如何嘲讽。\n\n我们阿森纳是不可战胜的！"
   },
@@ -1651,7 +1758,9 @@
     "retweetCount": 0,
     "replyCount": 9,
     "viewCount": 19828,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HBq1QSZbgAIrAlK.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2025130280961692027",
     "text": "来了，$Robo 机器人第一代币来了。在Opinion 押注了点单边看好Robo市值的选项，目前感觉赔率还可以。\n\n我是觉得Openmind作为机器人最强概念，肯定作为独立赛道走一波的。\n\n按IDO的400M估值，在预测市场投注显然更好赔率，当然流动性很一般，只能小玩。 https://t.co/ZZuZ1guHCf"
   },
@@ -1675,7 +1784,9 @@
     "retweetCount": 0,
     "replyCount": 5,
     "viewCount": 6907,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HG_gze7aMAA1SPf.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2049103924402286968",
     "text": "我问Grok说这是假消息。东方财富的新闻源是哪呢？\n\n不过我觉得阿联酋退出欧派克，毫无疑问是要增产啊。\n\n直接要趁着油价高一年干两年的活，市场为啥会Long起来了？\n\n那么我决定空进去。 https://t.co/3iLglbPYJU"
   },
@@ -1723,7 +1834,9 @@
     "retweetCount": 0,
     "replyCount": 10,
     "viewCount": 11384,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKveAY3boAAtaCn.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2065988956576219554",
     "text": "瑞士不胜的彩票有点舒服的。\n\n巴西独赢早上起来看球下半场止损了亏 50%，太坑了，还好起得早看球了。😭\n\n不过瑞士不胜 5.5X 赔率是吃舒服了😀😀😀 https://t.co/K1yjnK1HTN"
   },
@@ -1843,7 +1956,9 @@
     "retweetCount": 0,
     "replyCount": 17,
     "viewCount": 12362,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GJkVYMZakAAJNgL.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1772471440383647841",
     "text": "枪17成功割到2WU。\n\n枪17说话: 言必庄家，做市商，机构，操盘。\n自己开个单子20X杠杆放几万保证金的穷逼+赌狗。😓😓😓\n\n咱就是说，崇拜机构做什么？龙王说过，他就是靠公开信息套利投资，而不是消息。从而做到几个A9吧。毕竟，对于神的路径是可以依赖的，除了Tony神，无法复制。 https://t.co/oRBnoI0ADs"
   },
@@ -1867,7 +1982,9 @@
     "retweetCount": 0,
     "replyCount": 18,
     "viewCount": 11924,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HGHMbeJbQAAVZUq.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2045141292859130184",
     "text": "玩预测平台还有一个风险，特指小平台，就是无法平仓。\n\n因为一旦这个平台流动性降下来之后，根本平仓不了，除非你愿意接受10%以上的差价去平仓，被机器人搬平。\n\n要么你在PM开对冲的单子，占用双倍资金，等几个月，尤其是一些体育赛事。\n\n不然，你无法平仓只能等结算。\n\n比如我在opinion之前快30万刀的仓位，现在都平仓不了。\n\n只能等结算。我的性格是赔率去到90会平掉50%以上的仓位，来降低风险敞口，因为90掉下70这种事常发生。尤其是阿森纳。\n\n在掉链子这回事上，阿森纳从来没掉过链子。\n\n我真的服了，明天阿森纳能赢曼城吗？？？\n\n最近是娜咋了？？？？"
   },
@@ -2130,10 +2247,36 @@
     "favoriteCount": 99,
     "retweetCount": 4,
     "replyCount": 21,
-    "viewCount": 52265,
+    "viewCount": 53705,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2101733181041119713",
     "text": "才发现居然有人他妈的会用20X杠杆去开3X半导体 SOXL。\n\n区间只放3%的区间内。\n\n我懒得算数了。\n\n整股SOXX 大概波动1%这个网格应该就爆炸了。\n\n毕竟还有维持保证金率在那。"
+  },
+  {
+    "id": "2128458233849479421",
+    "date": "2026-12-03 11:56",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-05",
+    "topicCode": "2.2",
+    "topicTitle": "正期望值 EV、赔率计算与反收割",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 51,
+    "retweetCount": 0,
+    "replyCount": 21,
+    "viewCount": 30253,
+    "local_images": [
+      "images/pbs_HYnNewZbsAAram9.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2128458233849479421",
+    "text": "我其实挺他妈好奇的，Rsa 加密算法破解，如果是 用数学方式破解人类已有的加密手段，和量子计算有啥关系啊？\n\n量子计算本质不就是穷举简单运算吗？不懂，但是买入了 QNT。\n\n结果发现他妈的买错了这个。\n\n这踏马是个币圈的币，不是量子计算公司 $QNT https://t.co/xW002J3Tl1"
   },
   {
     "id": "1911720591666892879",
@@ -2184,6 +2327,30 @@
     "text": "有望见到阿森纳终于要夺冠了，目前多赛一轮领先九分，还剩下7轮。\n\n巴萨目前领先皇马4分，但是赛程相对更有利，还剩10轮，但是世纪大战是巴萨主场。巴萨主场对皇马历史数据是全面占优的。\n\n我发现大部分玩预测市场的。都难逃成为体育赛事的赌狗🤡🤡🤡\n\n这是人类基因决定的，谁年轻的时候不看科比和C罗呢，谁不为自己的球队胜利赌一瓶可乐呢。"
   },
   {
+    "id": "2112582743121174733",
+    "date": "2026-10-20 16:32",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-05",
+    "topicCode": "2.2",
+    "topicTitle": "正期望值 EV、赔率计算与反收割",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "",
+    "favoriteCount": 7,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 6096,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2112582743121174733",
+    "text": "okx这个财报大赢家，就猜猜吧。\n\n一个月的牛市结束了，闲着也是闲着，反正猜了不要钱。不过感觉还是不及预期回报率高。要发财就赌小概率。"
+  },
+  {
     "id": "2097717131551146464",
     "date": "2026-09-09 16:01",
     "volumeId": "vol-2",
@@ -2204,7 +2371,8 @@
     "replyCount": 21,
     "viewCount": 17891,
     "local_images": [
-      "images/2097717131551146464_0.jpg"
+      "images/2097717131551146464_0.jpg",
+      "images/pbs_HRyWEHmbsAAGhDP.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2097717131551146464",
     "text": "以前还学习点区块链技术，觉得技术学了总没错。\n\n现在来个新人小白都能搓个HFT出来。\n\n以前有技术代差的时候，找找朋友，花点钱，搞套东西出来能领先很多人。\n\n现在嘛，我的朋友，是个币圈的都在搓自己的Dashboard，监控。"
@@ -2234,6 +2402,30 @@
     "text": "@joeborden19 哦 我也有800分的，你一个800分消耗多少U"
   },
   {
+    "id": "2112164450908471331",
+    "date": "2026-10-19 12:50",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-05",
+    "topicCode": "2.2",
+    "topicTitle": "正期望值 EV、赔率计算与反收割",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 548,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2112164450908471331",
+    "text": "@punk2898 这不是纯赌方向吗 哥们。。"
+  },
+  {
     "id": "1686218933135986688",
     "date": "2023-08-01 03:34",
     "volumeId": "vol-2",
@@ -2253,7 +2445,9 @@
     "retweetCount": 51,
     "replyCount": 40,
     "viewCount": 181960,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F2alwjXaEAAMerk.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1686218933135986688",
     "text": "丧钟为谁而鸣？为什么CRV会归零？\n我根据Debank上Michwill(Curve创始人）的借贷做了一个表格，计算了下CRV的归零倒计时。\n\n根据各大平台的清算阈值和金额来看，在0.4左右，CRV将会迎来巨大清算，总量接近4.3亿的CRV，不过AAVE的清算阈值非常低，只有0.55，而其他三家平台0.75的清算阈值估计要死绝了，到时候跌到0.4，三家平台清算踩踏出货，我说它归零请问谁有疑问？？？\n\nCurve的脑残粉说，Vyper编译器的问题应该去找V神，找编译器开发商。那么我请问我存钱在银行，保险柜被盗了，你说保险柜质量有问题，让我去找保险柜。这不是一种强盗逻辑？我想没有任何Degen愿意再去用Curve了，被盗过的协议不值得任何信任。\n\n目前价格在0.5左右，如果0.4大家送CRV一程，4.3亿Curve的总量，谁接的下来？"
   },
@@ -2300,7 +2494,7 @@
     "favoriteCount": 309,
     "retweetCount": 31,
     "replyCount": 51,
-    "viewCount": 95300,
+    "viewCount": 95440,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1926695488838906307",
     "text": "Hype做空的时刻还没到。但是快到了。\n\nHype现在回购多少，一天算5M，一年肯定1B不到，因为有熊市和周期存在。\n\n目前5M收入已经是巅峰时刻了。增长肯定有限了。\n\n还有二期空投释放和团队解锁。按FDV来算，37B的价格，哥们，全流通的话PE 接近40了，目前流通也PE13，不算贵。\n\nCEX的增长有大笔的营销经费，而DEX主要是吃一些合规的套利，比如美国用户，比如合约受限的国家地区用户。营销经费其实很低，用户数很少相对于CEX。\n\nHype有没有对手？有的，目前非常多DEX摩拳擦掌，其中最强当属Ethreal，还没开盘TVL 1B了。其次Lighter刚开放了存款限制到250K，目前还没有封印全开，TVL已经100M了。每日的VOL已经成为行业第二了。\n\n增长到天花板，而后有劲敌，还没有到做空时刻，但是我在等.\n\n虽然奶Hype的巨佬以及天外大能很多，但是我觉得，最好的做空标的，容量大，流动性好，逻辑最清晰的可能就是Hype。\n\n我对Perp DEX研究很多，越来越了解这个行业。Hype的用户里聪明钱含量非常多，跑的最快的也是他们。这场PRO对决会很有意思。"
@@ -2348,7 +2542,7 @@
     "favoriteCount": 561,
     "retweetCount": 25,
     "replyCount": 102,
-    "viewCount": 111753,
+    "viewCount": 112865,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2079208834586050768",
     "text": "天天觉得量化很厉害很神秘的，都是认知文化水平不是很高的。\n\n很明确的讲，好的量化机构都是很低调的，因为这是生存法则。\n\n你有见过幻方，九坤的人在外抛头露面吗？几百，几千万的收入对应的是非常严厉的合规保密。\n\n去年Perp dex farm收益回报比年化1000%多了去了，Lighter不是一堆回报比1000%的。\n\n每个领域最赚钱的，很多都很低调，因为透露策略是负Ev。\n\n链上pvp要高调，跟单流动性是正ev。\n\n所以，大部分声称自己量化多厉害的，基本可以鉴定为土狗。不说100%吧，至少99%。\n\n当年日印百万，三年策略跑到A10住在纽约中央公园的量化大神李新野你看他聊不聊量化？\n\n天天在和你聊人妻约会指南。\n\nPs：李新野清华姚班计算机，Jin老师吉林大学非计算机"
@@ -2373,7 +2567,9 @@
     "retweetCount": 13,
     "replyCount": 50,
     "viewCount": 48700,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GwIbbtbbwAA-kx_.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1946152036707529120",
     "text": "Hyperliquid的TVL最近一周增长了10亿，达到了恐怖的4.5B，每日交易额达到30B左右的水平。而币安的衍生品交易额是140B每天。进入前五的门槛是40B交易额。不过部分交易所的刷量剔除掉之后，感觉Hyperliquid已经进入前三了。\n\n而币安的衍生品交易额是140B每天。进入前五的门槛是40B交易额。不过部分交易所的刷量剔除掉之后，感觉Hyperliquid已经进入前三了。\n\n对于Perp Dex来说，TGE从来不是终点，而是增长飞轮的开始。\n\n整个区块链还有40B级别的产品可能性吗？\n\n公链？AI？几乎全部被证伪。创新很难，行业甚至于4B级别的产品目前新项目里都没有看见。全是VC流水盘和天亡级项目。\n\n有且仅有Perp DEX赛道，因为其他全部赛道已经证伪。\n\n我一直很信奉一个观点，如果这个赛道，我没押注到龙一，甚至错过了中期下注这个赛道的龙一。\n\n去高位接盘FOMO龙一？不存在，我只押注龙二，龙三。\n\n还没发币的龙二龙三是谁已经很明显的趋势了。\n\n这个牛市，除了BTC之外没有吃到什么ALPHA收益，操作也菜的扣脚，天天被质疑，反串黑。\n\n但是，无所谓，这个夏天结束。\n\n我向未来下的筹码，将揭开它的底牌。\n\nLet's fk go!!!\n\n@Lighter_xyz  @vnovakovski \n@Backpack @armaniferrante"
   },
@@ -2444,8 +2640,10 @@
     "favoriteCount": 203,
     "retweetCount": 10,
     "replyCount": 53,
-    "viewCount": 106239,
-    "local_images": [],
+    "viewCount": 106318,
+    "local_images": [
+      "images/pbs_G21DiB9aAAMg_h4.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1976310731076440231",
     "text": "从做CEX，做一家企业角度，OKX没有问题。Star也没有问题。\n\n币安在挑动市场热情上，做的更好，也更有财富效应。非常多人赚到大钱。\n\n同理，财富没有凭空产生，都是转移。有人赚1M肯定有人亏1M给他。\n\n你去看Perp Dex的Farm，你去问下他们，天天在烧钱换那狗屁积分，看着BSC上诸位印钞，能不心里有波动？有的，包有波动的。\n\n这无非是长期主义所必要的取舍了。\n\n在看Coinbase每年的资产托管收入都过亿刀了，这么稀烂个交易所都一年盈利25亿刀，市值破千亿。而OKX肯定是比Coinbase更好的交易所。\n\n而OKX选择合规和上市这条路，是把华尔街的韭菜割了拿钱回市场来。\n\n很残酷，OKX肯定做不了什么MEME，创始人在冲击上市的路上，戴着镣铐跳舞。\n\n我每个月在各类Perp Dex上烧掉十多万刀，每天醒来亏掉几千刀。有点像2023年那会，不断烧钱，但是没结果，看到不少人赚钱了，抑郁了。\n\n而2024年Q1的时候呢？我摘果子，没有播种的人抑郁了。\n\n这两天和朋友开玩笑，BSC上赚钱在Perp dex上赚钱花，也只是为了Q4结束的时候，创造那么一点让人震惊的成绩，Star和他的OKX也是一样。\n\n现在冲土狗高潮的哥们可能不太理解，但是空投Farm们的肯定理解我。几个月，甚至一年多的陪伴项目成长都是为了TGE的荣光。\n\n都是为了赚钱，只是方法，道路不同而已，但是终点都是一样的。\n\n2023年抑郁的时候，写在朋友圈给自己的一点鼓励，也希望和OKX的同志们追求上市道路上共勉一下.\n\n然后去Nasdaq秒了全宇宙。"
   },
@@ -2492,8 +2690,10 @@
     "favoriteCount": 61,
     "retweetCount": 2,
     "replyCount": 38,
-    "viewCount": 38783,
-    "local_images": [],
+    "viewCount": 38840,
+    "local_images": [
+      "images/pbs_HC8kkH6akAALZl-.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2030883074678952029",
     "text": "看到一些博主无脑在奶CRCL，说USDT有敞口黑箱，说USDT有隐含风险的。\n\n是的，全世界的交易所，机构都不知道USDT有敞口黑箱，却都在用USDT，就某些人聪明，知道USDT有黑箱敞口。\n\nUSDT 1830亿的Supply，80%用于国债收益都一年70亿+的利润了，这种级别的利润收入，资金托管都是贝莱德这样的TOP机构，黑箱和敞口怎么来的我不知道，还是藏在哪些聪明人的阴谋论里。\n\n至于USDC才724亿的Supply，利润大部分上供给Coinbase用来拉客户。而最近一次的长期稳定脱锚恰巧来自合规稳定的USDC，2023年脱到0.8，鄙人还抄底了。\n\n论安全，我觉得USD1是最安全的其实，总统家族背书，而且他们足够有钱，是的，特朗普家族足够有钱有声誉，整个家族的身价都超过10B了，而USD1总市值才4.5B.\n\n稳定币是个好生意，只要你能让足够多的人采用你，不管是货币基金还是国债，都有足够大的容量承载上千亿的资金。\n\n不需要那么多阴谋论和小道消息，稳定币这门生意暴利且持续性强。\n\n冷知识，全球GDP TOP 10国家的国债，收益居然还有超过14%的巴西，巴西在全球的GDP在10-11位，当然，对应的是货币的通胀，信用风险我认为是比较低的。"
   },
@@ -2613,7 +2813,9 @@
     "retweetCount": 0,
     "replyCount": 28,
     "viewCount": 9363,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HPf0x4pbEAAsHye.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2087407203296964984",
     "text": "USD1又又又又续期了，到9.4号了，又可以稳稳的吃多一个月利息了。\n\n目前除了交易的资金外，基本都换成USD1吃利息白嫖了。\n\n因为，除了RWA的合约，市场上没有太多可以玩的。至于MEME不需要很多钱就可以玩。\n\n目前市场上MEME的PVE标的是非常少的，所以盈亏比不是很高。\n\n还是稳健去构建自己的资产结构，固收加小比例资金博弈，交易，等更好的行情到来。"
   },
@@ -2661,7 +2863,9 @@
     "retweetCount": 0,
     "replyCount": 10,
     "viewCount": 16539,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HAtj0ajbwAAllzj.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2020821610777694304",
     "text": "看了下 @opinionlabsxyz  ，在交易历史里出了Realized PnL的功能统计了。OK，你可能觉得这有啥？\n\n实际上， PolyMarket都没有Realized PnL的统计。非常多的Perp Dex都没有Realized PnL的统计。\n\n绝大多数平台只会有Profit的统计，就是总盈利OR总亏损。\n\n因为这个好计算，简单用（总充值-总提现）-目前净值。\n\n这个简单公式就可以轻松的到整个账户的PNL了。\n\n但是，做每笔交易和仓位的PNL，逻辑是非常复杂的。\n\n是的，非常复杂，要考虑到很多情况。\n\n极大多数Perp DEX都没有上线仓位统计，因为这玩意算的逻辑有点复杂，对于数据库也有要求。\n\n所以，总有问，什么是好产品？\n\n这就是好产品，我也觉得 @ForrestOLAB 未来可以把产品变得更好。\n\n因为细节我看到了。"
   },
@@ -2757,7 +2961,9 @@
     "retweetCount": 6,
     "replyCount": 28,
     "viewCount": 27659,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Guv5my4XcAAJikN.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1939920531291349053",
     "text": "Robinhood搞链上股票，核心逻辑还是避税需求和监管套利。\n\n如果Robinhood的链上股票是无需KYC和许可的,那么高税收国家和参与炒美股开户比较麻烦的一些国家用户，是有一定的积极性的。\n\n比如东大的用户在币安开户，买U提币到链上去炒美股容易。还是说去HK跑一趟开港卡，开户后还要面对税务的事后追索好？\n\n其实包括Perp DEX的很大需求之一就是避税需求和监管套利。\n\n面对下面的税收水平，如果在链上容量合理的情况下，你会选择股票交易所开户交易美股，还是链上？\n\n对了，东大其实早就加入了CRS（共同申报准则），最近也都听到不少美股投资高净值用户被征税的新闻。所以，知道需求在哪了吗？"
   },
@@ -2825,13 +3031,39 @@
     "qualityScore": 85,
     "dryScore": 85,
     "shortNote": "算力RWA与期货套利",
-    "favoriteCount": 29,
+    "favoriteCount": 30,
     "retweetCount": 1,
     "replyCount": 23,
-    "viewCount": 25172,
+    "viewCount": 26201,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2102298119719547220",
     "text": "我自己用的是5080显卡，之前想换块5090显卡，但是国内卖的都是阉割再阉割的5090DV2都要23000了，海外版5090没质保都要3万6起。\n\n最近一看，5090都要4万多了。你敢信这玩意发售1999美金才1万5.买来打两年游戏现在卖出去3万5应该随便有人收。\n\n我就想，GPU的公司股票有人买卖，那么算力价格，硬件价格本身为什么没有期货买卖呢？\n\nAi时代算力和GPU这类硬件，未来不是应该是人类通行货币之一吗？\n\n然后我就发现了 @Travix_fi ,比较少有的还有B200和H100算力价格的租赁合约，算力价格显然是硬件价格成同向波动。\n\n坦白来说，现在传统加密货币的Perp DEX太同质化了。 你不切合Agent和新兴产品合约，实在很难吸引用户和打差异化竞争。\n\n然而 Travix种子轮 Amber 参投，几家大机构也都投了。\n\n测试网做的还行，主网在推进。是值得盯进度的项目。\n\n目前在做的 Agentic Omnibroker：一个账户交易加密、美股、东亚资产和算力 RWA。\n\n感觉是很有差异化和想象空间的。"
+  },
+  {
+    "id": "2112542595079639362",
+    "date": "2026-10-20 13:52",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "币安AOR机制的创新",
+    "favoriteCount": 29,
+    "retweetCount": 2,
+    "replyCount": 3,
+    "viewCount": 10519,
+    "local_images": [
+      "images/pbs_HVFCCl7bAAAUdBf.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2112542595079639362",
+    "text": "币安新出了个AOR自动订单路由。\n\n我觉得这个是CEX里非常成功的创新。原理其实也不难，就是USD1这种稳定币交易对，比如BNB/USD1 ,他的流动性肯定是不如USDT的，但是用AOR自动订单路由，能解决这个问题。\n\n比如你10万刀USD1要买入BNB，USD1的交易对在730只有3万的挂单。但是USDT的交易对有20万的挂单。\n\nAOR可以把你的部分USD1自动兑换成USDT然后，你直接买入，就像链上的Jup这类聚合一样。\n\n流动性弱的稳定币交易对，可以直接自动兑换U共享USDT交易对的流动性。\n\n那么其实这里是变相加强USD1这类稳定币。我觉得未来合约可能也会引入这个AOR机制。\n\n如果AOR的逐步推行成功，必然是对于稳定币格局的一个重大革新，以后再也不用USDC，USDT，USD1几个稳定币换来换去了。\n\n如果这个都解决了，那么你在交易所持有哪个稳定币交易，都没啥区别了，牛逼创新。"
   },
   {
     "id": "1765650929200595072",
@@ -2853,7 +3085,9 @@
     "retweetCount": 0,
     "replyCount": 11,
     "viewCount": 8613,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GIDaKGGasAAXCbz.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1765650929200595072",
     "text": "币安上线了即将上线代币提名预测功能，用你的USDT提名上币。\n\n之前都在说BN上币老鼠仓，这下好了，大家用U来投票选哪个代币上线。当然，仅仅作为参考，不过最终上币组是有决定权的，不然哪个项目方有钱有资源就能为所欲为了。如果预测正确，还能拿到合约手续费返佣券。\n\n这下不用骂了，用U投票。 https://t.co/BxgYlSbCYB"
   },
@@ -2925,7 +3159,9 @@
     "retweetCount": 10,
     "replyCount": 26,
     "viewCount": 82424,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4lTnkwbUAAwVeV.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1984209070761640350",
     "text": "从之前Polymarket开始做二元期权开始，我就大概知道，这块市场其实是可能下一个细分风口之一。\n\n你能感受到一个情绪 —— 大家开始下注未来了。 Polymarket、Kalshi 估值暴涨.\n\n但问题是： 大多数预测市场去用，太麻烦了。 要读长描述、投钱、等几天结算。短期多巴胺刺激不够。\n\n@wardenprotocol  的 BetFlix 是新玩法最小 $2 入场，最多 100x 杠杆，滑动预测，像玩 Tinder.\n\n又是链上老虎机Pro Max版。\n\n预测市场 + 超短线交易 + 娱乐交互 = BetFlix。\n\n虽然warden项目核心是GPT+抽象钱包的应用，但是，回归核心币圈赌场需求，是每个项目要做的事情。\n\n收入，收入，收入。\n\n现在市场只对有收入的项目感兴趣，不管是一级还是二级。\n\n收入逻辑主导了现在投资主线。"
   },
@@ -2996,8 +3232,10 @@
     "favoriteCount": 88,
     "retweetCount": 7,
     "replyCount": 22,
-    "viewCount": 36851,
-    "local_images": [],
+    "viewCount": 36878,
+    "local_images": [
+      "images/pbs_G4GdgzyWMAApReR.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1982038510724157926",
     "text": "Solana的团队这次核心团队来国内参加活动。之前都只有ETH的V神会个人名义来过几次。Solana在国内是真很少来。\n\nkamino这次华语区负责人也会和Solana的团队一起来上海，杭州，深圳参加活动。\n\n老Defi的话，如果存钱理财的话，对比AAVE的话，目前肯定更倾向于Kamino了，因为有$KMNO的代币排放激励。\n\n平均收益都去到8%-10%了。至于TVL也去到3B了，对于Solana而言，属于大而不能倒（盗）的项目了，毕竟占了50%的借贷份额，属于Solana的基石了。\n\n虽然现在有循环贷工具Multiply，但是，我还是不太建议在所有的借贷里使用循环贷，Circle当年都能差点暴雷，USDC都能跌到0.7，全网都在Fud。\n\n稳妥理财，就稳妥，激进的部分，就让他激进。"
   },
@@ -3213,7 +3451,11 @@
     "retweetCount": 1,
     "replyCount": 40,
     "viewCount": 124203,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G6qi3TobwAADoVL.jpg",
+      "images/pbs_G6qjDPlbwAMPhEy.png",
+      "images/pbs_G6ql-TrbwAMcBez.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1993588699762749865",
     "text": "感觉是不是最近有啥人在抹黑OKX搞黑稿？\n\n有问题反应可以，维权也行，感觉这类故意搞事我就觉得有点奇怪了。因为这类黑，感觉问客服都能解决的问题，0.X U的手续费问题都要上推特维权？\n\n其实如果要做只挂单，Post only，直接在高级委托里下单不就行了。\n\n讲一个好习惯，大部分情况下，我都是post only下单，长期以来，应该省了不少手续费，该省省，该花花。"
   },
@@ -3261,9 +3503,35 @@
     "retweetCount": 0,
     "replyCount": 39,
     "viewCount": 19817,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G6vQC-6a0AEYAqr.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1993919388316279021",
     "text": "目标只有一个----干翻Hyperliquid !!!\n\n首先，Lighter应该快上APP了，毕竟 @vnovakovski 已经放话挑衅了。\n\n我是支持Vlad和Hyperliquid 社区Battle的。\n\n因为区块链就是注意力经济，Co founder敢于去挑战现有最强的项目，这本就是勇气和自信的象征。\n\n让我看到了一种现实扭曲力场，这个词我今天刚学会。\n\n意指：一个人能用极高的魅力、愿景、说服力，改变别人对现实的判断，让不可能变得像可能，让别人相信并跟随。\n\n这个词你们想到了谁？乔布斯，马斯克？\n\n毫无疑问，他们都拥有这种能力。\n\n毫无疑问，Lighter不是简单的Hyperliquid的Fork。\n\n而是按照链上Robinhood打造的银河战舰。\n\n目标只有一个----干翻Hyperliquid !!!"
+  },
+  {
+    "id": "2127465587547013418",
+    "date": "2026-11-30 18:11",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "币安正向券商化演进",
+    "favoriteCount": 21,
+    "retweetCount": 0,
+    "replyCount": 14,
+    "viewCount": 11641,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2127465587547013418",
+    "text": "币安真的和券商没区别了，对比而言。\n\nIBKR这类券商唯一优势就是港股更多长尾的股票，韩国，欧洲国家的一些股票和期权。\n\n最核心的美股和港股正股，和期权都可以实现了。\n\n剩下的就是什么时候给美股和港股现货加比较低的杠杆了。其实不用很高，2-3倍足够了。\n\n这个我估计也快了。"
   },
   {
     "id": "2092644145085231263",
@@ -3501,7 +3769,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 5742,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GJrrtRmaQAASRG_.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1772988572531892544",
     "text": "由于 RBN套利 $AEVO ，存在50%+的利差，导致AEVO的空头很多，随着现在的爆拉，更多人做空。AEVO的合约费率来到了高达3.6%一天，年化1000%🤦🤦🤦\n\n不知道空头和套利做空的，怎么扛得住啊，说不定就给庄家拉到5爆掉一堆人🤡🤡🤡 https://t.co/cJjQ2xHP0Q"
   },
@@ -3596,7 +3866,7 @@
     "favoriteCount": 541,
     "retweetCount": 118,
     "replyCount": 72,
-    "viewCount": 161985,
+    "viewCount": 162139,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1902709789114982736",
     "text": "话说很多人借BNB打新不会去Venus借吗？🤣\n\n直接去\nhttps://t.co/MBB89w2pCN\n存个3000U就能借个3BNB了。\n然后归还就0.0001 BNB利息差不多。\n\n2小时净赚2%收益率，这收益巴菲特看了都摇头。\n\n建议老爸，老妈，三姑六姨全部开个BN账户，能二次刷脸的那种。\n\n一个月打新3次，300刀一个人，2000块。(我有个朋友就是这样的）收益比大部分老人养老金高多了。\n\n当然，如果你手贱开下合约亏光了，我救不了你。\n\n我只渡有缘人。"
@@ -3717,7 +3987,9 @@
     "retweetCount": 10,
     "replyCount": 23,
     "viewCount": 36502,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GeZ3d9kbsAA52eL.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1866310457285607800",
     "text": "现在币圈山寨加的杠杆不止是在合约，而是山寨现货的买盘，尤其是高费率的山寨。\n\n为什么呢？套利资金买入现货，做空合约。\n\n你往上怎么拉，都爆不了什么合约，但是如果负费率，或者低费率持续几天，肯定会带来大量的山寨卖盘，因为套利资金是亏钱的，需要平仓。\n\n比如我在Neiro上的套利已经开始负费率，如果超过3-5费率周期负费率，我可能会考虑平仓。那么必然带来更多的山寨抛压。"
   },
@@ -3741,7 +4013,9 @@
     "retweetCount": 8,
     "replyCount": 13,
     "viewCount": 14705,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GsGYqyMaUAAtwcp.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1927992151968993739",
     "text": "币安ALPHA目前组LP的收益挺高的，尤其日化。当然我有点规避无常损失的策略。\n\n然而目前OKX钱包上线了Alpha赚币，直接加LP到币安ALPHA池子吃日化。\n\n两家交易所只能说到最后还是既有合作也有竞争。\n\n币安Alpha直接用CEX的流量来拉动钱包的链上业务。\n\n而OKX则放弃竞争思维，去直接帮用户赚钱ALPHA的收益。\n\n重点：用GPT算了V3的无偿，如果要做到delta 中性\n\n比如你组1W的ZKJ和1万USDT的池子，一起两万刀。\n\n大概需要在CEX里做空6000刀左右的ZKJ，可以规避ZKJ的下跌风险，当然，也放弃了上涨的利润。\n\n是做到Delta中性吃LP收益还是Fangshouyibo，我觉得完全取决于个人风格。中性的话大概是1：0.6的比值做空。"
   },
@@ -3767,7 +4041,9 @@
     "viewCount": 44463,
     "local_images": [
       "images/1944666236392292731_0.jpg",
-      "images/1944666236392292731_1.jpg"
+      "images/1944666236392292731_1.jpg",
+      "images/pbs_GvzXoOhWsAAOrVE.jpg",
+      "images/pbs_GvzXoOeX0AAnxSU.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/1944666236392292731",
     "text": "Phantom接入了Hyperliquid。\n\n体验了下，存了100$到账98.3，开仓手续费接近千一，全市场最贵😅\n\n然后你知道100$保证金开10X满仓后的清算比例是多少吗？\n\n5%不到涨幅或者跌幅就会清算你十倍杠杆的头寸。还是主流Hype这样的代币。\n\n也是服了，看来长尾用户还是真的价格不敏感。\n\nPhatom现在每个月收入都还有14M，之前高的时候每个月33M，而23年整年Phatom收入才14M。\n\n钱包是门好生意，所以你知道我在说另一家公司 OKX 做了对的事了吧，只是OKX还没有还是收费而已。"
@@ -3793,7 +4069,8 @@
     "replyCount": 14,
     "viewCount": 26414,
     "local_images": [
-      "images/1983170544297226295_0.jpg"
+      "images/1983170544297226295_0.jpg",
+      "images/pbs_G4WROGIa4AAPXyg.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/1983170544297226295",
     "text": "今天参加了下 @TurboFlow_xyz 的Space.\n\n前两天，他们从Surf升级到现在全链上的版本的PerpDex。品牌也变成了TruboFlow。\n\n自己之前也用了下他们产品，定位是PerpDex的散户拼多多。但是我个人感觉，更像是合约版Pro Max老虎机。\n\n没错，就是高倍率的Pro Max合约老虎机。\n\n本质上币圈就是赌场，现货主流的波动率最低，其次山寨，然后用了高杠杆可以成倍的增加杠杆率。\n\nTurboFlow只适合散户，不是更适合散户，是只适合散户！\n\n因为有一个特殊的功能机制就是，盈利分成无手续费。因为在这里做交易的用户，绝大多数是使用500-1000X杠杆的蚂蚁仓用户。\n\n100U使用1000X杠杆，开出10万刀仓位，需要的手续费开平仓万3就需要扣到30刀的手续费.而盈利分成的情况是输的时候不用手续费，盈利越多，扣手续费越多。\n\n这两天参加SYX的合约大赛，6天本金做了11倍，杠杆率用的是20-50X杠杆。\n\n实际上我本人是很少用高杠杆做交易的。\n\n但是，我玩TruboFlow，每次20-50U，我都用的500X杠杆，每次下单有种进入金沙赌场玩老虎机的感觉。\n\n没错，就是Pro Max版的老虎机。用小金额去玩超高倍率和赔率的交易问题不大。\n\n我的判断是，Trubo肯定不会在大户和顶流之间里Bullish。但是会在小散里人传人。\n\n农村出发，但是不包围城市.散户的需求也是需求，而且一点不比大户的需求弱。平台的LP风险系数更低。"
@@ -3818,7 +4095,9 @@
     "retweetCount": 3,
     "replyCount": 13,
     "viewCount": 75293,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GIIgGChakAAtyES.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1766012404205486293",
     "text": "讲一下币安新上的 @aevoxyz \n\n之前已经说过了，100%的AEVO代币是由$RBN置换来的，普通用户的$RBN在TGE可以兑换sAEVO(锁仓2月释放的AEVO)，新的AEVO代币则包含了Robbon Finance和AEVO两个平台的治理功能和实用性。\n\n$RBN是Ribbon Finance的治理代币，Ribbon Finance是结构性产品协议，相对复杂，门槛较高。\n\n而AEVO作为新生代的链上合约平台，普遍的使用反应来说是良好的，支持多链存款，开单平仓使用很丝滑，而且支持盘前代币炒作，每次新币上线的时候，大家都会用AEVO的盘前价格作为开盘价格参考，而这会让AEVO得到免费的流量。\n\n之前的一系列活动，让超过7万用户使用参与，很多人以为AEVO只是一个永续合约平台，实行后端结算，其实不然，AEVO所有的结算都在Aevo L2 链上运行，这是一个基于 OP Stack的以太坊roll-up.\n\n如果你这么看的话，想象力其实就更多了，因为做一条独立的PerpChain更有意思的是，可以将其他平台接入AEVO L2，这样就是一个公链生态代币而不是简单的一个永续合约+期权平台了。\n\n你不能以一个永续合约平台来估值，我觉得同样以横向对标独立发链的DYDX来对比很合适。\nDYDX流通16亿，AEVO开盘流通1.1亿代币，即使3U也不过3亿流通市值。\n\n最近三周AEVO的总成交量接近500亿交易额。一切数据非常亮眼。\n\n对了，AEVO现在还有个新用户注册活动。\n\n现在新注册的币安用户，新用户专属活动，（预计单账户¥500，前1500有效）\n活动前1500名用户每人可获20 AEVO奖励；未进入排名前1500名的用户，可瓜分阳光普照奖20,000 AEVO！\nhttps://t.co/0ta84P0lb9\n\n #Binance #AEVO"
   },
@@ -3842,7 +4121,9 @@
     "retweetCount": 20,
     "replyCount": 150,
     "viewCount": 219914,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GoAmOgEbYAAxbdl.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1909571079146029280",
     "text": "和我加入Backpack做积累EV的交易\n\nBackpack之前的几期活动有喜又忧。但是现在Backpack开通了合约，也开启了新一期的活动。追溯了以前的积分。\n\n目前积分获取就三种方式：\n1：提供流动性，挂单Maker流动性（单纯市价交易和清洗交易没有用，不鼓励刷子）\n\n2：借贷\n\n3：合约持仓（OI）\n\n有一个重要的是，不要为了积分而去频繁市价交易，超短期持仓。\n\n目前永续合约的主流交易对比几个大所肯定差点，但是对于资金量不大的用户来说还算友好。\n\n而且在BP交易做汇率单，套费率（BP是自动联合保证金，且自动借贷，比较友好套费率）\n\n我个人目前存了点资金在BP，也做了下交易，交易进了前100，盈利额进入了前十。目前不是很卷。\n\n我不是为了Refer而推，而是我挺觉得错过了Hype，就没必要放弃下一个Hype的机会，万一成功了呢？\n\n获取的Ponit本质就是获取交易所Backpack的期权，在哪里交易都是交易，在手续费没有特别大差别的情况下，深度差别不大的情况下能够持续积累你的EV，是Make sense的。\n\n我的建议是如果有借贷的仓位可以移到BP来，做汇率单和套费率的也可以移到BP来做一部份。\n\n用我的链接的，交易额超过10万刀可以私信我进群，最近会拉个Backpack的交易群，主要是共同探讨策略和积分的效率，主观交易策略不会特别多。\n\n走我链接手续费返佣10%我会全返，交个朋友。\nhttps://t.co/DTCycDSKU8\n\n（交易额资金量大的朋友可以买个Madlads，大概5000刀，费率直接到VIP1，不然要1500万U交易额才能到这费率。）"
   },
@@ -3868,7 +4149,9 @@
     "viewCount": 67312,
     "local_images": [
       "images/2026217293257355337_0.jpg",
-      "images/2026217293257355337_1.jpg"
+      "images/2026217293257355337_1.jpg",
+      "images/pbs_HB6O1nxbkAEadUx.jpg",
+      "images/pbs_HB6P95KawAARv1d.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2026217293257355337",
     "text": "用预测市场去参与IDO，盈亏比已经秒了。\n\n之前 @openmind_agi 的IDO，我中了12万额度，但是我全部退款了，因为估值没那么Make Sense，行情也是太差。很坦诚，400M的估值，目前的市场而言，确实稍贵，盈亏比一般。\n\n但是呢，我在 @opinionlabsxyz  通过积累YES单边头寸。\n\n几乎100M-500M最大的单边YES头寸，全是我。\n\n这是我的仓位图。\n\n目前基本全部浮盈，我用Claude计算了下盈亏比。200M+是我的一个盈亏线，目前场外280M的样子。\n\n如果我在Kaito的IDO我买了12万刀，400M的$ROBO，开盘当天市值200M$我要亏一半60K$，而我通过预测市场下注，开盘当日结算，300M我都盈利25K$.\n\n至于为什么不在400M-600M去买入更多长尾扩大收益，原因只有一个，流动性踏马的不够啊。🤣\n\n最近对于预测市场的一个感悟更多了点，感觉应该快要赚大钱了。\n\n核心逻辑还是赌要升级下个版本\n\n更聪明的赌。"
@@ -3893,7 +4176,9 @@
     "retweetCount": 3,
     "replyCount": 54,
     "viewCount": 30477,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G-xxgz-bMAAEYxk.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2012108779756876033",
     "text": "Opinion怎么这么多叼人这么厉害啊？\n\n这种市场咋做到这么稳步盈利的？ @lnkybtc \n\n哥们是一个人还是Team？\n\n我现在策略，精选10个我能认为会赢的50/50的市场，然后不断挂单提供流动性持续买入。平衡价格和赔率。 拿积分的同时盈利。\n\n你问我为啥这样做，核心逻辑还是赌。"
   },
@@ -3940,7 +4225,7 @@
     "favoriteCount": 64,
     "retweetCount": 2,
     "replyCount": 27,
-    "viewCount": 34586,
+    "viewCount": 34855,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2084522175894352260",
     "text": "讲道理，https://t.co/ogNuFVPqLk的流动性和盘口比binance差远了。\n\n平仓滑点非常不友好。\n\n非常多的滑点都被MM吃掉了。\n\n对于交易者非常不友好。\n\n同样仓位的RWA类合约，Trade的滑点和盘口活跃程度明显低于币安。\n\n所以某种程度，Trade的量和OI有作假？\n\n币安的MM介入更积极，盘口维护更好。"
@@ -3989,7 +4274,9 @@
     "retweetCount": 2,
     "replyCount": 16,
     "viewCount": 25896,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5IC6xDaAAIJgoN.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1986653600366710882",
     "text": "感觉Apt这个费率是有不少散户在空的，年华费率都到200%apy了。\n\n去Borror借入Apt然后卖掉，合约开多Apt\n\n反向套利不是随便赚钱。\n\n不过感觉这波做空完全是市场行为，Apt触底走的还行，市场就不少人在空了。\n\n从OI看，对手盘不算多目前，但是也不少，不知道有没有一波拉爆空头的行情。 https://t.co/khUODyPxC4"
   },
@@ -4109,7 +4396,9 @@
     "retweetCount": 2,
     "replyCount": 8,
     "viewCount": 12043,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GaFyG9ia8AA6nxJ.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1846883762216570985",
     "text": "终于最近也是好起来了，之前发过Infinex的存款。\n\n100w刀存大概个月的样子，拿了12个NFT，官方是说价值5000刀一个，还剩下的GP可以散卖。\n\n可以选择Withdrew把GP提到BASE上去，合约是：\n0x139Ead3f466ec41f0648a01A495940c488d297fA\n\n月收益U本位5%，等得久了点，但是收益还可以。 https://t.co/yu0agtAtpA"
   },
@@ -4157,7 +4446,10 @@
     "retweetCount": 18,
     "replyCount": 26,
     "viewCount": 45146,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gph7ZHQaoAAqVfe.jpg",
+      "images/pbs_Gph7dGZaUAAuqME.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1916419042069614986",
     "text": "所以BackPack的SOL/USDC费率都年化40%APR了？？？\n\n不过我看了下左BP和右边币安的历史费率来看。\n\n利差其实一直存在，大概在20%+APY以上水平.\n\n主要个问题是BP上的SOL用户比较多，长期以及短期看多SOL。导致费率居高不下。\n\n所以其实BP上套SOL的费率来看，长期是个不错理财。\n\n总体可以把APY做到10%+然后积分加成大概收益5%-50%不等（市场目前定价一分0.3U）\n\n一个不错的策略，喜欢套利的可以复盘研究下。"
   },
@@ -4205,7 +4497,9 @@
     "retweetCount": 2,
     "replyCount": 15,
     "viewCount": 19474,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GIikjREbAAE01Mk.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1767844152769966256",
     "text": "RBN$1.6  AEVO2.6$ \n\n溢价率60%,锁定两个月的AEVO，套利人买入$RBN,开空$AEVO套保，然后，巨大的套利空间溢价将被拉平到20%的溢价率，我的猜测。 https://t.co/5Vde7rxXJx"
   },
@@ -4326,7 +4620,8 @@
     "replyCount": 19,
     "viewCount": 13757,
     "local_images": [
-      "images/1986333257357820271_0.jpg"
+      "images/1986333257357820271_0.jpg",
+      "images/pbs_G5DeChlagAA1hlU.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/1986333257357820271",
     "text": "看了下 @synthetix 比赛的规则，好像确实是有中途补充保证金的条款。\n\n无论如何，这对我是很不利的，因为ROI才是获胜关键，平均所需要超越我的ROI降低了一半。\n\n可以明确看到，我目前的仓位在BTC，ETH和Aster，除了ETH，其他都是浮盈， 尤其是Aster。\n\n实际杠杆不超过6X。\n\nOK，我会在合理的位置止盈，目前还没看到我想要的反弹，交易员们在押注美国政府开门预期。\n\n我在一个很安全的位置，没理由放弃我的位置。\n\n不管有什么挑战，总要继续下去。今天又有个好消息。\n\nBuildPad的新IDO @Aria_Protocol  明天TGE了，之前打了5%的份额，有个2%的积分，不知道能赚多少。\n\n但是我运气总还是不错，或者说角度总会找的不错，总有回头钱。\n\n比如M3M3在归零后，还是拿了不少Met的空投，比如SOL的视频App，10K那个预售，最后也补了一轮空投。再比如这个Aria的IP版权RWA项目。\n\n人生就是这样，今天坏消息，明天好消息。"
@@ -4399,7 +4694,9 @@
     "retweetCount": 2,
     "replyCount": 16,
     "viewCount": 11388,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HD1PgjzagAAUYDa.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2034871962703479199",
     "text": "币安的USD1的WLFI激励，又续杯了。这波能到4月17日，刚好四周，接近一个月。\n\n只能说，币安和WLFI至少是真的能创造效应。目前最稳，容量最大的理财了。\n\n某种程度，也能看出WLFI要做好USD1的决心。\n\n目前来看，稳定币在Openclaw之后，又多了一重重要的叙事，就是AI代理的支付链路。\n\n无需许可，无需点击烦人的确认付款按钮。\n\n当你的 AI agent 在凌晨三点帮你采购、订票、续费服务器的时候，它需要的不是你的银行 APP，而是一个它自己能拿着用的钱包。\n\n金钱永不眠。"
   },
@@ -4566,7 +4863,7 @@
     "favoriteCount": 421,
     "retweetCount": 22,
     "replyCount": 120,
-    "viewCount": 120270,
+    "viewCount": 120547,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1962441843515474097",
     "text": "认识个小伙子，美股期权交易非常厉害，尤其在那种大趋势变盘的时候，做美股临期期权，经常能用小金额抓住一个Call或者Put，几十倍收益。美股水平也不错，加密玩主流大趋势有点东西。\n\n然而由于之前出金被人坑了，然后上头全仓做多ETH，在ETH跌回1600那波被抬走了。A8身家归零？\n\n现在头像变成灰色EMO款的那种了.\n\n前两天说之前打的一点Wlfi钱包被盗了，让我帮他找人弄下，我丢给 BOX  去帮他抢救了。\n\n他让我领了后，如果他联系不到让我打钱给他妈，然后就丢了个助记词和他妈的电话给我。😂😂😂\n\n我现在一个闲云野鹤一样的散人，还要安慰这种小天才，鼓励他们。希望同志们，不要被挫折打倒，有天赋和智慧的还是有机会的。\n\n不知道现在的小年轻为什么遇到点挫折就那么灰心丧气了，甚至要死要活的。\n\n我觉得这世界的00后太焦虑了，这行业给人太焦虑了，什么00后一夜砍下A8，什么98后登顶A9。确实有Vida这种天才，全球00后前20的水平。但是这种人才几个啊？\n\n我尊重00后，也乐于和00后多接触，不管是男的还是女。\n\n但是，哥们，别急，还年轻，还有机会逆风翻盘的。\n\n你看我，31岁才入圈，现在35岁功成。晚吗？\n\n（谁说我40岁的都拉黑了）"
@@ -4616,10 +4913,37 @@
     "replyCount": 34,
     "viewCount": 51403,
     "local_images": [
-      "images/1985315068226273688_0.jpg"
+      "images/1985315068226273688_0.jpg",
+      "images/pbs_G41BVdLaYAANSxa.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/1985315068226273688",
     "text": "Standx的Alpha开了，然后细节讲的不太细。\n\n我解读下就是现在DUSD存进去后，玩的Perp交易是模拟盘，\n然后，假设存入10万TDUSD，盈利了50万U。那么你的DUSD积分是按50万刀来算的。\n\n如果你亏光了，变成0 TDUSD，那么你的积分是按50%保护，5万刀来算的。\n\n我一直还以为是真交易，一个小账户随手做的，还以为真盈利了，不过我的大账户可能要开始梭哈多倍了，毕竟向上无限，向下50%积分。\n\nEV很正，可赌。"
+  },
+  {
+    "id": "1926887922004799613",
+    "date": "2025-05-26 06:27",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "Perp DEX套利与EdgeX体验",
+    "favoriteCount": 116,
+    "retweetCount": 16,
+    "replyCount": 30,
+    "viewCount": 47950,
+    "local_images": [
+      "images/pbs_Gr2tZ_aXoAAtrFq.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/1926887922004799613",
+    "text": "哦对了，要击败Hyperliquid,还有一个标我之前还在看。\n\nEdgeX,应该算目前perp dex里App做的最好的了。\n\n看了下目前手续费已经到Hype的十分之一了。\n\n国内用的很少，但是日韩市场用的多，因为韩国CEX没有合约，日本的资本利得税30-50%，特别高。\n\n所以这些地方的用户需求度特别高。第一季积分刚结束。还没TGE，现在交易会给积分在第二季。\n\nAPP真挺好用感觉，和CEX没差别。记得，走我link交个朋友。\nhttps://t.co/m5TrRIoWcS"
   },
   {
     "id": "1967548241437999217",
@@ -4640,7 +4964,7 @@
     "favoriteCount": 87,
     "retweetCount": 12,
     "replyCount": 18,
-    "viewCount": 33713,
+    "viewCount": 33725,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1967548241437999217",
     "text": "MYX爆拉是Perp Dex，AVNT大满贯也是Perp Dex。没发币的PerpDex还有哪个？\n\n没发币的PerpDex还有哪个？Edgex是排在前两顺位的。\n\nhttps://t.co/D4jhLGatWK\n\nEdgeX的数据比MYX和AVNT要好十倍。虽然目前成本很高，但是我觉得，只要你正常交易，做网格，大概率是不会亏的。\n\n考虑Wave Tool最近出一套Edgex和Lighter的网格策略。迫在眉睫了。"
@@ -4689,7 +5013,10 @@
     "retweetCount": 4,
     "replyCount": 28,
     "viewCount": 43159,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gxq-SzBbgAAgHQN.jpg",
+      "images/pbs_Gxq8C67awAIcTmS.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1953082626895663556",
     "text": "Perp Dex领域之被人遗忘的金矿-Solana\n\n闲着没事看了下目前Perp Dex的数据\n\n目前没发币的几家交易额，用户数，全面在突进。尤其以EdgeX，BackPack,Lighter三家为首。\n\n给项目方的一个建议是，可以多通过Solana端发力。\n\n除了支持Solana的Phantom的链接还要和支持存款。发力Solana社区。\n\nWhy？\n\n因为像Jupiter和Drift这两家。同为AMM，同为Solana生态。\n\n其中Jupiter优势是深度好，有JUP的门户引流，怎样都能保证20B$的JLP有肉吃，JUP的Perp也一直占了JUP绝大部分收入来源。现货免费引流，合约收费赚大钱。\n\n缺点是费率很贵。还有你踏马多空都收Funding Rate,还能广受众多Solaner的喜欢，还真是渠道为王了。\n\n至于Drift深度没JUP好，Taker费用和抢劫区别不大。这玩意到底哪里来的客户的？做的哪里的社区的？看了半天感觉唯一优势就是，支持SOL作为保证金。其他地方看不到任何值得玩的地方。\n\n话回当年我做过Phantom钱包引入Hyperliquid的评测，1%级别的存款费率和滑点，存入SOL帮你兑换USDC收你一笔钱，超过1%，然后开单收你1%。平仓收你1%。\n\n用钱包丝滑玩个合约和进了缅北杀猪盘一样。😂\n\n所以，越是垃圾产品多的地方，越是有金矿，因为，美好的世界需要好的产品来改变这一切啊。\n\n本文赞助是Aptos的@DecibelTrade,来自Aptos的Perp Dex，当然是做OrderBook的。\n\n我觉得通过目前缺一个一统Move系流动性，基于Aptos起家，通过MOVE+SOL三驾马车，同步接入集中流动性，是一个不错得方向。毕竟三家都支持CCTP的原生USDC归集，三条链的速率和费率都很便宜。\n\n单从数据来看，EVM系Hype一家独大，外加群雄并起。\nSOL系Jupiter和Drift双雄竞争，肯定是SOL系这两家比较容易打败，毕竟都是AMM，产品力对比OrderBook的难度和体验都要差太远了。"
   },
@@ -4738,7 +5065,8 @@
     "replyCount": 32,
     "viewCount": 35061,
     "local_images": [
-      "images/2003469514584047880_0.jpg"
+      "images/2003469514584047880_0.jpg",
+      "images/pbs_G82_3w6agAEikn3.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2003469514584047880",
     "text": "我亲爱的 @binance  上LIghter的盘前交易了。这就是宇宙所的格局！\n\n这几天很摆烂，忙一些生活琐事，群被封了也没拉。\n\n懒得拉，远离币圈得感觉很轻松。\n\n沉淀沉淀一下也很好。\n\n不过binance应该会上Lighter现货我猜测，因为$LIT是ETH的ERC20，而不是$HYPE 无人支持的L1链，它的孤立，不开放，不拥抱世界计算机结算层以太坊，只会因为它的傲慢而被击败。\n\n现在Hyperliquid官方推特都要来fud友商lighter和aster了，只能说，它急了。\n\n铁王座谁坐，说不准呢。"
@@ -4787,7 +5115,9 @@
     "retweetCount": 1,
     "replyCount": 30,
     "viewCount": 34055,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HH8F3jEa0AArApe.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2053366413289820204",
     "text": "SpaceX在OKX的指数样本，最早只有OKX的合约做指数，所以是纯粹的单机合约指数。\n\n现在合约指数加入了Gate和Hype的指数，平抑了指数价格而已，但是OKX的费率是规则是始终锚定于0的。\n\n所以做空的亏损是无上限，做多亏损在场外成交价1.5-1.7万亿之间。也就是1700的样子。\n\n做多没有费率惩罚，因为费率不锚定现货Spacex股权类代币。\n\n所以，我说Spacex值十万亿也没啥问题啊，因为，没有费率去定价和纠正价格，纯纯的价格博弈。"
   },
@@ -4884,7 +5214,8 @@
     "replyCount": 11,
     "viewCount": 18653,
     "local_images": [
-      "images/1968988399630459227_0.jpg"
+      "images/1968988399630459227_0.jpg",
+      "images/pbs_G1NAglxbEAA9qXH.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/1968988399630459227",
     "text": "wstETH如果在Lighter上可以现货+合约套利，实现不爆仓的中性策略。\n\n预计oi可以涨到30-50亿. https://t.co/EOfKbTFJhq"
@@ -4909,7 +5240,9 @@
     "retweetCount": 5,
     "replyCount": 13,
     "viewCount": 34897,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GHV9O0dbUAA3sv0.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1762453416272683091",
     "text": "AEVO的新提案，还没发布投票，发新的币大概在3月中。\n\n$RBN 换的sAEVO的锁定期从三个月减少到两个月，我只能说 $RBN 会赢，RBN原本是一个期权平台治理代币，现在是期权平台Ribbon+AEVO（全链合约平台L2）的代币。\n\nAevo的OTC价格已经2.5$+，而RBN才0.65，这只是锁定两个月的$AEVO罢了。\n\n好熟悉的味道 https://t.co/a3zaoGIDue"
   },
@@ -5005,7 +5338,9 @@
     "retweetCount": 2,
     "replyCount": 13,
     "viewCount": 14792,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GnR_8m9aUAAWpnY.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1906289403313717593",
     "text": "PARTI现在有个Bybit活动，在Bybit Token Splash\n\n项目方拿了900W个代币补贴+APY 30%这样。\n\n感觉收益是还行的。\n\n个人建议是买了现货直接套保去挖可以，目前矿都枯的一P。CEX里有个靠谱的矿更难了。\n\n算下30%做空+保证金占用率+现货，收益率算起来还算不错了。\n\n现货建议去bybit买吧，手续费还有返还，羊毛包薅到位的。\n\n至于没注册的用我亲爱小洪的链接就可以了,因为他请我喝了酒😌😌😌\n\nhttps://t.co/jhfvqzBJYE\n\n以前订酒店都不看价格，现在拿着个AE白想办法使劲薅福利，这大概是真的熊了吧。薅羊毛是一种挂逼人生。"
   },
@@ -5245,7 +5580,9 @@
     "retweetCount": 0,
     "replyCount": 57,
     "viewCount": 21766,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HJLU-2qakAAWwo8.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2059211114320417110",
     "text": "SOL上的ENA @solsticefi  刚上线币安alpha。\n\n现在这种熊市，Solstice的TVL还能有400M，其实，是挺难的。主要是有个NYSE: BLSH上市公司部署一部分资金进来。\n\n现在大家对于Defi‘的态度有点过于保守了。所以Solstice的底层资产是USX，也是熟悉的国债支撑的稳定币。收益3.5-5%，还行，标准收益。\n\n如果要更高收益存入USX成为EUSX，看了下现在收益最高的还是锁PT。\n\n因为S2还有3%的代币发给用户，积分获取率最高的还是持有YT，LP。\n\n基本玩法也就Raydium 做 LP、在 Kamino 借贷、在 Exponent 拆分YT和PT。\n\n整体而言，项目稳健，团队扎实，稳!"
   },
@@ -5294,7 +5631,8 @@
     "replyCount": 35,
     "viewCount": 13631,
     "local_images": [
-      "images/2092449837317025914_0.jpg"
+      "images/2092449837317025914_0.jpg",
+      "images/pbs_HQnfpffagAAjO16.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2092449837317025914",
     "text": "OKX现在也可以直升VIP6了，能弄的赶紧弄起来。\n\n不管是自己交易，还是和其他所做套利策略。都可以的。\n\n目前OKX的RWA合约，流动性是很可以的，即使小币也明显看得到MM的痕迹。\n\n搞好基建，准备可以干活了。 https://t.co/GV9D6RVtZt"
@@ -5367,7 +5705,9 @@
     "retweetCount": 8,
     "replyCount": 44,
     "viewCount": 60175,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GozPA6waAAAiFoC.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1913131732175614082",
     "text": "其实空汇率不用怕的,像孙哥这种被埋在水下的鲸鱼,早就想跑了,任何拉盘都会给孙哥跑路的机会.\n\n毕竟孙哥刚解除质押了1.3亿.肯定是要找机会进HTX币本位做多的(狗头)\n\n去中心化金融的好的一点是,你喜欢装逼暴露仓位,我们Trader就会盯着你.\n\n目前来看敌人E卫兵信仰基本崩溃,痛打落水狗,干就完事了,吃最后一口.\n\nhttps://t.co/QrTvvaBJ8m\n\nhttps://t.co/pOJL78CGa7\n\n最终指示:我收到了God的指令!"
   },
@@ -5415,7 +5755,9 @@
     "retweetCount": 0,
     "replyCount": 44,
     "viewCount": 16340,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HHYQEgwbEAAsasI.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2050846079357436141",
     "text": "币安的USD1活动还有两周接近结束了。收益目前降了点，问题不大，还是算不错的。\n\n目前，身边的朋友，基本很少有大资金在外面DEFI里了\n\n全链Onchain的DefiTVL不太好看，但是单从以太坊来看。\n\nDefi的TVL是持续下降的趋势的。从高峰跌了个腰斩。\n\n最大的顾虑就是安全性的顾虑。这还是在有机构入场的情况下，目前个人DEFI Farmer的意愿感觉整体是比较低的。\n\n而币安和WLFI的USD1的活动持续这么长是真的熊市之光了，安全性是没得说的，收益比主流DEFI还高。\n\n都在说等牛市来，那就耐心等，Safe第一。"
   },
@@ -5463,7 +5805,9 @@
     "retweetCount": 0,
     "replyCount": 9,
     "viewCount": 16192,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HGqZeflbgAAors7.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2047617748063457300",
     "text": "有阵子没看回Perp赛道了，之前GRVT拿了些分，最近沉迷Vibe Coding，看项目比较少。\n\n不过，看到GRVT目前的RWA资产更新了，感觉项目方是挺愿意倾听社区的需求的。\n\n就目前没有TGE的Perp来说，是Perp里RWA比较全的DEX了。\n\n目前市场的成交量对比之前的熊市有复苏的迹象，看了下目前社区反馈，应该是OI和山寨资产的角度为主。\n\n还存了些钱在Farm，空了再多看看。\n\n从某种程度看，Perp DEX也没完全死掉，至少近期TGE的某友商的价值维护做的还可以。"
   },
@@ -5511,7 +5855,9 @@
     "retweetCount": 6,
     "replyCount": 43,
     "viewCount": 33685,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G9kTK1lboAA9mbB.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2006657378721345579",
     "text": "Opinion由于预言机错误，被人撸走了1M，问题不大，至少赔付了。有收入的平台是可以兜底的。\n\n个人大号也就十多万刀在上面玩，赚了快5万刀，拿了1700多分。\n\n积分价值预期应该有个40-50U一分比较保守。\n\n那么几个月ROI也翻倍了。\n\n今天看总算出了Hide small Position的功能按钮\n\n以前的零碎的小钱显示太碍事了，一点不利于交易。也越来越好用了。\n\n目前感觉就是前端和链上同步，差那么一点感觉，PM的链上确认慢，但是前端响应更快。OPinion目前的技术肯定是差一点，但是感觉BSC的链比Matic快，还是有机会做到一个水平的。"
   },
@@ -5656,7 +6002,8 @@
     "replyCount": 22,
     "viewCount": 8855,
     "local_images": [
-      "images/2075452147605663919_0.jpg"
+      "images/2075452147605663919_0.jpg",
+      "images/pbs_HM17N_RbUAAiJjT.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2075452147605663919",
     "text": "USD1在币安的空投又又又又续期了。\n\n已经忘记续了几次了，应该是真金白银补贴了过亿美金了。就是为了争夺稳定币赛道的TOP，决心是很大的。\n\n当然现在持仓也加了权重，300刀持仓就可以了，开500刀BTC做多下行业。\n\n赚钱了不用谢谢我。 https://t.co/92N7pys17D"
@@ -5681,7 +6028,9 @@
     "retweetCount": 0,
     "replyCount": 9,
     "viewCount": 10659,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G0eEIygbYAAcDW_.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1965685777150738936",
     "text": "我在Kaito大大的Zero 说明了啥？？？\n\n我在Yaps 华语区大概排名20左右。😂😂😂\n\n我记得就Bera和Initial给了点空投。\n\n咱也不知道有没有降权什么的，KOL只是个副业，是表达欲的渠道。\n\n要赚钱，还是去深入Perp dex，然后Q4秒杀全宇宙！ https://t.co/4nTcHLkGqM"
   },
@@ -5728,8 +6077,10 @@
     "favoriteCount": 223,
     "retweetCount": 17,
     "replyCount": 39,
-    "viewCount": 91827,
-    "local_images": [],
+    "viewCount": 91852,
+    "local_images": [
+      "images/pbs_GyYNCjYa4AA3xDk.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1956265641767526571",
     "text": "三大A9神级交易员都归零倒欠了\n\n还是开个合约冷静期，和我去刷Perp DEx吧。\n\n我们Q4秒了全世界，让全世界接我们的Bag。 https://t.co/lkJAbaXhcr"
   },
@@ -5782,6 +6133,30 @@
     "text": "PUMP打不打不评价了，互道傻逼我就不参与了。\n\n不过hyperliquid做空，BN做空，费率差有年化600% APY。\n\n或者做空之后套保，再直接IDO打进去，也是不错的套利机会。\n\n前提是，你有足够后手的保证金，毕竟盘前是空气无现货的。拉爆你了别找我。"
   },
   {
+    "id": "2126574415647527294",
+    "date": "2026-11-28 07:10",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "USD1与BTC永续套利策略",
+    "favoriteCount": 51,
+    "retweetCount": 0,
+    "replyCount": 15,
+    "viewCount": 26999,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2126574415647527294",
+    "text": "疑似justsun砸盘usd1，但是usd1是他妈bitgo发的受到监管的，怕个毛啊。\n\nbuy usd1 short btcperp不是稳当得很。"
+  },
+  {
     "id": "1901917130700070924",
     "date": "2025-03-18 08:42",
     "volumeId": "vol-2",
@@ -5801,7 +6176,9 @@
     "retweetCount": 5,
     "replyCount": 22,
     "viewCount": 22620,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GmT1xEsbkAAgovv.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1901917130700070924",
     "text": "这个Ethereal找ENA官方转推了之前，然后，找相关人士了解了下，确实是ENA官方做的。\n\n然后目前现在开了预存款活动，60X的 ENA积分。\n按理应该是稳定币USDE在ENA最高的积分倍数了。\n\n目前TVL已经4亿多快5亿了。ENA从稳定币理财布局到链上DEX到做公链Convergeonchain，感觉野心还是很大。\n\n预期收益估计还行可能，毕竟之前我发的USUAL算是神矿了。\n\n有稳定币理财的可以丢点进去存存，不排除未来这个Perp有平台币，感谢我分享信息的可以走下我链接。\n\n核实安全可靠我才会发。\n\nhttps://t.co/Ca7Z9z4846"
   },
@@ -5849,7 +6226,9 @@
     "retweetCount": 1,
     "replyCount": 9,
     "viewCount": 18687,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G0ebOrYboAAvpiJ.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1965711330872361265",
     "text": "USDH竞标，最近一堆稳定币项目方都递上标书投名状了。因为毕竟是55亿刀的Big deal.\nENA昨天给了offer。\n\n找Grok总结了下目前几笔offer细节。\n\nNative Markets：以完全的美国国债支持和全球合规性为卖点，承诺由BlackRock管理储备资产。在Polymarket预测市场中以73%的胜率领先。\n\nPaxos：强调其在北美、欧洲和亚太地区的监管合规经验，提出将95%的USDH储备利息用于回购HYPE代币，并通过其经纪业务（如PayPal、Venmo等）提升HYPE流动性。\n\nFrax Finance：提出以frxUSD（由代币化美国国债支持）1:1支持USDH，承诺100%储备收益回馈Hyperliquid社区，并支持多链部署。\n\nAgora：由VanEck支持，联合Rain、LayerZero和MoonPay，承诺100%净收入用于Hyperliquid的援助基金或HYPE回购，强调跨链互操作性和去中心化。\n\n而Ethena给的Offer来看，用Grok分析下就是也是BlackRock管理，USDH储备净收入的至少95%返还Hyperliquid社区，用于HYPE代币回购。\n\n现在渠道越来越重要，但是核心稳定币用例是什么？\n\n赌场筹码啊，它是所有赌场的筹码。\n\n而赌场DEX，PERP, CEX的议价权会越来越大。"
   },
@@ -5969,9 +6348,35 @@
     "retweetCount": 0,
     "replyCount": 9,
     "viewCount": 15517,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5ZWr7sasAAqyaj.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1987871734532649099",
     "text": "币安刚出的活动，有点WCT的可以看下。APR去到21%了。\n\n之前WCT刚支持了SUI的链接。从应用来说，用过WCT的人是很多的，基本人人都在用，赋能项目方也在尽力。属于行业很基建基础的设施了。\n\nRoadmap也画的很满，支付基础愿景希望能实现。 https://t.co/EReadeZmWr"
+  },
+  {
+    "id": "2127321648273690844",
+    "date": "2026-11-30 08:39",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "USD1脱锚后的套利机会",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 7872,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2127321648273690844",
+    "text": "前几天的USD1脱铆事故，最后结果显然无事发生。抄底做空当时的BTC USD1交易对收益还行。\n\n然后U现在来币安做点活动补贴下，恢复下人气。问题不大。\n\n持有U小额交易点下，收益还行。"
   },
   {
     "id": "1626080162457722882",
@@ -6137,7 +6542,9 @@
     "retweetCount": 4,
     "replyCount": 19,
     "viewCount": 41747,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G1roLujaYAE8wsa.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1971144876332056992",
     "text": "目前的战况是，Aster的战火烧到了Lighter上。\n\n因为Lighter上是0手续费，然后Aster的高频做市场把对冲的敞口开到了Lighter上。导致Lighter的流动性异常充裕。一天交易额暴增100亿，最近24小时交易额是170亿。\n\nPerp dex百团大战中。\n\nLighter是一个流动性超级充裕，0手续费的对冲之地，它一定会在这场战斗有一席之地。\n\n目前Hyperliquid是Nobody Care了，毕竟已经是Rank3了，这个情况可能会持续很长时间。"
   },
@@ -6166,6 +6573,30 @@
     "text": "@HaowiWang 哦？我做空已经赚麻了，刚起床尿尿，发现crv又又又崩了，michwill快死绝了，必然的。"
   },
   {
+    "id": "1911061699148628192",
+    "date": "2025-04-12 14:19",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "DeFi借贷本质还是庞氏",
+    "favoriteCount": 312,
+    "retweetCount": 21,
+    "replyCount": 62,
+    "viewCount": 345929,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/1911061699148628192",
+    "text": "我是在传统民间借贷和银行有过一点从业经验的。\n\n说实话看到Huma这种所谓Payfi，和之前传统P2P换壳变相民间融资没有一点区别。最终结果感觉除了暴雷跑路没有其他可能。就是资金池集资放贷嘛。\n\n现实贸易融资，供应链保理能做到10%，哥们，但凡你有这业务能力，客户不是那种随时跑路的借这种高利贷我吃。\n\n银行的贸易融资才基准利率上浮20-30%，大概4%左右，能借更高利息的，无一不是垃圾客户，因为，你业务合格银行早低利率借给你了。\n\n就是这么简单的逻辑，不需要任何高深的分析，因为这就是借贷业务的底层逻辑。\n\n按客户质量和利息高低，优质的客户利息最低\n\n大国强国\n其次小国家，上市公司等大企业\n优质企业，优质个人\n然后中小企业和一般的个人抵押\n垃圾企业和垃圾个人\n赌场（九出十三归）\n\n传统借贷业务是个非常蓝海鸡肋的业务，夕阳产业。\n\n区块链的精髓在旁氏，赌场和CX。\n\n传统金融业务规则束缚比起AAVE和UNI的自由来说有些可笑，更何况最夕阳的借贷业务🤥\n\n借贷类资金池业务，民营公司的话就国内目前历史经验来说，暴雷率90%吧，应该更高。"
+  },
+  {
     "id": "1991476796416749635",
     "date": "2025-11-20 12:00",
     "volumeId": "vol-2",
@@ -6188,6 +6619,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1991476796416749635",
     "text": "其实Synthetix的比赛，有人嘲讽一动不动可以进入十多位 \n\n问题是兄弟，这种比赛第一名1M$奖金，第二名才2W刀奖金。\n\n你参赛不就是向着冠军去的吗？\n\n第二名 第三名有什么用？\n\n如果不使用高杠杆，怎么能做到500%+的ROI？\n\n所以，高杠杆用的多，爆仓多很正常。正常交易情况，不会使用这么高杠杆，在本金翻到2-3倍的情况下，也会提取本金，或者控制仓位。\n\n你看下第一名现在1100%的ROI翻了11倍，而在当时没有给所有用户空投50K保证金的情况下，我翻了10倍接近。我那会选择了不动。\n\n但是补充了一轮本金，我的ROI实际才5倍。\n\n也就是30X杠杆，连续开对两次单，每次4%左右的涨幅，就可以做到五倍本金。我只能继续交易。\n\n何况，大家还可以使用100X杠杆。\n\n当然，这是一个带一点娱乐性质的比赛，也能够给大家一点启示更好。\n\n1：降低杠杆，再厉害的人高杠杆下，长期看归零。\n\n2：使用你非常少比例的资金，不超过5%的资金去交易合约，如果没有天赋就算了，做你擅长的事情就好。\n\n实际上，我之前在BackPack第一季刷分的时候也顺手拿了个S1盈利第一，但是，E和S开一起都没有超过实际10X的杠杆。\n\n有点反弹趋势了，希望年前来一波，让大家过个好年。"
+  },
+  {
+    "id": "2108766987187077296",
+    "date": "2026-10-10 03:50",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "冷钱包安全与苹果手机替代方案",
+    "favoriteCount": 125,
+    "retweetCount": 7,
+    "replyCount": 34,
+    "viewCount": 44765,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2108766987187077296",
+    "text": "才知道 @Ledger  被盗这个事，接近一个亿美金了。\n\n之前Defi的时候，我一直用 @OneKeyHQ \n\n但是如果囤币，我的建议是直接买Iphone就可以了，然后放到保险箱里，几个月冲一次电就好。保险箱才几百块钱。\n\n但是必须是IOS新版一点的系统如IOS 26/27.\n\n这种安全性比硬件钱包安全的多，讲道理，什么企业的安全水平级别有苹果高啊？这些硬件钱包一年研发投入连苹果零头都没有。\n\n对了，如果链上操作需要用到钱包。购买Onekey也要只认准发货地址和网上商店。\n\n不要找任何经销商，只相信直营。"
   },
   {
     "id": "2039620096566702101",
@@ -6257,7 +6712,9 @@
     "retweetCount": 13,
     "replyCount": 12,
     "viewCount": 23083,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GKNpqo1asAACCp9.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1775382211182928360",
     "text": "浅析下ENA的风险问题\n\nENA的风险我觉得挺小。最大问题在于，如果市场熊了，市场费率就很低，然后矿币价格也会低。不过，那时候投资什么都低了。😅\n\n也不是问题，所以ENA是可以穿越牛熊的躺平神器？\n\nENA它的最大问题是策略容量上限是有限的，这是个问题。还有同行的竞品。\n\n如果类似ENA这种策略产品的出现越来越多，就会出现，牛市的资金费率降低，然后熊市的资金费率为负？\n\n因为龙王说过，即使熊市，资金费率也超过10%，但是那是没有ENA这样产品的出现。如果ENA这样的产品有个5B-10B的容量，熊市还能正费率？\n\nENA抢的是CEX里套利机构的和个人的费率生意，问题整个市场ETH未平仓头寸在12B的样子，如果增加3-4B的净空头寸，那ETH的费率那不是很低？会不会收益就很不理想？\n\n如果加BTC的未平仓头寸，那么整个市场容量会在我预估的话会在10B+，市场熊一点可能只有5-7B。\n\n我个人感觉是，按未平仓头寸的20%应该是这个策略容量的上限了.\n\n目前的未平仓头寸是处于历史高位的，如果市场回撤，未平仓头寸降低20%-30%呢？\n当然目前只有一个ENA，如果再多一个或者几个ENA这种产品，净空头寸的增加会导致，这个策略彻底的低收益率。\n\n当然，一切只是预估，不过逃不出的一个结果是，ENA在牛市，会收益很高，矿币价格+高费率。\n而熊市则是，矿币不值钱+费率极低。\n\n或者是竞品的增加，也会导致收益内卷，最终有一点可以确定，CEX的多头可以长多了，因为有人来平抑资金费率了。😅"
   },
@@ -6305,7 +6762,9 @@
     "retweetCount": 3,
     "replyCount": 39,
     "viewCount": 13904,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G_KsiZ-aoAQqvVH.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2013865695361237381",
     "text": "关于Perp DEX赛道的一点看法\n\nNado出积分了，比较关键因子是400万手续费和800万分。交易的手续费可以选择退还。感觉还是实在的。\n\n拿的不多，几个号，大概拿了4万分。从目前看，估计TGE前的积分总量应该在1500万以内，我的预估。\n\n现在一个问题是，背景不够好的Perp DEX可能会反撸。\n\n几个观点\n\n1：没有明确TGE时间的要止损。背景不够强的减少参与频率。Lighter也在10.11宕机，赔了很多钱和积分。但是TGE还是成功的。背景实力够强是能够兜底问题的。\n\n反观ParaDEX直接摆烂了。清零账户，被盗，感觉所有用户被洗劫一样。\n\n2：分散一点参与度，好处是能平衡下赔率，坏处是会花费更多精力。就目前的市场来说，分散一下会比集中好，比较难判断谁最会进入TOP3水平。\n\nVAR目前还是市场最看好的之一吧，还是可以持续刷点的。不过记得降低杠杆，用持仓的模式去赚积分，是可以达到理财的效果的。\n传送门\nhttps://t.co/aosbO4H5ou\n邀请码填：OMNIFENG\n\nRewards会TGE全反，初始白银，待遇拉满的。"
   },
@@ -6400,7 +6859,7 @@
     "favoriteCount": 104,
     "retweetCount": 5,
     "replyCount": 47,
-    "viewCount": 33609,
+    "viewCount": 33816,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2095453061103620550",
     "text": "看了下这个套利被爆仓500万U的事。\n\n只能说，就资金费套利这事情，风险和坑还是太多了，AKE这个价格还不算离谱，至少全平台的价格波动是相对一致的。币安上价格倒没有和全平台差价很大。\n\n而且现货和合约差价背离不算离谱。\n\n至于为啥被爆，单个小山寨高费率占总保证金比例太高了。这个小币种应该占了整个仓位的20%左右了。而且小币的维持保证金率远高于大币种。\n\n遥想当年在Bybit的MMT，一天30倍，你开10万U仓位，按保证金率，全仓三四百万能给你爆干净了。\n\n轧空这种事，还是很常见的，美股GME都能把对冲基金干碎上百亿刀，更何况山寨小币。\n\n总结，现货没逝！"
@@ -6450,7 +6909,8 @@
     "replyCount": 92,
     "viewCount": 80385,
     "local_images": [
-      "images/1952298548222951733_0.jpg"
+      "images/1952298548222951733_0.jpg",
+      "images/pbs_Gxf1Ld2aoAA0Gxs.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/1952298548222951733",
     "text": "U卡的用户，真的用过信用卡吗😂\n\n虽然我不过度透支，但是支付宝和微信的优先付款都是信用卡。毕竟一年的积分还是能换回不少东西。\n\n比如今年用招行75000积分换了万豪15万积分，15万的万豪积分大概就可住酒店抵个6000块这样。\n\n然后平常也有订个酒店减个一两百，每次京东淘宝买个东西减个几块，十几块。\n\n对比U卡每次消费还收我1%+手续费.\n\n更重要的是，这是银行给我的信用额度，一个普通征信稍微良好点的人，提提临额，小几十万额度问题不大。\n\n当然对于现在的我用处不大，但是对于很多人，本金不足的时候，借用信用杠杆去撬动事业是有帮助的，是很有帮助。\n（不鼓励任何贷款炒币，贷款去做套利极低风险的投资我是支持的）\n\n当然，信用卡刷着一时爽，还帐的时候就想进火葬场了。上周买了点家具，再不赚点钱我要负债破产了😭😭😭\n\n谁带我赚钱啊😭"
@@ -6475,7 +6935,9 @@
     "retweetCount": 1,
     "replyCount": 24,
     "viewCount": 46804,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G0q95RIbcAAPES7.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1966592985644364034",
     "text": "这个 @protocol_fx  所纯纯诈骗所，收到群友维权求助。\n\n首先这个Perp dex的开单是需要通过合约交互的，通过Ethscan可以下载近30天的交互记录，只有2000笔交易。\nhttps://t.co/rZIHRgPN1Q\n\n所以查了下第一名，0xbcb5….35b3\n\n是没有任何合约交互记录的，所以可以100%肯定是项目方弄出来的空气地址。项目方想黑掉奖金。\n\n而第二名0xcea1….08ac\n和第三名0xd09c…1666\n\n都是可以查到交互记录的，盈利可信。\n\n既然开去中心化交易所了，还想玩黑幕？只能曝光你了。\n\n当然，这也是去中心化Perp的魅力！"
   },
@@ -6499,7 +6961,9 @@
     "retweetCount": 17,
     "replyCount": 59,
     "viewCount": 53969,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GxlbmHsaUAAb9ZC.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1952706185582592349",
     "text": "币安刚推出了ALL 一揽子山寨指数，我仔细看了下文档发现问题挺大。\n\n我大概看了下指数价格的变动影响，文档写的比较复杂，但是还好有AI。\n\n有个最大的特点是，ALL指数，没有市值加权，而是等权，也就是说，100亿市值的山寨和1000万的山寨，对ALL指数影响的比重都一样大。\n\n如果没有市值加权，ALL指数在行情变动较大的时候，波动会非常大，因为1000万小市值山寨币对于ALL指数影响，和SOL，XRP，BNB这些币种影响同等，而小市值的暴涨，只需要非常低的流动性。\n\n还是等跑出来一阵子再看把，理论是比较好的对冲工具，不建议立刻操作，可以先看一轮暴涨暴跌对于指数的影响后，观察才去操作比较好。"
   },
@@ -6696,6 +7160,30 @@
     "text": "虚假的MM做市商：Amber，DWF\n\n真正的做市商：OTC群主\n\n观近期某BTC协议交易有感"
   },
   {
+    "id": "2116141494457544903",
+    "date": "2026-10-30 12:13",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "交易所热钱包安全隐患",
+    "favoriteCount": 15,
+    "retweetCount": 1,
+    "replyCount": 12,
+    "viewCount": 39566,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2116141494457544903",
+    "text": "币安约63亿美元被盗事件说明盗一个交易所甚至不需要你的私钥。\n\n和之前Bybit的情况不一样，攻击者未必直接窃取私钥，而是可能通过终端入侵获取签名/审批权限，借助EIP-7702委托机制在链上完成批量资产转移。\n\n币安的热钱包私钥肯定是保护的很好的，但是有转账权限的系统被黑客侵入了。\n\n感觉还要ETH针对交易所热钱包的安全，做一些升级，防止这种一锅端的情况。\n\n比如，创建个交易所热钱包，一天能转出的资金给一个限制，10-20%这样的限制。从系统根源来断掉热钱包被一锅端。\n\n全球网络安全联盟GCSA这篇报告写挺好的。安全机构赶紧发力吧，尤其是中小项目更多需要更多的和安全机构合作，接连币安，polymarket各种被盗。\n\n区块链这个行业，现在安全，是放在发展前的，谁也不知道金正日下一个目标是谁？"
+  },
+  {
     "id": "1978034604125909252",
     "date": "2025-10-14 09:46",
     "volumeId": "vol-2",
@@ -6720,6 +7208,32 @@
     "text": "赌性坚强是个蛮重要的事。\n\n之前Metaora买的M3M3，我买了1%在0.07的时候成本70w刀，0.15出了30w刀。剩下的要么在LP，要么在质押因为官方RUG弃盘，全归零了。\n\n按照官方文档，我预计能赔个大概20W枚MET。回血不少。\n\n杭州友商也被埋了点，现在也能差不多回血大半。大家本来都当归零了，血亏了。最后还是回血大半。\n\n区块链嘛，莫名其妙掉钱也莫名其妙亏钱。要正视，当然该维权也要坚决维权。\n\n然而赌性坚强很重要。"
   },
   {
+    "id": "2108942003908276267",
+    "date": "2026-10-10 15:25",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "PerpTrade与AMM的局限",
+    "favoriteCount": 57,
+    "retweetCount": 0,
+    "replyCount": 35,
+    "viewCount": 16711,
+    "local_images": [
+      "images/pbs_HUR1-H6bYAACRJY.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2108942003908276267",
+    "text": "这玩意风老师还是老了，不敢玩了。一个新台子你开1000X，这台子才5M的LP。\n\n感觉从任何角度来说，对于用户都是非常不友好的。\n\n不看好PerpTrade会有长期用户。\n\nAMM是上个时代落后技术。\n\n如果从博弈角度，感觉叙事也非常容易证伪。\n\n目测，开盘即巅峰，继续猥琐发育了。 https://t.co/zgXr9KQWzl"
+  },
+  {
     "id": "2051172660252664167",
     "date": "2026-05-04 05:30",
     "volumeId": "vol-2",
@@ -6739,7 +7253,9 @@
     "retweetCount": 3,
     "replyCount": 50,
     "viewCount": 126394,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HHc5kmfasAA1aqC.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2051172660252664167",
     "text": "我也去和币安的团队反应了，问了下，CL和BZ费率的问题应该会引起些重视。\n\n就开了50万刀仓位放了就三天收了8000刀资金费率😂\n\n我是做空原油拿着PM的去对冲一些极端选项赚点小钱。好家伙，这资金费率把我干趴下了，利润都给干没了。\n\n目前来看，币安的费率的参数设置，不够平滑，宽容度不够高，因为这几天不是极端看空的行情，还有这么夸张的负费率。\n\n相反Trade的费率机制平滑很多。因为很多人是拿着原油过周末，中长期的单子，币安这么不平滑的费率，用户很受伤啊。（当然做多的觉得很爽。）\n\n希望一姐能看看情况.\n\n@heyibinance"
   },
@@ -6787,7 +7303,10 @@
     "retweetCount": 4,
     "replyCount": 24,
     "viewCount": 20640,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GwsocomaAAA2JGx.png",
+      "images/pbs_GwsohBgbgAMVpLW.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1948698343758352396",
     "text": "ENA在  5天前TVL是6B，突破历史新高。\n\n5天后TVL是7B，再度新高。\n\n目前利率12%的SUSDE，容量非常大。\n\n前天的暴跌，ENA其实是非常好的抄底机会。\n\n0.41挂了100万刀去接，但是，没接到，最低价格跌到0.424\n\n望着现在0.57的价格 40%的反弹力度。\n\n我应该是动了资本的蛋糕，被资本做局了。"
   },
@@ -6814,6 +7333,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2038918733868261408",
     "text": "数量都不装下了。\n\n之前Edgex数据就有很大问题，2亿多TVL，OI能有10多亿刀。平均杠杆五倍多，对比Hype和Lighter水分巨大。\n\n即使10.11极端行情，居然没有暴力清算，太搞笑了，估计绝大多数交易额都是和Mexc的AB Book。演了一出好戏，其他用户疯狂送手续费。\n\n而且Edgex前端延迟刻意的明显比其他Perp高，下单即亏损，懂的都懂。"
+  },
+  {
+    "id": "2130185098079396120",
+    "date": "2026-12-08 06:17",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "A股期权与币圈杠杆对比",
+    "favoriteCount": 39,
+    "retweetCount": 0,
+    "replyCount": 18,
+    "viewCount": 11377,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2130185098079396120",
+    "text": "今天寻思去开个 A 股期权，偶尔拿来对冲下仓位或者结合下抄底。\n\n结果要线下考试两个小时，还要一堆声明和同意。之前股指期货交易资格也是要线下考试的。\n\n至少从合规上，对于普通投资人的保护做的是非常好的。\n\n而币圈玩个 100X 杠杆，你只要在页面弹出的条款上点个 Agree 就可以开赌了。"
   },
   {
     "id": "1685739639209160704",
@@ -7056,6 +7599,30 @@
     "text": "所以做空River 一周不到本金就能归零😓\n\n是谁这么头铁在做空呢？\n\n我有些待解锁的都不会去套保，因为长期负费率的项目就没法套保。我可不是加密先知🤡🤡🤡"
   },
   {
+    "id": "2130298450965361060",
+    "date": "2026-12-08 13:48",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 5,
+    "viewCount": 6773,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2130298450965361060",
+    "text": "交易所这类币安，抗量子远比区块链容易多了。而且早几年就规划了量子迁移了。问题不大。\n\n交易所加密类似银行和证券公司，无非是加密算法的升级，不涉及内部数据库的安全问题。\n\n不过，千万踏马的小心钓鱼，什么抗量子升级，迁移什么乱七八糟的把你盗了。\n\n注意注意，安全第一。"
+  },
+  {
     "id": "1944672677127708764",
     "date": "2025-07-14 08:17",
     "volumeId": "vol-2",
@@ -7075,7 +7642,10 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 2746,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvzdfBjaEAA3ci5.jpg",
+      "images/pbs_GvzdfBmacAAnIoD.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1944672677127708764",
     "text": "@agintender 开平仓0.14%，他真的砍了我一刀😭😭😭\n\n玩這個就像玩老虎機 https://t.co/lNjVo7UySC"
   },
@@ -7098,8 +7668,10 @@
     "favoriteCount": 514,
     "retweetCount": 32,
     "replyCount": 302,
-    "viewCount": 491629,
-    "local_images": [],
+    "viewCount": 492297,
+    "local_images": [
+      "images/pbs_Gp2FVWPasAAUFVt.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1917837337582858400",
     "text": "想请问下Bybit的人 为什么认为我的账户有风险，我就提个一万多U，为什么要我耻辱性的提供我手持身份证的视频录制？？？如果认为我的提现非本人，有风险出于保护，完全有很多办法，比如币安或者OKX的刷脸认证.\n\n如果认为我的提现非本人，有风险出于保护，完全有很多方法验证。我提现的时候有2FA和邮箱验证码。\n\n你们是什么人？有资格这样去要求客户耻辱性的提供这种录制视频？？？\n\n如果Bybit认为你的账户有可能是非本人提取，你需要做什么呢？\n\n你需要拿着身分证和一张纸，录制视频告诉Bybit这笔提现是我本人发起。\n\n真的，这不是侮辱人吗？\n\n反正我不会提供的，bybit不给我提我就每天骂，反正也没多少钱。\n\n真的，都什么年代了，验证客户是否本人提现还用客户去录制视频，刷脸KYC确认多简单的技术不去实现。\n\n却搞这么侮辱人的方法，验证方法也真的弱智。\n\n@Bybit_Official  @Bybit_ZH  @benbybit"
   },
@@ -7123,7 +7695,9 @@
     "retweetCount": 5,
     "replyCount": 28,
     "viewCount": 40144,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F2T9wgmaMAAwwn6.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1685751175470342144",
     "text": "Borrowing is disabled due to an Aave community decision. More details\n\nAAVE直接把CRV的borrow停了，真尼玛无耻，去你妈的中心化。\n\n行情结束，今天做的植发，由CRV买单。\n去你妈的去中心化，一帮伪君子。 https://t.co/4RBXcfyUkT"
   },
@@ -7243,7 +7817,9 @@
     "retweetCount": 1,
     "replyCount": 21,
     "viewCount": 16075,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G0pSPPgbAAAyyvT.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1966475809881051441",
     "text": "S2赛季有点懒，准确的说是这几月都有点懒。竟然连挑战者都没拿到，也没做做什么交易。\n\n这赛季主要是用持仓的方式吃资金费率，套利理财比较多。\n\n现在每天就是去工作室，指指点点下，给员工打下鸡血Q4秒杀全宇宙。\n\n然后刷刷推，水下群，发发推，发点PR。晚上出去玩或者打网球。\n\n下赛季积分更倾斜于交易了，准备动下了。\n\nLet's Go.我回来了。"
   },
@@ -7363,7 +7939,9 @@
     "retweetCount": 0,
     "replyCount": 5,
     "viewCount": 3404,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F3jmmI4bAAAF4QD.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1691355398056669184",
     "text": "现在这趋势，真的要重回20年前的荣光了。\n\n珍惜好你手里的U，因为，马上可以躺赢10%收益。 https://t.co/nPkdpfsXxO"
   },
@@ -7440,6 +8018,30 @@
     "text": "@Loki_Zeng 最大利空是USDS可以拉黑，为啥我需要DAI？ \n\n单纯从生息来说，PYUSD,USD0不香？"
   },
   {
+    "id": "1936298914443149549",
+    "date": "2025-06-21 05:43",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 600,
+    "retweetCount": 43,
+    "replyCount": 113,
+    "viewCount": 199653,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/1936298914443149549",
+    "text": "其实各位真的别焦虑，什么狗屁欲买桂花同载酒，终不似少年游。\n\n20多岁这币圈也没几个大成功的，指A8.5以上。\n\n我认识的Pro级选手，全是30左右的。很多人每天都很精彩。\n\n到处玩，到处买，年轻的延迟满足现在全部可以拿下毫无压力。\n\n朝花可以夕拾，80可以找00。\n\n别害怕，努力然后慢慢变富."
+  },
+  {
     "id": "1956302757905793254",
     "date": "2025-08-15 10:31",
     "volumeId": "vol-2",
@@ -7462,6 +8064,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1956302757905793254",
     "text": "OKX的交易账户的保证金和交易账户闲置的U，都能理财生息了。\n\n已经卷到Cefi策略稳定币和链上协议蛋疼了。\n\n所以现在挂个接针BTC的单子，保证金还能理财了。😇"
+  },
+  {
+    "id": "2125208708909355362",
+    "date": "2026-11-24 12:43",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 18,
+    "retweetCount": 1,
+    "replyCount": 10,
+    "viewCount": 12797,
+    "local_images": [
+      "images/pbs_HX5BbD8b0AASGMe.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2125208708909355362",
+    "text": "币安上次被盗之后是真的加强安全了。\n\n请了三家机构同时来审查。\n\n虽说30多亿的实际损失确实很大，但是对比过千亿的托管资产来说，某种程度还真的不算大。毕竟bybit之前被盗的资金也差不多，但是对比bybit的资产规模算很大了。\n\n还是缓过来了。这次币安报复性加强安全措施，也是好事，至少下次不会了。\n\n不过，链上defi是能不去尽量不去了，毕竟草台班子居多。"
   },
   {
     "id": "1527990184389644290",
@@ -7555,7 +8183,9 @@
     "retweetCount": 30,
     "replyCount": 42,
     "viewCount": 66129,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GcaNZuvbUAEnI-3.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1857329339832082932",
     "text": "OKX推了自己的DEX产品了，真挺卷的。用了下真挺不错的。\n\n按理，别的比如GMGN能做的，它可以做好，因为技术团队的能力确实很强，比如OKX钱包，基本就把Metamask秒了。至于信任，那更无需多言。\n\n感觉需要更多小费设置选项，比如防MEV，更高小费配比。\n\n盈利统计目前好像在开发，希望最后的完全体是CEX体验级别的DEX吧。\n\n市场缺一款这样的产品。"
   },
@@ -7582,6 +8212,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2061123222494740693",
     "text": "OKX也开始做预测市场了，如果从世界杯这一个赛道开始做的话，肯定是有流量的。\n\n目前Polymarket的Taker手续费也太贵了，50左右价格的Shares手续费非常高。\n\nCEX做预测市场的话，速度和成本有天然优势。\n\n等出来试试。"
+  },
+  {
+    "id": "2116081730037932222",
+    "date": "2026-10-30 08:16",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 7,
+    "viewCount": 6970,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2116081730037932222",
+    "text": "虽然经历了历史上最大的被盗安全事故，但是大家都是相信币安能度过难关的。\n\n我也有不少资金在币安，但是不担心，虽然被盗数额巨大，但是看起来，也只是币安托管资产的一小部分而已。绝对值不大。\n\n再难的时候都挺过来了，这不算啥。"
   },
   {
     "id": "1976218765001142493",
@@ -7630,6 +8284,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2082735714018689515",
     "text": "GRVT更新了下资金费率算法，目前海力士的资金费率巨高无比，币安甚至三倍于Hype的资金费率。\n\n合约长期做多高IV的股票，费率高一直是个痛点。不过GRVT这轮优化倒是可以平抑了资金费率。\n\n比如现在海力士的费率是0，而币安是0.058% 4小时。\n\n恰巧今天GRVT也要TGE了，Binance Alpha、 Coinbase、OKX、Bybit、Bitget、KuCoin 抹茶等\n\n希望有积分的朋友今天来一场大的收获！"
+  },
+  {
+    "id": "2108781322475053349",
+    "date": "2026-10-10 04:47",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2923,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2108781322475053349",
+    "text": "@0x_G5 @Ledger @OneKeyHQ 分场景的，以前中低频的defi场景冷钱包挺有用。现在确实用处不大了。"
   },
   {
     "id": "1646195577615716352",
@@ -7747,7 +8425,9 @@
     "retweetCount": 1,
     "replyCount": 39,
     "viewCount": 53841,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5j6t8KbsAAuGVo.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1988614910050480229",
     "text": "OKX也出了Cex里直接交易Dex代币了？才发现。\n\n两家开始卷起产品了，受益的只有用户。\n\nDex和cex的界限越来越迷糊，cex更像dex了，dex也越来越cex。唯一的界限是Kyc。 https://t.co/njKvnbVe16"
   },
@@ -8088,6 +8768,30 @@
     "text": "@zerodmsion Cb机构账户有什么优点？流动性也不太行啊CB"
   },
   {
+    "id": "2108928967508131901",
+    "date": "2026-10-10 14:33",
+    "volumeId": "vol-2",
+    "volumeName": "长尾套利、量化与 EV 思维",
+    "domainId": "02_longtail_arb_and_ev",
+    "domainName": "长尾套利、量化与 EV 思维",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "资金费率、跨所价差与链上微观套利",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 658,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2108928967508131901",
+    "text": "@Nikjdfcw1 @Ledger @OneKeyHQ 说了几个月冲下电，okx 钱包你怕不安全吗？metamask 呢 btccore 呢"
+  },
+  {
     "id": "1968558145632088270",
     "date": "2025-09-18 06:10",
     "volumeId": "vol-2",
@@ -8130,7 +8834,7 @@
     "favoriteCount": 83,
     "retweetCount": 8,
     "replyCount": 26,
-    "viewCount": 27911,
+    "viewCount": 27929,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1971954979746599331",
     "text": "Perp dex用户现状.\n\n做你的，做完你的做你的，我心里有数。 https://t.co/2RpiIy9oIi"
@@ -8155,7 +8859,9 @@
     "retweetCount": 2,
     "replyCount": 22,
     "viewCount": 30836,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G1wy2ZtbkAMFWDq.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1971506654845063256",
     "text": "OKX的这个XPL池还不算特别卷啊，现在都30% apy都看不上了吗😅好像也没特别多人提。 https://t.co/3GJVPqgKUU"
   },

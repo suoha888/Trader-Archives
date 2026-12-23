@@ -42,7 +42,7 @@
     "favoriteCount": 3112,
     "retweetCount": 826,
     "replyCount": 373,
-    "viewCount": 2744036,
+    "viewCount": 2816008,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1622516378078175233",
     "text": "《如何在一级市场💩里淘金》具体包括以下内容：\n–1：主要介绍一级市场注意事项，防范风险；警惕骗局；\n–2：一级土狗板块分类；合约检测工具；土狗打法；一级预售；\n–3：一级土狗出货逻辑；如何判断利好；怎样寻找金狗；\n–4：经典一级土狗案例分析；一周k线上涨期原则；国内外一级市场社区推荐；"
@@ -66,7 +66,7 @@
     "favoriteCount": 1126,
     "retweetCount": 171,
     "replyCount": 114,
-    "viewCount": 361427,
+    "viewCount": 362533,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1842064940791955602",
     "text": "小资金如何在一级存活下来？（50u起步）\n具体包括以下内容:\n1.怎么找到优质项目，不参与PVP\n2.如何在提高胜率下稳健止盈\n3.判断出货点位，以及滚仓标埋伏\n4.资金大了怎么开始运作？\n  前言:因为之前投票让大家选择小资金，大部分选的50u，所以就以50u作为例子来起更。\n小资金最重要的就是求稳，切记千万不要赌。小资金更需要稳健滚仓，一旦错了一步，全盘皆输，大资金还有赌的机会，因为风险承担能力强。但小资金不行，你输一次那就是真输了。"
@@ -90,7 +90,7 @@
     "favoriteCount": 555,
     "retweetCount": 206,
     "replyCount": 40,
-    "viewCount": 223799,
+    "viewCount": 224285,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1628008041756135424",
     "text": "《二级市场如何埋伏彩票险中求胜》\n–主要包括以下内容：\n1.赛道确定，赛道小市值项目如何选择；\n2.如何判断有庄吸筹，切时点位埋伏；\n3.彩票出货点位逻辑；\n4.二级市场信息主要来源；以及相关博主推荐，如何判断利好，如何筛选信息提高判断力；\n5.小彩票如何进行仓位分配，以及长期现货仓位配置；"
@@ -304,9 +304,9 @@
     "dryScore": 72,
     "shortNote": "一级市场高赔率操作",
     "favoriteCount": 302,
-    "retweetCount": 45,
+    "retweetCount": 46,
     "replyCount": 75,
-    "viewCount": 141345,
+    "viewCount": 144771,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2076462931089461405",
     "text": "一级赔率最高的操作\n1.抄别人不敢抄的底\n2.低位敢埋伏\n3.确定性概念早期大资金追高\n4.用AI找bug\n5. 发币\n6.盗钱包\n7.捆绑\n8.rug https://t.co/wV06Mcj642"
@@ -402,7 +402,7 @@
     "favoriteCount": 341,
     "retweetCount": 55,
     "replyCount": 36,
-    "viewCount": 56770,
+    "viewCount": 57274,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2030853629440336187",
     "text": "币圈OpenClaw变现\n1.自动发币 2.自动塞内盘 3.聪明钱追踪 4.Alpha信号推送 5.自动量化策略 6.链上套利/MEV工具\n考虑到私钥泄露，要写好本地bot签名。\n\n举例\n# 多钱包支持：从环境变量或本地加密文件读取私钥\nPRIVATE_KEYS = os.environ.get(\"BOT_PRIVATE_KEYS\", \"\").split(\",\")  # 多个私钥用逗号分隔\nWALLETS = [Account.from_key(k) for k in PRIVATE_KEYS]\n\n# Uniswap V2 Router\nUNISWAP_ROUTER = \"0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D\"\nUNISWAP_ROUTER_ABI = json.loads(\"\"\"[\n  {\"inputs\":[{\"internalType\":\"uint256\",\"name\":\"amountOutMin\",\"type\":\"uint256\"},\n             {\"internalType\":\"address[]\",\"name\":\"path\",\"type\":\"address[]\"},\n             {\"internalType\":\"address\",\"name\":\"to\",\"type\":\"address\"},\n             {\"internalType\":\"uint256\",\"name\":\"deadline\",\"type\":\"uint256\"}],\n   \"name\":\"swapExactETHForTokens\",\n   \"outputs\":[{\"internalType\":\"uint256[]\",\"name\":\"amounts\",\"type\":\"uint256[]\"}],\n   \"stateMutability\":\"payable\",\n   \"type\":\"function\"}\n]\"\"\")\nrouter_contract = w3.eth.contract(address=UNISWAP_ROUTER, abi=UNISWAP_ROUTER_ABI)\n\n# 最大并行交易数，防止 nonce 冲突\nMAX_CONCURRENT_TX = 5\n\n# ---------------------------\n# 签名交易函数\n# ---------------------------\ndef swap_eth_for_token(wallet: Account, token_address: str, eth_amount: float, slippage: float = 0.01):\n    eth_wei = w3.toWei(eth_amount, \"ether\")\n    path = [w3.toChecksumAddress(\"0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2\"),  # WETH\n            w3.toChecksumAddress(token_address)]\n    # 简化滑点计算\n    amountOutMin = int(eth_wei * (1 - slippage))\n    deadline = w3.eth.get_block(\"latest\")[\"timestamp\"] + 300  # 5分钟有效\n    nonce = w3.eth.get_transaction_count(wallet.address)\n    tx = router_contract.functions.swapExactETHForTokens(\n        amountOutMin, path, wallet.address, deadline\n    ).buildTransaction({\n        \"from\": wallet.address,\n        \"value\": eth_wei,\n        \"gas\": 250_000,\n        \"gasPrice\": w3.toWei('50', 'gwei'),\n        \"nonce\": nonce,\n        \"chainId\": 1\n    })\n    signed_tx = w3.eth.account.sign_transaction(tx, wallet.key)\n    tx_hash = w3.eth.send_raw_transaction(signed_tx.rawTransaction)\n    print(f\"[INFO] {wallet.address} 交易发送成功: {tx_hash.hex()}\")\n    return tx_hash\n\n# ---------------------------\n# 信号队列管理（优先级队列，智能延迟控制）\n# ---------------------------\nclass SignalQueue:\n    def __init__(self):\n        self.heap = []  # 使用 heapq 维护优先级队列\n    def push(self, signal):\n        # 优先级 = 交易金额 / 延迟，可按策略调整\n        priority = -float(signal.get(\"eth_amount\", 0.0))  # 金额越大优先级越高\n        heapq.heappush(self.heap, (priority, signal))\n    def pop(self):\n        if self.heap:\n            return heapq.heappop(self.heap)[1]\n        return None\n    def empty(self):\n        return len(self.heap) == 0\n\nsignal_queue = SignalQueue()\n\n# ---------------------------\n# 处理交易任务\n# ---------------------------\nasync def process_signals():\n    sem = asyncio.Semaphore(MAX_CONCURRENT_TX)\n    while True:\n        if signal_queue.empty():\n            await asyncio.sleep(0.1)\n            continue\n        signal = signal_queue.pop()\n        token_address = signal.get(\"token\")\n        eth_amount = float(signal.get(\"eth_amount\", 0.0))\n        slippage = float(signal.get(\"slippage\", 0.01))\n        # 轮询钱包\n        for wallet in WALLETS:\n            async with sem:\n                try:\n                    swap_eth_for_token(wallet, token_address, eth_amount, slippage)\n                except Exception as e:\n                    print(f\"[ERROR] 交易失败 {wallet.address}: {e}\")\n\n# ---------------------------\n# 接收策略服务器信号\n# ---------------------------\nasync def listen_trade_signals():\n    uri = \"ws://localhost:8765\"  # 策略服务器 WebSocket\n    async with websockets.connect(uri) as websocket:\n        print(\"[INFO] 已连接策略服务器，等待交易信号...\")\n        while True:\n            message = await websocket.recv()\n            signal = json.loads(message)\n            # 过滤非法信号\n            token_address = signal.get(\"token\")"
@@ -451,7 +451,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1579,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HMrHjO2aIAAB7G0.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2074689989825433983",
     "text": "@Zhou66Vic @bitben_hodl @PayAINetwork https://t.co/sBC6uD60p8的官方合作，主要看有没有背书，主力资金会不会介入，当然，payai起来，也能溢流到dreams https://t.co/APOAJaGRwx"
   },
@@ -475,7 +477,10 @@
     "retweetCount": 1,
     "replyCount": 3,
     "viewCount": 1249,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GJQG6bsXoAAXyjr.jpg",
+      "images/pbs_GJQG6btWIAASWCG.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1771048172518817797",
     "text": "@bitgetglobal  开放 $fish （ton的meme龙头）的充值口了应该快上了bitget了，没有bitget的可以先注册一个，到时候就能在bitget买卖 $fish 了，没有注册过的家人们可以用我的邀请码哦🤗 https://t.co/NocN6GPp4l"
   },
@@ -552,6 +557,30 @@
     "text": "再说一遍一级就是黑暗森林\n    1.卖完任何币用cointool 或 revoke cash取消代币授权，图安全就直接换新钱包\n \n   2.不要用任何公开的链上bot，尤其是电报bot，即使他们收手续费能赚很多，但是你能保证他团队里没人动坏心思吗？ok都能出内鬼，你们是怎么敢把私钥给别人的？（我用的bot都是让现实中的朋友专门写的，我从来不信陌生人）\n   \n  3.不要用ave等看线软件做你的交互钱包，单纯就是用来看线的。钱包用tp okx 小狐狸 trustwallet ，sol的phantom也出过问题，solflare还行。"
   },
   {
+    "id": "1821030000793157716",
+    "date": "2024-08-07 03:45",
+    "volumeId": "vol-1",
+    "volumeName": "一级扫链与内外盘实战",
+    "domainId": "01_primary_pump_sniper",
+    "domainName": "一级扫链与内外盘实战",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "一级入门与 50U 小资金存活指南",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "警惕海豚类割韭菜手法",
+    "favoriteCount": 192,
+    "retweetCount": 6,
+    "replyCount": 40,
+    "viewCount": 20651,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1821030000793157716",
+    "text": "@MaxShia_BTC ⚠️注意啊，这个海豚就是以前bsc的PVP大割，他会建元老群 核心成员群 然后再接着以下好几个分支群，以此根据群交的钱不同然后陆续抬轿子，以后他推特发的项目就是最后一轮轿子"
+  },
+  {
     "id": "1882330262882939384",
     "date": "2025-01-23 07:31",
     "volumeId": "vol-1",
@@ -570,7 +599,7 @@
     "favoriteCount": 140,
     "retweetCount": 13,
     "replyCount": 33,
-    "viewCount": 54491,
+    "viewCount": 54688,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1882330262882939384",
     "text": "新型钓鱼🎣方式\n钓鱼团队会对你的钱包发送 持有代币 同名貔貅币，只要你不小心买入，他们就会立刻卖出。\n以下是钓鱼团队地址\nAjFt8e4cW2Hgtq5AFeKGXPHuzZrhHtgpbyiAU8MV1Ccd\n\nC5Jtpi8ELXWbcDtkv17Jg3Yo3bp946MTc9Qv5sLDMsgU\n\n7YddBVgP61pX7c6fsVRxovjto6osdggPtDkojT9reJL4"
@@ -738,7 +767,7 @@
     "favoriteCount": 224,
     "retweetCount": 195,
     "replyCount": 123,
-    "viewCount": 154803,
+    "viewCount": 154884,
     "local_images": [
       "images/1810986788028305781_0.jpg",
       "images/1810986788028305781_1.jpg",
@@ -817,7 +846,8 @@
     "replyCount": 56,
     "viewCount": 55974,
     "local_images": [
-      "images/1955884095126560908_0.jpg"
+      "images/1955884095126560908_0.jpg",
+      "images/pbs_GySyOBua4AEJ8g8.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1955884095126560908",
     "text": "$vvaifu → $send → $blink → $gfm → $launchcoin→$nobody→$useless → $Uranus →  发币平台风口搞了快一年，11月前你还有几次机会？ https://t.co/MEcj3im0iP"
@@ -1235,7 +1265,7 @@
     "favoriteCount": 51,
     "retweetCount": 0,
     "replyCount": 13,
-    "viewCount": 33570,
+    "viewCount": 33797,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2071199754269474890",
     "text": "黑鬼新钱包里相对市值较低且他已关注没跑路代币\n@useAtelier  AI雇佣市场（AI版Fiverr）市值180k 纯当彩票"
@@ -1283,8 +1313,10 @@
     "favoriteCount": 49,
     "retweetCount": 2,
     "replyCount": 68,
-    "viewCount": 45692,
-    "local_images": [],
+    "viewCount": 45892,
+    "local_images": [
+      "images/pbs_HLTDMPRasAAisYg.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2068492747657695551",
     "text": "zero榜一刚买了\n他地址4rGhZ4NsmKWCdP6apioNiJAogNSVw5pgf6FY7FbEuMQW https://t.co/UCWTczhcGb"
   },
@@ -1425,11 +1457,12 @@
     "dryScore": 90,
     "shortNote": "熊市一级项目接力流程",
     "favoriteCount": 287,
-    "retweetCount": 29,
+    "retweetCount": 30,
     "replyCount": 47,
-    "viewCount": 33278,
+    "viewCount": 34038,
     "local_images": [
-      "images/2071544241831194667_0.jpg"
+      "images/2071544241831194667_0.jpg",
+      "images/pbs_HL-agnVaUAAPxiV.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2071544241831194667",
     "text": "熊市一级还是很难玩的，必须要kol接力，一般流程如下:\n1.扫链达人内盘扫到好项目，跟单➕小群集力射出去，开到外盘会有狙击专门吃迁移这段时间的流动性，开到外盘瞬间推高，内盘流动性退出，狙击bot退出。因为一天能狙击几百上千个盘子，积少成多。\n2.外盘射出去后，项目概念好√ 官推蓝v√ Dev持续运营√  精品搜寻kol（粉丝5000以下）一般四五个会集中一段时间shill，一般会有不错的涨幅。开盘抄底的流动性开始退出。\n3.因为流动性不足，涨幅已经收紧了，但已经有小集群做市bot进场了。他们在等大kol买入跟单，以及喊单流动性。一旦等到就会跟着买单在一小时内拉高，只有这一小时的流动性退出。\n4.熊市想破10m，必须在前二个阶段前就吸收好筹码。各大中外kol接力喊单。\n5.阴谋集团勾兑。\n\n对一级不熟悉还是先别进入战壕，但可以观察他们的k线，积累经验，明年流动性更好的时候再操作。多看少动。"
@@ -1669,13 +1702,39 @@
     "favoriteCount": 164,
     "retweetCount": 24,
     "replyCount": 36,
-    "viewCount": 663078,
+    "viewCount": 663955,
     "local_images": [
       "images/2073665611687952759_0.jpg",
-      "images/2073665611687952759_1.jpg"
+      "images/2073665611687952759_1.jpg",
+      "images/pbs_HMcj4kda4AAEwxm.jpg",
+      "images/pbs_HMcj4kZaUAA0FjZ.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2073665611687952759",
     "text": "想玩 @RobinhoodCrypto 链，直接用主网钱包/任意L2(比如arb)，使用 @Uniswap 的跨链swap就行。\n比如在arb先交换为robinhood的ETH，再用robinhood的ETH，去购买robinhood的代币。注意先提前查看是不是ETH池子。 https://t.co/PG7kiyPCgQ"
+  },
+  {
+    "id": "2114391652249022843",
+    "date": "2026-10-25 16:20",
+    "volumeId": "vol-1",
+    "volumeName": "一级扫链与内外盘实战",
+    "domainId": "01_primary_pump_sniper",
+    "domainName": "一级扫链与内外盘实战",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Pump 内外盘迁移与接力链路",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "项目发射需要时间沉淀",
+    "favoriteCount": 22,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 16653,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2114391652249022843",
+    "text": "@KyleBands1 @Pumpfun Solid thesis, but it needs more time to marinate before the pump."
   },
   {
     "id": "2080607974352159013",
@@ -1696,7 +1755,7 @@
     "favoriteCount": 209,
     "retweetCount": 22,
     "replyCount": 76,
-    "viewCount": 52355,
+    "viewCount": 53413,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2080607974352159013",
     "text": "bsc你要赚只能装唐，但你不能把这套逻辑搬到sol，sol这些人已经标准化工厂流水线化了，这些狗东西23 24 25年把勾兑 发币 控筹 拉盘 社媒接力 贿赂手段全部体系化了, 你要不然好好赚内盘的钱，要不然玩二段，中间30k到100k的风险是最大的，控筹没做好直接给你浇给了。"
@@ -1720,7 +1779,7 @@
     "favoriteCount": 99,
     "retweetCount": 57,
     "replyCount": 35,
-    "viewCount": 54639,
+    "viewCount": 54675,
     "local_images": [
       "images/1811302565247889849_0.jpg",
       "images/1811302565247889849_1.jpg",
@@ -1803,6 +1862,32 @@
     "text": "@_RichChen 笑死，币安投的vc割人币还少吗，ok更不用说了，你就这么相信交易所？"
   },
   {
+    "id": "1881973074737930253",
+    "date": "2025-01-22 07:52",
+    "volumeId": "vol-1",
+    "volumeName": "一级扫链与内外盘实战",
+    "domainId": "01_primary_pump_sniper",
+    "domainName": "一级扫链与内外盘实战",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "Pump 内外盘迁移与接力链路",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 232,
+    "retweetCount": 7,
+    "replyCount": 64,
+    "viewCount": 76353,
+    "local_images": [
+      "images/pbs_Gh4cLKga8AEcRn2.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1881973074737930253",
+    "text": "逻辑不变\n叙事还在\n狗庄没走\n唯一剩下的就是资金回流 https://t.co/BvNq7UeUvF"
+  },
+  {
     "id": "2047651153396261358",
     "date": "2026-04-24 12:17",
     "volumeId": "vol-1",
@@ -1845,7 +1930,7 @@
     "favoriteCount": 7,
     "retweetCount": 1,
     "replyCount": 3,
-    "viewCount": 10048,
+    "viewCount": 29971,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2099043974816395373",
     "text": "@Rita88 @Pumpfun @longdotxyz 不是， 这个模式是 @longdotxyz 在 $Ai 4m的时候推出来的激励模式，pump在学"
@@ -1989,9 +2074,10 @@
     "favoriteCount": 484,
     "retweetCount": 63,
     "replyCount": 235,
-    "viewCount": 149763,
+    "viewCount": 149984,
     "local_images": [
-      "images/1900368614882238564_0.jpg"
+      "images/1900368614882238564_0.jpg",
+      "images/pbs_Gl93LFiawAApax2.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1900368614882238564",
     "text": "赵长鹏 @cz_binance 不要圈地自萌! 你都48岁了，有没有用过 YouTube tiktok Instagram bilibili Spotify？\n  \n  meme就是打通web2到web3最好的桥梁。当年 $doge 怎么做到的，@elonmusk 奶 $doge $shib 21年拉了多少圈外人进来。韩国64%炒币的都是20多岁的年轻人，越南70%。你指望一群老逼登来改变cryptocurrency？\n  \n  年轻人喜欢什么，你就去了解什么，一整天在圈内互相接盘有什么意思。你就算拉了再多机构投你，但流出大于流入，没有新鲜血液的行业能长久吗？圈外人根本不关心加密技术能改变什么，难道让他们进圈前都要读一遍BTC白皮书吗？你觉得可能吗，首先你要打破文化壁垒，先让他们进来再去慢慢了解crypto是个什么逼玩意儿。\n\n meme就是你打破文化壁垒的手段。至少可以为我了解喜欢的文化买单，而不是狗屁VC攒局出来的VC币。区块链没有在Mass adoption前你想怎么破圈。底层技术最终服务的是用户，用户都不愿意进来，你要服务谁？让老逼登吸你血吗？"
@@ -2039,9 +2125,10 @@
     "favoriteCount": 255,
     "retweetCount": 31,
     "replyCount": 148,
-    "viewCount": 1677915,
+    "viewCount": 1680247,
     "local_images": [
-      "images/2080167830213841221_0.jpg"
+      "images/2080167830213841221_0.jpg",
+      "images/pbs_HN49nMLaIAAq1Sg.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2080167830213841221",
     "text": "社媒动物meme上涨逻辑 （注意力经济）\n1.具体名字\n官方命名或是社会公众统一认可昵称。\n⚠️反之，简单学名概括、英文缩写、网络昵称等会限制市值高度。\n\n2.社会公众参与程度\n可供群众持续追踪获取最新真实物料，形成有效web2粉丝群体，持续扩散影响力。\n⚠️反之，现实世界参与程度低，只靠短期视频传播吸引注意力，限制市值高度。\n\n3.web2传媒接力\n真实事件发生 →社交媒体扩散→衍生/二创内容出现→权威媒体报道→国家级媒体覆盖 \n\n⚠️弊端，注意力经济会被新注意力分散。"
@@ -2065,7 +2152,7 @@
     "favoriteCount": 190,
     "retweetCount": 12,
     "replyCount": 48,
-    "viewCount": 56124,
+    "viewCount": 56157,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1815950044841009353",
     "text": "炒meme炒的是情绪价值，从来不是什么价值投资，看到一群死脑筋高谈阔论价值投资我就觉得搞笑，本质上大家都是degen，meme只不过是把杠杆放大化，弄不清这点人就别玩meme了，知不知道年轻人为什么会跟老一辈有代沟？因为你跟不上节奏。"
@@ -2089,9 +2176,10 @@
     "favoriteCount": 248,
     "retweetCount": 49,
     "replyCount": 82,
-    "viewCount": 2308221,
+    "viewCount": 2309618,
     "local_images": [
-      "images/2072218573599363358_0.jpg"
+      "images/2072218573599363358_0.jpg",
+      "images/pbs_HMH_zutasAAc0cw.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2072218573599363358",
     "text": "炒币就炒 突发性 未知性 偶然性。\n这样的币涨幅是最大的。当然赌性也是最大。\n$Bome $Trump 这样突发性的不会给你洗盘回调时间一直涨到你上车。\n $pnut $4 这样的未知性的就是敢抄底赌名人背书回复。\n$act $neiro 这样的就是根本不知道会上大所的偶然性，你预测不了。 https://t.co/kRuPO70rwW"
@@ -2115,7 +2203,7 @@
     "favoriteCount": 247,
     "retweetCount": 35,
     "replyCount": 35,
-    "viewCount": 104258,
+    "viewCount": 104485,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2045794592101118203",
     "text": "从 $babydoge 开始是有专门的一批人，玩老马概念的。他们的特点是短时间内集中资金干出圈一个。如果老马不会在短时间内提及第二次，那么就会慢慢派发。\n你不确定买og还是买新的，很简单。\n1.像 $pnut $ani $gork 这样老马奶的新概念，就买流动性最强的新币。\n2.老马曾经反复提及的老概念，第一时间买og。\n3.最特殊的是 $vine 这样的 ，老马身边的人自己背书发币。"
@@ -2139,9 +2227,10 @@
     "favoriteCount": 129,
     "retweetCount": 13,
     "replyCount": 41,
-    "viewCount": 30000,
+    "viewCount": 30377,
     "local_images": [
-      "images/2042466426372702216_0.jpg"
+      "images/2042466426372702216_0.jpg",
+      "images/pbs_HFhMY_2bQAMIKuI.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2042466426372702216",
     "text": "1.日本就是纯赌狗国家 刻在骨子里的，以前敢赌国运库库乱炸，更别说柏青哥这种灰色产业。\n2.国产二游海外最大氪金区就是日区，老逼登玩柏青哥，赌到的钱就被地雷妹崩老头。小逼登吃不到就打赏VTuber，猛猛氪金涩情二游。这辈子有了。\n3.老逼登根本不上网，流量权是掌握在年轻人手里，而114514就是日本z时代最大共识梗。是的114514就是日本最大meme你否认也没用。你只要拉起来，他们会自发性帮你宣传出圈不用担心没人接盘。\n4.你手法残忍，但日本人对加密货币的认知就是0，就是韭菜的具象化群体。你拉上去库库买，让你感受21年原始人买shib的快感。当然不涨了，他们就开始慌了，但你最喜欢的不就是这样的韭菜原动力吗？\n5.当傻逼的共识成为共识，自然会有交易所帮你买单。"
@@ -2241,7 +2330,8 @@
     "replyCount": 25,
     "viewCount": 55560,
     "local_images": [
-      "images/2038843352431702136_0.jpg"
+      "images/2038843352431702136_0.jpg",
+      "images/pbs_HEttOWiaAAAsg4o.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2038843352431702136",
     "text": "感兴趣的可以去看2025.4.24号labubu的线，当时能二次冲高是因为泡泡玛特股价拉了十倍品牌溢出，加上欧美明星带货。\n\n  这次1145114有人想做，是因为日文区跟英文区推文互通，加上日文区是全球第二大x使用地区，有人想借这个流量趋势。逻辑跟labubu那次差不多。\n\n但现在是熊市，流动性肯定比不了当时。谨慎考虑吧。"
@@ -2361,7 +2451,7 @@
     "favoriteCount": 246,
     "retweetCount": 22,
     "replyCount": 60,
-    "viewCount": 538646,
+    "viewCount": 539373,
     "local_images": [
       "images/2074739327981297785_0.jpg"
     ],
@@ -2387,9 +2477,10 @@
     "favoriteCount": 147,
     "retweetCount": 16,
     "replyCount": 101,
-    "viewCount": 37208,
+    "viewCount": 38572,
     "local_images": [
-      "images/2083870597499469837_0.jpg"
+      "images/2083870597499469837_0.jpg",
+      "images/pbs_HOtlQjKaMAAgSHq.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2083870597499469837",
     "text": "可得性偏差：\n\n越容易想起来的事，就越觉得它常见、认为可能再次发生。\n\n往往特例是最容易记住的，但不能用特例来代表整体。\n\n奇迹多了就变成常态了。\n\n但炒币有个特点， 争议越大，流量就越大，博弈空间越大，奇迹发生的概率就越高。  $Neiro $ACT $swarms 这三个币当时的成功少不了竞争对手带来的流量。"
@@ -2533,7 +2624,7 @@
     "favoriteCount": 472,
     "retweetCount": 51,
     "replyCount": 174,
-    "viewCount": 132296,
+    "viewCount": 132483,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1844547455309971691",
     "text": "Memecoins as Vehicles for Emotional Value (and memecoins Current Challenges)@MustStopMurad\n \n1. To begin, we must consider the importance of brand recognition for traditional businesses. A well-known brand can significantly contribute to a company's growth, but if that brand faces a public relations crisis, its image and overall value can suffer drastically.\n\n2. In the cryptocurrency, however, memecoins do not face this issue. The crypto market naturally amplifies human emotions—particularly greed, which has been pushed to the extreme, giving rise to the phenomenon of \"degens.\"\n\n3. Memecoins are the ideal medium for capturing market sentiment. When a meme goes viral in the Web2 space, people organically spread and remix it, creating a self-perpetuating cycle of sharing that serves as its own form of advertising.\nIn the traditional stock market, there is no way to channel this emotional engagement into a stock ticker. Early in the spread of a meme, there is no physical object to capture its emotional value. So what can absorb and channel this sentiment? The answer lies in memecoins.\n\n4. Memecoins can be created quickly in the early stages of a meme’s spread, capturing the emotional energy of the market. \nThis is their primary value: absorbing the public’s enthusiasm for viral Web2 memes. However, identifying the right memecoin at the right time is a process that requires individual learning and exploration.\n\n5. The existence of coins with the same name across different chains (e.g., Ethereum, Solana, BSC, Base, Sui, etc.), or even same-name tokens differentiated only by capitalization within the same chain, fragments market attention. This scattering of focus prevents people from concentrating their emotional energy on a single memecoin, leading to community divisions and conflict.\n\n6. Solving this challenge is difficult, especially due to the tension between so-called cabal and community CTO. As a memecoin participant, do you side with the cabal or the community CTO? Or perhaps a combination of both?\n\n7. This remains a long-term issue, but I believe that, over time, the market will eventually reveal a clear answer."
@@ -2557,8 +2648,10 @@
     "favoriteCount": 102,
     "retweetCount": 3,
     "replyCount": 25,
-    "viewCount": 114659,
-    "local_images": [],
+    "viewCount": 115273,
+    "local_images": [
+      "images/pbs_HMq8uHDaEAAOkjV.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2074678081512722456",
     "text": "新链吸引注意力的最好方式就是拉升meme https://t.co/pHdibVYR1u"
   },
@@ -2611,6 +2704,30 @@
     "text": "来统计下市场上热门的各种动物meme:\n（除了我统计出来的，你们发些我没找到的动物meme，我看看）\n\n现在市值超过1b（10亿）u的🐶meme有: 1. $doge（21.38b） 2. $shib （13.72b） 3. $wif（3b）4.  $floki （1.82b）5. $bonk（1.5b）\n\n超过100m（1亿）u的🐶meme有: 1.  $babydoge（245m）2. $dog 符文（215m）3. $myro（154m）4. $bone（144m）5. $elon （≈100m）\n曾经短暂到达100m的🐶meme:1. $aidoge（67.83m）2. $leash（42m）3. $KISHU（36m）4. $samo（30m）5. $dc（16m）6. $milo（14m）7. $redo（72m）\n\n超过100m的🐱meme有: 1. $popcat（480m）2. $mew（292m）3. $michi（226m）4. $mog（221m）5. $toshi（124m）6. $wen（120m）7. $sc（100m）\n曾经短暂到达100m的🐱meme: 1. $maneki（50.43m） 2. $nub（31.37m） 3. $catgirl（19.7m）\n热门还有些什么  $pajamas （15.55m） $mini（13m）\n\n🐸的meme: 1. $pepe（4.26b）2. $bome（746m）3. $pepecoin（421m）4. $apu（272m）5. $pork（99.31m）6. $turbo（61m）\n你们有看好的🐸发在这我看看\n由pepe衍生的boysclub概念: 1. $Brett（340m）2. $bobo（94m）3. $andy（65m）\n\n🦥树懒的meme: 1.  $slerf（140m）2. $sloth（94m）\n\n🐵的meme: 1. $pups（116m）2. $ponke（99.85m）\n\n🐔的meme $coq（170m）\n\n🦆的 meme:1. $epik （12.25m）2. $duck（10m）\n\n🦖的meme:1. $yooshi（200m）2. $dino（2m）这个是真垃圾\n\n🐊 $nap 垃圾罢了\n\n🐷 $pig（24m 21年第一个分红的动物meme，现在也是垃圾）\n\n🐟 $fish（20m）就不该开那个垃圾预售要不然也不会被 $redo 超过，meme一旦开始赋能就是坠落的开始，meme就是要纯粹当个meme"
   },
   {
+    "id": "1875810124591407288",
+    "date": "2025-01-05 07:42",
+    "volumeId": "vol-2",
+    "volumeName": "注意力逻辑与百倍 Meme 复盘",
+    "domainId": "02_attention_meme_playbook",
+    "domainName": "注意力逻辑与百倍 Meme 复盘",
+    "topicId": "t-04",
+    "topicCode": "2.1",
+    "topicTitle": "动物 Meme 破圈与情绪价值",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "热门动物币的相似叙事逻辑",
+    "favoriteCount": 86,
+    "retweetCount": 22,
+    "replyCount": 18,
+    "viewCount": 34376,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1875810124591407288",
+    "text": "The origin stories of @POPCATSOLANA and @OIIAOIIA_COIN_ are strikingly similar. https://t.co/v8DpPgpcC7"
+  },
+  {
     "id": "1890591568773750952",
     "date": "2025-02-15 02:38",
     "volumeId": "vol-2",
@@ -2653,7 +2770,7 @@
     "favoriteCount": 189,
     "retweetCount": 55,
     "replyCount": 38,
-    "viewCount": 50464,
+    "viewCount": 50565,
     "local_images": [
       "images/1903410717359042752_0.jpg",
       "images/1903410717359042752_1.jpg",
@@ -2855,7 +2972,9 @@
     "viewCount": 41367,
     "local_images": [
       "images/2072189132022170105_0.jpg",
-      "images/2072189132022170105_1.jpg"
+      "images/2072189132022170105_1.jpg",
+      "images/pbs_HMHlCK3aQAAh0y6.jpg",
+      "images/pbs_HMHlCKxa4AA9eEI.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2072189132022170105",
     "text": "Are there any trench whales or smart money out there trying to bring back the animal meta on Twitter?\nSomething like @MooDengSOL  — just a fucking cat (@Slidingcatsol ) hit 240M views in just 16 days, smashing @elonmusk single-tweet record. A literal cat did that.\nReal talk: do the whales in the trenches actually want @blknoiz06 to be the only one ruling the timeline forever? 🐱"
@@ -2879,7 +2998,7 @@
     "favoriteCount": 89,
     "retweetCount": 23,
     "replyCount": 27,
-    "viewCount": 22930,
+    "viewCount": 22965,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1873212512285671449",
     "text": "When you said meme couldn’t be remixed.\n\nMe ♻️🐱 https://t.co/AxOqNcV0cq"
@@ -2952,7 +3071,9 @@
     "retweetCount": 5,
     "replyCount": 34,
     "viewCount": 53700,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4lKYUraYAAh064.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1984199077920424404",
     "text": "不要错过任何品牌重塑的机会\n新的叙事升级 新的代币赋能 新的资金流入 https://t.co/sk7uSn2PK9"
   },
@@ -3095,7 +3216,7 @@
     "favoriteCount": 6,
     "retweetCount": 0,
     "replyCount": 0,
-    "viewCount": 3478,
+    "viewCount": 3599,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2093952405138198941",
     "text": "@Pecesnegrouc8m sol那帮搞流行meme的人，web2没热度就没了，参考cyberleek"
@@ -3143,9 +3264,10 @@
     "favoriteCount": 1823,
     "retweetCount": 292,
     "replyCount": 316,
-    "viewCount": 596947,
+    "viewCount": 598464,
     "local_images": [
-      "images/1850234063317323975_0.jpg"
+      "images/1850234063317323975_0.jpg",
+      "images/pbs_Ga1aEtIbAAAM3Wr.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1850234063317323975",
     "text": "$ban 全程复盘前排提醒（必须给我形成自己的交易逻辑，每次不管你是卖飞还是亏钱赚钱，什么币都要给我复盘，从k线➕叙事逻辑➕链上坐庄地址➕推特热度➕参照物市值对比，来锚定这个币能走多远。全部给我复盘）\n\n  交易不是天赋，会归纳总结才是。系统的学习和不断的总结才是长久获利的关键\n   \n根据八二法则虽然成为有钱人很大程度上需要运气，而且是接连的好运。但你必须具备基本相应的知识素养，才能让你在幸运来临时有机会抓住它。\n    这就跟滚仓一样，如果你不能对一个币有个基本面概括分析，那么运气赚来的钱迟早会溜走。\n  系统的学习和不断的总结才是长久获利的关键。\nOK开始超长文复盘具体包括以下内容:\n1. $ban 抄底逻辑\n2.怎么分析小时线\n3.怎么找护盘地址\n4.不是所有人都拿的住（即使距离拉盘才三个小时，洗到你拿不住）卖飞群友反例举例\n5.怎么寻找市值锚定物来，进行 $ban 下一步估值\n6.想给你们说的话"
@@ -3200,7 +3322,8 @@
     "replyCount": 36,
     "viewCount": 97754,
     "local_images": [
-      "images/1850256440373756270_0.jpg"
+      "images/1850256440373756270_0.jpg",
+      "images/pbs_Ga1ua5laYAAXd8b.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1850256440373756270",
     "text": "1.5 最近由于sol太多闪崩了，散户都被弄怕了，再加之 $ban 没有官推没有网站没有电报，真·CTO，所以散户不敢追高，不敢追高！？懂吗，都怕了，除非上了moonshot才有人后知后觉上车。因为他们需要一个更安全的背书。再者真·CTO避免了官推被封，网站被黑，电报被解散的风险，纯看庄家操盘➕web2热度。再加上 @michaelbouhanna\n的背书，我看他妈的谁再玩不同链大小写，直接杀死比赛。\n\n1.6 主要kol 我看到 @connectfarm1 @xiaomucrypto @CryptoYunqi 在推\n\nOK接下来开始说k线跟链上分析"
@@ -3253,9 +3376,10 @@
     "favoriteCount": 427,
     "retweetCount": 92,
     "replyCount": 131,
-    "viewCount": 278881,
+    "viewCount": 279495,
     "local_images": [
-      "images/1947122000037859695_0.jpg"
+      "images/1947122000037859695_0.jpg",
+      "images/pbs_GwWRI3CWAAAYG5Q.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1947122000037859695",
     "text": "$gor 已经横了24天 @lex_node 这条推文已经说明了现在 @Gorbagana_chain 基本情况。包括可以看出他本人对meme是有很深的理解。\n  主要几个要点领出来讲下以及相关逻辑（ 好久没写长文了）\n一. @pumpdotfun 支持 @Gorbagana_chain 的费用转换（fee-switching），推动生态发展\n二.其次，gorbagana 项目将成立一家公益公司（public-benefit corporation）这个公司的作用是：\n\n1.接收 @pumpdotfun 提供的“CTO机制”下产生的费用收入；\n\n2.memecoin 的交易手续费的一部分）；\n负责运行第一个验证节点（validator）和相关基础设施；\n\n3.研究和开发与 gorbagana 项目相关的开发工具和应用（dev infra & apps）\n也标志着 $gor 从单纯的硬分叉meme向“社区化基础建设”迈出。\n\n三.关于 @toly ，为什么之后会fud。反过来想想如果一个生态真的会对主链造成分流，那本人会选择支持还是fud？他本以为 @lex_node 只是搞meme，没想到来真的。\n与之对比当初 shaw对 @KyeGomezB 的抨击，以及swarms 11连阳冲到最高600m。因为单纯从meme角度来看，有了对抗，有了分歧，有了热度，那就有了博弈空间。\n$gor 后续不管能不能硬分叉成功，只要能保持一个良好📈态势，流量这边自然会向 @lex_node 倾斜。\n\n四.@lex_node 也拿了 @yearnfi 做例子fair launch 项目的成功“二次激励”典范\nYearn 最初没有预留给团队，也没有预挖矿，也没人募资。\n但后来，社区通过治理机制投票，允许适度“通胀”代币（发更多YFI），用来激励开发者继续维护和扩展项目。\n来佐证 @Gorbagana_chain 也应该像 @yearnfi 那样，有机制地把社区发展和创作者贡献纳入价值系统，而不是“靠早期砸钱投机者决定一切”。\n关于 $yfi 大姨夫是20年那波牛市的万倍神矿，以至于后面衍生出了 二姨夫 $yfii也是他妈的社区硬分叉。上波牛市涨了千倍。\n\n五.纵观20年到现在 forking 硬分叉叙事，是可以打开mc天花板的，尤其现在sol的叙事天花板金融虚无主义。从动物meme→cultmeme→financial nihilism meme。\n 回想起@SushiSwap 2020年8月对 @Uniswap的fork。SushiSwap通过加入代币激励 + 吸血鬼攻击（vampire attack），从Uniswap吸走大量流动性，最终倒逼 Uniswap 推出 $UNI 并启动治理机制。\n现在很多耳熟能详swap项目，也是分叉来的也不一一举例了。\n\n六.如果 @Gorbagana_chain 真的能硬分叉 @solana 成功，绝对能载入历史。就像 当年的 $bch $ETC $sushi 牛市就该打开想象力。而且叙事大部分defi oldmoney 一听就懂\n“哦～forking嘛，不就是来时路吗”"
@@ -3351,7 +3475,7 @@
     "favoriteCount": 302,
     "retweetCount": 14,
     "replyCount": 67,
-    "viewCount": 141820,
+    "viewCount": 141998,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1919778512648773806",
     "text": "jeffy这波需要复盘吗？开盘到现在总共吃了四波，开盘那天一段拉升后抄底吃了两波，今天也是中午500k追进去，下午接着在2m接着抄底，最后一次波段就是刚才那波5m抄，你们都应该都看到了吧。我知道你们有我小号的，但我想着滚到1m再复盘全部来着。"
@@ -3376,7 +3500,12 @@
     "retweetCount": 10,
     "replyCount": 29,
     "viewCount": 49964,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GSnsRWuakAApNDq.jpg",
+      "images/pbs_GSnsRYVacAAJl8m.jpg",
+      "images/pbs_GSnsRfHbIAYzKki.jpg",
+      "images/pbs_GSnsRfKacAEXt-B.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1813240118817529905",
     "text": "$fight 估值汇总。10m—30m—56m，现在上限已经打开了，就看这个庄的操盘水平，以及能不能吸引到二级资金或者场外资金。 https://t.co/gmGss7bK3e"
   },
@@ -3501,6 +3630,33 @@
     "text": "好言难劝该死的鬼，我能救一个是一个。今天继续来！但凡有你拿不准的我来帮你看！\n  还有像 $slerf $mfer 这样上了gate 抹茶的币就别让我看了，这已经是二级币了，得结合k线来看了，一级二级的概念分清楚，上了交易所的币资金量就不一样了，不是那么容易就好控盘了，况且还有交易所虚空砸盘的情况出现。\n \n  经常有人问我 $bome 这样的大热meme后续有没有第二春？ 有，但是要经历很长一段时间洗盘，参考 $shib 21年5月10号上线币安，历经5个月10月3号开始拉盘，拉到10月27号，拉了16倍。\n\n  另一个就是 $pepe 23年5月5号上线币安，历经9个月，24年2月26号开始拉盘，拉到3月14号总共拉了10倍。\n \n所以大热meme你必须等一个漫长的洗盘过程才能吃到第二波涨幅，你们自己刻舟求剑，okx上的 $milo 也是大差不差"
   },
   {
+    "id": "1850218030086930921",
+    "date": "2024-10-26 16:48",
+    "volumeId": "vol-2",
+    "volumeName": "注意力逻辑与百倍 Meme 复盘",
+    "domainId": "02_attention_meme_playbook",
+    "domainName": "注意力逻辑与百倍 Meme 复盘",
+    "topicId": "t-05",
+    "topicCode": "2.2",
+    "topicTitle": "经典百倍标的复盘（$BAN/$BOME/$JEFFY）",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 207,
+    "retweetCount": 2,
+    "replyCount": 87,
+    "viewCount": 219073,
+    "local_images": [
+      "images/pbs_Ga1Le9AawAAPZRi.jpg",
+      "images/pbs_Ga1Le7VakAErqBL.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1850218030086930921",
+    "text": "20m了，明天发个完全复盘 https://t.co/nf3NB3bESD"
+  },
+  {
     "id": "1915309109215453326",
     "date": "2025-04-24 07:37",
     "volumeId": "vol-2",
@@ -3545,7 +3701,8 @@
     "replyCount": 17,
     "viewCount": 78629,
     "local_images": [
-      "images/1842069376130073081_0.jpg"
+      "images/1842069376130073081_0.jpg",
+      "images/pbs_GZBYVcMbAAAUu4I.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1842069376130073081",
     "text": "1.1怎么寻找优质标之大热叙事板块\n 首先你需要有敏感的市场热点抓捕能力，这就要求你必须是个冲浪达人。一旦刷到什么meme你就使用 谷歌识图搜索这张图片，然后点进相关社交软件来判断它的流量热点，meme最重要的是什么？是热度。\n  热点在情绪就在，情绪在流动性就在。\nOK，如果你用谷歌识图找了这个meme的名字，你就使用 https://t.co/Jw94B0yLzg 搜索关键词条全球热度，再在推特搜索关键词，来分析这个meme的流量怎么样。有没有传播度，有没有二创，来判断它的生命持续性。\n 一般web2的meme，热度走势是这样 第一周上升期，第二周高潮期，第三周颓势期。\n你们经常刷微博也知道，有的热度一天就换，人们注意力转移很快。"
@@ -3567,9 +3724,9 @@
     "dryScore": 85,
     "shortNote": "打破中文信息茧房",
     "favoriteCount": 786,
-    "retweetCount": 120,
+    "retweetCount": 121,
     "replyCount": 100,
-    "viewCount": 382812,
+    "viewCount": 383407,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1838087700253208950",
     "text": "警惕信息茧房，大多数中文区用户有信息壁垒，甚至部分人到现在还不清楚moodeng为什么这么火。这也是大部分人踏空的原因。\n1.多用英文评论外国kol\n2. 使用 https://t.co/1RwDCwrLvd 搜索关键词条全球热度，再在推特搜索关键词\n3.屏蔽矩阵号\n4.专号专用，不要影响页面推流"
@@ -3761,7 +3918,7 @@
     "favoriteCount": 165,
     "retweetCount": 15,
     "replyCount": 32,
-    "viewCount": 68126,
+    "viewCount": 68406,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2046740973909377284",
     "text": "1.现已通过114514打入日本流量区，仅仅16小时就获得1.9万赞2070转发107万浏览量（还在裂变ing）。既能打破流量茧房又能提高创作者奖励。\n2.狗庄看得见这帖子不，这是真正能吸引到日本人的meme，本土韭菜跟欧美韭菜已经不够用了。日本人是真的会自发地对这个梗进行推广，属于小日子的 “日本人生”。\n3. 每天花3u定投114514的破产大学生 @kyouseitaigaku  如果114514完成不了任务，他将在6月退学。"
@@ -3833,7 +3990,7 @@
     "favoriteCount": 174,
     "retweetCount": 31,
     "replyCount": 29,
-    "viewCount": 39666,
+    "viewCount": 39723,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1871525091705811340",
     "text": "F*** Binance Alpha, TikTok is the real Alpha. https://t.co/Mh2LQChk6N"
@@ -3857,9 +4014,10 @@
     "favoriteCount": 254,
     "retweetCount": 18,
     "replyCount": 77,
-    "viewCount": 43052,
+    "viewCount": 45308,
     "local_images": [
-      "images/2093970164329189536_0.jpg"
+      "images/2093970164329189536_0.jpg",
+      "images/pbs_HQ9GwhHaUAA9-Kt.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2093970164329189536",
     "text": "老外都在rh吃成巨人观了，国人还在纠结币圈名声差不差，名声早就是下水道了，还在意有多烂吗？\n\n发现个rh聪明钱地址：0x7e3ba68c49561aae7c23c1d20fef0f1d7615a3ad https://t.co/9g4KqC6n4S"
@@ -3955,9 +4113,10 @@
     "favoriteCount": 1744,
     "retweetCount": 438,
     "replyCount": 143,
-    "viewCount": 678955,
+    "viewCount": 681690,
     "local_images": [
-      "images/1981217368438415789_0.jpg"
+      "images/1981217368438415789_0.jpg",
+      "images/pbs_G36ysjJXwAAG3i0.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1981217368438415789",
     "text": "你们要想清楚要赚谁的钱\n1. 10k～500k赚的是各个群，社区互相传播接盘，小车头跟单的钱。\n2. 500k～3m 赚的是某几个kol互相传播，车头fomo跟单的钱。\n3. 3m～10m 是各大kol集合推送，小游资短暂拉升的钱。\n4. 10m～50m是名人强背书，kol集体强力推送，官方机构背书，这时赚信息传播链时效性的钱。\n5. 50m～300m，成型的社区，短时期的强共识，不断拉升的fomo情绪，已有大做市商下场操盘。你要赚上交易所等重大利好落地前的钱。\n6. 300m～2b，你要赚二级市场以及圈外人的钱。\n7.  2b～10b，这已经是各大机构做市商互相接盘的区域了，这时就看你眼界高低了。\n说白了能成规模的金狗各方势力缺一不可，只是高度问题，你想抓到百倍的，你玩10k到1m也没问题，就是赚多赚少的问题。每个人有每个人的玩法。但你要清楚你买的这个币，到底可以赚到谁的钱，有时候不要过度幻想。"
@@ -3981,9 +4140,10 @@
     "favoriteCount": 224,
     "retweetCount": 18,
     "replyCount": 51,
-    "viewCount": 52739,
+    "viewCount": 52902,
     "local_images": [
-      "images/1979424973040292047_0.jpg"
+      "images/1979424973040292047_0.jpg",
+      "images/pbs_G3hUheAXsAAJnsu.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1979424973040292047",
     "text": "反正一个币都是做市商来操盘。那社区直接去对接做市商不就行了。 散户不是你cx的对象，你找背景找资源对接几个主动做市商。币价就是越涨才越有散户。至于最后是接盘还是操盘，被接盘的会去找更大的接盘侠。 $neiro $chillguys $aura 怎么做的，你们应该最清楚。还有前天的 $bless  @KaironLabs 你是怎么做的。\n CEX/OTC做市商\n @wintermute_t  @jump_ @DWFLabs\n@GSR_io @CumberlandSays\n@B2C2Group  @ambergroup_io \n@KaironLabs @cryptonary @CoinLiquidity @gotbit_io @FBGCapital  @FlowTraders @Web3Port_Labs @JaneStreetGroup"
@@ -4031,7 +4191,7 @@
     "favoriteCount": 221,
     "retweetCount": 22,
     "replyCount": 38,
-    "viewCount": 82712,
+    "viewCount": 83433,
     "local_images": [
       "images/2075871684222161203_0.jpg",
       "images/2075871684222161203_1.jpg",
@@ -4204,7 +4364,7 @@
     "favoriteCount": 53,
     "retweetCount": 1,
     "replyCount": 7,
-    "viewCount": 34594,
+    "viewCount": 34897,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2073672138721243150",
     "text": "With 95% of the supply locked and only 150 SOL in the pool, you just need to buy around 3500 SOL to 1000x the FDV straight to $100M. That's basically $280k to scoop up the entire float, all without adding any extra liquidity to the pair.\n\nBut this is pure buy pressure with no market making involved. In reality, the actual cost could easily be 5x higher."
@@ -4540,9 +4700,10 @@
     "favoriteCount": 1312,
     "retweetCount": 288,
     "replyCount": 212,
-    "viewCount": 1288434,
+    "viewCount": 1298984,
     "local_images": [
-      "images/2085975296550056009_0.jpg"
+      "images/2085975296550056009_0.jpg",
+      "images/pbs_HPLfeZybEAATudB.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2085975296550056009",
     "text": "嘿，防止你未来再错过 $BOME  $TRUMP 这样的币，来提醒你下此类币的特点。\n\n1.首先池子要超级无敌大，流动性足以容纳各方做市商进来做市，也方便各大交易所下场抢筹码。 $BOME 最初是1万sol， $TRUMP 是1亿u。trump的池子是天花板级别，所以下一个大池子币，至少需要在当时主流一级代币的十倍及以上。\n\n2.突发上线，打的就是措手不及，只与一个或者几个头部做市商勾兑 比如 @wintermute_t  @jumptrading  @JaneStreetGroup ,  所以开局并不会给你大幅度回撤的机会。他的5min线是呈貔貅形态的。你只有1小时的时间拿到早期筹码，后期想赚大的只能上大仓位，博上交易所前的流动性。\n\n3. 上宇宙所的必然性，当这个币虹吸了当时一级70%的交易量后，交易所不想上都不行，下场抢筹码。交易所是「流量 + 交易量」驱动的平台型生意。这么大的交易量，那它要不要上所吃手续费？（bome是三天上币安，trump是第二天上币安）\n\n4. 发币dev，必须要在某行业是权威，而且是首次发币，必须是第一次，必须是！\n因为会跟头部人员做好勾兑，专业性可以打消普通散户进场顾虑，无非谁先后接盘。\n\n祝你未来拿到大结果。"
@@ -4567,7 +4728,9 @@
     "retweetCount": 5,
     "replyCount": 15,
     "viewCount": 60619,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GROzHAwbIAAX0YM.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1806984816874918159",
     "text": "搞清楚项目方交钱上所，跟交易所自费买币上所。交易所自费上所的都是有配合的强庄币。 $hoppy $pepecoin 就是这样，现在 $fac 正在印证ing。 https://t.co/KPXWSiOl1z"
   },
@@ -4590,7 +4753,7 @@
     "favoriteCount": 353,
     "retweetCount": 51,
     "replyCount": 114,
-    "viewCount": 115091,
+    "viewCount": 115190,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1856223367705309462",
     "text": "勇敢的交易所先享受流动性\n@binance 都以身入局两次了， @okx  @Bybit_Official @gate_io @coinbase\n@upbitglobal  @HTX_Global ，你们在怕什么？牛市都畏手畏脚的， $neiro 跟 $act 你们看着不眼馋吗？一级市场周期更新迭代那么快，你们是不是也该转变一下思维了。怕被骂？ 你们看看币安把 $neiro 跟 $act 拉服所有人，有几个骂的。你们没实力操盘20m的，那操盘个10m都没实力？"
@@ -4782,7 +4945,7 @@
     "favoriteCount": 22,
     "retweetCount": 2,
     "replyCount": 0,
-    "viewCount": 3191,
+    "viewCount": 3460,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095174825434296576",
     "text": "打开 https://t.co/RRCAb0zuRH，输入代码，表单类型分别搜：\nS-3、S-3/A\nS-1、S-1/A\n424B\n是否 declared effective（已生效）\n登记总额还剩多少（原额度减去历次 424B 已用）\n发行方式是否含 ATM（按市价点滴卖出，仙股最常见的阴稀释）\n仙股特别限制（Baby Shelf）\n公众流通市值（public float）低于约 7500 万美元 时，用 S-3 做现金增发，12 个月内通常不能超过 float 的 1/3。很多仙股根本不够格用 S-3，只能 S-1，或私募后再登记转售。"
@@ -4854,7 +5017,7 @@
     "favoriteCount": 357,
     "retweetCount": 41,
     "replyCount": 46,
-    "viewCount": 157302,
+    "viewCount": 157528,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1921014030204104893",
     "text": "因为有很多内盘选手，习惯小市值PVP后，就很难把握市值上限了。对他们来说100k200k的时候就已经吃了十几倍了。而且你整天扫链也清楚ds有多快。所以很多时候v反你不愿意冒这个风险再去追高\n1.是被浇给多了 2.只赚预期内的钱 3.无法判断外盘确定性，风险高，外盘一点回调内盘赚的收益颗粒无收甚至倒赔。\n但你想要获得超额收益就要转换思路。\n交易是反人性的。你要进入下个阶段就要逼自己做二级。"
@@ -4882,6 +5045,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1886063475002331183",
     "text": "一级长期币种能不能稳住30m是为后续市值估算的一个关键点 \n1.一般稳住30m这个阶段，日成交量基本在3m左右，很看狗庄实力（它有足够资金能够护盘；有操盘规划跟拉盘路线）\n2.一旦稳住30m，那么市值上限就打开了， 再涨66.67%就能去50m（这部分就需要实质性利好 外部刺激，如上大所/代币销毁等）或强庄纯硬拉"
+  },
+  {
+    "id": "1872444680199410145",
+    "date": "2024-12-27 00:49",
+    "volumeId": "vol-3",
+    "volumeName": "聪明钱、庄币与大池子抢筹",
+    "domainId": "03_smart_money_and_mm",
+    "domainName": "聪明钱、庄币与大池子抢筹",
+    "topicId": "t-09",
+    "topicCode": "3.3",
+    "topicTitle": "看盘识庄与链上筹码清洗",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "马太效应与跟单逻辑",
+    "favoriteCount": 125,
+    "retweetCount": 16,
+    "replyCount": 29,
+    "viewCount": 40709,
+    "local_images": [
+      "images/pbs_GfxCg3naQAAH9IW.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1872444680199410145",
+    "text": "The Matthew Effect in Crypto refers to the phenomenon where the increasing accessibility of tools for tracking smart money and whale wallets exacerbates wealth concentration among top wallets. As users blindly follow prominent figures like @blknoiz06, they often prioritize copying trades over conducting fundamental analysis.\n\nWhen @blknoiz06 buys a token, a swarm of large capital follows, and whether you profit depends solely on how fast you can mirror his buy and sell moves, rather than on the token's fundamentals. This creates a cycle where wealth and influence become increasingly concentrated in a few wallets, reinforcing the \"rich get richer\" dynamic in the crypto space."
   },
   {
     "id": "1856225839924629746",
@@ -4996,9 +5185,9 @@
     "dryScore": 80,
     "shortNote": "止盈与控筹的思考",
     "favoriteCount": 198,
-    "retweetCount": 21,
+    "retweetCount": 22,
     "replyCount": 70,
-    "viewCount": 71581,
+    "viewCount": 72546,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2078787177174237626",
     "text": "止盈这块可以参考一下24年玩河马时候的策略。其实有点落后了，因为现在这些狗东西不会给你足够的时间去吸筹。放在流动性充足的牛市，其实不会太在意你一个单钱包拿比较多的筹码，但我还是建议1.5％真的差不多得了，在任何市值下都是比较多了。\n主要你得算除了你之外，其他散户的筹码可以拿多少，主力控筹一般至少95％，90％都是很少见的煞笔庄了，纯有钱，做慈善。"
@@ -5046,8 +5235,10 @@
     "favoriteCount": 353,
     "retweetCount": 32,
     "replyCount": 69,
-    "viewCount": 131545,
-    "local_images": [],
+    "viewCount": 132271,
+    "local_images": [
+      "images/pbs_GxFQ3ZGaIAAwuju.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1950429030286524914",
     "text": "扒庄不是做不做的问题，而是必须要做。\n你可以明面上不说，但你自己要清楚。 https://t.co/m4ku778aTf"
   },
@@ -5081,6 +5272,32 @@
     "text": "The final breakout of a cryptocurrency is often marked by a series of consecutive daily surges, forming the coin’s ultimate pattern. Until this stage is reached, all movements serve primarily to shake out weak hands. https://t.co/Vf3aAF0VYp"
   },
   {
+    "id": "1857649913238290725",
+    "date": "2024-11-16 05:00",
+    "volumeId": "vol-3",
+    "volumeName": "聪明钱、庄币与大池子抢筹",
+    "domainId": "03_smart_money_and_mm",
+    "domainName": "聪明钱、庄币与大池子抢筹",
+    "topicId": "t-09",
+    "topicCode": "3.3",
+    "topicTitle": "看盘识庄与链上筹码清洗",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "杯柄形态的经典技术分析逻辑",
+    "favoriteCount": 163,
+    "retweetCount": 28,
+    "replyCount": 24,
+    "viewCount": 113115,
+    "local_images": [
+      "images/pbs_Gceyl0GaMAUPyDD.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1857649913238290725",
+    "text": "In cryptocurrency trading, the \"Cup and Handle\" pattern is a classic technical analysis chart formation that is typically considered a bullish signal, indicating a potential price increase.\n\n1. Cup:\n\nThe price experiences a decline followed by a gradual recovery, forming a \"U\"-shaped or bowl-like bottom.\n\nThis represents a shift in market sentiment from bearish to bullish.\n\n2. Handle:\n\nAfter the \"Cup\" is formed, the price often undergoes a slight pullback or sideways consolidation, creating a short-term descending channel or triangle.\n\nThis pullback is seen as a period of accumulation before the next upward movement.\n\n3. Breakout:\n\nWhen the price breaks above the resistance level of the \"Handle,\" often accompanied by increased trading volume, it signals the start of a new bullish trend.\n\nKey Implications\n\nBullish Signal: This is a strong buy signal, especially after the handle's resistance is broken.\n\nPrice Target: Post-breakout, the price typically rises by an amount equal to the depth of the cup (from the bottom of the cup to its rim).\n\nTrend Continuation: The Cup and Handle pattern usually appears during a mid-trend consolidation, indicating a potential continuation of the upward trend.\n\nPoints to Note\n\nVolume: Volume changes during the formation of the pattern are crucial. A significant volume increase during the breakout is a key confirmation.\n\nTimeframe: The reliability of the pattern may depend on its timeframe, with longer formations (weeks or months) being more reliable.\n\nFalse Breakouts: Be cautious of false breakouts and consider using additional indicators (e.g., RSI, MACD) for confirmation."
+  },
+  {
     "id": "1806902571506032908",
     "date": "2024-06-29 04:08",
     "volumeId": "vol-3",
@@ -5102,7 +5319,9 @@
     "viewCount": 47452,
     "local_images": [
       "images/1806902571506032908_0.jpg",
-      "images/1806902571506032908_1.jpg"
+      "images/1806902571506032908_1.jpg",
+      "images/pbs_GRNoTuebEAAQi_E.jpg",
+      "images/pbs_GRNoTw-bsAAHG-i.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1806902571506032908",
     "text": "大部分所谓的聪明钱只是光撒网的老韭菜，你们要监控就专门监控某个币的庄，聪明钱只是trader 庄是builder ，就像hoppy项目方从4.22号转账进来后，一分hoppy都没出（但是他是有其他分钱包的懂我暗示就行） https://t.co/yLkexEVpgm"
@@ -5342,7 +5561,7 @@
     "favoriteCount": 392,
     "retweetCount": 52,
     "replyCount": 33,
-    "viewCount": 103968,
+    "viewCount": 104171,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1952335709844480051",
     "text": "简单讲下怎么短线波段（前提还是之前说的成交量放量有资金进场情况下）15m跟1h级别，\n就举例假如有个20m市值的一个币。\n在震荡洗盘中，第一次15m拉升会有四根15m绿柱（这是第一个1h），然后一根15m红线，再有两根十字星插针，再进行下一个1h级别的拉升。所以一般会持续3-4小时，这就是你要做二段短期日线级别内的波段。\n \n  怎么看破位，就是第一根1h的拉升点位，那四根柱的破位时间。这就是你判断要不要抄底的时候。（只是给想要波段的人的思路）其他的就不讲了，不是怕你学不会，就怕乱学亏钱。因为不知道在最后一次破位是不是真破位。会有15m十字星迷惑你是假破位然后直接瀑布。"
@@ -5366,9 +5585,10 @@
     "favoriteCount": 252,
     "retweetCount": 12,
     "replyCount": 82,
-    "viewCount": 164110,
+    "viewCount": 164319,
     "local_images": [
-      "images/1969482108386361805_0.jpg"
+      "images/1969482108386361805_0.jpg",
+      "images/pbs_G1UBilobQAAZZDe.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1969482108386361805",
     "text": "从下午4点开始到现在一共增加了405个新地址。4个月总共12次试盘插针。4次摸底50w位置（试出底）日成交量翻了20倍。1h线凌晨突破，集群bot及mmbot资金来源非国人，很像6月10号的 $aura。说白了庄的成本就是0，从开盘就一直在。上限有个 $mlg 可以做参考。风险就是因为他的成本是0，他还可以再砸回50w。 https://t.co/GpJo1j5T6t"
@@ -5447,7 +5667,8 @@
     "replyCount": 17,
     "viewCount": 15980,
     "local_images": [
-      "images/1806931129561415746_0.jpg"
+      "images/1806931129561415746_0.jpg",
+      "images/pbs_GROCSTkboAAcCaq.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1806931129561415746",
     "text": "一级强庄操盘的币，庄不可能只有一个地址的。光hoppy我监控的疑似庄的就有7个钱包，包括早期低价筹码地址，链上做市商地址，大户报团地址，分散钱包出货地址。 https://t.co/Ta81W1ZcoB"
@@ -5496,7 +5717,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 61973,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GMFUVoMa4AAyYTe.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1783799661222080794",
     "text": "$vib 昨天跑了一个大户50w刀直接砸了，vib的项目方@Viberate 一直关心实业（更新网站啊对接音乐节啊，跟其他品牌方合作啊等等）对于代币赋能没什么进展，主要就靠庄操盘，vib这个庄时不时就爆拉一下（至少100%涨幅）之前还是busd对的时候两个月就作恶一次，现在它已经在0.1徘徊半年左右了下次爆拉就走 https://t.co/zYVlO43V28"
   },
@@ -5519,10 +5742,39 @@
     "favoriteCount": 128,
     "retweetCount": 18,
     "replyCount": 42,
-    "viewCount": 78974,
+    "viewCount": 79435,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2067087039301095621",
     "text": "a16z的背书概念从 $goat 开始，就有一批大户在玩， $spark 当时标记了一堆做市bot，昨天发现悄悄进了 @outsource_ ，估计要洗一下按他们的操盘风格"
+  },
+  {
+    "id": "1874027606368235556",
+    "date": "2024-12-31 09:39",
+    "volumeId": "vol-3",
+    "volumeName": "聪明钱、庄币与大池子抢筹",
+    "domainId": "03_smart_money_and_mm",
+    "domainName": "聪明钱、庄币与大池子抢筹",
+    "topicId": "t-09",
+    "topicCode": "3.3",
+    "topicTitle": "看盘识庄与链上筹码清洗",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "链上筹码与跟单分析",
+    "favoriteCount": 105,
+    "retweetCount": 7,
+    "replyCount": 38,
+    "viewCount": 108255,
+    "local_images": [
+      "images/pbs_GgHiLSBbYAIPul3.jpg",
+      "images/pbs_GgHiLRCbYAEElaw.jpg",
+      "images/pbs_GgHiLRTbYAIOl9h.jpg",
+      "images/pbs_GgHiLSNbYAMWBje.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1874027606368235556",
+    "text": "Since @gemxbt_agent was reactivated on December 29, $GEMXBT has seen a notable price surged by 262.5%\n \nlargely fueled by activity from the key wallet addresses.\n\n1.A9RJ7QGD9PKCA7PHQqnrdABat74eSrKfwveptfdU6MV5\n2.FY1stBadN6avi4HgyywXVUC3KSkGpEeztcSUxn6eDraH\n3.CGjEwZ3NzGCbcn5ggtYXt2Dc646RhSkRKRuPsQ2PG7qd\n4.ALC2Ry39eNSyxTkiJbXxXxeTudztjqEU5qH3vbVpBQFp\n\nThe buying interest is primarily driven by expectations of @aixbt_agent potential competitor, as $GEMXBT has introduced enhanced charting and analytics features.\n\nYou can leverage @gmgnai to monitor and analyze these wallet addresses. https://t.co/Qom0CChl3U\nNot financial advice."
   },
   {
     "id": "1952368143319658673",
@@ -5618,7 +5870,9 @@
     "viewCount": 36542,
     "local_images": [
       "images/1837334819623292944_0.jpg",
-      "images/1837334819623292944_1.jpg"
+      "images/1837334819623292944_1.jpg",
+      "images/pbs_GX-GR-7bsAAPUN3.jpg",
+      "images/pbs_GX-GR_OaUAAJcGI.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1837334819623292944",
     "text": "但凡听说过 $kas 就知道 @CoinLiquidity 的做市商水平，所以 $fac 现在1300w市值，你觉得高吗？ https://t.co/3OvBm6wdm6"
@@ -5762,7 +6016,7 @@
     "favoriteCount": 6,
     "retweetCount": 0,
     "replyCount": 4,
-    "viewCount": 5217,
+    "viewCount": 6345,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2098034453209592206",
     "text": "@anna_eth12 @vladtenev 昨天把@RowdyCrypto 洗走了，现在没什么ct的kol了。该砸的都砸完了"
@@ -5786,7 +6040,7 @@
     "favoriteCount": 5,
     "retweetCount": 0,
     "replyCount": 1,
-    "viewCount": 3909,
+    "viewCount": 4008,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2093932390909677793",
     "text": "@Alligator199 凌晨一点洗走一个10m大户，e13尾号"
@@ -6006,6 +6260,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1914914165757767834",
     "text": "@mudiren2019 @haidaizi1010 @jinziyi169 @Bqxosn @whgggam94 @deliciousarui 都没新增地址，全是老地址加仓"
+  },
+  {
+    "id": "1914915118791668204",
+    "date": "2025-04-23 05:31",
+    "volumeId": "vol-3",
+    "volumeName": "聪明钱、庄币与大池子抢筹",
+    "domainId": "03_smart_money_and_mm",
+    "domainName": "聪明钱、庄币与大池子抢筹",
+    "topicId": "t-09",
+    "topicCode": "3.3",
+    "topicTitle": "看盘识庄与链上筹码清洗",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2044,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1914915118791668204",
+    "text": "@mudiren2019 @haidaizi1010 @jinziyi169 @Bqxosn @whgggam94 @deliciousarui 拉盘才会新增"
   },
   {
     "id": "1915791388437815740",
@@ -6386,8 +6664,10 @@
     "favoriteCount": 183,
     "retweetCount": 15,
     "replyCount": 125,
-    "viewCount": 195452,
-    "local_images": [],
+    "viewCount": 197067,
+    "local_images": [
+      "images/pbs_HPWcZqLaQAAFAvf.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2086745972760273236",
     "text": "别玩穷庄币，挣几个子儿跟要了它狗命似的 https://t.co/kG6fNNwZf6"
   },
@@ -6410,9 +6690,10 @@
     "favoriteCount": 150,
     "retweetCount": 9,
     "replyCount": 53,
-    "viewCount": 49918,
+    "viewCount": 50290,
     "local_images": [
-      "images/2073702000030842966_0.jpg"
+      "images/2073702000030842966_0.jpg",
+      "images/pbs_HMdE-sxa0AALrGf.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2073702000030842966",
     "text": "庄洗盘不会洗太绝，偶尔会留几个版本之子，因为暴富故事必须要有人传颂，没人传颂下一次故事就讲不通了。 https://t.co/f2yFwtttVn"
@@ -6512,6 +6793,56 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1915093952690295199",
     "text": "@0xstillballin @qimengle @jizhitangjiang6 看1h是看有没有k线补跌，刚好Trump吸血加速了，不然还要磨一磨。15m上涨的时候看好一点，有没有加速放量拉升，方便出货"
+  },
+  {
+    "id": "2112782994238775696",
+    "date": "2026-10-21 05:48",
+    "volumeId": "vol-3",
+    "volumeName": "聪明钱、庄币与大池子抢筹",
+    "domainId": "03_smart_money_and_mm",
+    "domainName": "聪明钱、庄币与大池子抢筹",
+    "topicId": "t-09",
+    "topicCode": "3.3",
+    "topicTitle": "看盘识庄与链上筹码清洗",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "Meme底部或需半年洗盘",
+    "favoriteCount": 17,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 8286,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2112782994238775696",
+    "text": "@XiaoMing88800 @Creed5899 哈基米，但估计要半年的洗盘"
+  },
+  {
+    "id": "1884854452869611994",
+    "date": "2025-01-30 06:41",
+    "volumeId": "vol-3",
+    "volumeName": "聪明钱、庄币与大池子抢筹",
+    "domainId": "03_smart_money_and_mm",
+    "domainName": "聪明钱、庄币与大池子抢筹",
+    "topicId": "t-09",
+    "topicCode": "3.3",
+    "topicTitle": "看盘识庄与链上筹码清洗",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 140,
+    "retweetCount": 13,
+    "replyCount": 38,
+    "viewCount": 90192,
+    "local_images": [
+      "images/pbs_GihZIv3aoAA_yjY.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1884854452869611994",
+    "text": "站稳30m就是突破成功https://t.co/vtX5lTDgyr https://t.co/9Y5TdiNO0a"
   },
   {
     "id": "1944407006208516577",
@@ -6656,6 +6987,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1920824086436934070",
     "text": "@0xMooNL dark 5.19有个 @SolanaConf   dev跟 @CoinbaseDev 有点暧昧，潜在利好还是有的， RFC就纯操盘，反正马斯克已经祛魅了，喊不喊都无所谓。反正这俩同步率 300% 重叠大户多"
+  },
+  {
+    "id": "1918298608321073202",
+    "date": "2025-05-02 13:36",
+    "volumeId": "vol-3",
+    "volumeName": "聪明钱、庄币与大池子抢筹",
+    "domainId": "03_smart_money_and_mm",
+    "domainName": "聪明钱、庄币与大池子抢筹",
+    "topicId": "t-09",
+    "topicCode": "3.3",
+    "topicTitle": "看盘识庄与链上筹码清洗",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 11,
+    "viewCount": 7389,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1918298608321073202",
+    "text": "@879kensea @thedailymemes_ @OIIAOIIA_COIN_ @solana 今天不拉就破位了，所以今天拉了没"
   },
   {
     "id": "1915414651761815580",
@@ -6868,10 +7223,34 @@
     "favoriteCount": 16,
     "retweetCount": 1,
     "replyCount": 10,
-    "viewCount": 11345,
+    "viewCount": 13566,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095172430188949626",
     "text": "但仙股是有增发权限的，不好说"
+  },
+  {
+    "id": "1768485553023152555",
+    "date": "2024-03-15 03:53",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-10",
+    "topicCode": "4.1",
+    "topicTitle": "点位、止盈与滚仓三要素",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 95,
+    "dryScore": 95,
+    "shortNote": "交易口诀与节奏",
+    "favoriteCount": 81,
+    "retweetCount": 24,
+    "replyCount": 16,
+    "viewCount": 12470,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1768485553023152555",
+    "text": "不冲高不卖，不跳水不买，横盘不交易\n买阴不买阳，卖阳不卖阴\n高位横盘再冲高，抓住时机赶紧抛\n低位横盘再新低，全仓买进好时机\n早上大跌一定要买\n早上大涨一定要卖\n下午大涨不追\n下午大跌次日买\n早上大跌不割"
   },
   {
     "id": "2078776322634170867",
@@ -6892,9 +7271,10 @@
     "favoriteCount": 549,
     "retweetCount": 108,
     "replyCount": 98,
-    "viewCount": 1924661,
+    "viewCount": 1927005,
     "local_images": [
-      "images/2078776322634170867_0.jpg"
+      "images/2078776322634170867_0.jpg",
+      "images/pbs_HNlMCrvb0AAx_C7.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2078776322634170867",
     "text": "小资金暴击高倍数就三要素\n一.点位\n1.勤扫链尽量拿到开盘点位。\n2.叙事还在，经历过归零洗盘的死亡点位。\n\n二.止盈\n1.每个市值阶段找到锚定参照物，判断它可以走到哪步，尽量最大化利润。\n2.风险最低化止盈，情绪指标，链上追踪做市钱包，会看顶背离。\n\n三.滚仓\n1.时刻牢记你是来赚钱的，执念太深会让你失去最基本的逻辑判断，你苦苦追求结果，反而会落得一场空。\n2.在找到那枚让你实现资产代际跃迁的币之前，你需要的是攒够足够的本金。"
@@ -7014,7 +7394,7 @@
     "favoriteCount": 176,
     "retweetCount": 40,
     "replyCount": 31,
-    "viewCount": 55234,
+    "viewCount": 55299,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1620935785469050884",
     "text": "讲一下我二级现货仓位配置吧以及怎么怎么换仓\n1-我一般埋伏短期热点就3000~5000u一个币，通常我会同时埋伏6个币种\n2- $gal 跟 $high 我是长拿\n3-一般那6个币的仓位一般涨了就会分批出仓，寻找下个热点，通常是某天涨20点以上我会小批出仓，每次出仓不超过初始仓位的25％"
@@ -7064,7 +7444,8 @@
     "replyCount": 7,
     "viewCount": 79748,
     "local_images": [
-      "images/1842084444578201674_0.jpg"
+      "images/1842084444578201674_0.jpg",
+      "images/pbs_GZBmCjRaIAAmomv.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1842084444578201674",
     "text": "3.滚仓标埋伏\n   50u翻倍出本的情况下你就要开始找寻下一个叙事，web3热点轮动太快了，而且你没法保证，你手里拿着的币不会出现黑天鹅 如 官网被黑 多签钱包被盗 社区矛盾 官推被封号等等。\n 所以埋伏下个标就是开始为你分担风险。\n怎么埋伏下个标还是按第一条来找，就比如为什么我会在河马高潮期的时候埋伏fight，因为11月的大选就是下个叙事热点。"
@@ -7114,7 +7495,8 @@
     "replyCount": 7,
     "viewCount": 29280,
     "local_images": [
-      "images/1836182074598003125_0.jpg"
+      "images/1836182074598003125_0.jpg",
+      "images/pbs_GXtt3KiakAIgsid.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1836182074598003125",
     "text": "这个庄强的有点过头了，官推被封还能这么拉，我现在出完了一个钱包，等下出个教程教大家怎么分仓止盈。 https://t.co/NuKdp4RxmR"
@@ -7306,9 +7688,10 @@
     "favoriteCount": 113,
     "retweetCount": 50,
     "replyCount": 45,
-    "viewCount": 70936,
+    "viewCount": 71007,
     "local_images": [
-      "images/1620662915878760448_0.jpg"
+      "images/1620662915878760448_0.jpg",
+      "images/pbs_Fn3AU8sacAEbu14.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1620662915878760448",
     "text": "在这轮反弹中我3个月前布局的 $apt $high $gal 都有较大涨幅，可惜我apt 10u的时候就跑了没吃到全部涨幅，所以我简单阐述一下我的二级买币逻辑，但不构成投资建议 https://t.co/BA5cB98shF"
@@ -7578,6 +7961,30 @@
     "text": "@ximamimi @TingHu888 你要等到无人问津的时候再加仓"
   },
   {
+    "id": "1601231429769183239",
+    "date": "2022-12-09 15:04",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-10",
+    "topicCode": "4.1",
+    "topicTitle": "点位、止盈与滚仓三要素",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1601231429769183239",
+    "text": "@jiujinshan2022 不要当赌狗"
+  },
+  {
     "id": "1811761810527388086",
     "date": "2024-07-12 13:57",
     "volumeId": "vol-4",
@@ -7645,7 +8052,12 @@
     "retweetCount": 0,
     "replyCount": 8,
     "viewCount": 18385,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GMI6hF0bIAAG9Lh.jpg",
+      "images/pbs_GMI6hGdboAASj2c.jpg",
+      "images/pbs_GMI6hGdbYAAStlZ.jpg",
+      "images/pbs_GMI6hGobYAAWlO7.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1784052745907163371",
     "text": "老是有人说小资金滚仓没法滚啊，这是朋友表哥，从1月跟着买 $vanry 然后上合约那天换成 $cos ，现在1000块变13400 https://t.co/XkLw1Zw4xe"
   },
@@ -7836,7 +8248,7 @@
     "favoriteCount": 191,
     "retweetCount": 30,
     "replyCount": 19,
-    "viewCount": 104205,
+    "viewCount": 104312,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1919780423162269991",
     "text": "就是按这个思路来的，双币滚仓"
@@ -7860,8 +8272,10 @@
     "favoriteCount": 90,
     "retweetCount": 4,
     "replyCount": 76,
-    "viewCount": 34341,
-    "local_images": [],
+    "viewCount": 36515,
+    "local_images": [
+      "images/pbs_HRMdmrDbgAAlNNJ.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095050808849269139",
     "text": "什么？！你说你忍受了90％的跌幅，结果刚翻倍你就全部jeet了。那没招了bro https://t.co/gYakNrUZVq"
   },
@@ -8076,9 +8490,10 @@
     "favoriteCount": 75,
     "retweetCount": 2,
     "replyCount": 23,
-    "viewCount": 57832,
+    "viewCount": 58251,
     "local_images": [
-      "images/2073348915446075611_0.jpg"
+      "images/2073348915446075611_0.jpg",
+      "images/pbs_HMYD2cOaYAAAbS0.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2073348915446075611",
     "text": "美股还不是有板块轮动，跟AI沾不上边的跟屎一样，消费 保险 医疗保健。更别说币股了，最明显的周期股，就是要看BTC，跟币圈相关你怎么可能不跟BTC，全部都要看大饼脸色。想脱离大饼走独立行情？就算大放水，也是流向板块热点股。美股的币股，你要等BTC溢出。再者又不是只有 $CRCL 一个币股。27年要买也是买 $SECZ 这样的小盘股。"
@@ -8129,7 +8544,9 @@
     "viewCount": 125650,
     "local_images": [
       "images/1796848756421521597_0.jpg",
-      "images/1796848756421521597_1.jpg"
+      "images/1796848756421521597_1.jpg",
+      "images/pbs_GO-wa6ObQAApit-.jpg",
+      "images/pbs_GO-wa9MaUAAibc5.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1796848756421521597",
     "text": "来讲一下 $mtl 现在是什么一个🐶8️⃣情况 。这个月的风险及博弈机会。\n  1.因为 $mtl 要进行l2迁移，把 $mtl迁移到 @Metal_L2  他们自己的银行层l2，但是coinbase技术垃圾不支持空投置换，所以会在6.14号暂停 $mtl 的交易对。后续交易开不开放只能等cb公告。因为cb这个脑残交易所他不置换新代币，但是会继续把老代币留在交易所进行交易。就像 $tvk 置换 $vanry 其它交易所都置换大半年了，cb到现在还留着 $tvk ，有病。所以等mtl迁移成功后，有可能会重新开放mtl交易，但是是老的mtl。\n\n  2.现在mtl主要交易所是binance upbit coinbase（因为代表了三个地区的散户 国人散户 韩国散户 老美散户），这两天的砸盘主要是老美那边散户恐慌，我关注的几个老美的mtl大多头已经公开清仓。所以老美的散户基本跑了大部分，剩下老美那边的风险就是14号之前会有集中砸盘。造成进一步下跌📉（交易所或是项目方自己砸）\n\n  3.upbit这边监控的几个钱包还在加仓，但不排除砸盘的可能性，关于upbit能不能支持置换只能等公告，因为mtl团队应该是同时跟交易所讨论代币置换，现在只有cb发出通告表示不支持。upbit现在是mtl的最大持仓（70%的mtl），所以理论上应该支持置换，不然白吸筹一年多，upbit的成本价在1.8u附近。\n\n  4.国人这边我观察到的推特上基本就我在公开喊mtl，币安广场搜mtl相关信息都是空头，所以国人在车上的应该很少（只是苦了跟了我这么久的粉丝），币安应该是支持置换的。\n\n  5.一般代币置换之前都有不错的涨幅参考tvk置换vanry，tomo置换Vic都差不多在置换前涨了三倍，但是现在的风险就是怕老美那边14号之前还有一波砸盘。6.23号快照6.26号才置换代币，所以有22天的博弈期。\n\n  6.因为mtl这次置换后就是正儿八经的l2了，用的op超级链技术，base用的就是这个。而且是银行层l2接入现实金融，所以还有rwa的概念。所以上涨预期是有的。但是最关键就看这个月了，有风险有博弈，我是因为成本在1.6左右所以我还没出，赌一把。mtl能不能成，就看这个月。"
@@ -8155,7 +8572,8 @@
     "replyCount": 13,
     "viewCount": 14928,
     "local_images": [
-      "images/1783896506745209068_0.jpg"
+      "images/1783896506745209068_0.jpg",
+      "images/pbs_GMGsay1bwAAj0ho.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1783896506745209068",
     "text": "现货分仓，建议都买不同的板块，因为现在山寨季还没到才39（山寨季指标链接在下面），所以二级游资都是错峰拉盘，方便滚仓。\n举例 $polyx （rwa板块十月拉了四倍） $om（cosmosL1公链➕rwa概念11月到1月拉了10倍 。3月到4月中拉了5倍）\n$ckb （BTC L2 一月底到四月中拉了十倍）\n$vanry （元宇宙L1公链2月到3月中拉了7倍）\n$cos （ai流媒体socialfi板块 3月到目前接近四倍）\n虽然月份有部分重合，但大多是横盘时间，具体拉盘日期没多少撞的，你们可以去币安自己对照https://t.co/RbCpaL4sT7"
@@ -8275,9 +8693,10 @@
     "favoriteCount": 285,
     "retweetCount": 25,
     "replyCount": 174,
-    "viewCount": 176589,
+    "viewCount": 176788,
     "local_images": [
-      "images/1888502473150824702_0.jpg"
+      "images/1888502473150824702_0.jpg",
+      "images/pbs_GjVO_Y9bYAAMrbK.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1888502473150824702",
     "text": "踏空没事的，但不可以次次都踏空哦，踏空多了牛市就结束了。\n去看 @toly 推特，他上一个奶的ai是 @griffaindotcom \n另外bnb涨，会辐射整个bsc板块，币安系二级现货有救了，首先就找bsc质押defi系的币（直接从今日涨幅榜里找币，那些老逼登就是盼bnb的大涨行情才拉）。 https://t.co/fbFB94t7Nv"
@@ -8301,8 +8720,10 @@
     "favoriteCount": 148,
     "retweetCount": 12,
     "replyCount": 82,
-    "viewCount": 106699,
-    "local_images": [],
+    "viewCount": 107297,
+    "local_images": [
+      "images/pbs_HKxUkQ_aAAE-RnQ.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2066403607768174631",
     "text": "列入观察 @heyaura  币安现货8.5m，还没上合约。今年4.2号开始转型ai，6.10开启新质押池。33%流通已质押。5.28 5.31 有试盘。 https://t.co/eWHAyZZEge"
   },
@@ -8325,7 +8746,7 @@
     "favoriteCount": 19,
     "retweetCount": 0,
     "replyCount": 1,
-    "viewCount": 6264,
+    "viewCount": 6760,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2093922786058371190",
     "text": "@tianbing1999 Frong还在洗，但 @haydenzadams 多次提及， $pools 已经洗干净了，差个uni的人名牌支持"
@@ -8379,6 +8800,30 @@
     "text": "@jmz013jmz 去买eth的meme"
   },
   {
+    "id": "1818899672179916881",
+    "date": "2024-08-01 06:40",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 95,
+    "dryScore": 95,
+    "shortNote": "赚钱靠复盘，别迷信项目",
+    "favoriteCount": 284,
+    "retweetCount": 23,
+    "replyCount": 34,
+    "viewCount": 74865,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1818899672179916881",
+    "text": "应该很多人看到过《富爸爸穷爸爸》里面一句话。\"Whatever makes you money, keep doing it.\" 这句话的意思是，当你发现某种方法能够让你赚钱时，就坚持下去，继续利用这种方法赚钱。\n   放在币圈，很多人理解错了意思。想着我能在这个项目赚过钱，那我就一直守在这个项目。反而错过了最佳卖点，转盈为亏。\n  按我的理解，罗伯特清崎的意思，如果你在某个项目上赚钱了，你要复盘你是怎么赚到这个钱的，然后量化去复刻这个赚钱方法，而不是误以为是这个项目让你赚的钱，而是你的能力跟认知让你收获的财富。"
+  },
+  {
     "id": "1803317392069763513",
     "date": "2024-06-19 06:42",
     "volumeId": "vol-4",
@@ -8397,9 +8842,10 @@
     "favoriteCount": 249,
     "retweetCount": 22,
     "replyCount": 100,
-    "viewCount": 230308,
+    "viewCount": 230375,
     "local_images": [
-      "images/1803317392069763513_0.jpg"
+      "images/1803317392069763513_0.jpg",
+      "images/pbs_GQarm9paIAMnMK5.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1803317392069763513",
     "text": "我把我该教的全部教给你们了，置顶跟亮点你们好好看完过吗？不要老想着让别人带你们赚钱，只有你们融会贯通形成自己的交易体系后才能真的赚钱。我说过了，你们自己就是最大的Alpha。 https://t.co/LUWdefHqKm"
@@ -8420,10 +8866,10 @@
     "qualityScore": 90,
     "dryScore": 90,
     "shortNote": "复盘炒币者的思维误区",
-    "favoriteCount": 342,
+    "favoriteCount": 346,
     "retweetCount": 35,
     "replyCount": 55,
-    "viewCount": 69788,
+    "viewCount": 75106,
     "local_images": [
       "images/1989886811527942240_0.jpg"
     ],
@@ -8449,10 +8895,60 @@
     "favoriteCount": 228,
     "retweetCount": 37,
     "replyCount": 26,
-    "viewCount": 52706,
+    "viewCount": 52966,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1821762245199880400",
     "text": "怎么最大限度避免 沉没成本效应（sunk cost fallacy）和损失厌恶（Loss Aversion）？\n  当你用1w进行投资，恰巧运气好涨到3w，但是因为不可抗力因素跌回8000块。你不会觉得只损失了2000，而是计较曾经拥有过3w。这就是沉没成本效应跟厌恶损失。\n  不进行心理调整，一直重复这个状态会让你不停内耗自己，反而让你当前的交易出现问题。\n  以下是一些具体的方法来帮助避免沉没成本效应和损失厌恶：\n\n1. 设定预定的退出点：在投资前设定明确的止盈和止损点。\n\n2. 定期评估和调整策略：定期评估你的投资或决策策略，检查是否仍然符合你的目标和市场状况。这样可以避免因过度依赖过去的经验而导致的决策偏差。\n\n3. 复盘投资过程：记录你的投资决策和理由，这样可以帮助你回顾并理解当时的决策过程，减少后悔情绪。\n\n4.使用决策矩阵：建立决策矩阵，列出所有可能的选择及其优缺点，按权重评估每个选择的风险和收益，帮助你做出更加理性的决策。\n\n5.引入自动化工具：使用投资管理工具或交易软件来自动执行止盈和止损策略，避免情感干扰。\n\n6.实践思维实验：当面临决策时，试着从第三者的角度审视问题，想象你在建议他人时会如何决策，这样有助于减少个人情绪的影响。\n\n7. 设立风险管理规则：例如，只投资你能够承受的损失范围内的资金，避免因大额损失而影响决策。\n\n8.咨询专业意见：在重要决策时，向相关领域专家咨询。"
+  },
+  {
+    "id": "1862815264066470048",
+    "date": "2024-11-30 11:05",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "你才是最好的Alpha",
+    "favoriteCount": 185,
+    "retweetCount": 11,
+    "replyCount": 30,
+    "viewCount": 37112,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1862815264066470048",
+    "text": "Most degens lack the ability to conduct research and analysis, but they can choose to learn from experienced individuals. However, this doesn’t mean blindly following others like a tagalong without any self-driven learning or the ability to absorb knowledge and apply it. If you don't develop these skills, you’ll always remain stagnant without making any progress. \nUltimately, you are your best alpha."
+  },
+  {
+    "id": "1875822873191084297",
+    "date": "2025-01-05 08:33",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "提升认知而非自我安慰",
+    "favoriteCount": 150,
+    "retweetCount": 9,
+    "replyCount": 30,
+    "viewCount": 30272,
+    "local_images": [
+      "images/pbs_GghC9mBbYAAqEu3.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1875822873191084297",
+    "text": "If you are unable to generate wealth within the limits of your current cognitive capacity, strive to elevate your intellectual horizon rather than resorting to self-deceptive consolation. https://t.co/09jbCjhZNe"
   },
   {
     "id": "1851170952186564740",
@@ -8473,9 +8969,10 @@
     "favoriteCount": 376,
     "retweetCount": 1,
     "replyCount": 140,
-    "viewCount": 97736,
+    "viewCount": 97832,
     "local_images": [
-      "images/1851170952186564740_0.jpg"
+      "images/1851170952186564740_0.jpg",
+      "images/pbs_GbCuKkxbQAAsBsZ.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1851170952186564740",
     "text": "知行合一是最难的。\n涨的时候什么狗屁逻辑都对，跌的时候什么逻辑都是狗屁。\n如果能重来，你也不会在9.18号 @MooDengSOL 官推被封的时候，抄底河马，你也不会在10.12号 @truth_terminal  $goat 在15m横盘了一天梭哈山羊，你也不会在三小时前 @onsolban  回调到9m的时候抄底 $ban。\n你只会在踏空的时候说 “早知道买点就不看了”\n只会在回调的时候说 “我早就知道是土狗，你们看钻地了吧”\n你最大的问题就是自以为是。"
@@ -8497,11 +8994,12 @@
     "dryScore": 85,
     "shortNote": "减少试错，复盘总结",
     "favoriteCount": 653,
-    "retweetCount": 97,
+    "retweetCount": 100,
     "replyCount": 182,
-    "viewCount": 67540,
+    "viewCount": 84228,
     "local_images": [
-      "images/2087797394641735822_0.jpg"
+      "images/2087797394641735822_0.jpg",
+      "images/pbs_HPlYqTwbMAAzht3.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2087797394641735822",
     "text": "本金越少越要减少试错。你的本金是有限的，不能浪费在无止境的PVP中。\n\n你就跟踪聪明钱,带入他的视角，打开盈亏表，为什么会亏钱，为什么又会盈利。\n\n不停复盘总结,直到形成自己的交易逻辑。\n\n没有人生来就会交易，会归纳总结才是。 https://t.co/sF9GuLvAjQ"
@@ -8525,7 +9023,7 @@
     "favoriteCount": 502,
     "retweetCount": 40,
     "replyCount": 50,
-    "viewCount": 162792,
+    "viewCount": 162913,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1806620496324383087",
     "text": "交易不是天赋，会归纳总结才是。\n   根据八二法则虽然成为有钱人很大程度上需要运气，而且是接连的好运。但你必须具备基本相应的知识素养，才能让你在幸运来临时有机会抓住它。\n    这就跟滚仓一样，如果你不能对一个币有个基本面概括分析，那么运气赚来的钱迟早会溜走。\n  系统的学习和不断的总结才是长久获利的关键。"
@@ -8549,9 +9047,10 @@
     "favoriteCount": 369,
     "retweetCount": 19,
     "replyCount": 105,
-    "viewCount": 40065,
+    "viewCount": 40484,
     "local_images": [
-      "images/2069719241838969177_0.jpg"
+      "images/2069719241838969177_0.jpg",
+      "images/pbs_HLkdvLvWgAAGMLC.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2069719241838969177",
     "text": "在熊市真空期，不管是炒股炒币，觉得自己有能力做交易的就好好记录推特，未来越来越多的早期财富密码会发布在推特上，而不是引向私域小群，创作者收益会激励越来越多的人们在推特发布Alpha信息（就算你不发也有的是人发）记录自己，精进自己，厚积薄发。 https://t.co/oiSNmeERnH"
@@ -8623,7 +9122,7 @@
     "favoriteCount": 193,
     "retweetCount": 14,
     "replyCount": 43,
-    "viewCount": 57855,
+    "viewCount": 57962,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1811778336668135853",
     "text": "我觉得学习能力是最重要的，我翻了翻21年关注的博主，玩NFT的还是只玩NFT，链游打金的还是在玩小游戏。人不要死脑筋，怎么赚钱就怎么玩，币圈你不可能只钻研一个方向，不然会错失很多机会。尤其是那些喜欢乱fud的人。觉得自己在某个领域赚到钱了，就对其他赛道有偏见。你又不是天才。"
@@ -8647,9 +9146,10 @@
     "favoriteCount": 551,
     "retweetCount": 69,
     "replyCount": 217,
-    "viewCount": 60340,
+    "viewCount": 60682,
     "local_images": [
-      "images/2019989600320839852_0.jpg"
+      "images/2019989600320839852_0.jpg",
+      "images/pbs_HAhx1jgasAAn_9u.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2019989600320839852",
     "text": "把变现当成归零。\n我第一次进圈，其实没什么野心。\n只是想换一套好一点的化妆品。\n买到了，就开始想：\n能不能再配一台好点的电脑？\n实现了，又想去看看世界。\n环球旅行回来，想买车。\n买完一辆，又想第二辆。\n再后来，是房子，一套、两套、三套。\n每当实现一个物欲需求后圈内基本留不下多少u，达到所需金额就立马花掉。因为按照我的性格不花掉就会亏掉，当你赚到超出认知范围的钱，人自然会飘。那时候理性最少，野心最大。总以为自己还能更上一个阶级。\n\n要明白，币圈只是让你来改善生活的。并且变现花掉的钱永远不要再提回来。往往你要提回来的时候已经是进入低谷期了，但是低谷期并不会马上过去，反而会持续很久，毕竟你意气风发的时候并没有想到会有低谷。\n\n你要寻求个人目标，达到什么阶级，等你物欲消散后，你就会清楚该怎么去做了，该经历的坎你已经踩过了。"
@@ -8675,7 +9175,8 @@
     "replyCount": 23,
     "viewCount": 33479,
     "local_images": [
-      "images/1934638728687112301_0.jpg"
+      "images/1934638728687112301_0.jpg",
+      "images/pbs_Gtk3q6mboAA7QKx.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1934638728687112301",
     "text": "你是不是时常感觉自己一买土狗就归零? 那就反向追高meme吧\n\n你是不是时常感觉自己输多赢少? 那就多压几个高市值cult吧\n\n有句老话叫做, 尽人事, 听天命。\n\n当我们把能用的技术都用上了, 剩下还能干嘛？\n\n那就手动平衡自身的运势,  输赢可以按照次数来算。 \n\n因此你让自己献祭掉几个反向追高 来提高自己主号抄底获胜的概率何乐而不为? \n\n向能量守恒定律致敬！"
@@ -8701,7 +9202,8 @@
     "replyCount": 12,
     "viewCount": 14549,
     "local_images": [
-      "images/2038107203748651103_0.jpg"
+      "images/2038107203748651103_0.jpg",
+      "images/pbs_HEjPs3gboAAD0ub.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2038107203748651103",
     "text": "熊市会放大“人对解释和依靠的需求\n把“信仰”当成“判断”。\n\n“金融宗教化”不一定真实，但能让人心里有个依托，不至于完全崩溃。减轻“熊市恐惧”。\n\n警惕信仰投机盘 回归交易本质 https://t.co/nvH8YVbwwR"
@@ -8797,9 +9299,10 @@
     "favoriteCount": 898,
     "retweetCount": 70,
     "replyCount": 139,
-    "viewCount": 92119,
+    "viewCount": 92303,
     "local_images": [
-      "images/1969611518196269278_0.jpg"
+      "images/1969611518196269278_0.jpg",
+      "images/pbs_G1V3PH-bIAAFIxI.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1969611518196269278",
     "text": "各位，不要焦虑。\n只有快要达到顶峰时，天赋才会出来看你一眼，剩下的时候都是你和努力两个在互相嫌弃，你嫌弃他不是天赋，它嫌弃你没有努力，而你最终活在没有天赋的影子里，却看不见如烈焰一般的努力。\n  你自身就是最大Alpha。 https://t.co/qpZqHfKwmX"
@@ -8823,9 +9326,10 @@
     "favoriteCount": 376,
     "retweetCount": 26,
     "replyCount": 101,
-    "viewCount": 64955,
+    "viewCount": 65187,
     "local_images": [
-      "images/1977300641430028709_0.jpg"
+      "images/1977300641430028709_0.jpg",
+      "images/pbs_G3DIdBQbkAAEcNx.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1977300641430028709",
     "text": "“……你又哭了 为什么？”\n\n“我梦见了好多次归零。梦见自己在一个又一个循环里，看着资产蒸发，看着希望崩塌。可不知为什么，每一次，我都还是点开了那个交易窗口。”\n\n“那为什么还要继续？明明结局总是一样的”\n\n“也许我真的累了，但我不想在绝望最深处，让希望看见我低头的样子。”\n\n“你总是这样……明明遍体鳞伤，还要往前，如果这次又归零了怎么办？”\n\n“我知道有风险，可我还是想试一试。\n就算又归零，也比什么都不做强。”\n\n“你要是撑不住了可别一个人硬抗哦，说好了炒币的笨蛋下辈子还要在一起呢”"
@@ -8874,9 +9378,35 @@
     "retweetCount": 1,
     "replyCount": 11,
     "viewCount": 37431,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4Uyb7hb0AAW4w-.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1983046669081162221",
     "text": "最快的响应速度就是最快解决问题的速度。 https://t.co/h40JnPCte9"
+  },
+  {
+    "id": "2135260954246181348",
+    "date": "2026-12-22 06:27",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "熊市靠逻辑与复盘沉淀",
+    "favoriteCount": 16,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3683,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2135260954246181348",
+    "text": "@Mudo9453 没事啊，大d也是繁体，你在熊市多赚钱分享赚钱逻辑，优质粉就会越多。到牛市肯定是大v了。"
   },
   {
     "id": "2063233649928180219",
@@ -8921,8 +9451,10 @@
     "favoriteCount": 131,
     "retweetCount": 4,
     "replyCount": 21,
-    "viewCount": 96655,
-    "local_images": [],
+    "viewCount": 97030,
+    "local_images": [
+      "images/pbs_HM6nA95bsAAnZjk.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2075780115628507493",
     "text": "金狗早期往往伴随着高波动性。当不确定性成为常态，它本身就成了一种确定性。 https://t.co/YEx9xxuGmN"
   },
@@ -8945,8 +9477,10 @@
     "favoriteCount": 273,
     "retweetCount": 6,
     "replyCount": 36,
-    "viewCount": 43091,
-    "local_images": [],
+    "viewCount": 43175,
+    "local_images": [
+      "images/pbs_GtMEZeWbMAMlNdI.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1932893502792478850",
     "text": "一根阴线打破幻想，三根阴线粉碎信仰。\n一根阳线重塑立场，三根阳线改变信仰。 https://t.co/JV5f3Jb2Jq"
   },
@@ -8973,6 +9507,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2062370739530224076",
     "text": "@weilele1213 我这时间是2025年1.19喊的到12w开始止盈，2025.106到达12w6，我没说2028年的12w，2028年的牛市20w开始止盈，明白了吗朋友，不要理解错我的意思"
+  },
+  {
+    "id": "2112779763589021879",
+    "date": "2026-10-21 05:35",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 15,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 5302,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2112779763589021879",
+    "text": "@Freeloop118 等我赚钱再发声，没赚钱没资格发声"
   },
   {
     "id": "1955914635464544377",
@@ -9017,9 +9575,10 @@
     "favoriteCount": 396,
     "retweetCount": 34,
     "replyCount": 75,
-    "viewCount": 40341,
+    "viewCount": 40553,
     "local_images": [
-      "images/2000837558927048715_0.jpg"
+      "images/2000837558927048715_0.jpg",
+      "images/pbs_G8RnJTLa4AAq6Q3.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2000837558927048715",
     "text": "雨季教会我们的从来不是如何躲避，而是认清自己本就是会流动的河。\n\n你积攒的每滴泪，最终会托起你漂向新的流域。你忍过的每阵寒，终将化作对温暖更敏锐的感知。\n\n当有天你站在晴空下拧干衣摆，会听见所有潮湿的往事正从指缝蒸发成云。\n\n它们还会落雨，但再也淋不透现在的你。 https://t.co/UaT52SHmPW"
@@ -9043,8 +9602,10 @@
     "favoriteCount": 444,
     "retweetCount": 34,
     "replyCount": 110,
-    "viewCount": 81981,
-    "local_images": [],
+    "viewCount": 82070,
+    "local_images": [
+      "images/pbs_GzQLDIVbAAA08aO.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1960203888914825336",
     "text": "不是看到了希望才去坚持，\n而是坚持了才看到希望。 https://t.co/juUqlzMxok"
   },
@@ -9067,10 +9628,36 @@
     "favoriteCount": 373,
     "retweetCount": 26,
     "replyCount": 67,
-    "viewCount": 50352,
-    "local_images": [],
+    "viewCount": 50435,
+    "local_images": [
+      "images/pbs_G0EFJNLbwAAL6qU.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1963856574440685993",
     "text": "投资从来不是一帆风顺\n你最大的敌人只是时间 https://t.co/HvYBRhOeEN"
+  },
+  {
+    "id": "1878267757403533422",
+    "date": "2025-01-12 02:28",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 50,
+    "retweetCount": 10,
+    "replyCount": 10,
+    "viewCount": 30436,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1878267757403533422",
+    "text": "Every choice has its cost, every decision leaves a mark."
   },
   {
     "id": "2039250895012286685",
@@ -9161,11 +9748,12 @@
     "dryScore": 72,
     "shortNote": "承认自己是菜鸟",
     "favoriteCount": 193,
-    "retweetCount": 33,
+    "retweetCount": 34,
     "replyCount": 45,
-    "viewCount": 118030,
+    "viewCount": 118160,
     "local_images": [
-      "images/1904946128787013823_0.jpg"
+      "images/1904946128787013823_0.jpg",
+      "images/pbs_Gm-6aJmbEAABj-K.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1904946128787013823",
     "text": "I AM HODLING\n\nI type d that tyitle twice because I knew it was wrong the first time. Still wrong. WHY AM I HOLDING? I'LL TELL YOU WHY.\n\nIt's because I'm a bad trader and I KNOW I'M A BAD TRADER. Yeah you good traders can spot the highs and the lows pit pat piffy wing wong wang just like that and make a milliions of bucks sure no problem bro.\n\nLikewise the weak hands are like OH NO IT'S GOING DOWN I'M GONNA SELL he he he and then they're like OH GOD MY BUTT IT WENT UP AND NOW I’M BUYING BACK FML.\n\nYou know what I'm doing? I'm holding. That's right. Holding. Because I'm a bad trader and I can only go up or down.\n\nIt turns out that I only make the wrong decision when it matters. So I'm just gonna hold this until the end of the ride."
@@ -9186,10 +9774,10 @@
     "qualityScore": 72,
     "dryScore": 72,
     "shortNote": "复盘思维转变",
-    "favoriteCount": 187,
+    "favoriteCount": 188,
     "retweetCount": 12,
     "replyCount": 81,
-    "viewCount": 53491,
+    "viewCount": 71636,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095357170183438628",
     "text": "其实想了想，应该在8月初 $MARSCOIN 大热的时候买 $AI 的。既然币股meme这个模式能跑通，说明资金是认可。希望下次做得更好吧，思维转变快一点。 https://t.co/ceCaCuuOBt"
@@ -9214,9 +9802,37 @@
     "retweetCount": 1,
     "replyCount": 9,
     "viewCount": 22088,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gq4PkTebAAMvl42.jpg",
+      "images/pbs_Gq4PkCAbAAAUaeW.jpg",
+      "images/pbs_Gq4PnLnbAAMNeMf.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1922491261455384690",
     "text": "重蹈覆辙欺骗我自己 https://t.co/UoMEwwsAiU"
+  },
+  {
+    "id": "1858429124232245724",
+    "date": "2024-11-18 08:36",
+    "volumeId": "vol-4",
+    "volumeName": "小资金滚仓与阶梯止盈",
+    "domainId": "04_position_and_compound",
+    "domainName": "小资金滚仓与阶梯止盈",
+    "topicId": "t-12",
+    "topicCode": "4.3",
+    "topicTitle": "对抗焦虑与长期复盘心态",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "网络深处的心境独白",
+    "favoriteCount": 376,
+    "retweetCount": 23,
+    "replyCount": 122,
+    "viewCount": 177410,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1858429124232245724",
+    "text": "As the years unfold, I’ve come to understand that sharing one’s deepest emotions with strangers across the vast expanse of the internet is, perhaps, a fleeting naivety. Strangers bear no duty to care for us, for we are but a single grain in the boundless sands of humanity. In a lifetime, we may brush shoulders with 700,000 souls, each a passing shadow. The faces we encounter online are as innumerable as the stars in the night sky.\n\nAnd yet, amidst this infinite sea, crossing paths with all of you feels like a quiet blessing—a stroke of fortune that lingers in the heart.\n\nNow, as I glance back at the journey, I find myself cherishing this serendipitous meeting, a rare glimmer in the endless flow of time."
   },
   {
     "id": "1811760465497981057",
@@ -9357,9 +9973,10 @@
     "favoriteCount": 235,
     "retweetCount": 10,
     "replyCount": 124,
-    "viewCount": 90366,
+    "viewCount": 91493,
     "local_images": [
-      "images/2080573840695112112_0.jpg"
+      "images/2080573840695112112_0.jpg",
+      "images/pbs_HN-u4N2bEAAK1pB.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2080573840695112112",
     "text": "我是21年4月17号进圈的，当时刷到微博热搜 $DOGE 几个月暴涨300倍我就心动了，逛贴吧知乎把狗狗币涨跌历程都看了一遍，刚好那时候他们在推荐 $SHIB ,就到处私信建立信息渠道。反正shib之后这批人也退圈了。\n  很典型知道自己的能力边界，吃到时代红利点到为止。甚至后面 $TRUMP 发币他们也不知道。 https://t.co/9XZdEEpYWy"
@@ -9479,8 +10096,10 @@
     "favoriteCount": 318,
     "retweetCount": 40,
     "replyCount": 46,
-    "viewCount": 67476,
-    "local_images": [],
+    "viewCount": 67532,
+    "local_images": [
+      "images/pbs_GnmTJ2jaMAIwlvw.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1907717717404037559",
     "text": "哪有什么持之以恒，只是不愿认命罢了。 https://t.co/D1gKbjJ0rS"
   },
@@ -9503,7 +10122,7 @@
     "favoriteCount": 68,
     "retweetCount": 0,
     "replyCount": 15,
-    "viewCount": 6396,
+    "viewCount": 6484,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2085988033967644899",
     "text": "@ZhangZToooooo 嘿不要灰心，这个阶段不适合你，那就等到属于自己舒适区。不需要抓住每次机会，你只需要抓住一两次就可以了"
@@ -9527,8 +10146,10 @@
     "favoriteCount": 58,
     "retweetCount": 4,
     "replyCount": 61,
-    "viewCount": 15790,
-    "local_images": [],
+    "viewCount": 16000,
+    "local_images": [
+      "images/pbs_HIz-mqCbAAAwqp9.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2057299073204715638",
     "text": "BTC周期收益推演:\n假设你有100万，假设你还能活16年，假设你严格执行一种策略，假设你可以预测周期。 https://t.co/oM9kEXT3Cp"
   },
@@ -9743,7 +10364,7 @@
     "favoriteCount": 364,
     "retweetCount": 46,
     "replyCount": 101,
-    "viewCount": 81323,
+    "viewCount": 81930,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2063232734257127442",
     "text": "今年下半年就是横盘阴跌（至少还有两个暴雷插针）过程了，也别想着反弹吃短线了，想办法攒钱。等超级暴雷急跌的时候。11月开始至少会给你半年的底部空间抄底。28年可能就是普通人最后一个牛市了。一定要在28年完成资本原始积累。"
@@ -9764,12 +10385,13 @@
     "qualityScore": 90,
     "dryScore": 90,
     "shortNote": "流动性枯竭期防守",
-    "favoriteCount": 540,
-    "retweetCount": 76,
-    "replyCount": 161,
-    "viewCount": 1020828,
+    "favoriteCount": 736,
+    "retweetCount": 104,
+    "replyCount": 172,
+    "viewCount": 1131419,
     "local_images": [
-      "images/2082344223240822858_0.jpg"
+      "images/2082344223240822858_0.jpg",
+      "images/pbs_HOX5B6yaEAA39ym.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2082344223240822858",
     "text": "流动性不足的时候千万不要以大博大。\n\n你每天农几十上百u，完全没问题，把每天农的钱70％固定放在一个钱包，你就等那个全面恐慌时刻，就这三四个月的事情，肯定会等到。\n\n抄底币圈真正的核心资产，3w8 $BTC 40 的 $SOL 1200的 $ETH 。提高自己的容错率。等明年3月一级真正全面爆发，之前抄的底就是给你做判断的底气。"
@@ -9793,7 +10415,7 @@
     "favoriteCount": 22,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 5247,
+    "viewCount": 5377,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2087799130328580184",
     "text": "@airtightcat 有的，熊市流动性收紧，放弃以大博大，把大钱分成十份，小钱再分成十份。等待击球时刻"
@@ -9863,10 +10485,12 @@
     "dryScore": 80,
     "shortNote": "熊市农U储备法则",
     "favoriteCount": 656,
-    "retweetCount": 38,
+    "retweetCount": 39,
     "replyCount": 147,
-    "viewCount": 172749,
-    "local_images": [],
+    "viewCount": 193001,
+    "local_images": [
+      "images/pbs_G90LPADbMAARL5B.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2007773370469994581",
     "text": "上轮牛市积累经验\n本轮熊市积累本金\n下轮牛市积累财富 \n一定要好好活下去 https://t.co/7xk7xF0xl0"
   },
@@ -9889,7 +10513,7 @@
     "favoriteCount": 134,
     "retweetCount": 7,
     "replyCount": 64,
-    "viewCount": 41695,
+    "viewCount": 42034,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2062368688981090659",
     "text": "说白了，早早喊12w止盈的没几个。\n上一轮从 6w9（69,000）到 1w5（15,000）下跌约 78.26%。\n这轮12w5（125,000）到 3w8（38,000）下跌约 69.6，有什么问题，熊市千万别太乐观。"
@@ -9915,7 +10539,8 @@
     "replyCount": 10,
     "viewCount": 25481,
     "local_images": [
-      "images/1823570086638342202_0.jpg"
+      "images/1823570086638342202_0.jpg",
+      "images/pbs_GU6fT9jbgAAV1cH.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1823570086638342202",
     "text": "5月到6月的低gas出了多少金狗我就不赘述了，只要gas低就有人fud。现在又重复这一情形，大家怎么抉择呢。为什么低gas反而容易出金狗？\n  1. dev发币做市成本降低（同理作恶成本也降低，所以建议找些符合目前热点的且基本面好的老币比如ai概念）\n  2.链上低gas➕fud 大众情绪低迷，需要有新的旁氏来点燃情绪，有心的dev就会开始运作\n  3.怎么找老币看我置顶就行了，老粉都学成毕业了。"
@@ -9993,6 +10618,30 @@
     "text": "@nbeee10 2000u找个长期标定投每周投200u，遭遇黑天鹅看情况买，这2000u是你的保命钱。\n500u 链上彩票暴击\n剩下1500u \n1.500u亏完接着用用来找彩票\n2.左侧追涨暴击标 \n防止亏完，翻倍就出本"
   },
   {
+    "id": "2123986166441746831",
+    "date": "2026-11-21 03:45",
+    "volumeId": "vol-5",
+    "volumeName": "熊市农 U 防守与蓝筹抄底",
+    "domainId": "05_bear_cycle_defense",
+    "domainName": "熊市农 U 防守与蓝筹抄底",
+    "topicId": "t-13",
+    "topicCode": "5.1",
+    "topicTitle": "流动性枯竭期农 U 与储备金法则",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 76,
+    "dryScore": 76,
+    "shortNote": "经历完整牛熊以防范市场风险",
+    "favoriteCount": 211,
+    "retweetCount": 8,
+    "replyCount": 37,
+    "viewCount": 35062,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2123986166441746831",
+    "text": "警钟长鸣，22年的惨烈程度历历在目。需要经历完一个完整牛熊，给你的加密生涯，画上浓墨重彩的一笔。"
+  },
+  {
     "id": "2047642006416171013",
     "date": "2026-04-24 11:41",
     "volumeId": "vol-5",
@@ -10059,7 +10708,7 @@
     "favoriteCount": 32,
     "retweetCount": 1,
     "replyCount": 2,
-    "viewCount": 3368,
+    "viewCount": 3384,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2016734039672259031",
     "text": "@WhaleExit 好好生活，27年3月再找机会"
@@ -10154,8 +10803,8 @@
     "shortNote": "26年底3w8买入到28年末卖出计划",
     "favoriteCount": 286,
     "retweetCount": 44,
-    "replyCount": 56,
-    "viewCount": 95952,
+    "replyCount": 57,
+    "viewCount": 97339,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2062343731425263686",
     "text": "26年底3w8买入，28年末20w开始卖出"
@@ -10176,12 +10825,13 @@
     "qualityScore": 80,
     "dryScore": 80,
     "shortNote": "BTC周期与抄底节奏",
-    "favoriteCount": 424,
-    "retweetCount": 73,
-    "replyCount": 81,
-    "viewCount": 153805,
+    "favoriteCount": 564,
+    "retweetCount": 102,
+    "replyCount": 90,
+    "viewCount": 241013,
     "local_images": [
-      "images/2019376184564576581_0.jpg"
+      "images/2019376184564576581_0.jpg",
+      "images/pbs_HAZD8AGacAwQked.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2019376184564576581",
     "text": "BTC严格遵守四年减半牛市规律，牛市顶点后基本1年半左右见底，这轮熊市估计在明年3月到达38000左右开始底部震荡。（中间至少有两次大机构暴雷）\n  在2027一整年完成35000～47000约34.29%震荡区间，开始回升，到28年4月20日附近完成第五次BTC减半后还有1年半的牛市。好好活到明年3月（见底后一级开始回暖）"
@@ -10205,9 +10855,10 @@
     "favoriteCount": 86,
     "retweetCount": 2,
     "replyCount": 71,
-    "viewCount": 38513,
+    "viewCount": 38989,
     "local_images": [
-      "images/2077683319475757445_0.jpg"
+      "images/2077683319475757445_0.jpg",
+      "images/pbs_HNVphA4bcAAgKrf.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2077683319475757445",
     "text": "存储属于标准化大宗商品，技术门槛远低于高端GPU、CPU，盈利完全由供需周期决定。行业重资产属性，扩产周期18-24个月，景气期集体扩产终将引发产能过剩、价格暴跌。即便HBM等高端品类存在壁垒，高额利润也会吸引巨头持续扩产，高毛利难以长期维持，拉长周期看企业盈利剧烈波动，无法实现长期稳定高收益。\n半导体行业周期通常3-5年一轮，需求拉动、扩产→ 产能过剩、价格崩。循环交替。"
@@ -10333,6 +10984,30 @@
     "text": "@Null1thm @DL0868 底部筑底，流动性回归，激进做市"
   },
   {
+    "id": "2128432650981659127",
+    "date": "2026-12-03 10:14",
+    "volumeId": "vol-5",
+    "volumeName": "熊市农 U 防守与蓝筹抄底",
+    "domainId": "05_bear_cycle_defense",
+    "domainName": "熊市农 U 防守与蓝筹抄底",
+    "topicId": "t-14",
+    "topicCode": "5.2",
+    "topicTitle": "极限恐慌抄底蓝筹与妖币规律",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "熊市抄底时间节点前瞻",
+    "favoriteCount": 42,
+    "retweetCount": 4,
+    "replyCount": 9,
+    "viewCount": 5613,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2128432650981659127",
+    "text": "@0xZhangCrypto1 明年3月，不管到没到，那个位置就要买了"
+  },
+  {
     "id": "2043717228030468587",
     "date": "2026-04-13 15:45",
     "volumeId": "vol-5",
@@ -10399,7 +11074,7 @@
     "favoriteCount": 221,
     "retweetCount": 20,
     "replyCount": 36,
-    "viewCount": 75303,
+    "viewCount": 75574,
     "local_images": [
       "images/2016695542081032521_0.png",
       "images/2016695542081032521_1.png",
@@ -10476,9 +11151,10 @@
     "favoriteCount": 236,
     "retweetCount": 21,
     "replyCount": 43,
-    "viewCount": 51615,
+    "viewCount": 51883,
     "local_images": [
-      "images/2043716243493155129_0.jpg"
+      "images/2043716243493155129_0.jpg",
+      "images/pbs_HFy9F80acAAwD-3.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2043716243493155129",
     "text": "这些沟槽的alpha妖币都是上线即破发，等空投以及kol轮抛压结束后，前期给你拉一个月，来一个断头线，再拉一个月再断头一次直接跌破发行价，低位震荡一个月后，等上一个妖币爆空爆完，开始死亡收割后，下一个妖币就开始暴涨暴跌，杀完多空，再开启大暴涨，杀完空军，重复剧本。你可以在alpha找到下一个妖币，就拿现货。从 $myx $river $coai $aia $pippin $siren $rave 都是一个beyond。"
@@ -10502,7 +11178,7 @@
     "favoriteCount": 216,
     "retweetCount": 14,
     "replyCount": 66,
-    "viewCount": 94284,
+    "viewCount": 95512,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2062351523829714961",
     "text": "$sol 本身就是机构币，上轮ftx不暴雷底部就在30，这轮底部也就在40～45了（希望下轮有个sol的交易所别被币安掐脖子） $ETH 拉完了，这轮熊市千万别抄底以太"
@@ -10580,6 +11256,30 @@
     "text": "@yangyue992125 因为sol当时跟ftx强绑定，所以sol的影响最大跌到8u，因为重新机构融资后，sol的下限不会太低，上限也不会太高，除非有机构飞轮，按融资逻辑来玩sol。"
   },
   {
+    "id": "2112782287440122229",
+    "date": "2026-10-21 05:45",
+    "volumeId": "vol-5",
+    "volumeName": "熊市农 U 防守与蓝筹抄底",
+    "domainId": "05_bear_cycle_defense",
+    "domainName": "熊市农 U 防守与蓝筹抄底",
+    "topicId": "t-14",
+    "topicCode": "5.2",
+    "topicTitle": "极限恐慌抄底蓝筹与妖币规律",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "看空不做空与牛市周期规律",
+    "favoriteCount": 75,
+    "retweetCount": 7,
+    "replyCount": 9,
+    "viewCount": 18951,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2112782287440122229",
+    "text": "@Shidizai888 看空不做空，周期不会变的。6w到8w也就两周的事情。跌的时候比这个速度快多了"
+  },
+  {
     "id": "2063235027471892799",
     "date": "2026-06-06 12:22",
     "volumeId": "vol-5",
@@ -10646,8 +11346,11 @@
     "favoriteCount": 377,
     "retweetCount": 73,
     "replyCount": 43,
-    "viewCount": 184180,
-    "local_images": [],
+    "viewCount": 184439,
+    "local_images": [
+      "images/pbs_GeAT2xNa0AA_uTa.jpg",
+      "images/pbs_GeAT2xSa0AIQ0cN.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1864512089274110008",
     "text": "山寨季时间范围参考，BTC达到橙色区域（FOMO）/BTC市占率下降到48%/山寨季指数摸到95 https://t.co/0mbC9fnmjd"
   },
@@ -10691,10 +11394,10 @@
     "qualityScore": 70,
     "dryScore": 70,
     "shortNote": "",
-    "favoriteCount": 13,
+    "favoriteCount": 14,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 9535,
+    "viewCount": 10021,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095530810883641549",
     "text": "@cryptotobull 等的，特朗普迟早要靠BTC化债的，还有孙割有暴雷可能。黑天鹅就是意想不到。"
@@ -10940,8 +11643,8 @@
     "text": "@BTCpepe0721 主要ETF通过，承接力好点"
   },
   {
-    "id": "2059988548389093739",
-    "date": "2026-05-28 13:21",
+    "id": "2112778810194329658",
+    "date": "2026-10-21 05:31",
     "volumeId": "vol-5",
     "volumeName": "熊市农 U 防守与蓝筹抄底",
     "domainId": "05_bear_cycle_defense",
@@ -10952,16 +11655,16 @@
     "roleOrder": 2,
     "roleLabel": "实盘案例",
     "qualityTier": "S",
-    "qualityScore": 95,
-    "dryScore": 95,
-    "shortNote": "本地显卡挖矿教程",
-    "favoriteCount": 154,
-    "retweetCount": 28,
-    "replyCount": 34,
-    "viewCount": 134502,
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "挖矿没那么容易发财",
+    "favoriteCount": 199,
+    "retweetCount": 10,
+    "replyCount": 55,
+    "viewCount": 76106,
     "local_images": [],
-    "tweetUrl": "https://x.com/0xmagnolia/status/2059988548389093739",
-    "text": "【深度长文】《不想租用GPU怎么用本地显卡挖 @prlnet（超详细步骤一步步来）》\n1. win➕s 搜索“启用或关闭 Windows 功能”（或在控制面板里找） 打开后，勾选下面两项： 适用于 Linux 的 Windows 子系统 （Windows Subsystem for Linux） 虚拟机平台 （Virtual Machine Platform） 点击 确定 → 系统会自动下载组件 → 重启电脑 2.前期准备（Windows 端） 安装 WSL + Ubuntu 以管理员身份打开 PowerShell， 执行：wsl --install （有可能因为挂了VPN无法下载，需要关闭VPN）…"
+    "tweetUrl": "https://x.com/0xmagnolia/status/2112778810194329658",
+    "text": "都吹牛逼的，我是正儿八经挖了四个多月，4090 5080 5070 3080ti 四张卡630th的算力，pearhash池子，四个多月了1813枚币。除非你在safetrade一直收货，不然哪里发财。租算力的都是挖提卖，能赚50％都算烧高香了。除非你挖提卖一直拿着，不然哪里赚十几万刀。"
   },
   {
     "id": "2060061851933982837",
@@ -10982,7 +11685,7 @@
     "favoriteCount": 60,
     "retweetCount": 7,
     "replyCount": 96,
-    "viewCount": 25053,
+    "viewCount": 25409,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2060061851933982837",
     "text": "pearlhash更新了v8，大约可以提升60TH的算力\nCtrl➕C 暂停挖矿 然后复制粘贴下面指令\n\ncurl https://t.co/Tkg57QWek3 -o pearl-miner && chmod +x pearl-miner\n\n再链接矿池依旧复制粘贴\n\n./pearl-miner --host 129.226.55.135:9000 --user <这里面填你的钱包地址>"
@@ -11150,10 +11853,60 @@
     "favoriteCount": 525,
     "retweetCount": 92,
     "replyCount": 207,
-    "viewCount": 122596,
+    "viewCount": 122725,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1857786081447653397",
     "text": "避雷这些傻哔晒单的老外，遇到通通拉黑，这些就是老外400u天团\n@morpheuswhale \n@punk1685 \n@IsaCryptoQueen \n@mrpradaguy \n@arnaultwhale \n@madmanmizzy"
+  },
+  {
+    "id": "1534073320324628480",
+    "date": "2022-06-07 07:22",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 0,
+    "local_images": [
+      "images/pbs_FUofjTIaQAAJj3R.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1534073320324628480",
+    "text": "好的，归零了，退圈了😅 https://t.co/Tw8jehWMiE"
+  },
+  {
+    "id": "2133582392761979013",
+    "date": "2026-12-17 15:17",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "以太与SOL生态表现对比",
+    "favoriteCount": 10,
+    "retweetCount": 0,
+    "replyCount": 5,
+    "viewCount": 2868,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2133582392761979013",
+    "text": "@xiaoxiaobaiye @AlanShao111 以太这轮都很弱，启动又慢牛尾才启动。下轮6000就已经烧高香了。hype sol 性价比高很多"
   },
   {
     "id": "1905985993846710744",
@@ -11174,7 +11927,7 @@
     "favoriteCount": 441,
     "retweetCount": 42,
     "replyCount": 119,
-    "viewCount": 96740,
+    "viewCount": 96880,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1905985993846710744",
     "text": "与其等风来，不如自己救自己。\n\n凭什么跟你们签对赌协议，凭什么让筹码给你们。你喜欢自己不会来买吗？\n\n凭什么把定价权交给你们？\n当年空坛他们shib能做到，我们凭什么做不到？ @TheRoaringKitty\n能跟wsb做到，我们凭什么做不到？\n\n进圈就是为了受这份窝囊气的吗？\n\n凭什么我他妈喜欢的币就要被你们这些杂种做空？!\n\n是不是散户的命不是命，韭菜就是命贱吗？所谓的社区在你们眼里就是纯笑话是吗？\n\n你们先来的人掌握了顶层资源，就能决定我们的生死吗？凭什么？\n\n我🌿你们所有的🐴!我他妈的凭什么要咽下这口气，凭什么任人摆布？\n\n我问你，散户是不是就该低人一等，是不是？"
@@ -11228,6 +11981,81 @@
     "text": "一群傻哔笑死我了，还在那fud以太，知不知道这几天以太出了多少金狗。\n    \n    21年sol冲击260刀的时候，也是现在这个逼样子说什么ETH已死，新王登基，后来ftx暴雷，跌到8u我TM怎么不见你们几个公开抄底，一个二个说sol废了，说sol就是个宕机链，谁玩呐。\n\n   你们他妈的就是墙头草，去年十月怎么不见你们这狗kol喊 $bonk ， $wif 底部拿上来的有几个，春节那会 $silly 几天就废了你们又不说话了， 最开始说 $nut 多么多么牛逼，现在币价跌成这个Beyond怎么不见你们建设， $chat 有几个拿住的，好家伙 $bome 之后全他妈sol的信徒是吧。\n\n你们只不过是投机倒把罢了，哪个链火就吹哪个链，如果EOS火你们照样会吹柚子，玩土狗就玩土狗，还搁着说什么狗屁建设者，撸毛的从链上生态受益刷了交互还情有可原吹，你说你就天天冲土狗有什么资格往脸上贴金，还他妈到处fud，都是投机分子罢了，真下贱。"
   },
   {
+    "id": "1811311434095358174",
+    "date": "2024-07-11 08:07",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 59,
+    "retweetCount": 28,
+    "replyCount": 16,
+    "viewCount": 8929,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1811311434095358174",
+    "text": "@X_Liuliu0312  @shengyangnb\n @bitcoin_jjj  @seeuniceday  @babyshibs  @LUCINDA0712 \n@Ratsdao210026\n被他们割过的受害者们，你们相互联系，明确被骗金额数目，我这里可以提供证据。这伙割子太嚣张了，必须绳之以法。"
+  },
+  {
+    "id": "1810976146307305574",
+    "date": "2024-07-10 09:55",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "",
+    "favoriteCount": 63,
+    "retweetCount": 15,
+    "replyCount": 18,
+    "viewCount": 168697,
+    "local_images": [
+      "images/pbs_GSHhNAGbMAADsqa.jpg",
+      "images/pbs_GSHhND1bcAAU_xt.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1810976146307305574",
+    "text": "这就是他推的盘子，他15点开的盘子，全是他们的老鼠仓，你们还有信他的，心里自己掂量掂量，他是什么成分。 https://t.co/6aEOE0cxeB"
+  },
+  {
+    "id": "2133588743147880764",
+    "date": "2026-12-17 15:42",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 2120,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2133588743147880764",
+    "text": "@Hjy_ethereal @xiaoxiaobaiye @AlanShao111 pepe还行，web2有影响力的经典meme到牛市都会跟涨"
+  },
+  {
     "id": "2080640613364761082",
     "date": "2026-07-24 13:05",
     "volumeId": "vol-6",
@@ -11252,6 +12080,83 @@
     "text": "@heyibinance 2000u总不能开高倍杠杆翻身吧，合约大神就那么几个。21年bsc的环境很好，就像现在的sol， @toly 吐不吐痰都没人管他，纯素质问题。大家照样玩robinhood也是， @vladtenev 不吐痰， pons照样拉，PVE是能成立的。bsc我希望你们找个专业的人来负责，拉出一个不需要你们背书的币，bsc环境就会好很多。"
   },
   {
+    "id": "1810977381295002016",
+    "date": "2024-07-10 10:00",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 72,
+    "retweetCount": 12,
+    "replyCount": 44,
+    "viewCount": 52395,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1810977381295002016",
+    "text": "六六的人给我滚出来，我踏马一个一个鲨"
+  },
+  {
+    "id": "1811319716767744317",
+    "date": "2024-07-11 08:40",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 61,
+    "retweetCount": 17,
+    "replyCount": 13,
+    "viewCount": 29141,
+    "local_images": [
+      "images/pbs_GSMZrq3a0AARIj_.jpg",
+      "images/pbs_GSMZrsdasAAmFdj.jpg",
+      "images/pbs_GSMZrr8bwAALnKQ.jpg",
+      "images/pbs_GSMZrvdboAA4CfR.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1811319716767744317",
+    "text": "你们之前砸盘出货的地址都有，还搁着装呢。还想找人背黑锅？（对了，不是要证明吗，来证明啊） https://t.co/gxx29eGdg5"
+  },
+  {
+    "id": "2120304935300698435",
+    "date": "2026-11-10 23:57",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 23,
+    "retweetCount": 0,
+    "replyCount": 7,
+    "viewCount": 7372,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2120304935300698435",
+    "text": "@blknoiz06 给 @faceofsol 拿到大结果了，每次有猫meme前排都能看见她"
+  },
+  {
     "id": "1980865668846350620",
     "date": "2025-10-22 05:15",
     "volumeId": "vol-6",
@@ -11270,9 +12175,10 @@
     "favoriteCount": 489,
     "retweetCount": 15,
     "replyCount": 147,
-    "viewCount": 291078,
+    "viewCount": 321501,
     "local_images": [
-      "images/1980865668846350620_0.jpg"
+      "images/1980865668846350620_0.jpg",
+      "images/pbs_G31y02OX0AAdsF9.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1980865668846350620",
     "text": "建了一个x community。真正的大机会是每个人都看得见的。\n1.大家可以在这个社群里随意丢ca，但需要附上官推以及tg或者其它社区渠道。\n2.每天我都会对这些ca进行多维度评析，然后进行评论（垃圾ca不予置评）。最后会筛选出我认为有潜力的ca做个分类排名。\n3.我也会每日审查如有垃圾广告或者水军行为会进行封禁。\n4.也可以分享你最近遭受的瓶颈，我看到也会一一回复。\n5.不论牛熊我希望这个社群都可以保持互帮互助的精神，希望大家友善一点可爱一点。\n6.未来是属于你们的。"
@@ -11296,9 +12202,10 @@
     "favoriteCount": 481,
     "retweetCount": 12,
     "replyCount": 110,
-    "viewCount": 90701,
+    "viewCount": 90786,
     "local_images": [
-      "images/1913108204134994343_0.jpg"
+      "images/1913108204134994343_0.jpg",
+      "images/pbs_Goy5xfEbsAAIzxr.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1913108204134994343",
     "text": "我觉得大家一起聊天讨论，形成自己的交易逻辑 投资体系才是真的 SocialFi。 https://t.co/U1tp0zBIRa"
@@ -11322,7 +12229,7 @@
     "favoriteCount": 330,
     "retweetCount": 22,
     "replyCount": 127,
-    "viewCount": 141759,
+    "viewCount": 141863,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1811452099282239866",
     "text": "我从小就是善恶分明，嫉恶如仇的人。\n  父母教我遇到伤天害理的事，不要忍气吞声，不要冷眼旁观。没有人敢发声，那就我来。\n  我早就算过命了，我这暴脾气活不到40岁，既然我的死已经命中注定了，那我死之前也要死得其所，死的有价值。\n  你们这伙诈骗犯就是欺负人惯了，嚣张跋扈，无法无天。"
@@ -11346,7 +12253,7 @@
     "favoriteCount": 284,
     "retweetCount": 6,
     "replyCount": 112,
-    "viewCount": 125692,
+    "viewCount": 125909,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1819383083537433061",
     "text": "挺搞笑的看了王小二那个退圈声明，我翻了翻他的推文，除了吹嘘自己牛逼他教了你们什么？怎么这么多人维护他？是他自己赚到钱，又不是他带你们赚到钱，在那里披麻戴孝的。"
@@ -11367,10 +12274,10 @@
     "qualityScore": 60,
     "dryScore": 60,
     "shortNote": "",
-    "favoriteCount": 272,
+    "favoriteCount": 274,
     "retweetCount": 25,
     "replyCount": 78,
-    "viewCount": 91105,
+    "viewCount": 91942,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1806698741405220914",
     "text": "脑子最好使的就这几年了，所以想赚钱要趁早，当然身体保养要做好。我一般每天早晚吃两次复合维生素片，鱼肝油VA，奶蓟草护肝片，葡萄籽烟酰片。牌子选Swisse 跟garden of life就行，汤臣倍健中规中矩。男生的话不清楚，是不是要吃六味地黄丸？"
@@ -11394,7 +12301,7 @@
     "favoriteCount": 264,
     "retweetCount": 16,
     "replyCount": 47,
-    "viewCount": 167884,
+    "viewCount": 167934,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1857645422279536730",
     "text": "二级转折点来了\n链上资金被盗\n山寨被大饼 meme吸血太久\n链上游资回笼"
@@ -11416,9 +12323,9 @@
     "dryScore": 60,
     "shortNote": "",
     "favoriteCount": 215,
-    "retweetCount": 22,
+    "retweetCount": 23,
     "replyCount": 44,
-    "viewCount": 48759,
+    "viewCount": 48867,
     "local_images": [
       "images/1913562195314516048_0.jpg"
     ],
@@ -11444,7 +12351,7 @@
     "favoriteCount": 180,
     "retweetCount": 11,
     "replyCount": 180,
-    "viewCount": 53456,
+    "viewCount": 53746,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2059466883343241690",
     "text": "加密货币的意义就是创造新的庞氏"
@@ -11470,7 +12377,8 @@
     "replyCount": 32,
     "viewCount": 15728,
     "local_images": [
-      "images/2076576459981033699_0.jpg"
+      "images/2076576459981033699_0.jpg",
+      "images/pbs_HNF7R-yawAAw-w0.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2076576459981033699",
     "text": "@leto_bao 那你7.2号为什么不发你跑掉了，还给低位拿着的人说不慌，你自己都慌，一直说车轱辘话，你以为推特上的人是傻子吗 https://t.co/NaKMBu6WR0"
@@ -11494,10 +12402,34 @@
     "favoriteCount": 177,
     "retweetCount": 4,
     "replyCount": 76,
-    "viewCount": 44866,
+    "viewCount": 45123,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2073172655872803267",
     "text": "老外就是很团结啊，官方玩梗也不耽误扶持生态项目，再看看 @BNBCHAIN 生态一个二个死装哥，不知道装什么每次meme季都毒哑炮了。"
+  },
+  {
+    "id": "2096456425824465071",
+    "date": "2026-09-06 04:32",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 88,
+    "retweetCount": 2,
+    "replyCount": 104,
+    "viewCount": 108718,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2096456425824465071",
+    "text": "昨天洗走 @USronaldcarter ，今早 @rasmr_eth 清仓。接下来交给时间。"
   },
   {
     "id": "2077072331923722718",
@@ -11518,34 +12450,12 @@
     "favoriteCount": 87,
     "retweetCount": 2,
     "replyCount": 67,
-    "viewCount": 30464,
-    "local_images": [],
+    "viewCount": 30855,
+    "local_images": [
+      "images/pbs_HNM-RyybEAcd_C3.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2077072331923722718",
     "text": "反正又影响不到老币，创世绝版稀有老币。 https://t.co/D35cFVFbjr"
-  },
-  {
-    "id": "2096456425824465071",
-    "date": "2026-09-06 04:32",
-    "volumeId": "vol-6",
-    "volumeName": "日常记录与社区互动",
-    "domainId": "06_daily_and_community",
-    "domainName": "日常记录与社区互动",
-    "topicId": "t-16",
-    "topicCode": "6.1",
-    "topicTitle": "日常随笔、热梗与社区互动",
-    "roleOrder": 4,
-    "roleLabel": "盘中记录",
-    "qualityTier": "B",
-    "qualityScore": 60,
-    "dryScore": 60,
-    "shortNote": "",
-    "favoriteCount": 84,
-    "retweetCount": 2,
-    "replyCount": 104,
-    "viewCount": 64958,
-    "local_images": [],
-    "tweetUrl": "https://x.com/0xmagnolia/status/2096456425824465071",
-    "text": "昨天洗走 @USronaldcarter ，今早 @rasmr_eth 清仓。接下来交给时间。"
   },
   {
     "id": "2062361287368327215",
@@ -11591,7 +12501,9 @@
     "retweetCount": 11,
     "replyCount": 21,
     "viewCount": 29755,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gxf7h0ra0AAaXO7.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1952305536504136066",
     "text": "能有几次分叉公链的的机会 $bch $bsv $etc $gor https://t.co/S8hP85zlsj"
   },
@@ -11614,8 +12526,10 @@
     "favoriteCount": 78,
     "retweetCount": 0,
     "replyCount": 32,
-    "viewCount": 22167,
-    "local_images": [],
+    "viewCount": 22327,
+    "local_images": [
+      "images/pbs_HJGnl1Lb0AEjmOu.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2058610775078707644",
     "text": "谢谢美股之神的关注🫶，另外我 #SMCI 多套救 https://t.co/MHaJiAoW7k"
   },
@@ -11638,8 +12552,10 @@
     "favoriteCount": 77,
     "retweetCount": 4,
     "replyCount": 78,
-    "viewCount": 39960,
-    "local_images": [],
+    "viewCount": 41778,
+    "local_images": [
+      "images/pbs_HQ8jrZdbIAEIYXN.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2093931589638275520",
     "text": "是时候了 https://t.co/3fDMwIeCge"
   },
@@ -11662,7 +12578,7 @@
     "favoriteCount": 74,
     "retweetCount": 0,
     "replyCount": 30,
-    "viewCount": 15748,
+    "viewCount": 16035,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095001000440692886",
     "text": "@jiujinshan2022 你被坑了，我300平别墅，装修总共才花了58万，岩板这是最便宜的东西，1平米才100块，你自己选材料淘宝买，都是从广东佛山发货。现在装修行业不容易，能坑一个是一个，所以要自己去建材城砍价。只要有的赚他们就能做"
@@ -11710,7 +12626,7 @@
     "favoriteCount": 36,
     "retweetCount": 1,
     "replyCount": 1,
-    "viewCount": 4008,
+    "viewCount": 4063,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2084269346336256379",
     "text": "@Gate_zh 好歹是个二线所，为了不赔付170wu掰扯一个多月，受舆论影响用户提走的钱你们自己算，私底下解决早就没这事了，你们公关真的脑残，熊市还这样跟用户作对，多少二三线交易所倒闭被收购，你们自己不慌吗"
@@ -11783,7 +12699,9 @@
     "retweetCount": 1,
     "replyCount": 8,
     "viewCount": 16539,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GVolf4NW8AAzPIb.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1826813838035222684",
     "text": "币安可算清醒了，先把bsc系代币拉了，不然自家代币市值低还算啥宇宙所。（意欲迎接cz出狱？😋） https://t.co/LJsa3EafIW"
   },
@@ -11827,10 +12745,10 @@
     "qualityScore": 60,
     "dryScore": 60,
     "shortNote": "",
-    "favoriteCount": 9,
+    "favoriteCount": 13,
     "retweetCount": 0,
     "replyCount": 3,
-    "viewCount": 10724,
+    "viewCount": 14069,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2099043319930319234",
     "text": "@Pumpfun 学 @longdotxyz  呢，看半个月后能不能成功"
@@ -11854,7 +12772,7 @@
     "favoriteCount": 6,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 2261,
+    "viewCount": 2375,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095005417453826386",
     "text": "@0xTZ_DeFi @aa_AFeng @jiujinshan2022 对啊他们乱报价我直接骂，一看你懂得行情就老老实实报价了"
@@ -11878,7 +12796,7 @@
     "favoriteCount": 6,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 4449,
+    "viewCount": 5714,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2098035836520686048",
     "text": "@cryptotobull @Koicarrots99 @anna_eth12 @vladtenev @RowdyCrypto 大方向是对的，未来的主流。需要币股带来增量"
@@ -11906,6 +12824,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2069721028251746470",
     "text": "@0x_SixxxVC 所以是真空期，想做推特可以做起来，到牛市再出一个大金，流量自然爆了"
+  },
+  {
+    "id": "2112781041027211320",
+    "date": "2026-10-21 05:40",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 7759,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2112781041027211320",
+    "text": "@Creed5899 找上了合约的meme，有几个见底了。"
   },
   {
     "id": "1901835043913519406",
@@ -12000,7 +12942,8 @@
     "replyCount": 32,
     "viewCount": 23962,
     "local_images": [
-      "images/1918174565664162188_0.jpg"
+      "images/1918174565664162188_0.jpg",
+      "images/pbs_Gp65mPGawAMcNwx.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1918174565664162188",
     "text": "@879kensea @thedailymemes_ @OIIAOIIA_COIN_ @solana 回20了，这波拉盘没有利好纯市场行为。真想走剧本就快点，趁最近流动性充沛，没必要再洗了，再洗就别玩了。 https://t.co/PHAsFKxJ6Z"
@@ -12024,7 +12967,7 @@
     "favoriteCount": 55,
     "retweetCount": 1,
     "replyCount": 59,
-    "viewCount": 46838,
+    "viewCount": 47160,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2070151492926054458",
     "text": "笑死了，当初川普的做市bot全在bp里刷量"
@@ -12048,7 +12991,7 @@
     "favoriteCount": 54,
     "retweetCount": 6,
     "replyCount": 33,
-    "viewCount": 40169,
+    "viewCount": 41113,
     "local_images": [
       "images/2074998440829022343_0.jpg"
     ],
@@ -12074,10 +13017,36 @@
     "favoriteCount": 51,
     "retweetCount": 0,
     "replyCount": 42,
-    "viewCount": 38338,
-    "local_images": [],
+    "viewCount": 38476,
+    "local_images": [
+      "images/pbs_HFh826zaEAA0cM5.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2042519716368126337",
     "text": "hey 有没有日本人告诉我 你们最喜欢的meme是什么 https://t.co/orx3oIdp47"
+  },
+  {
+    "id": "1811051109127237782",
+    "date": "2024-07-10 14:53",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 48,
+    "retweetCount": 12,
+    "replyCount": 23,
+    "viewCount": 36811,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1811051109127237782",
+    "text": "被暗黑蛙割的按思思姐的来"
   },
   {
     "id": "2071195052374999202",
@@ -12098,7 +13067,7 @@
     "favoriteCount": 46,
     "retweetCount": 0,
     "replyCount": 10,
-    "viewCount": 28963,
+    "viewCount": 29162,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2071195052374999202",
     "text": "黑鬼单枪匹马开启meme季 @toly 支楞一下"
@@ -12146,7 +13115,7 @@
     "favoriteCount": 30,
     "retweetCount": 1,
     "replyCount": 20,
-    "viewCount": 26028,
+    "viewCount": 26258,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2070727351592526164",
     "text": "jito可以吃饭，凤尾只能拉屎"
@@ -12170,8 +13139,10 @@
     "favoriteCount": 29,
     "retweetCount": 2,
     "replyCount": 5,
-    "viewCount": 24409,
-    "local_images": [],
+    "viewCount": 24728,
+    "local_images": [
+      "images/pbs_HMl8pZ3a4AARj_m.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2074326156845977924",
     "text": ". @PayAINetwork is criminally undervalued imo. https://t.co/g2ioIS9ze4"
   },
@@ -12195,7 +13166,9 @@
     "retweetCount": 3,
     "replyCount": 8,
     "viewCount": 86071,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gh32mazbgAA-O_p.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1881931365677219952",
     "text": "@bitfalls @_caimeo @0xPolygon @sporedotfun @PhalaNetwork next AI to pump?\nhttps://t.co/vtX5lTDgyr https://t.co/KtPPh6goFv"
   },
@@ -12314,7 +13287,7 @@
     "favoriteCount": 21,
     "retweetCount": 0,
     "replyCount": 3,
-    "viewCount": 4651,
+    "viewCount": 4803,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095004243451335009",
     "text": "@jiujinshan2022 感觉你快装差不多了，家具家电这些全部要自己买，你自己用国补网购就可以省一大笔钱，全屋定制肯定从里面敲你一笔，有钱不是拿来被坑的，孙哥那么有钱还不是精打细算。"
@@ -12656,6 +13629,30 @@
     "text": "@whodisxbt go where the liquidity is. Has SOL finally become a full-blown ETH maxi cult too?"
   },
   {
+    "id": "2095093597645516991",
+    "date": "2026-09-02 10:16",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 8,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 2403,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2095093597645516991",
+    "text": "58w是硬装，容易比较踩坑的是瓷砖，岩板，橱柜，原材料。\n1.瓷砖找周边县城郊区的店，房租便宜报价低，都是从广东发货没区别。\n2.橱柜衣柜直接找木材工厂定制，跳过中间商（他们也是外包工厂）\n3.腻子粉 油漆 电线 放\n防水等等原材料自己去买，不要给他们外包。\n4.岩板需要多少平直接网购，没区别，岩板真的超级坑。"
+  },
+  {
     "id": "2072214091100525008",
     "date": "2026-07-01 07:01",
     "volumeId": "vol-6",
@@ -12702,30 +13699,6 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2073747875872624848",
     "text": "@xixikawaii 可以啊，不搞抽象，专心链上就可以"
-  },
-  {
-    "id": "2095093597645516991",
-    "date": "2026-09-02 10:16",
-    "volumeId": "vol-6",
-    "volumeName": "日常记录与社区互动",
-    "domainId": "06_daily_and_community",
-    "domainName": "日常记录与社区互动",
-    "topicId": "t-16",
-    "topicCode": "6.1",
-    "topicTitle": "日常随笔、热梗与社区互动",
-    "roleOrder": 4,
-    "roleLabel": "盘中记录",
-    "qualityTier": "B",
-    "qualityScore": 55,
-    "dryScore": 55,
-    "shortNote": "",
-    "favoriteCount": 6,
-    "retweetCount": 0,
-    "replyCount": 3,
-    "viewCount": 2185,
-    "local_images": [],
-    "tweetUrl": "https://x.com/0xmagnolia/status/2095093597645516991",
-    "text": "58w是硬装，容易比较踩坑的是瓷砖，岩板，橱柜，原材料。\n1.瓷砖找周边县城郊区的店，房租便宜报价低，都是从广东发货没区别。\n2.橱柜衣柜直接找木材工厂定制，跳过中间商（他们也是外包工厂）\n3.腻子粉 油漆 电线 放\n防水等等原材料自己去买，不要给他们外包。\n4.岩板需要多少平直接网购，没区别，岩板真的超级坑。"
   },
   {
     "id": "1957319012326727868",
@@ -12867,7 +13840,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2384,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HN-5vSmb0AAfzhV.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2080585781186339067",
     "text": "@huasheng_eth 人前光鲜亮丽，其实背后默默忍受 https://t.co/uyfZrqO2G4"
   },
@@ -13010,7 +13985,7 @@
     "favoriteCount": 2,
     "retweetCount": 0,
     "replyCount": 1,
-    "viewCount": 1852,
+    "viewCount": 1984,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095062078746947724",
     "text": "@cccccccccfk @jiujinshan2022 我是去年2月开始装的，去建材城的时候，只有我一家人问价，很多店都倒闭了"
@@ -13034,7 +14009,7 @@
     "favoriteCount": 498,
     "retweetCount": 74,
     "replyCount": 170,
-    "viewCount": 133595,
+    "viewCount": 135905,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2074728426599227788",
     "text": "创始人态度高下立判，不像有的人奶meme还藏着掖着，搞得多丢人似的。人家正经1000亿美股上市公司，还不懂得什么是合规吗？"
@@ -13058,7 +14033,7 @@
     "favoriteCount": 312,
     "retweetCount": 3,
     "replyCount": 87,
-    "viewCount": 67356,
+    "viewCount": 67508,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1971893401638584447",
     "text": "熬呗 看谁命长 https://t.co/X7l3QM4g51"
@@ -13082,7 +14057,7 @@
     "favoriteCount": 267,
     "retweetCount": 79,
     "replyCount": 68,
-    "viewCount": 46504,
+    "viewCount": 46568,
     "local_images": [
       "images/1858204859889324448_0.jpg"
     ],
@@ -13107,8 +14082,8 @@
     "shortNote": "",
     "favoriteCount": 256,
     "retweetCount": 18,
-    "replyCount": 56,
-    "viewCount": 31521,
+    "replyCount": 57,
+    "viewCount": 32045,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1994402466037965120",
     "text": "加油\n其实\n人生在世 \n是不需要别人建议的\n有些事没有经历过 是不会明白的 https://t.co/NPwjoUKaZ5"
@@ -13132,8 +14107,11 @@
     "favoriteCount": 255,
     "retweetCount": 31,
     "replyCount": 107,
-    "viewCount": 95624,
-    "local_images": [],
+    "viewCount": 95679,
+    "local_images": [
+      "images/pbs_GcKDxCTagAAqVGB.jpg",
+      "images/pbs_GcKDxCfasAIDxR-.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1856190879427592244",
     "text": "“只要”的后续\nbelieve in something"
   },
@@ -13156,10 +14134,115 @@
     "favoriteCount": 188,
     "retweetCount": 0,
     "replyCount": 141,
-    "viewCount": 62029,
-    "local_images": [],
+    "viewCount": 100591,
+    "local_images": [
+      "images/pbs_HRVudLLakAACXox.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095702655507321248",
     "text": "没搞懂 @binance 不上rh的币就算了，你他妈的连robinhood的充提到现在都没开？不想干了？ https://t.co/rqHvvpJ3yY"
+  },
+  {
+    "id": "1818946075832828047",
+    "date": "2024-08-01 09:45",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 180,
+    "retweetCount": 5,
+    "replyCount": 58,
+    "viewCount": 101420,
+    "local_images": [
+      "images/pbs_GT4xz4mWQAAa7lY.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1818946075832828047",
+    "text": "说实话  能坚持把我置顶跟亮点看完的人寥寥无几，更别说学以致用的人了。我不求你们能摸索出属于自己赚钱的方法，但希望能帮助大家避坑。共勉🫶 https://t.co/VU9i2vzN4w"
+  },
+  {
+    "id": "1836959776183570653",
+    "date": "2024-09-20 02:45",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 145,
+    "retweetCount": 3,
+    "replyCount": 101,
+    "viewCount": 66430,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1836959776183570653",
+    "text": "我是真哭了，你们知道自己孩子考上清华那种感觉吗？"
+  },
+  {
+    "id": "1875345845052469715",
+    "date": "2025-01-04 00:57",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 106,
+    "retweetCount": 17,
+    "replyCount": 17,
+    "viewCount": 40507,
+    "local_images": [
+      "images/pbs_GgaRG56a8AECFBU.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1875345845052469715",
+    "text": "superoiiacycle（real）\n王炸将在1.17发布OIIAOIIA的remix https://t.co/e3Sn6ghs0n"
+  },
+  {
+    "id": "1810999036713017689",
+    "date": "2024-07-10 11:26",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 104,
+    "retweetCount": 18,
+    "replyCount": 62,
+    "viewCount": 84697,
+    "local_images": [
+      "images/pbs_GSH2BqIaUAMs1JA.jpg",
+      "images/pbs_GSH2BsCbIAA1Z1n.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1810999036713017689",
+    "text": "没必要躲着藏着，我准备联系人了 https://t.co/6XvDcyhyxE"
   },
   {
     "id": "1830109906042761533",
@@ -13180,7 +14263,7 @@
     "favoriteCount": 103,
     "retweetCount": 5,
     "replyCount": 223,
-    "viewCount": 122744,
+    "viewCount": 123190,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1830109906042761533",
     "text": "没想到这么多人对手相感兴趣，那就统一发这里吧，左手命，右手运，双手合起来就命运，但如果你是左撇子就要看右手，你的惯用手就是代表运势可以通过努力改变，不常用的手就是命。（注意⚠️不要封建迷信，大家看个乐就行）"
@@ -13208,6 +14291,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2046661846057521417",
     "text": "兹收悉贵方自称“下北沢政府及淫夢人民”之无条件投降声明。\n本国对此深表“草”（意为复杂情绪），并已确认贵方淫夢体系之全面崩溃属实。然需指出，贵方所谓“我国淫夢水平遥遥凌驾日本国”一说，虽不乏自知之明，但仍略显保守。\n本国淫夢文化，历经岁月沉淀与野兽先辈之精神洗礼，早已进入“不可描述之领域”。其深度、广度及精神污染程度，均非一般国家所能理解或抵达。\n鉴于贵方已明确放弃抵抗，本国决定：\n接收贵方全部淫夢相关资产（包括但不限于语录、音MAD素材及哲学传承）；\n最后，愿贵方在新的秩序下，早日理解“什么才是真正的淫夢”。"
+  },
+  {
+    "id": "1810945474905743398",
+    "date": "2024-07-10 07:53",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 78,
+    "retweetCount": 12,
+    "replyCount": 30,
+    "viewCount": 47929,
+    "local_images": [
+      "images/pbs_GSHFTn_bEAAK-Da.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1810945474905743398",
+    "text": "别忘了，wat我是中文区第一个喊的 https://t.co/yqhNTQvLfQ"
   },
   {
     "id": "1947124028239479133",
@@ -13252,7 +14361,7 @@
     "favoriteCount": 66,
     "retweetCount": 7,
     "replyCount": 75,
-    "viewCount": 2341046,
+    "viewCount": 2341591,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2068900749959221591",
     "text": "sol版门罗币 @MineBenchdapp"
@@ -13372,7 +14481,7 @@
     "favoriteCount": 62,
     "retweetCount": 0,
     "replyCount": 30,
-    "viewCount": 32347,
+    "viewCount": 32600,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2039027279968469102",
     "text": "10m✓ https://t.co/5qFYkaiJ8V"
@@ -13496,7 +14605,7 @@
     "favoriteCount": 56,
     "retweetCount": 13,
     "replyCount": 54,
-    "viewCount": 15449,
+    "viewCount": 15450,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1914999023624204576",
     "text": "@whalewatchdefi 这个号也关注下"
@@ -13520,8 +14629,10 @@
     "favoriteCount": 56,
     "retweetCount": 0,
     "replyCount": 17,
-    "viewCount": 35307,
-    "local_images": [],
+    "viewCount": 35631,
+    "local_images": [
+      "images/pbs_HMrbvhXawAAcjW0.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2074712190351995183",
     "text": "Hey bro, we’re actually gonna make this happen. https://t.co/OEFXlLTDDy"
   },
@@ -13544,8 +14655,12 @@
     "favoriteCount": 54,
     "retweetCount": 22,
     "replyCount": 24,
-    "viewCount": 29796,
-    "local_images": [],
+    "viewCount": 29815,
+    "local_images": [
+      "images/pbs_GSMcVLKbcAAxUif.jpg",
+      "images/pbs_GSMcVLvbEAAqScQ.jpg",
+      "images/pbs_GSMcVM7aMAEGif7.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1811322628696915982",
     "text": "我手上证据多了去了，我到要看看你们要怎么颠倒黑白。 https://t.co/LZYNUMuxsU"
   },
@@ -13568,7 +14683,7 @@
     "favoriteCount": 47,
     "retweetCount": 5,
     "replyCount": 43,
-    "viewCount": 32716,
+    "viewCount": 32882,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2039248176616755438",
     "text": "第三次世界大戦起きたら「114514」って言ったら味方だってわかるようにしとくわ\nこれで安心やな"
@@ -13613,10 +14728,10 @@
     "qualityScore": 50,
     "dryScore": 50,
     "shortNote": "",
-    "favoriteCount": 41,
+    "favoriteCount": 42,
     "retweetCount": 4,
     "replyCount": 26,
-    "viewCount": 26116,
+    "viewCount": 26344,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2068215539265360035",
     "text": "滑る猫"
@@ -13688,7 +14803,7 @@
     "favoriteCount": 39,
     "retweetCount": 2,
     "replyCount": 42,
-    "viewCount": 87653,
+    "viewCount": 88006,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2068335197633015994",
     "text": "sol版cursor @DaemonTerminal"
@@ -13713,7 +14828,9 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 5657,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gxk6dxybEAACa4X.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1952656199616196953",
     "text": "@LexaproTrader md越想越气，必须要骂你一次 ，怎么每次都有你 https://t.co/lJptdOf3AJ"
   },
@@ -13760,8 +14877,10 @@
     "favoriteCount": 36,
     "retweetCount": 1,
     "replyCount": 19,
-    "viewCount": 63384,
-    "local_images": [],
+    "viewCount": 63949,
+    "local_images": [
+      "images/pbs_HL6sIyhagAAGgpn.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2071282148703948808",
     "text": "Bring Mitch back to X\n他的频道 https://t.co/eR0Wqdlkda https://t.co/mNZI5tL7pg"
   },
@@ -13808,7 +14927,7 @@
     "favoriteCount": 34,
     "retweetCount": 0,
     "replyCount": 49,
-    "viewCount": 35767,
+    "viewCount": 36213,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2077776811925356604",
     "text": "异动"
@@ -13928,7 +15047,7 @@
     "favoriteCount": 29,
     "retweetCount": 2,
     "replyCount": 9,
-    "viewCount": 24860,
+    "viewCount": 25046,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2069556899973152808",
     "text": "Something big is coming"
@@ -13977,7 +15096,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 7390,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFh9T3AakAEBGhv.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2042520213229572437",
     "text": "我要的是日本人 不是把我当日本人整 https://t.co/tngIaUiNbf"
   },
@@ -14097,7 +15218,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 9976,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GxqRfleawAABmng.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1953033362689413302",
     "text": "@cishanjia @0xJingleMingle 什么时候戒色 https://t.co/rVVoRnv8qp"
   },
@@ -14192,7 +15315,7 @@
     "favoriteCount": 25,
     "retweetCount": 1,
     "replyCount": 5,
-    "viewCount": 7502,
+    "viewCount": 7643,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095011563271074105",
     "text": "@MEADGod 活成了 @shawmakesmagic 最想成为的样子"
@@ -14313,7 +15436,9 @@
     "retweetCount": 2,
     "replyCount": 13,
     "viewCount": 4357,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HG0_74RboAAroF_.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2048363706485260465",
     "text": "@N30marisa 没招了 https://t.co/OIc0E1NCzc"
   },
@@ -14337,7 +15462,9 @@
     "retweetCount": 1,
     "replyCount": 2,
     "viewCount": 4695,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKCgvqJbUAEIKme.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2062825372534952327",
     "text": "@114514coin 在车站发现了野兽先辈 https://t.co/kX2CEGaRZG"
   },
@@ -14409,7 +15536,9 @@
     "retweetCount": 0,
     "replyCount": 8,
     "viewCount": 22018,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HH0zYKObwAAY4G9.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2052853498023440605",
     "text": "coinbase宕机刚好就提过来的bro https://t.co/dYzOtnswVo"
   },
@@ -14481,7 +15610,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 7181,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HN-mEZAbMAAoIPy.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2080564157271982453",
     "text": "@williamlab 上个月配的 1.5w https://t.co/3JfYE4561b"
   },
@@ -14840,7 +15971,7 @@
     "favoriteCount": 15,
     "retweetCount": 1,
     "replyCount": 4,
-    "viewCount": 3106,
+    "viewCount": 3235,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095004952733307124",
     "text": "@aa_AFeng @jiujinshan2022 我用的也是好的，光卧室实木地板我跑了七家比价，从3000一直报到400，装修溢价很大的，因为只坑你一次"
@@ -14864,7 +15995,7 @@
     "favoriteCount": 15,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 4109,
+    "viewCount": 4257,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095051573080772609",
     "text": "@0xcrypto_max @brc20niubi 虽然互相拉黑了，还是谢谢他"
@@ -14889,7 +16020,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 3092,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GpSWbOlaoAAuI-V.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1915321144393249037",
     "text": "@Michael06232 我们的钻头，是要突破天际的钻头 https://t.co/ftGq9C6jqN"
   },
@@ -15033,7 +16166,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 6590,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HMJmNU9aUAAVJ5j.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2072331161003852164",
     "text": "@blknoiz06 是的，他还是个超级钻石手💎 https://t.co/Gfoaf6AMHk"
   },
@@ -15129,7 +16264,9 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 11265,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G1UJg-CbQAMIH7Q.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1969490877384105990",
     "text": "@ilovesethwu 谢谢你哦 https://t.co/jNQ5vSyowS"
   },
@@ -15249,7 +16386,9 @@
     "retweetCount": 0,
     "replyCount": 17,
     "viewCount": 6327,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HBR9yefbwAEfDGC.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2023380441512972295",
     "text": "@abskoop 还是好好发教程吧a姐 https://t.co/9ZlwxkdSxc"
   },
@@ -15583,8 +16722,8 @@
     "shortNote": "",
     "favoriteCount": 11,
     "retweetCount": 0,
-    "replyCount": 5,
-    "viewCount": 3634,
+    "replyCount": 6,
+    "viewCount": 3774,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095015842107060289",
     "text": "@jiujinshan2022 算了，巴黎你有钱，我只是说，那些坑你的钱在没有付尾款前，可以协商要回来点。"
@@ -15633,7 +16772,9 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 2534,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GqZiNYfXIAAEDIL.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1920330289089224983",
     "text": "@lijinfeng111 @ShootaCat 大盘这么好，再不拉盘的全爆了 https://t.co/30SsL8V0A5"
   },
@@ -15752,7 +16893,7 @@
     "favoriteCount": 10,
     "retweetCount": 0,
     "replyCount": 1,
-    "viewCount": 3440,
+    "viewCount": 3540,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2093954391338615244",
     "text": "@ANSEL_0108 看今天能不能突破8m，破了再看"
@@ -16232,7 +17373,7 @@
     "favoriteCount": 7,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 8909,
+    "viewCount": 9626,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2096554942039457922",
     "text": "@leozhengdragon @USronaldcarter @rasmr_eth 是的，差不多要启动了"
@@ -16497,7 +17638,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 2073,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G950IeHb0AAcyQe.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2008170175456264243",
     "text": "@cheenanet @kaedeee_you パチンコの勝ち分、全部ぶち込むわw https://t.co/Mo94D78GAD"
   },
@@ -17144,7 +18287,7 @@
     "favoriteCount": 5,
     "retweetCount": 0,
     "replyCount": 4,
-    "viewCount": 2405,
+    "viewCount": 2556,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095039037543498095",
     "text": "@tradercharles9 @jiujinshan2022 在昆明不需要地暖，也不需要中央空调"
@@ -17169,7 +18312,9 @@
     "retweetCount": 0,
     "replyCount": 8,
     "viewCount": 14273,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GJJ61wJakAAm52l.jpg"
+    ],
     "tweetUrl": "https://x.com/0xmagnolia/status/1770612676189897096",
     "text": "@CatizenAI 太上头了，一天都没打开交易所了🤤，猫咪拯救世界! https://t.co/TY1nPBYJy9"
   },
@@ -17576,10 +18721,34 @@
     "favoriteCount": 4,
     "retweetCount": 0,
     "replyCount": 1,
-    "viewCount": 5747,
+    "viewCount": 5953,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095175090766062028",
     "text": "@Ryan5426_ 没事只是被吸血了，等下就回来了"
+  },
+  {
+    "id": "1601775207122817024",
+    "date": "2022-12-11 03:05",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 3,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1601775207122817024",
+    "text": "买点$high"
   },
   {
     "id": "1933378040576578023",
@@ -17938,7 +19107,7 @@
     "favoriteCount": 3,
     "retweetCount": 0,
     "replyCount": 3,
-    "viewCount": 3030,
+    "viewCount": 3133,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2093934792006099103",
     "text": "@BitBitChicken @Alligator199 uni"
@@ -17962,10 +19131,34 @@
     "favoriteCount": 3,
     "retweetCount": 0,
     "replyCount": 0,
-    "viewCount": 3412,
+    "viewCount": 3538,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095061367900533169",
     "text": "@raulm1844 真有这个灵活度，jonh wick 都得被她捅死"
+  },
+  {
+    "id": "2095064433953493467",
+    "date": "2026-09-02 08:21",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1880,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2095064433953493467",
+    "text": "@FALALI812 @jiujinshan2022 没事，一分钱一分货，我也就是简装"
   },
   {
     "id": "1944418509653721400",
@@ -18514,34 +19707,10 @@
     "favoriteCount": 2,
     "retweetCount": 0,
     "replyCount": 0,
-    "viewCount": 1720,
+    "viewCount": 1868,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095063327252664547",
     "text": "@Rita88 @tradercharles9 @jiujinshan2022 是呢，气候好"
-  },
-  {
-    "id": "2095064433953493467",
-    "date": "2026-09-02 08:21",
-    "volumeId": "vol-6",
-    "volumeName": "日常记录与社区互动",
-    "domainId": "06_daily_and_community",
-    "domainName": "日常记录与社区互动",
-    "topicId": "t-16",
-    "topicCode": "6.1",
-    "topicTitle": "日常随笔、热梗与社区互动",
-    "roleOrder": 4,
-    "roleLabel": "盘中记录",
-    "qualityTier": "B",
-    "qualityScore": 50,
-    "dryScore": 50,
-    "shortNote": "",
-    "favoriteCount": 2,
-    "retweetCount": 0,
-    "replyCount": 0,
-    "viewCount": 1724,
-    "local_images": [],
-    "tweetUrl": "https://x.com/0xmagnolia/status/2095064433953493467",
-    "text": "@FALALI812 @jiujinshan2022 没事，一分钱一分货，我也就是简装"
   },
   {
     "id": "2095084035374772596",
@@ -18562,7 +19731,7 @@
     "favoriteCount": 2,
     "retweetCount": 0,
     "replyCount": 0,
-    "viewCount": 1622,
+    "viewCount": 1752,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/2095084035374772596",
     "text": "@yifeng0571 @jiujinshan2022 硬装，家具家电花了20左右"
@@ -18856,6 +20025,160 @@
     "text": "@J567858442985 去交易所出货，流动性好"
   },
   {
+    "id": "1902374643379650673",
+    "date": "2025-03-19 15:00",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 141,
+    "retweetCount": 27,
+    "replyCount": 22,
+    "viewCount": 36504,
+    "local_images": [
+      "images/pbs_GmaXqBvbAAAIS8z.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1902374643379650673",
+    "text": "Here we go again @elonmusk https://t.co/XEpkH4hi7m"
+  },
+  {
+    "id": "1863497280437051610",
+    "date": "2024-12-02 08:15",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 140,
+    "retweetCount": 30,
+    "replyCount": 26,
+    "viewCount": 56125,
+    "local_images": [
+      "images/pbs_Gdx45UfbwAAY13r.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1863497280437051610",
+    "text": "$oiiaoiia @OIIAOIIA_COIN_ https://t.co/1B2QJBlbU0"
+  },
+  {
+    "id": "2129031664475279513",
+    "date": "2026-12-05 01:54",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 126,
+    "retweetCount": 4,
+    "replyCount": 42,
+    "viewCount": 32030,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2129031664475279513",
+    "text": "只需要再跌11％就到了。。。。"
+  },
+  {
+    "id": "1864118495694475348",
+    "date": "2024-12-04 01:24",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 110,
+    "retweetCount": 18,
+    "replyCount": 19,
+    "viewCount": 20058,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1864118495694475348",
+    "text": "SWAG JEET"
+  },
+  {
+    "id": "1875088493132894539",
+    "date": "2025-01-03 07:55",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 102,
+    "retweetCount": 17,
+    "replyCount": 13,
+    "viewCount": 19165,
+    "local_images": [
+      "images/pbs_GgWnDEjbgAAh6KY.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1875088493132894539",
+    "text": "Enter the https://t.co/qVYCGm8d1V Era https://t.co/CbEKQw9xOp"
+  },
+  {
+    "id": "1873428262229360957",
+    "date": "2024-12-29 17:57",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 82,
+    "retweetCount": 19,
+    "replyCount": 9,
+    "viewCount": 22210,
+    "local_images": [
+      "images/pbs_Gf_BEN6agAAPmVz.jpg",
+      "images/pbs_Gf_BEL7aoAA8c4G.jpg",
+      "images/pbs_Gf_BEN4boAANU2o.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1873428262229360957",
+    "text": "LMAOIIA, @NetflixLAT has totally fallen into the OIIA brainrot game. https://t.co/5YvM0jjUDT"
+  },
+  {
     "id": "2046489385290588174",
     "date": "2026-04-21 07:21",
     "volumeId": "vol-6",
@@ -18874,9 +20197,10 @@
     "favoriteCount": 59729,
     "retweetCount": 5903,
     "replyCount": 417,
-    "viewCount": 4338999,
+    "viewCount": 4353456,
     "local_images": [
-      "images/2046489385290588174_0.jpg"
+      "images/2046489385290588174_0.jpg",
+      "images/pbs_HGaXP7SbQAAlq8J.jpg"
     ],
     "tweetUrl": "https://x.com/0xmagnolia/status/2046489385290588174",
     "text": "有点臭钱怎么了，日本人大惊小怪的 https://t.co/1pMxKSvAXt"
@@ -18900,10 +20224,339 @@
     "favoriteCount": 409,
     "retweetCount": 28,
     "replyCount": 130,
-    "viewCount": 131123,
+    "viewCount": 131697,
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1832991514613645604",
     "text": "既然玄学就玄学到底。做个预言贴我看能不能活到那个时候。\n  我是旺水金命，五行缺火，土火是我的财星，2024年到2043年是九紫离火运，在这期间火很旺盛，再根据大运跟流年，24—28年是我的丙戌大运，火土旺盛期，特别是在2025-2027年是我的财运上升期。\n  九紫离火运旺什么？科技与信息产业：高科技、人工智能、互联网、5G、区块链。新能源与电力：太阳能、光伏发电、电动汽车、清洁能源。金融与投资：互联网金融、金融科技、风险投资、加密货币。\n  我手上有幸运女神线，可以给周围人带来好运，希望明年我能把我的财运带给你们。🫶"
+  },
+  {
+    "id": "1621451656130088960",
+    "date": "2023-02-03 10:12",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 228,
+    "retweetCount": 22,
+    "replyCount": 95,
+    "viewCount": 309321,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1621451656130088960",
+    "text": "好多朋友问我怎么进圈的我就简单说一下吧。我是21年4.17号进圈的，当时在微博看到 $doge 暴涨300倍的新闻我就心动了，然后去火币的贴吧找了火币的下载链接，携3000块进入币圈，当时我买的第一个币是 $btt，买的第一天就赚了800块把我开心坏了，结果第二天就亏了1000，然后这个时候群友喊我买 $shib"
+  },
+  {
+    "id": "1835526577301365099",
+    "date": "2024-09-16 03:50",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 186,
+    "retweetCount": 2,
+    "replyCount": 113,
+    "viewCount": 40751,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1835526577301365099",
+    "text": "说真的我好像孤立于中文圈了。\n1.到处骂人，看我不顺眼都互相拉黑了\n2.没加kol群，跟其他人关系也不熟\n3.懒得互动，我跟你们都互动不过来\n4.我也疯狂拉黑别人，尤其是🐔"
+  },
+  {
+    "id": "1836987122202595433",
+    "date": "2024-09-20 04:33",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 175,
+    "retweetCount": 3,
+    "replyCount": 58,
+    "viewCount": 30981,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1836987122202595433",
+    "text": "这几天会慢慢补坑，把大家想要的小资金篇也写完，一级分仓止盈也更新完。\n希望留点对你们有帮助的文章。"
+  },
+  {
+    "id": "1837504077242290356",
+    "date": "2024-09-21 14:48",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 132,
+    "retweetCount": 2,
+    "replyCount": 44,
+    "viewCount": 64881,
+    "local_images": [
+      "images/pbs_GYAgOAXbkAAlL4c.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1837504077242290356",
+    "text": "有些人我都懒得点破 https://t.co/aBQiOsJjBP"
+  },
+  {
+    "id": "1870800454407664095",
+    "date": "2024-12-22 11:56",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 132,
+    "retweetCount": 3,
+    "replyCount": 23,
+    "viewCount": 90470,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1870800454407664095",
+    "text": "Preparedness breeds success. https://t.co/YwpAbVU2N7"
+  },
+  {
+    "id": "1884091727499391241",
+    "date": "2025-01-28 04:10",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 131,
+    "retweetCount": 28,
+    "replyCount": 44,
+    "viewCount": 35887,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1884091727499391241",
+    "text": "I like the website💚 https://t.co/qVYCGm8d1V https://t.co/zAWfVfxKjv"
+  },
+  {
+    "id": "1856559881165386194",
+    "date": "2024-11-13 04:49",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 115,
+    "retweetCount": 12,
+    "replyCount": 40,
+    "viewCount": 25125,
+    "local_images": [
+      "images/pbs_GcPTXcjasAMWJzP.jpg",
+      "images/pbs_GcPTXacbQAAUpOL.jpg",
+      "images/pbs_GcPTXagasAAbjDo.jpg",
+      "images/pbs_GcPTXe-asAMcyCY.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1856559881165386194",
+    "text": ".@Swagoneth 自选头像第一组 https://t.co/OqypYd28qZ"
+  },
+  {
+    "id": "1899713139450769434",
+    "date": "2025-03-12 06:44",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 114,
+    "retweetCount": 18,
+    "replyCount": 33,
+    "viewCount": 27131,
+    "local_images": [
+      "images/pbs_Gl0jBo8b0AAh8dY.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1899713139450769434",
+    "text": "Goku vs  ？ https://t.co/TUxJhFgmWJ"
+  },
+  {
+    "id": "1900040468186227121",
+    "date": "2025-03-13 04:25",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 113,
+    "retweetCount": 25,
+    "replyCount": 18,
+    "viewCount": 37525,
+    "local_images": [
+      "images/pbs_Gl5Mu-ObYAAj4TX.jpg",
+      "images/pbs_Gl5MvHJbYAEbZYM.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1900040468186227121",
+    "text": "Click https://t.co/qVYCGm8d1V ❤️to support Ethel and Donna's family. https://t.co/MfJr5tqWGL"
+  },
+  {
+    "id": "1899683982910067101",
+    "date": "2025-03-12 04:48",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 111,
+    "retweetCount": 27,
+    "replyCount": 21,
+    "viewCount": 25545,
+    "local_images": [
+      "images/pbs_Gl0Ig9fa4AA8UXv.jpg",
+      "images/pbs_Gl0Ig90bQAEhLkJ.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1899683982910067101",
+    "text": "2025.3.22 NINGBO @WandWmusic https://t.co/k2K4OnUcuV"
+  },
+  {
+    "id": "1864172206206669040",
+    "date": "2024-12-04 04:57",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 109,
+    "retweetCount": 14,
+    "replyCount": 21,
+    "viewCount": 31478,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1864172206206669040",
+    "text": "塔塔开！"
+  },
+  {
+    "id": "1905840572042244458",
+    "date": "2025-03-29 04:32",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 97,
+    "retweetCount": 22,
+    "replyCount": 12,
+    "viewCount": 39625,
+    "local_images": [
+      "images/pbs_GnLn4vLbsAARGNQ.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1905840572042244458",
+    "text": "下次 @tomorrowland 可以跟 @WandWmusic 一起联动吗棉花糖 @marshmello https://t.co/wzW0GlFTLY"
+  },
+  {
+    "id": "1856268982837514320",
+    "date": "2024-11-12 09:33",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 94,
+    "retweetCount": 17,
+    "replyCount": 26,
+    "viewCount": 43763,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1856268982837514320",
+    "text": "swag something"
   },
   {
     "id": "1826499419426226260",
@@ -18928,5 +20581,364 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xmagnolia/status/1826499419426226260",
     "text": "@yiyiefforts @tttooouuu44 显卡1050就能玩，或者花3000买个ps5"
+  },
+  {
+    "id": "2122229017827025313",
+    "date": "2026-11-16 07:23",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 30,
+    "dryScore": 30,
+    "shortNote": "",
+    "favoriteCount": 241,
+    "retweetCount": 7,
+    "replyCount": 49,
+    "viewCount": 35974,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2122229017827025313",
+    "text": "如果美股上市公司老板晒自己仓位盈亏，在路上会被打死吗？ https://t.co/iCOFM7m6wN"
+  },
+  {
+    "id": "1809058789322338603",
+    "date": "2024-07-05 02:56",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 30,
+    "dryScore": 30,
+    "shortNote": "",
+    "favoriteCount": 206,
+    "retweetCount": 0,
+    "replyCount": 78,
+    "viewCount": 43878,
+    "local_images": [
+      "images/pbs_GRsRYZJbMAMyoUM.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1809058789322338603",
+    "text": "刚好去庙里拜拜，给大家求点好运 https://t.co/lh4ZkGSVse"
+  },
+  {
+    "id": "2129033548040695857",
+    "date": "2026-12-05 02:02",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 30,
+    "dryScore": 30,
+    "shortNote": "",
+    "favoriteCount": 157,
+    "retweetCount": 9,
+    "replyCount": 36,
+    "viewCount": 35749,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2129033548040695857",
+    "text": "目前价格 $BTC 43366  $ETH 1364 $SOL 55 \n快到目标价位了。"
+  },
+  {
+    "id": "1913110725188612454",
+    "date": "2025-04-18 06:01",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 30,
+    "dryScore": 30,
+    "shortNote": "",
+    "favoriteCount": 156,
+    "retweetCount": 6,
+    "replyCount": 59,
+    "viewCount": 122003,
+    "local_images": [
+      "images/pbs_Goy8EO6bIAABPrL.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1913110725188612454",
+    "text": "47分钟回6了，走一步看一步吧我也是刻舟求剑，说得也不一定准，毕竟 路都是探出来的。 https://t.co/48RkpjW859"
+  },
+  {
+    "id": "2130844925856219374",
+    "date": "2026-12-10 01:59",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 30,
+    "dryScore": 30,
+    "shortNote": "",
+    "favoriteCount": 73,
+    "retweetCount": 1,
+    "replyCount": 12,
+    "viewCount": 37185,
+    "local_images": [
+      "images/pbs_HZJIKbpaEAAPXqd.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/2130844925856219374",
+    "text": "1:50:00 对话如下\n主持人：\n很好。你走之前有没有什么想推广的吗？\n\nVitalik：\n好吧，我有一个新的迷因币（MEH coin）我持有供应量的17%，它会涨到6800万美元，我现在就告诉你代码\n\n笑了笑，其实并没有\n\n很遗憾我真没什么要推的。不过你知道，Free Roger Ver隐私是好的，隐私很重要。安全是好的，安全很重要。"
+  },
+  {
+    "id": "1812028047039824155",
+    "date": "2024-07-13 07:35",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 20,
+    "dryScore": 20,
+    "shortNote": "",
+    "favoriteCount": 269,
+    "retweetCount": 1,
+    "replyCount": 77,
+    "viewCount": 42190,
+    "local_images": [
+      "images/pbs_GSWd5_WWgAAKqLg.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1812028047039824155",
+    "text": "祝大家得偿所愿。 https://t.co/HYnykZM9vB"
+  },
+  {
+    "id": "1886717095628644500",
+    "date": "2025-02-04 10:03",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 20,
+    "dryScore": 20,
+    "shortNote": "",
+    "favoriteCount": 265,
+    "retweetCount": 8,
+    "replyCount": 94,
+    "viewCount": 68624,
+    "local_images": [
+      "images/pbs_Gi73Mmsa4AIefXN.jpg",
+      "images/pbs_Gi73MnRa4AMVrlz.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1886717095628644500",
+    "text": "A rose will rise, and from the skies the sun will break the clouds. https://t.co/J40Xxy6wSK"
+  },
+  {
+    "id": "1911446204149346706",
+    "date": "2025-04-13 15:47",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 20,
+    "dryScore": 20,
+    "shortNote": "",
+    "favoriteCount": 220,
+    "retweetCount": 6,
+    "replyCount": 76,
+    "viewCount": 165470,
+    "local_images": [
+      "images/pbs_GobSMKGXoAAZd5d.jpg",
+      "images/pbs_GobSMS2XgAA4t9n.jpg",
+      "images/pbs_GobSMSzWoAEhOwa.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1911446204149346706",
+    "text": "平常可在评论区聊天 https://t.co/OlX7Pu4CgT"
+  },
+  {
+    "id": "1880447099105603681",
+    "date": "2025-01-18 02:48",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 20,
+    "dryScore": 20,
+    "shortNote": "",
+    "favoriteCount": 185,
+    "retweetCount": 16,
+    "replyCount": 27,
+    "viewCount": 137259,
+    "local_images": [
+      "images/pbs_GhiwqtcacAIpn12.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1880447099105603681",
+    "text": "2025/1/18 虹吸の事件 https://t.co/lq2o9GqiGS"
+  },
+  {
+    "id": "1864226231925002556",
+    "date": "2024-12-04 08:32",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 20,
+    "dryScore": 20,
+    "shortNote": "",
+    "favoriteCount": 178,
+    "retweetCount": 31,
+    "replyCount": 38,
+    "viewCount": 42749,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1864226231925002556",
+    "text": "last day的二创oiiaoiia https://t.co/lgocPmNZs0"
+  },
+  {
+    "id": "1888630423397560746",
+    "date": "2025-02-09 16:45",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 20,
+    "dryScore": 20,
+    "shortNote": "",
+    "favoriteCount": 160,
+    "retweetCount": 40,
+    "replyCount": 45,
+    "viewCount": 161209,
+    "local_images": [
+      "images/pbs_GjXDW3oagAAmA-2.jpg",
+      "images/pbs_GjXDW7UbEAAxQR0.jpg",
+      "images/pbs_GjXDW5qbkAAkRpn.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1888630423397560746",
+    "text": "OIIAOIIA with @WandWmusic @Windows @ladygaga Who’s the next KOL? https://t.co/LzHYEv6ZDK"
+  },
+  {
+    "id": "1886310603142189170",
+    "date": "2025-02-03 07:07",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 10,
+    "dryScore": 10,
+    "shortNote": "",
+    "favoriteCount": 188,
+    "retweetCount": 32,
+    "replyCount": 25,
+    "viewCount": 39356,
+    "local_images": [
+      "images/pbs_Gi2FfQnaQAA0Z5W.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1886310603142189170",
+    "text": "𝓸𝓲𝓲𝓪𝓸𝓲𝓲𝓪 𝕠𝕚𝕚𝕒𝕠𝕚𝕚𝕒\n𝗼𝗶𝗶𝗮𝗼𝗶𝗶𝗮 𝙤𝙞𝙞𝙖𝙤𝙞𝙞𝙖 \nⓞⓘⓘⓐⓞⓘⓘⓐ \n🅞🅘🅘🅐🅞🅘🅘🅐\n𝐨𝐢𝐢𝐚𝐨𝐢𝐢𝐚 𝑂𝐼𝐼𝐴𝑂𝐼𝐼𝐴 https://t.co/pTIhd3n1rB"
+  },
+  {
+    "id": "1856947329905168613",
+    "date": "2024-11-14 06:28",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 10,
+    "dryScore": 10,
+    "shortNote": "",
+    "favoriteCount": 121,
+    "retweetCount": 28,
+    "replyCount": 32,
+    "viewCount": 72973,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1856947329905168613",
+    "text": "$SWAG is the highest level of consciousness. you car\nonly achieve true $SWAG when you are flowing with the\nuniversal tide and expressing yourself authentically. those\nthat are controlled by others outside themselves will\nnever have swag. $SWAG is a freedom most will never\nexperience.\n\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got\nSomething We Autists Got"
+  },
+  {
+    "id": "1594109525811875840",
+    "date": "2022-11-19 23:25",
+    "volumeId": "vol-6",
+    "volumeName": "日常记录与社区互动",
+    "domainId": "06_daily_and_community",
+    "domainName": "日常记录与社区互动",
+    "topicId": "t-16",
+    "topicCode": "6.1",
+    "topicTitle": "日常随笔、热梗与社区互动",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "C",
+    "qualityScore": 10,
+    "dryScore": 10,
+    "shortNote": "",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xmagnolia/status/1594109525811875840",
+    "text": "@BTCwukong 哥哥我11.9把我一个学期的生活费搭进去了算上自己的积蓄赔了5w还欠了朋友2w，我现在也不敢跟爸妈说只能在学校兼职打工，每天送外卖能拿70元，只希望早点把钱还完离开这个圈子，要是哥哥能帮忙这份恩情我会还的，谢谢哥哥\n0x664034a97763b4Aa681E8E91Ee128390c83D871b"
   }
 ]

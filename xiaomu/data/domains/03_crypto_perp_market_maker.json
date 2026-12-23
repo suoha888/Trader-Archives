@@ -18,9 +18,10 @@
     "favoriteCount": 681,
     "retweetCount": 168,
     "replyCount": 45,
-    "viewCount": 323086,
+    "viewCount": 323374,
     "local_images": [
-      "images/1917082549589053515_0.jpg"
+      "images/1917082549589053515_0.jpg",
+      "images/pbs_GprYahybEAIeyjq.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1917082549589053515",
     "text": "再水一条非常有价值的推特.\n我23年刚做推特也没人关注，不存在什么推特发操作记录能产生流动性，500u能翻到180万刀就用这个思路做的.今天公开一下.\n\n不管是链上meme的狗庄还是交易所暴涨代币的狗庄.\n如果有发现庄家有链上屯币行为.\n一般机构化或者甚至是交易所自身下场的巨无霸狗庄，会对新建的钱包地址进行校验.\n一般会转一个币进去，再转一个币出来，再转特定数量的币进去做标记.\n这是当时auction狗庄操作时创建的地址校验流程.\n1/1/1.23.\n不同狗庄会有不同创建校验的方式，sol链meme或者evm系狗庄.回溯不同爆拉的meme按照不同的狗庄地址校验方式分门别类标记起来.\n再根据统计标记出来的狗庄囤积操作的地址分析狗庄的操作模式.\n\n我只提供思路，无购买意见🤡\n有sol链写好弄出来的可以找我分享一下."
@@ -44,10 +45,12 @@
     "favoriteCount": 400,
     "retweetCount": 139,
     "replyCount": 80,
-    "viewCount": 71925,
+    "viewCount": 72084,
     "local_images": [
       "images/1699745290893336656_0.jpg",
-      "images/1699745290893336656_1.jpg"
+      "images/1699745290893336656_1.jpg",
+      "images/pbs_F5a1U_pWcAAeUp6.jpg",
+      "images/pbs_F5a1U_oXMAA9IHK.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1699745290893336656",
     "text": "（给你们整理在一条推文里可以加标签收藏一下）\n负费率拉满的时候是代币见顶信号，一般都是拉到所有人都来做空，然后爆掉他们仓位，庄家才能把自己的多单平掉，空单埋进去，基本上就轮到现货砸盘了。现在费率为正，还远远没到见顶的阶段，做空的太少。\n\n负费率拉满同时伴随着期现巨大的价格差，同时也因为期现有了价格差，负费率才被拉满，但是期现的价格差又来自于做空远大于做多，压制了期货价格从而造成了期现之间产生了价格差。以perp为例子，就现在来看，远没有到负费率拉满的阶段，那就远没有到顶。以庄家角度，必须拉出对手盘才能保证自己可以安全下车，空军就是它的对手盘，不做空，相当于与庄同在。\n\n很少有违背这个思路的特例出现，至少在带合约的山寨币中没有出现过。大道至简，用好这个思路你绝对也能赚死，它跟所有热钱追捧的币有关，离钱最近\n\n按照这个逻辑，目前perp的费率才-0.2%，还有很大的上升空间，币价还能继续拉\n\n如果价格没有动，费率从0到顶格拉满，比如1.5%，2%，2.5%\n\n那价格也到头了\n\n这个适用于已经爆拉的币，去继续追高买的时候找买卖点，买卖点直接跟合约费率挂钩，不跟k线和币价挂钩\n\n如果买入后，币价不动，费率持续上升，拉满后那么买点也是卖点，所以跟币价和k线毫无关系。只跟费率有关\n\n就像，现在perp费率一直在涨，到0.33%了，币价没涨，那么如果这样维持着币价不动费率却拉满了那就也要跑\n\n同时这个方法也只适用于做多和现货买入看多，不适合做空，费率拉满后是见顶信号，但不是真正的顶，只是相对于做多或者现货来说基本上吃到头了可以走了，但对于做空的来说，费率拉满后依然可以继续爆拉暴涨，我只做多和现货买多，从来不做空🤚\n\n基本上就这些😂我总结的经验，给你们整理出来。我不会做空的，只会这个做多的。🤣🙏"
@@ -71,7 +74,7 @@
     "favoriteCount": 2580,
     "retweetCount": 806,
     "replyCount": 280,
-    "viewCount": 1031879,
+    "viewCount": 1033641,
     "local_images": [
       "images/1723203548186624413_0.jpg",
       "images/1723203548186624413_1.jpg",
@@ -124,10 +127,12 @@
     "favoriteCount": 468,
     "retweetCount": 163,
     "replyCount": 81,
-    "viewCount": 169960,
+    "viewCount": 170259,
     "local_images": [
       "images/1700721515162149349_0.jpg",
-      "images/1700721515162149349_1.jpg"
+      "images/1700721515162149349_1.jpg",
+      "images/pbs_F5oszZEbYAADmY8.jpg",
+      "images/pbs_F5oszZEaIAAgcIH.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1700721515162149349",
     "text": "熊市没得钱赚，lit和cyber被暴打，今天分享一个寻找狗庄的方法，独属于区块链有。每天可以对着币安涨幅前15的所有币去链上查各个币的持仓地址，重点关注俩个信息。\n1.交易所地址余额的变化\n2.非交易所地址有无建仓地址疯狂买入。\n\n如果交易所地址的币都是整体流出到非交易所地址，那么肯定狗庄在建仓，不过这个前提是基于狗庄不是交易所本身，并且狗庄对交易所不信任担心他们的数据盘，所以会提币到链上，逼空交易所的流动性快速拉盘。\n\n这个有很多案例可以参考，比如以前在币圈动静很大的yfii，就发生过狗庄提空了币安的yfii，然后交易所爆拉。还有今年5月底的lina，也是这个操作。我给你们一个6月2号的lina链上一个地址截图你们就明白了，再看看6.2号的价格。\n\n今天是超级干货，总结不易建议收藏✋🏼✋如果不是熊市彻底没行情了我是不会分享出来的。我用这个思路赚了一百多万美金"
@@ -175,10 +180,12 @@
     "favoriteCount": 1155,
     "retweetCount": 308,
     "replyCount": 150,
-    "viewCount": 554904,
+    "viewCount": 556161,
     "local_images": [
       "images/1912906793719832746_0.jpg",
-      "images/1912906793719832746_1.jpg"
+      "images/1912906793719832746_1.jpg",
+      "images/pbs_GowClgHaIAQoURI.jpg",
+      "images/pbs_GowClgNaIAQ_87A.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1912906793719832746",
     "text": "写持续爆拉的山寨的做空指标，\n在爆拉之前，庄家的持仓方向肯定是多单，\n\n1.跟随价格的上涨，合约持仓的名义价值跟持仓量保持一致持续贴合增长.\n\n抛开最早写过的费率指标，\n当庄家准备结束操盘的时候.\n它会先走掉自己建立的多头仓位转换成空头仓位.\n在这个过程中合约持仓的图上会出现一个非常显眼的特征.\n2.跟随价格的上涨，合约持仓的名义价值突然与持仓量分离！出现开口空洞.\n这时候就是庄家通过拉盘或者托盘平多卖出多头仓位，然后建立空单.\n因为这个节点庄家的操作会明显的大额影响到持仓量的多少.但价格的上升或者托盘会显示为名义价值可能一直在增长或者脱离贴合的曲线."
@@ -472,6 +479,30 @@
     "text": "@siyizhisheng3 上线新的就是最高价，敢下手空还真能都发财，完全买不了了，砸盘比拉盘容易"
   },
   {
+    "id": "1699964082810417502",
+    "date": "2023-09-08 01:53",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-06",
+    "topicCode": "3.1",
+    "topicTitle": "从期货持仓量与现货价差识别庄家撤退",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "合约持仓量选币强指标",
+    "favoriteCount": 673,
+    "retweetCount": 202,
+    "replyCount": 71,
+    "viewCount": 160192,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/1699964082810417502",
+    "text": "再更新一条更强的买入条件补充，\n合约持仓量大于流通市值\n简单归纳为，\n\n买入条件：\n1.涨幅榜前三，\n2.费率为正或者为0，\n3.现货交易量达到60%+流通市值，\n4.合约持仓量大于流通市值（强买入条件，很少出现，但出现了就是非常牛逼的币）\n\n四个强买入条件同时发生直接干进去，\n\n卖出条件：费率拉满或者相对很高的时候直接清出走人🤣\n\n明天再更新一条强买入条件，同时生效同时发生的币才更强，条件越少越差劲\n\n总结不易，多点赞💗加个书签收藏"
+  },
+  {
     "id": "1985196666346197067",
     "date": "2025-11-03 04:05",
     "volumeId": "vol-3",
@@ -568,6 +599,78 @@
     "text": "mubarak这种合约持仓量高的，有一个简单的赚钱逻辑，稍微一开始涨，把空头打止损，他们平仓买入就直接躺赢了，空军连环踩踏."
   },
   {
+    "id": "1764496271828816015",
+    "date": "2024-03-04 03:41",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-06",
+    "topicCode": "3.1",
+    "topicTitle": "从期货持仓量与现货价差识别庄家撤退",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "鱼尾行情判断方法",
+    "favoriteCount": 419,
+    "retweetCount": 126,
+    "replyCount": 28,
+    "viewCount": 198841,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/1764496271828816015",
+    "text": "这是以前写的鱼尾行情的判断方法，你们可以用来判断pepe的鱼尾是否到来，没来就继续玩meme，来了就赶紧跑。"
+  },
+  {
+    "id": "2121130193775653264",
+    "date": "2026-11-13 06:37",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-06",
+    "topicCode": "3.1",
+    "topicTitle": "从期货持仓量与现货价差识别庄家撤退",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "内幕和联合做庄收割散户",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3869,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/2121130193775653264",
+    "text": "@Kirz_btc 都是内幕和联合做庄收割，玩币给人家送钱？要多少人家都能卖给你？"
+  },
+  {
+    "id": "1733156404511584401",
+    "date": "2023-12-08 16:07",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-06",
+    "topicCode": "3.1",
+    "topicTitle": "从期货持仓量与现货价差识别庄家撤退",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 726,
+    "retweetCount": 503,
+    "replyCount": 331,
+    "viewCount": 382751,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/1733156404511584401",
+    "text": "我有一个判定，很有价值的判定，对买币之前或者赌十倍币命中率的提升有很大帮助，有没有想学习的，\n有的吹一句彩虹屁。\n转发过888，我明天发出来，绝对超级简单且巨实用，几秒钟就可以完成判断是否值得买入一个币，有没有十倍潜力。不够的话我就自己留着，其实不想发这个，因为影响以后庄家操作可能。"
+  },
+  {
     "id": "1902958321939951794",
     "date": "2025-03-21 05:39",
     "volumeId": "vol-3",
@@ -610,11 +713,12 @@
     "favoriteCount": 369,
     "retweetCount": 51,
     "replyCount": 120,
-    "viewCount": 256372,
+    "viewCount": 256529,
     "local_images": [
       "images/1907235656373584135_0.jpg",
       "images/1907235656373584135_1.jpg",
-      "images/1907235656373584135_2.jpg"
+      "images/1907235656373584135_2.jpg",
+      "images/pbs_GnfctuSasAAkTGE.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1907235656373584135",
     "text": "昨天act暴跌的真相百分之百是act的做市商被币安做局吃掉了.\n1.先连续两次都针对act这类合约持仓量很高的代币.（如果不是币安下场，不可能发生短时间调整俩次，而且是特意针对持仓量跟市值相比非常高的act这些）\n\n2.调低杠杆倍数和减小对应的开仓金额后，压缩做市商的仓位，\n如果在不想平仓的情况下持有的多单仓位，\n迫使做市商不得不增加保证金规模变相提高了做市商需要提供的保证金总金额.\n\n3.然后币安再用低流动性特征，拿极小金额可能几十万刀现货瞬间砸爆做市商多头仓位.\n\n4.合约持仓金额瞬间从1.1个亿美金跌到1800万美金.做市商成了币安韭菜.\n当韭菜都亏完的时候，币安就得从做市商手里赚钱了.因为只有做市商还有点钱.\n可见市场多差."
@@ -1345,9 +1449,10 @@
     "favoriteCount": 819,
     "retweetCount": 229,
     "replyCount": 118,
-    "viewCount": 806216,
+    "viewCount": 807092,
     "local_images": [
-      "images/1901156147119427821_0.jpg"
+      "images/1901156147119427821_0.jpg",
+      "images/pbs_GmJDb3RbcAAQCep.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1901156147119427821",
     "text": "讲一下我这个为啥专门买合约持仓量和市值比高的币，不管这些币干啥的光看合约持仓量.\n1.首先合约持仓量占市值比例高的话说明多空的对手盘充足。\n2.他的合约持仓量越高甚至超过市值说明庄家越强，说明庄家筹码越足，它有极强的拉盘动力。\n3.因为对收盘充足一旦开始拉盘（或者砸盘），高杠杆的对手盘肯定会心慌跑路做燃料拉盘平空。\n\n打个比方，如果你昨天25开空了auction，现在拉到28不慌不慌，你割不割肉？\n你如果割肉买入那这样高比例的合约持仓里面有无数个跟你一样这样想的人。\n他们会因为一点点价格拉升而心发慌，担心利润回撤，担心亏损，担心爆仓，\n然后反向走人买入作燃料。"
@@ -1369,13 +1474,14 @@
     "dryScore": 92,
     "shortNote": "山寨币与大饼抄底的插针逻辑",
     "favoriteCount": 468,
-    "retweetCount": 153,
+    "retweetCount": 154,
     "replyCount": 56,
-    "viewCount": 229763,
+    "viewCount": 230020,
     "local_images": [
       "images/1729388035593404592_0.jpg",
       "images/1729388035593404592_1.jpg",
-      "images/1729388035593404592_2.jpg"
+      "images/1729388035593404592_2.jpg",
+      "images/pbs_GAAFPfkbwAApCvJ.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1729388035593404592",
     "text": "开水，既然是最佳买点，那肯定是“抄底”，那么就得明确底的含义，或者向下插针，“针”含义。明确到不仅手动可以买，套入代到程序里写成代码也可以买。\n拿比特币来说，\n1.比如三个连续4小时k线下跌幅度大于4%\n2.五个连续15分钟k线连续下跌2%，2个连续15分钟上涨1%\n\n以上应该可以判断出价格曲线是一个v字型。同时跌幅扩大后，阶段性止跌回升，“针”基本形成。\n\n但对山寨币而言，可能需要更多维度判断去考虑能不能买，因为山寨币能不能连续上涨基本上取决于庄家意志。\n\n而且山寨币抄底的针幅度也相对要比btc大很多倍才可能安全。\n\n对于没有大幅拉升（涨幅2倍以内），而且可以确定有庄家操作，交易量也相对比较大的币来说，回调25%抄底都是非常安全的，也没有太大可研究的，只要看起来像根针，你又比较喜欢这个币，同时坚信牛市的情况下，完全可以买（买的时候要先配合比特币插个针，来个小瀑布最安全）\n这样的买入心理最踏实，但是很需要很需要耐心，因为中间要慢慢等待，不会发生任何买入交易。\n\n但对于拉升幅度很大的币（涨幅四五倍左右），目前从1亿以下或者附近开始拉盘，拉升的币安极限是5亿左右，基本上到这个市值区间就力竭往下走了。这种币的针有俩种考虑的角度去抄底。\n1.起涨点价格的2倍附近根据盘面插针的形态去选择合适机会抄底。\n2.最高价的20-25%抄底\n这俩个哪个发生就用哪一个抄底。\n\n同时，除了抄底价格外，抄底的时间也不是只要价格满足就能抄底，\n对没有太大拉升的币，一定有配合比特币针的时效性抄底。\n对于大幅拉升的币则选择第一波砸盘的时间窗口去抄底。因为这个时间段热钱还没完全散户，最好赚钱，其他阶段不参与。\n\n抄底唯一困难的就是耐心，我很多时候也没有，所以也经常亏😂"
@@ -1809,9 +1915,10 @@
     "favoriteCount": 706,
     "retweetCount": 54,
     "replyCount": 189,
-    "viewCount": 413256,
+    "viewCount": 413946,
     "local_images": [
-      "images/1724646572464767338_0.jpg"
+      "images/1724646572464767338_0.jpg",
+      "images/pbs_F-8s6dtacAAfenu.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1724646572464767338",
     "text": "我想分享一个单纯跟做交易有关的策略，就是那种可以各个金融市场都互通适用的那种，不限于crypto，去哪个市场都可以很好适用，有没有想看的。\n\n有我就抽时间写一篇，花几天时间总结一下。\n胜率贼几把高，收益也贼几把高。\n（谁知道这个视频出处） https://t.co/qZFYrHTvU1"
@@ -1863,6 +1970,56 @@
     "local_images": [],
     "tweetUrl": "https://x.com/xiaomustock/status/1919376437812908410",
     "text": "一般情况下，\n如果爆仓金额指数增加了，很可能庄家想打的对手盘打掉了，基本上盘面插针结束，所以卖出没毛病."
+  },
+  {
+    "id": "2125244891513204953",
+    "date": "2026-11-24 15:07",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "熊市抄底快进快出原则",
+    "favoriteCount": 751,
+    "retweetCount": 14,
+    "replyCount": 69,
+    "viewCount": 126026,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/2125244891513204953",
+    "text": "这行情抄底一旦赚钱就得跑，\n犹豫一秒钟都是对钱的不尊重。"
+  },
+  {
+    "id": "1904817115615617109",
+    "date": "2025-03-26 08:46",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "交易所散户阵亡率惊人",
+    "favoriteCount": 434,
+    "retweetCount": 83,
+    "replyCount": 1903,
+    "viewCount": 252728,
+    "local_images": [
+      "images/pbs_Gm9FEXLbYAAOda5.jpg"
+    ],
+    "tweetUrl": "https://x.com/xiaomustock/status/1904817115615617109",
+    "text": "交易所的老板们只想你们继续玩他们继续割.我虽然昨天腰斩了，也没这些大割有钱，我来给你们送1000u娱乐，\n抽2个人，评论区猜今天凌晨的比特币价格，猜中最接近的给500u.\n\n某交易所的人透露:\n\n相较于半年前，有70%~80%的账户已近乎归零进入死户状态\n\n新增用户数在川普发币后直线拉升到达巅峰后又急剧暴跌，现在只有巅峰时的2%。\n短短半年，近80%的散户已经阵亡。\n\n这就是为什么头部交易所都急了，老板亲自下场活跃市场(垂死挣扎)没用户了，比大A还狠!"
   },
   {
     "id": "1973001852527812724",
@@ -2171,7 +2328,7 @@
     "favoriteCount": 538,
     "retweetCount": 57,
     "replyCount": 302,
-    "viewCount": 544785,
+    "viewCount": 547146,
     "local_images": [
       "images/1737728007194968443_0.jpg"
     ],
@@ -2685,6 +2842,33 @@
     "text": "@phyrexni @binance @GaryGensler 那id为啥在这个时间点突然关提币，一个成熟了很多年的eth链的代币而已，有啥理由和依据可以让它在upbit上币那一刻突然关闭提币。干这个事情不是一次俩次了，cyber的时候也一样。"
   },
   {
+    "id": "2117116756527652954",
+    "date": "2026-11-02 04:49",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "滚IC降低中证500持仓成本",
+    "favoriteCount": 154,
+    "retweetCount": 13,
+    "replyCount": 30,
+    "viewCount": 103550,
+    "local_images": [
+      "images/pbs_HWGCae-asAAFysQ.jpg",
+      "images/pbs_HWGCafCbcAAlkJE.jpg"
+    ],
+    "tweetUrl": "https://x.com/xiaomustock/status/2117116756527652954",
+    "text": "现在估计是滚ic的好时机，\n如果现在买2706的ic，相当于比现价低7%，\n到明年的6月再继续换27011继续比6月的成本低7%，持续几年基本上中证500的成本就为0了。 https://t.co/40ovma4LGQ"
+  },
+  {
     "id": "2016893051113992530",
     "date": "2026-01-29 15:15",
     "volumeId": "vol-3",
@@ -2871,9 +3055,10 @@
     "favoriteCount": 386,
     "retweetCount": 69,
     "replyCount": 111,
-    "viewCount": 126810,
+    "viewCount": 128315,
     "local_images": [
-      "images/1688776672995098624_0.jpg"
+      "images/1688776672995098624_0.jpg",
+      "images/pbs_F2-9Z5xXYAAiHHC.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1688776672995098624",
     "text": "我第一次接触合约是2018年初，朋友说下跌可以用合约套保，他天天晒收益心动死，行情不好多空都赚钱多爽，而且从他收益情况看起来也不难。于是就跟着他开多开空eth和btc。单边行情起飞，后面ok隔三差五的插针，他那会的钱在深圳也能买房了，亏干净了，他女朋友和他都退圈了，我也亏完了。很多人去ok大楼维权，有一个富婆群友亏了1个多的小目标被ok定点爆破，保证金都不让她加，另外一个朋友过生日开了俩千多万的eth，灯关了吹蜡烛，尼玛吹完瞬间插针爆仓的。还有一个福建的朋友，18年确实有几千万，很多人跟他开单合约（我以为自己很牛逼也这样干过，欠了很多钱，21年才还清），19年爆仓完了，到处借钱，我就知道他完了，现在也没起来。这样的例子数都数不清，眼睁睁见着很多人从巨富玩合约亏完离场。\n18/19年那会的交易所没有现在这么规范，直接拔网线的（币安，ok，火币都经常干），插针的（币安，ok，火币也都经常干，但ok最多一些）。那会ok插针多很大原因是那会ok的杠杆倍数是最高的，直接百倍杠杆😂爆仓当然很平常了，维权的也多。那俩年跳楼的，跳河的，玩合约挪用公款进去的，喝敌敌畏的，以前有名的反指蔡署应该亏到最后进去了。\n20年的312也一样无数人归零，有个朋友去厕所撒了一泡尿，回来一看自己的一倍杠杆都爆仓了。\n    想玩合约就得有损失所有本金的觉悟，你能不能承受得起，你有没有负债，有没有老婆孩子每个月的固定支出，如果有，真亏完的时候会让你丧失人性，对家人对朋友欺骗，即使保持理智，你也会巨痛苦，整日在死亡边缘徘徊，低三下四找身边所有人借钱继续玩合约，你的人格如果不允许你做出不道德的事情，自己没能力还清所有债务，那你会觉得你的人生失去意义，你甚至会有轻生的念头，这可能是你离死亡最近的时候。\n（我那会的做法是停了所有债务的还款，拿我姐的3000块钱，正好yfi，yfii，从墨客手里买了珍珠peal，买了tai，俩个都涨了几十倍把债务还清了。但后面又没忍住玩合约，觉得fil大空气币30美金价格做空赚来的200万还是亏掉了，最难受的就是这一次，从这之后就不玩了，顶多超级确定机会小资金一俩倍杠杆，后面又借的朋友的2000u翻上岸）\n亏完+负债的那些个日子真是我一生的噩梦，再不想经历，太痛苦，太绝望，甚至真会有轻生想法，所以我也不希望你们经历一遍，别再搞合约了，不要觉得自己玩合约牛逼，你不知道背后的对手是什么样，他们没有任何道德。"
@@ -2921,10 +3106,12 @@
     "favoriteCount": 485,
     "retweetCount": 77,
     "replyCount": 150,
-    "viewCount": 765268,
+    "viewCount": 765599,
     "local_images": [
       "images/1930258429396062382_0.jpg",
-      "images/1930258429396062382_1.jpg"
+      "images/1930258429396062382_1.jpg",
+      "images/pbs_GsmnzpSasAI_olQ.jpg",
+      "images/pbs_GsmnzpTasAE3m7p.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1930258429396062382",
     "text": "刚看见俩人被交易所干了爆料一个你们害怕的事情，一线二线交易所现在正在干的事情.\n他们这些交易所都做的ai工具.\n1.如果你干的低流动性合约开的金额非常大，空直接拉盘插针干你，多直接砸盘插针干你.\n2.如果你开的btc，eth，sol这种的高倍合约比如20倍+，金额巨大但保证金极少，你挂的止损价或者爆仓价很接近现价的时候，\n他们做的ai系统检测整个平台价格控制有利可图的时候.\n交易所会短时间操纵btc，eth，sol价格，做多暴跌插针干你，做空爆拉插针也干你.\n在干掉你后立马拉回来.\n\n这俩个交易所系统ai自动化流水线的在操作，一线大所和二线小所都在这么干.\n远离低流动性山寨合约和主流高倍合约.🙏"
@@ -3218,8 +3405,10 @@
     "favoriteCount": 645,
     "retweetCount": 88,
     "replyCount": 88,
-    "viewCount": 160189,
-    "local_images": [],
+    "viewCount": 160396,
+    "local_images": [
+      "images/pbs_G49fMDPaYAAxqnv.jpg"
+    ],
     "tweetUrl": "https://x.com/xiaomustock/status/1985910635440586903",
     "text": "一直玩合约=0\n不管曾经多牛逼 https://t.co/YPFxSxOkVk"
   },
@@ -3290,7 +3479,7 @@
     "favoriteCount": 1036,
     "retweetCount": 113,
     "replyCount": 306,
-    "viewCount": 260907,
+    "viewCount": 261306,
     "local_images": [],
     "tweetUrl": "https://x.com/xiaomustock/status/1977617889797800268",
     "text": "这波舔币安的有很多，我讲句最公道的话.\n这次因为币安自身理财产品usde，bnsol，wbeth的流动性事故，导致很多大户爆仓进而把山寨和btv，eth，sol都爆砸到更狠的位置.\n\n本来很多散户不会爆仓或者被打止损的，但就是被波及到，\n连锁反应爆了，几百亿的爆仓金额，多少万人的家庭.\n他们不可能被赔偿，但谁能说币安在这里面没有责任，他们的资产永远回不来了，也没任何人会替他们说一句抱歉.\n好话不能都说了，我也算是这场灾难的受害者，喷俩句没毛病吧."
@@ -3828,6 +4017,30 @@
     "text": "用朋友的话说：期权这玩意，反正所有写期权书的人，都破产了\n以后得把持住自己了，这玩意真的是堪比合约。不能瞎搞了。"
   },
   {
+    "id": "1590165493184598017",
+    "date": "2022-11-09 02:12",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "做空FTT爆仓的教训",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 7,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/1590165493184598017",
+    "text": "昨天手贱，梭哈做空了4.8刀的ftt，早晨睡起来，拉到6.4刀把我所有钱都爆干净了，远离合约和杠杆，把大佬逼死的唯一途径就是合约和杠杆比如sbf，三箭suzhu，更何况我这种韭菜"
+  },
+  {
     "id": "1602517090338066432",
     "date": "2022-12-13 04:13",
     "volumeId": "vol-3",
@@ -3996,6 +4209,30 @@
     "text": "回撤太疼了，昨天新开的一堆山寨币空单，又亏2.5万刀.造孽呐.最近山寨是真的强. https://t.co/KLNyTuOCdy"
   },
   {
+    "id": "2116162808077586644",
+    "date": "2026-10-30 13:38",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "差一刀爆仓的惨痛",
+    "favoriteCount": 176,
+    "retweetCount": 4,
+    "replyCount": 44,
+    "viewCount": 93567,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/2116162808077586644",
+    "text": "刚才这个账户差1刀爆仓，献祭当燃料了，亏了60万刀。"
+  },
+  {
     "id": "1634410881328230400",
     "date": "2023-03-11 04:28",
     "volumeId": "vol-3",
@@ -4066,6 +4303,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/xiaomustock/status/1804822237876547928",
     "text": "行情不好，卖6u买饭吃，如果是在爆仓边缘，爆成负债累累，肯定是一部分人的写照，下辈子别赌合约了，谁喊你玩合约直接拉黑他。 https://t.co/kvpXzjLYvf"
+  },
+  {
+    "id": "2116074738674282507",
+    "date": "2026-10-30 07:48",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "AI时代交易所安全隐患",
+    "favoriteCount": 107,
+    "retweetCount": 7,
+    "replyCount": 12,
+    "viewCount": 56427,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/2116074738674282507",
+    "text": "再完美的安全策略或者算法，\n在未来更先进的AI面前都有漏洞，\n而这种核武器级别的AI工具，\n人人都拥有，\n交易所或者链上的安全只是现有AI水平或者安防看起来貌似安全，不代表以后梗逆天的AI眼里安全。\n这些交易所被盗的资金他们怎么赚回来？\n发meme和发vc都不可行没人玩，\n大概率靠某个时刻炮制几次流动性消失术，\n然后集体插针撸把大的回来。"
   },
   {
     "id": "2018167684672979371",
@@ -4162,6 +4423,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/xiaomustock/status/1921986197074661791",
     "text": "希望能把今天做多回撤的钱空整个meme板块撸回来，要么爆仓死了算了.\n反正三个账户就亏个15万🤡"
+  },
+  {
+    "id": "2125797672070385676",
+    "date": "2026-11-26 03:43",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "信了陷阱二次归零",
+    "favoriteCount": 17,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 6977,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/2125797672070385676",
+    "text": "@dotyyds1234 我当时就是信了它鬼话的人。\n花钱1.7折买了30万u本来放着等着赌奇迹。\n结果孙割这几把说买ftx里的trx能1/1映射出来。幸好留了个心眼有5万u没买trx，但其余也跟二次归零没区别了。"
   },
   {
     "id": "1723226048706531640",
@@ -4278,7 +4563,7 @@
     "favoriteCount": 2,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 3752,
+    "viewCount": 3760,
     "local_images": [],
     "tweetUrl": "https://x.com/xiaomustock/status/1608772550980689920",
     "text": "火币造谣，这个森森账户没有解，被没收全部资产了，孙割这个狗bi是真黑，\n在火币交易所买币犯法还是怎么着，不能买便宜的只能买贵的？"
@@ -4332,6 +4617,32 @@
     "text": "@FoulOrigin 利润回撤那也是亏啊，最高价就是我的成本价"
   },
   {
+    "id": "2116170351852028073",
+    "date": "2026-10-30 14:08",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "行情大跌中的防守心得",
+    "favoriteCount": 554,
+    "retweetCount": 15,
+    "replyCount": 163,
+    "viewCount": 320715,
+    "local_images": [
+      "images/pbs_HV4ltxzagAAWDVw.jpg"
+    ],
+    "tweetUrl": "https://x.com/xiaomustock/status/2116170351852028073",
+    "text": "太痛了。真是炒个几把。\n她妈的跌破防了。 https://t.co/DoQ7G6azau"
+  },
+  {
     "id": "2017302520012669069",
     "date": "2026-01-30 18:22",
     "volumeId": "vol-3",
@@ -4378,6 +4689,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/xiaomustock/status/1870322084368499092",
     "text": "@dotyyds1234 嗯，看情况吧，破了1.2就真走了，再拿赚的要还回去了."
+  },
+  {
+    "id": "2118372033080021470",
+    "date": "2026-11-05 15:57",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 369,
+    "retweetCount": 10,
+    "replyCount": 85,
+    "viewCount": 135622,
+    "local_images": [
+      "images/pbs_HWX4GTiawAAmxFy.jpg"
+    ],
+    "tweetUrl": "https://x.com/xiaomustock/status/2118372033080021470",
+    "text": "没见过这么跌的，算上赶上了。\n又是花钱买经验。 https://t.co/vnHkR69JNz"
   },
   {
     "id": "1901661474788868547",
@@ -4452,6 +4789,32 @@
     "text": "我等会测试一下，开个10u的75倍合约测试一下，看这种波动率多少秒归零😂"
   },
   {
+    "id": "1601243215172055042",
+    "date": "2022-12-09 15:51",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 0,
+    "local_images": [
+      "images/pbs_FjjCNjyUcAEvZVK.jpg"
+    ],
+    "tweetUrl": "https://x.com/xiaomustock/status/1601243215172055042",
+    "text": "真的是我的账户，那几天真是回想起来太恐怖了 https://t.co/ifadfMoC9Q"
+  },
+  {
     "id": "1602571268540301312",
     "date": "2022-12-13 07:48",
     "volumeId": "vol-3",
@@ -4494,9 +4857,10 @@
     "favoriteCount": 564,
     "retweetCount": 40,
     "replyCount": 200,
-    "viewCount": 476585,
+    "viewCount": 476869,
     "local_images": [
-      "images/1976897808382017861_0.jpg"
+      "images/1976897808382017861_0.jpg",
+      "images/pbs_G29aE3nb0AAeX4F.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1976897808382017861",
     "text": "上榜了他娘的，原来是爆仓的，暴里爆没了😭😭😭😭😭😭 https://t.co/4LJxfBVtFA"
@@ -4524,6 +4888,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/xiaomustock/status/1870062486097146230",
     "text": "睡了一觉怎么账户快亏完了，发生啥事了🌚 https://t.co/86UtwPmTXk"
+  },
+  {
+    "id": "2122734236419666050",
+    "date": "2026-11-17 16:50",
+    "volumeId": "vol-3",
+    "volumeName": "加密合约期现博弈与庄家盘口",
+    "domainId": "03_crypto_perp_market_maker",
+    "domainName": "加密合约期现博弈与庄家盘口",
+    "topicId": "t-07",
+    "topicCode": "3.2",
+    "topicTitle": "资金费率、清算流动性与微观博弈技巧",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 15,
+    "retweetCount": 1,
+    "replyCount": 2,
+    "viewCount": 9942,
+    "local_images": [],
+    "tweetUrl": "https://x.com/xiaomustock/status/2122734236419666050",
+    "text": "@PPKing7289 不敢搞杠杆2x了，snxx已经几乎归零"
   },
   {
     "id": "2020504154167542151",
@@ -4712,9 +5100,10 @@
     "favoriteCount": 379,
     "retweetCount": 33,
     "replyCount": 262,
-    "viewCount": 472294,
+    "viewCount": 472467,
     "local_images": [
-      "images/1916407840861807082_0.jpg"
+      "images/1916407840861807082_0.jpg",
+      "images/pbs_GphyxMfbEAEXVeF.jpg"
     ],
     "tweetUrl": "https://x.com/xiaomustock/status/1916407840861807082",
     "text": "bg这开赌场的还有脸起诉散户赚他钱了😂\n做交易所就应该亏得起，下场跟散户对赌了输不起就算了，亏钱还起诉威胁玩家.\n平台有没有规定，多大价格差距是系统漏洞？\n0.5%？还是5%？还是50%？属于系统漏洞.\n亏钱了现在就刷流氓了. https://t.co/bZyFqFDbiN"

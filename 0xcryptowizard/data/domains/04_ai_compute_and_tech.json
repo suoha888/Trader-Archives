@@ -18,9 +18,10 @@
     "favoriteCount": 876,
     "retweetCount": 191,
     "replyCount": 225,
-    "viewCount": 205036,
+    "viewCount": 207291,
     "local_images": [
-      "images/2059482010993971287_0.jpg"
+      "images/2059482010993971287_0.jpg",
+      "images/pbs_HJS6SAwbgAAKRsR.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2059482010993971287",
     "text": "0基础学习 AI 投资 🧵\n\nAI 是当前最热的主题：\n美股头部 hyperscaler，一半以上现金流投入 capex；\n从 GPU 到 HBM，再到光互连，每个环节，轮流暴涨。\n\nx上 噪音 > 信号, 看了也不知如何下手。\n\n我整理了一份系统学习 ai 投资的免费教程:\nhttps://t.co/WMzsUSODtY 🇨🇳\nhttps://t.co/7acSyLIBF1 🌍\n\n1/n https://t.co/JcjWkck3ds"
@@ -92,7 +93,7 @@
     "favoriteCount": 210,
     "retweetCount": 17,
     "replyCount": 119,
-    "viewCount": 51927,
+    "viewCount": 52090,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2057656289824833823",
     "text": "在我心中，❌✅做法是什么？\n\n20年刚进 crypto，\n跟玩了两轮的人比做合约，比玩山寨。❌\n应该跟起跑线一致的人，比玩链上defi。✅\n\n现在刚进ai投资，\n跟玩了几十年的人比股票投研，比美股认知。❌\n应该从ai应用上找到alpha和edge，以及建立全新投研体系的比拼。✅"
@@ -146,6 +147,33 @@
     "text": "一边是前沿实验室不断拓展的 ai 能力，fable5 的发布，依然看到很多惊艳的使用场景，“AGI 来了”；\n\n一边是市场对于 token 成本/收益质疑，当前模式是否在经济上能成立，这个质疑和互联网泡沫终结的那篇 barron 发的 burning up 很像。\n\n这应该是关于当前 ai 泡沫进展到哪一步了，最大的一对张力。"
   },
   {
+    "id": "2077635242282942555",
+    "date": "2026-07-16 06:03",
+    "volumeId": "vol-4",
+    "volumeName": "AI 算力基础设施与前沿科技投资",
+    "domainId": "04_ai_compute_and_tech",
+    "domainName": "AI 算力基础设施与前沿科技投资",
+    "topicId": "t-08",
+    "topicCode": "4.1",
+    "topicTitle": "AI 算力产业链瓶颈与美股 AI 投资",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "AI博弈局与粉丝指标",
+    "favoriteCount": 219,
+    "retweetCount": 29,
+    "replyCount": 92,
+    "viewCount": 82650,
+    "local_images": [
+      "images/2077635242282942555_0.jpg",
+      "images/pbs_HNU-PI7aIAATNWz.jpg"
+    ],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2077635242282942555",
+    "text": "博弈局，top 玩家粉丝是个很好的观察指标。\n\nserenity 这波是 ai 股观察指标，我转的这个推，他粉丝快速增长到90万附近停住，就是短期警示信号。\n\n哪里是顶猜不了，但是博弈信号都差不多，上所接盘，杠杆率，情绪极度fomo全民赚钱，顶级玩家粉丝快速增长后停滞。\n\n都是指标。 https://t.co/Kb84SjJCSj"
+  },
+  {
     "id": "2069947766932205631",
     "date": "2026-06-25 00:56",
     "volumeId": "vol-4",
@@ -168,32 +196,6 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2069947766932205631",
     "text": "这个时候用产业思路看 ai 股，和2021年 eth 4800时，喊人类文明级别创新口号差不多。\n\n更好的思路是用投机和博弈看后面这段。\n\n一个进入高度投机博弈的市场，top玩家的粉丝增涨进入平台期，就是一个显著信号。"
-  },
-  {
-    "id": "2077635242282942555",
-    "date": "2026-07-16 06:03",
-    "volumeId": "vol-4",
-    "volumeName": "AI 算力基础设施与前沿科技投资",
-    "domainId": "04_ai_compute_and_tech",
-    "domainName": "AI 算力基础设施与前沿科技投资",
-    "topicId": "t-08",
-    "topicCode": "4.1",
-    "topicTitle": "AI 算力产业链瓶颈与美股 AI 投资",
-    "roleOrder": 1,
-    "roleLabel": "核心原则",
-    "qualityTier": "S",
-    "qualityScore": 85,
-    "dryScore": 85,
-    "shortNote": "AI博弈局与粉丝指标",
-    "favoriteCount": 187,
-    "retweetCount": 24,
-    "replyCount": 91,
-    "viewCount": 43419,
-    "local_images": [
-      "images/2077635242282942555_0.jpg"
-    ],
-    "tweetUrl": "https://x.com/0xcryptowizard/status/2077635242282942555",
-    "text": "博弈局，top 玩家粉丝是个很好的观察指标。\n\nserenity 这波是 ai 股观察指标，我转的这个推，他粉丝快速增长到90万附近停住，就是短期警示信号。\n\n哪里是顶猜不了，但是博弈信号都差不多，上所接盘，杠杆率，情绪极度fomo全民赚钱，顶级玩家粉丝快速增长后停滞。\n\n都是指标。 https://t.co/Kb84SjJCSj"
   },
   {
     "id": "2058742905536487558",
@@ -316,30 +318,6 @@
     "text": "@z1vex ofc bro , tsmc is the base for all ai stuff"
   },
   {
-    "id": "2059091784161255844",
-    "date": "2026-05-26 01:58",
-    "volumeId": "vol-4",
-    "volumeName": "AI 算力基础设施与前沿科技投资",
-    "domainId": "04_ai_compute_and_tech",
-    "domainName": "AI 算力基础设施与前沿科技投资",
-    "topicId": "t-08",
-    "topicCode": "4.1",
-    "topicTitle": "AI 算力产业链瓶颈与美股 AI 投资",
-    "roleOrder": 1,
-    "roleLabel": "核心原则",
-    "qualityTier": "A",
-    "qualityScore": 75,
-    "dryScore": 75,
-    "shortNote": "增量决定财富效应",
-    "favoriteCount": 308,
-    "retweetCount": 28,
-    "replyCount": 120,
-    "viewCount": 64871,
-    "local_images": [],
-    "tweetUrl": "https://x.com/0xcryptowizard/status/2059091784161255844",
-    "text": "很多从 crypto 转美股的人，提到原因，都是没收入，没基本面，没利润等逻辑。\n\n都不是本质，本质是：增量在哪。\n\n2016-2017年，2020-2021两轮牛市，crypto和现在区别不大。\n\n彼时，交易所和项目方也没比现在强到哪，其财富效应来自于增量（ico/defi，以及基本盘放水，总市值低）。\n\n现在， ai 之所以对资金虹吸，也是一样的道理。\n\n也不必分那么清，crypto 还是 ai，增量在哪里时，哪个版本更简单。"
-  },
-  {
     "id": "2065780938261553247",
     "date": "2026-06-13 12:58",
     "volumeId": "vol-4",
@@ -358,10 +336,12 @@
     "favoriteCount": 825,
     "retweetCount": 157,
     "replyCount": 109,
-    "viewCount": 147341,
+    "viewCount": 147836,
     "local_images": [
       "images/2065780938261553247_0.jpg",
-      "images/2065780938261553247_1.jpg"
+      "images/2065780938261553247_1.jpg",
+      "images/pbs_HKsgx76a4AEuh5R.jpg",
+      "images/pbs_HKsgzFHaYAAYVGj.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2065780938261553247",
     "text": "基于 Serenity 最近12个月的3300条推文，我做了一个完整 AI 产业链图谱，可以非常清晰看到公司彼此关系，谁在瓶颈上。\n\n已经发到 Wizz AI 情报：https://t.co/RiHhP3mWjC\n\n在频道置顶里，点击“打开图谱”随时可以看。 https://t.co/USGTHEC1dE"
@@ -386,7 +366,10 @@
     "retweetCount": 3,
     "replyCount": 3,
     "viewCount": 9116,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HHOHt5vacAArEma.jpg",
+      "images/pbs_HHOH2NBakAAyFtG.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2050132091908804831",
     "text": "研究系统给了7条主线，我列举两条：\n1️⃣ 需求创造，集中在少数新demand creators 手里（图1）\n2️⃣行业瓶颈，从 GPU 转遇到 HBM / advanced packaging（图2）\n\n可以看到每条主线，都有非常明确支撑的证据，来自所有 ai 美股公司的财报/电话会等公开文件。\n\n这些主线会根据新的文件出现，不断演进。 https://t.co/82XBJgKxnF"
   },
@@ -409,9 +392,10 @@
     "favoriteCount": 95,
     "retweetCount": 7,
     "replyCount": 68,
-    "viewCount": 90602,
+    "viewCount": 90917,
     "local_images": [
-      "images/2079065842822922485_0.png"
+      "images/2079065842822922485_0.png",
+      "images/pbs_HNpTHnaaIAAuRKk.png"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2079065842822922485",
     "text": "fomo免疫。\n\n这个位置还是拿点钱参与一下ai革命，博个反弹/反转。\n\n当山寨买了。 https://t.co/UXiMxtpBR7"
@@ -483,8 +467,10 @@
     "favoriteCount": 34,
     "retweetCount": 2,
     "replyCount": 167,
-    "viewCount": 17770,
-    "local_images": [],
+    "viewCount": 17854,
+    "local_images": [
+      "images/pbs_HJskv1QbEAAyp-R.png"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2061282573821878482",
     "text": "AI 日报重要优化：\n\n1️⃣不再是每天push 3条全部股票公司信息，只抓当日增量的信息，push1条，更聚焦/精简。\n\n2️⃣今日焦点抓的更准，比如今天早晨的rubin，会用当前最佳的两个模型反复核对。\n\n3️⃣加入PM视角，对刚收盘交易层面的信息进行评估。\n\nAI 日报：https://t.co/AOWkPaO68X https://t.co/9pcd47RGJg"
   },
@@ -507,7 +493,7 @@
     "favoriteCount": 292,
     "retweetCount": 50,
     "replyCount": 50,
-    "viewCount": 37809,
+    "viewCount": 38277,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2084479827927806372",
     "text": "Stanford 最新的课程，值得一看。\n\n关于自进化 AI，涉及 scaling law，思维链，rlhf，推理模型等。\n\nyoutube 链接：\nhttps://t.co/C315FjzGJ1"
@@ -532,7 +518,12 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 4117,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HJS6zD5bEAAwIX5.jpg",
+      "images/pbs_HJS-Ju3akAAlByy.jpg",
+      "images/pbs_HJS-WWwbUAAlVGm.jpg",
+      "images/pbs_HJS-gkxacAAOiY1.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2059482019151954091",
     "text": "2️⃣如何学习 AI 投资？\n\n整个教程分成，6 大块知识，5 套真实分析流程（图1）。\n\n🌟路径\n\n→ 产业基础 （图2）\n→ 投资基础 （图3）\n→分析流程 （图4）\n→ 真实案例 \n→ 产业规律 \n→ 延伸阅读 \n4/n https://t.co/39Ulmdhb2Q"
   },
@@ -555,8 +546,10 @@
     "favoriteCount": 154,
     "retweetCount": 14,
     "replyCount": 23,
-    "viewCount": 30297,
-    "local_images": [],
+    "viewCount": 30437,
+    "local_images": [
+      "images/pbs_HKl6a-Oa0AA6a9z.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2065316683800248701",
     "text": "现在大家努力研究半导体产业链的盛况，和当年都激动的不睡觉研究区块链底层技术细节的样子好像。"
   },
@@ -605,7 +598,8 @@
     "replyCount": 63,
     "viewCount": 35256,
     "local_images": [
-      "images/2066125881085706558_0.jpg"
+      "images/2066125881085706558_0.jpg",
+      "images/pbs_HKxaIRea8AALkE0.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2066125881085706558",
     "text": "产业链图谱优化：\n1️⃣改版成了更适合阅读的分层图\n2️⃣只看serenity提到的产业标的，选“仅serenity视角”\n3️⃣补充了两层他漏的互联和散热电力 https://t.co/LggoW7VBeH"
@@ -703,7 +697,8 @@
     "replyCount": 30,
     "viewCount": 24974,
     "local_images": [
-      "images/2065637895202086925_0.jpg"
+      "images/2065637895202086925_0.jpg",
+      "images/pbs_HKqeib9acAAyOaC.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2065637895202086925",
     "text": "做了个产业链卡点图，正在用 fable 优化，告诉我模型不可用了，真 JB 无语，美国政府连个模型都控制。 https://t.co/Ne3PmGbxQn"
@@ -728,7 +723,9 @@
     "retweetCount": 3,
     "replyCount": 62,
     "viewCount": 16081,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HK0lLugaYAA7uCB.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2066348795311603714",
     "text": "看了眼AI产业链催化日历，本周fomc，下周MU财报，然后就是下个月的密集财报季了。 https://t.co/wZOc9dMQf2"
   },
@@ -895,7 +892,7 @@
     "favoriteCount": 368,
     "retweetCount": 52,
     "replyCount": 110,
-    "viewCount": 108521,
+    "viewCount": 108547,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1872622365349388507",
     "text": "ai 这波，真的更像 defi summer ，而不只是 meme 属性。\n\n研究 spore 这种类型的项目，其实跟20年研究各种不断冒出来的新 defi 玩法一样，需要立刻对赛道/叙事/玩法/团队有一个快速判断。\n\nai agent 你也想不到会冒出来什么新玩意儿，很令人期待，当年 defi 也是，不断的出来新东西，现在看到的链上大部分 defi 玩法，都是在2020年一年出现的，后面大部分都是微创新和改良。\n\n2020年，可以称之为“defi的寒武纪大爆发”。\n\n2025年，很可能是“ai agent 的寒武纪大爆发”。未来的各种 ai + crypto 的玩法，会在明年出现雏形。\n\n保持专注，保持敏锐，抓住难得的机会。"
@@ -919,7 +916,7 @@
     "favoriteCount": 320,
     "retweetCount": 38,
     "replyCount": 76,
-    "viewCount": 96504,
+    "viewCount": 96751,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2016023114321477795",
     "text": "我们生活在一个诡异的时代：\n\n人类生产力的大跃进，已经清晰可见，几乎等同于工业革命的开端，是超越互联网出现的史诗级事件。\n\n几百万年采集捕猎，几千年农业生产，几百年工业电力，几十年信息爆炸，接下来则是，智力极大繁盛的 ai 时代。\n\n而我们还没有准备好，就像集装箱发明了，适应集装箱的码头/货轮/运输车辆都还没有跟上。\n\n人类的教育方式，公司制度，个体生存，都会面临巨大的挑战：整个社会要重构，以适应这场前所未有的变革。\n\n而于此同时，让 crypto bro 们痛苦的是，这场变革，目前看起来与我们无关。\n\neveryting but crypto \n\n美股/A股，贵金属，都在以不断新高刺激着大家的神经。而每天我们研究着怎么在链上捕捉快速变幻的热点，怎么p怎么浇怎么刺；我们研究着每个新开盘的垃圾币，庄家到底怎么想，怎么拉怎么爆怎么砸。\n\n我们怀念17年和21年充满幻想的时代，那时候价格与叙事梦想齐飞，没人怀疑这是未来；\n甚至怀念铭文和trump发币前的链上meme与社区，那时候一波叙事来临，战壕里是会奖励钻石手的。\n\n工业革命并不是一夜之间改变世界的，互联网也不是在第一波泡沫里完成使命的。\n\n也许 crypto 正在经历的，正是它必须经历的那段：\n被误解、被忽视、被嘲笑的历史区间。\n\n如果它真的属于未来，时间不会把它忘掉。"
@@ -969,7 +966,8 @@
     "replyCount": 29,
     "viewCount": 46885,
     "local_images": [
-      "images/2032635570489536557_0.jpg"
+      "images/2032635570489536557_0.jpg",
+      "images/pbs_HDVe3RsaMAYBkHR.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2032635570489536557",
     "text": "用 @karpathy 的自进化框架，开始跑策略，ai自己每天研究交易策略，不断测试，自我演进/留存/淘汰。\n\n核心思想：\n1️⃣evolutionary search（进化搜索）\n2️⃣trajectory improvement（记录历史尝试）\n3️⃣context engineering https://t.co/Q18zD7PhsC"
@@ -1065,7 +1063,7 @@
     "favoriteCount": 230,
     "retweetCount": 28,
     "replyCount": 40,
-    "viewCount": 66411,
+    "viewCount": 71360,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2031535902074577088",
     "text": "ai 给我的，“这个牛逼”时刻，目前有3个：\n\n1️⃣ chatgpt 发布\n\n第一次发现 ai 能用，从抽象的概念，变成可触碰的软件。\n\n大家开始卷大模型，卷用对话框能玩出什么有趣用法（包括后续的多模态）。\n\n2️⃣ vibe coding\n\n第一次发现原来不会写代码，也能用一些 cursor/cloude/chatgpt (codex) 做到不错的产出。\n\n大家开始卷 vibecoding，自己写辅助生活/工作的工具（包括内容创作，辅助交易等）。\n\n3️⃣ openclaw\n\n第一次发现 ai 真的可以像助理/实习生一样，活在im工具里跟人沟通，解决问题。\n\n大家开始尝试雇佣 ai 做一人公司（说实话，这件事首先得是你想清楚了要怎么做，不是拿起锤子，就能做装修公司的）。\n\n大厂积极入场，是看到了 ai 应用的普及化：ai 助理大家抢着装，各种 skills 不需要再具备 vibecoding 的成本和复杂性。\n\n这3个重要时刻，之所以腾讯这次最积极，是因为这次到了他的主场，普通人普及应用阶段。"
@@ -1379,7 +1377,8 @@
     "replyCount": 28,
     "viewCount": 29236,
     "local_images": [
-      "images/1868852414096556327_0.png"
+      "images/1868852414096556327_0.png",
+      "images/pbs_Ge9-lnvacAA2Ttn.png"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1868852414096556327",
     "text": "未来，ai agent 如何形成自主、智能的网络来增强人类能力？\n\n一个有趣的模型：原子结构模型。\n\n每个人被视为核心的“原子”，围绕着这个核心的是一层层AI代理，这些代理就像电子云一样围绕着原子核。它们负责处理琐碎任务，协助决策，并在人与人之间的互动中扮演中介角色。\n\n这种框架的几个层次：\n\n🌟核心：人类个体，相当于原子核。\n🌟数据层：收集和存储个人数据，形成一个动态的层，根据需求和用例而变化。\n🌟上下文层：实时调整和组织数据，确保代理在执行任务时使用最相关、最新的信息。\n🌟agent 云：由多个专门化的 AI agent 组成，负责执行各种任务，它们协作、协商并代表人类个体工作。\n\n这样，一个围绕人类，以 ai agent 作为外延交互的一个增强能力系统就形成了。"
@@ -1407,6 +1406,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2067072642650415185",
     "text": "人需要决策能力和品味，“做什么”和“什么好”；AI来完成“怎么做”和具体执行。\n\n我个人感受：每天刷推和看视频，不是在学习知识，而是在获取灵感和insight，具体知识和做事情部分，后续跟ai一起完成就好。"
+  },
+  {
+    "id": "1876933545626902762",
+    "date": "2025-01-08 10:06",
+    "volumeId": "vol-4",
+    "volumeName": "AI 算力基础设施与前沿科技投资",
+    "domainId": "04_ai_compute_and_tech",
+    "domainName": "AI 算力基础设施与前沿科技投资",
+    "topicId": "t-09",
+    "topicCode": "4.2",
+    "topicTitle": "AI Agent 生态演变与跨界商业趋势",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "AI Agent四个落地方向",
+    "favoriteCount": 398,
+    "retweetCount": 60,
+    "replyCount": 176,
+    "viewCount": 164752,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/1876933545626902762",
+    "text": "对 defi + ai ，kra 吃了10倍，neur 吃了10倍，buzz 错过了。\n\nneur已经止盈了，主要原因：做研究的朋友，跟我讲这个东西做起来没难度；\n\n看了眼 buzz，觉得跟 neur 差不多，10m 这个级别就不想上了。\n\n典型 iq 100 了。\n\n现在 ai 标的，确实热钱涌动，想了一下，可能是几个原因：\n\n🌟有钱\n玩这个赛道的都赚了，参与者都很有钱；\n\n🌟有想象空间\nai 确实有想象空间，再造一个山寨币市值没问题；\n\n🌟还很早期\n早期，大家看不懂，看到有角度的就是冲；\n早期，意味着未来空间大，很多东西还没出来，大家也敢冲新标的。\n\n我觉得4个方向是 ai agent 细分可以落地的：\n\nai kol\nai defi\nai gamefi\nai tradfi\n\n这一波可能就是在这4个方向来回轮动，炒这些赛道的市值龙1到龙3 。"
   },
   {
     "id": "1981359231539507606",
@@ -1571,7 +1594,7 @@
     "favoriteCount": 227,
     "retweetCount": 18,
     "replyCount": 88,
-    "viewCount": 65272,
+    "viewCount": 65347,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1982608508525887873",
     "text": "从去年底的 ai agent 数字人，只能在推上 shitpost。\n\n到今年的 cb 的 x402 解决支付和价值交换，eth 的 erc8004 解决交互和信任。\n\nai 和 crypto 之间，越来越有真正的用例了，而不是简单的数字人发币。\n\n回答这个问题：\nai 需要或只能通过 crypto 做什么？"
@@ -1625,6 +1648,54 @@
     "text": "no , people choosing coins related to ai agent , means they are choosing a vc coin related to a project team and his product.\n\nthat's fine, vc coin has its value .\n\nbut , you  should think it clearly , which is a real ai meme.\n\nwhich is the real ai meme beta for the upcoming agi singularity ."
   },
   {
+    "id": "2133749384013860988",
+    "date": "2026-12-18 02:21",
+    "volumeId": "vol-4",
+    "volumeName": "AI 算力基础设施与前沿科技投资",
+    "domainId": "04_ai_compute_and_tech",
+    "domainName": "AI 算力基础设施与前沿科技投资",
+    "topicId": "t-09",
+    "topicCode": "4.2",
+    "topicTitle": "AI Agent 生态演变与跨界商业趋势",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "深度思考是未来区分度",
+    "favoriteCount": 796,
+    "retweetCount": 88,
+    "replyCount": 40,
+    "viewCount": 49692,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2133749384013860988",
+    "text": "经常对大脑进行抗阻训练，才能思考力越来越强。\n\n人的本能只追求生存和繁衍，所以会大幅度简化和模式化日常的生活，在贪婪好色，好逸恶劳的背后，都是基因对宿主的需求。\n\n而突破简化和模式化的大脑自动驾驶，需要类似肌肉训练的抗阻训练。\n\n比如，能忍受无聊，进行深度的思考，不断在脑中追问和探索，这和哑铃杠铃对肌肉的效果类似。\n\n有了AI之后，大部分人的思考力会不断退化，而这就是未来人群区分度的来源。"
+  },
+  {
+    "id": "2059091784161255844",
+    "date": "2026-05-26 01:58",
+    "volumeId": "vol-4",
+    "volumeName": "AI 算力基础设施与前沿科技投资",
+    "domainId": "04_ai_compute_and_tech",
+    "domainName": "AI 算力基础设施与前沿科技投资",
+    "topicId": "t-09",
+    "topicCode": "4.2",
+    "topicTitle": "AI Agent 生态演变与跨界商业趋势",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "AI与Crypto：寻找增量版本",
+    "favoriteCount": 308,
+    "retweetCount": 28,
+    "replyCount": 120,
+    "viewCount": 64992,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2059091784161255844",
+    "text": "很多从 crypto 转美股的人，提到原因，都是没收入，没基本面，没利润等逻辑。\n\n都不是本质，本质是：增量在哪。\n\n2016-2017年，2020-2021两轮牛市，crypto和现在区别不大。\n\n彼时，交易所和项目方也没比现在强到哪，其财富效应来自于增量（ico/defi，以及基本盘放水，总市值低）。\n\n现在， ai 之所以对资金虹吸，也是一样的道理。\n\n也不必分那么清，crypto 还是 ai，增量在哪里时，哪个版本更简单。"
+  },
+  {
     "id": "1997300247878685085",
     "date": "2025-12-06 13:41",
     "volumeId": "vol-4",
@@ -1643,7 +1714,7 @@
     "favoriteCount": 464,
     "retweetCount": 90,
     "replyCount": 30,
-    "viewCount": 50055,
+    "viewCount": 50163,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1997300247878685085",
     "text": "Antonio Gulli 撰写的《Agentic Design Patterns: A Hands-On Guide to Building Intelligent Systems》，全书 424 页，免费开源。可以直接下载 PDF 版本：\n\nGitHub 仓库：\nhttps://t.co/nujBbTRKeo\n\nGoogle Docs 预览版（可在线阅读或导出）：\nhttps://t.co/EjFz1U1bjE"
@@ -1695,6 +1766,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2057655500393861315",
     "text": "@web3_Chalice 对，先做起来，尤其是最新的领域，大家都是刚起步。\n\n拿 openclaw 来说，我开始用的时间，比国内很多大模型负责人都早，自然认知至少不落后。"
+  },
+  {
+    "id": "2002906125021409783",
+    "date": "2025-12-22 00:56",
+    "volumeId": "vol-4",
+    "volumeName": "AI 算力基础设施与前沿科技投资",
+    "domainId": "04_ai_compute_and_tech",
+    "domainName": "AI 算力基础设施与前沿科技投资",
+    "topicId": "t-09",
+    "topicCode": "4.2",
+    "topicTitle": "AI Agent 生态演变与跨界商业趋势",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "AI工具的使用逻辑",
+    "favoriteCount": 313,
+    "retweetCount": 15,
+    "replyCount": 81,
+    "viewCount": 51303,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2002906125021409783",
+    "text": "人很难雇佣比自己水平高的员工，同理，也很难将 ai 用到远远超越自己能力。\n\n跟 ai 沟通也好，build也好，经常要做的事就是不断判断校准它的工作方向，使用者的判断力和能力，决定输出结果。"
   },
   {
     "id": "1874608560069632297",
@@ -1835,9 +1930,10 @@
     "favoriteCount": 1076,
     "retweetCount": 275,
     "replyCount": 32,
-    "viewCount": 166993,
+    "viewCount": 167250,
     "local_images": [
-      "images/1961778067661357164_0.jpg"
+      "images/1961778067661357164_0.jpg",
+      "images/pbs_GzmiMaEbQAASUy-.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1961778067661357164",
     "text": "学习 ai 一定先看 karpathy 这个视频，讲的非常清晰，这就是真懂的人。\n\n附了一张网友做的思维导图。\n\n怕链接有问题的，直接去b站搜 karpathy，然后看3.5小时时长那个就是了。\n\nhttps://t.co/BOPc20Wwmz https://t.co/Mt7K8ECTuu"
@@ -1885,7 +1981,7 @@
     "favoriteCount": 339,
     "retweetCount": 75,
     "replyCount": 114,
-    "viewCount": 271051,
+    "viewCount": 271132,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1867901460027191707",
     "text": "AI 仓位思考\n\n主要仓位配置：act\n原因：\n🌟唯一上 bn 的 ai meme，能承载最大资金，牛市流动性带来更高天花板；\n🌟最早上bn，最早派发吸筹，筹码结构更好；\n🌟新 meme 挑战头部 meme 很难，meme 的市值就是它的基本面。\n\nagent 平台标的：暂时不配置\n原因：\n🌟ai16z 和 virtual当前市值接近1b，链上资产上限一般在1b-2b之间，如果不上大所，赔率太差，也不敢上大资金；\n🌟如果上了大所，我会找机会配置。在派发吸筹期间建仓；\n🌟平台标的，后来者挑战难度大，但依然存在可能性，要密切关注新晋挑战者，把精力放在寻找此类标的。\n\nai agent：寻找几类标的\n🌟开发者/团队很强的标的；\n🌟能在细分赛道独占鳌头的标的，比如，内容/defi/gamefi/desci等；\n🌟有极强创新的标的（注意，此类标的有可能是短暂热度后，证明创新不成立）；\n🌟ai agent类标的，alpha属性很强，如果选中，回报会很高，但是风险也很大，未来launch的大部分都会归零，少量蓝筹占据大部分市值空间。"
@@ -1909,7 +2005,7 @@
     "favoriteCount": 335,
     "retweetCount": 74,
     "replyCount": 91,
-    "viewCount": 195591,
+    "viewCount": 195750,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1903277813400211709",
     "text": "近期做的第二笔链上操作，建仓 anon 。\n\n理由：\n\n🌟赛道叙事：ai 第二波\n\n前面提过，我认为 ai 如果还有第二波，不能只是 sentiment meme ，而应该能解决实际问题。\n\n其实这几个月一直在看，从具体的应用到平台，都在观察。\n\n如果能够启动第二波，我认为应该是有一个非常有力的 pmf 应用出现。\n\n对比了几个同类型项目，heyanon 在尝试的 ai 自动化交易，ai + defi 方向，我认为是最可能找到落地场景的。\n\n🌟团队\n\n1️⃣懂产品\n\nfounder 是 daniele ，在个周期玩 defi 的老人应该都认识，如果要选择一个在 ai 项目中最懂 defi ，也最有 defi 资源的，非他莫属了。\n\ndefai 这个词，就是这位兄弟发明的。\n\n2️⃣懂营销\n\n前段时间玩美女 “ defai 是未来”这个梗，引发大量自动参与的，就是 daniele。\n\ncrypto 项目如果 founder 是营销专家，会有很大助力。\n\n🌟价格\n\n目前市值是62m，fdv 100m（多链部署的，还是看 coingecko上的市值，应该是正确的）。\n\n顶部回撤90%，在这个位置一直盘整，我认为是比较适合的建仓点位，符合我的击球区间：\n\n符合叙事方向；\n好的产品/营销；\n足够多的价格回撤空间与盘整时间。\n\n关于 anon 这个项目，跟身边懂 ai 这个赛道的不同朋友，也都交流过，算是大家比较一致看好的。\n\n希望 anon 能开启 ai 第二波的 “goat 时刻”，耐心等待。"
@@ -1982,7 +2078,9 @@
     "retweetCount": 3,
     "replyCount": 9,
     "viewCount": 22524,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HH7osI9aIAAp0RM.png"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2053334872874438794",
     "text": "1️⃣ susu 是什么？\n一个点对点的 agent 通讯协议。\n\n2️⃣ 谁会用？\n如果你已经在使用 agent 做信息搜集，策略，交易，就可以用到。\n\n3️⃣ 使用场景？\nA的 agent 擅长信息分析；B的 agent 擅长链上数据搜集；C的 agent 擅长交易策略。\nA+B+C三个人，就可以让他们的 agent 建立通讯机制，自己设定规则，协作获得更好的交易成果。\n\n4️⃣ 这么说，这就像是一个 agent 的协作小群？\n你可以这么理解，每个 agent 都带着主人训练的“能力”和“记忆”，这样就相当于完全能力不同的 ai ，在一起协作组成更强战力。\n\n5️⃣实际跑起来，是什么样子？\n我跟另一个朋友实际测试结果（附图），跑的paper trade（并非真实开仓，没有杠杆）。\n我们的agent开仓策略不同，会根据对方的信号，自己判断再决定是不是要行动。\n实际推送了404个信号，从行动到开仓并不多。\n\n6️⃣ 能否帮助我组队？\n交易协作是很私密的事情，需要彼此信任，最好拉上你真正认可的朋友一起组队，跟陌生人组队，你怎么判断如何处理他发来的信号？是否要信任他？"
   },
@@ -2005,7 +2103,7 @@
     "favoriteCount": 486,
     "retweetCount": 96,
     "replyCount": 52,
-    "viewCount": 125824,
+    "viewCount": 126486,
     "local_images": [
       "images/2053080312721412468_0.jpg"
     ],
@@ -2034,7 +2132,9 @@
     "viewCount": 248882,
     "local_images": [
       "images/1877237999467114679_0.png",
-      "images/1877237999467114679_1.jpg"
+      "images/1877237999467114679_1.jpg",
+      "images/pbs_Gg1IDFIaMAAG0sr.png",
+      "images/pbs_Gg1IELDacAArCJr.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1877237999467114679",
     "text": "分享 defai 领域，一个挺有意思的标的：sperg 。\n\n你可以 @sperg_ai 问具体某个代币的分析。\n\n有趣的是，sperg 有3个分析师 ai ：\n分别负责技术面分析，基本面分析，情绪面分析。\n\n这三个分析师性格各不相同，技术面分析的wu比较理性，而情绪面分析的ernie非常乐观，特别喜欢cx 。\n对同一个代币，他们三个人可能会给出完全不同的答案。\n\n所以，你能看到截图里，关于最近 $ai16z 的价格问题。\n我问wu技术面分析的时候，他给出了简单的支撑位和阻力位，以及近期价格变化，给出了“卖出”的建议；\n而问ernie情绪面的时候，ernie对于ai16z在行业中的地位非常bullish，给出了“买入”的建议。\n\n我觉得这是很有趣的一组ai agent，未来关于代币的问题，大家可以尝试问问这三个分析师，看看他们会给出什么具体建议。\n\n我昨晚在测试的时候，市值大概8m，目前已经翻倍多了，所以注意回调的风险，不要追高。"
@@ -2108,7 +2208,8 @@
     "replyCount": 112,
     "viewCount": 86832,
     "local_images": [
-      "images/1849680728382112190_0.png"
+      "images/1849680728382112190_0.png",
+      "images/pbs_GatiM45aAAUAjUK.png"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1849680728382112190",
     "text": "$act 用 ai meme 推动 ai 未来发展；\n\n$neiro 用 meme 推动慈善 do only good everyday 。\n\n我持有的这两个标的，都是尝试用加密，来推动一些现实世界的变化。\n\n我不喜欢 pvp，希望看到长期成功。\n\n如果他们能成功，是加密前进的一小步；如果没有成功，it is fine，我能接受，努力过了。 https://t.co/RniVUX9BO2"
@@ -2252,7 +2353,7 @@
     "favoriteCount": 391,
     "retweetCount": 50,
     "replyCount": 71,
-    "viewCount": 90381,
+    "viewCount": 90543,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2031178259120140526",
     "text": "ai 对我最大的帮助，不是提升工作，而是提升健康。\n\n我在疫情后，身体状态一直不好，不确定是什么原因导致，一直以为是新冠后遗症，再加上天气等原因。\n\n跟 chatgpt 将自己的身高体重，各种身体数据，以及当前的工作内容，生活作息习惯等，全部发给它。\n\n它会给出一整套休息和运动的计划，我现在每天22点睡7点起，7:30做55分钟的zone2空腹有氧，早餐9点吃，晚餐16:00吃，两餐制（控制卡路里），晚饭后散步30分钟-1小时。\n\n坚持做。\n\n现在，每天的精力和身体状态，得到了极大的提升，几乎完全恢复了最佳状态90%以上的精力。"
@@ -2303,7 +2404,9 @@
     "viewCount": 82126,
     "local_images": [
       "images/1925366595402309655_0.jpg",
-      "images/1925366595402309655_1.jpg"
+      "images/1925366595402309655_1.jpg",
+      "images/pbs_GrhFY9maUAAIYEN.jpg",
+      "images/pbs_GrhFtN0agAANGVs.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1925366595402309655",
     "text": "mirai 预存参与的成本12m左右，目前翻倍了。\n\n到处都是数字人，为什么参与了这个？\n\n🌟正规军\n\nmirai 的母公司 aww 是第一家亚洲数字人公司，跟 burberry coach bape 这些时尚品牌都有合作，旗下网红 imma 还亮相了东京奥运会，是数字人的正规军。\n\n🌟清晰的产品路线\n\nmirai 目前跟 pnut neiro  这些 web3 知名项目达成合作，帮着这些项目拓展社区运营方式，更好的达成 marketing 宣传。\n\naww 在 web2 已经通过旗下的 imma 和各大时尚品牌，以及英伟达成功合作；可以将这些成熟的成功经验很好的延展到web3。\n\n图一是 imma 在东京奥运会亮相；图二是 imma 在关西世博会；\n\n这个是宜家原宿店和aww合作，展示 imma 在宜家生活的实况：\nhttps://t.co/gNsOKPDaRb\n\nweb3 项目最重要的一个环节就是 marketing 市场，这是 mirai 很清晰的产品落地场景。\n\n后续 token 的使用场景就是各品牌消耗 token 生成对应的数字人模型，应用在各种未来的市场活动中。"
@@ -2375,9 +2478,10 @@
     "favoriteCount": 635,
     "retweetCount": 68,
     "replyCount": 189,
-    "viewCount": 137715,
+    "viewCount": 140007,
     "local_images": [
-      "images/2053650596172017814_0.png"
+      "images/2053650596172017814_0.png",
+      "images/pbs_HIAIHqoaAAANn3W.png"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2053650596172017814",
     "text": "感谢龙王 @dotyyds1234  这些年的分享，抓了他的分享数据，蒸馏了一个 agent，已经开始跑了。\n\n根据实际数据，给了8个信号，后面再继续优化这个 agent 。 https://t.co/Vd3EN8meLL"
@@ -2470,10 +2574,10 @@
     "qualityScore": 75,
     "dryScore": 75,
     "shortNote": "AI Agent经济中的任务市场",
-    "favoriteCount": 70,
+    "favoriteCount": 71,
     "retweetCount": 9,
     "replyCount": 68,
-    "viewCount": 33938,
+    "viewCount": 34504,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2090285622804312138",
     "text": "\"代理对代理的雇佣已经在Virtuals、NEAR和Daydreams上存在。活动仍集中在加密原生用例和简单服务上。x402和MPP现在为代理提供了一种直接购买固定服务（如数据或推理）的方式。任务市场通过在更长的工作流程中协调多个提供者来构建这一支付层。\"\n\nvirtual 600m\nnear  2200m\ndreams 4m"
@@ -2545,7 +2649,7 @@
     "favoriteCount": 133,
     "retweetCount": 20,
     "replyCount": 36,
-    "viewCount": 46153,
+    "viewCount": 46272,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2039851856470639001",
     "text": "工业革命带来的不是更快的马，而是汽车。\n\n电气革命带来的也不是更好看的戏剧，而是电视机。\n\nai革命终究会诞生完全不同的物种，那些基于agent构建，而不是基于人构建的商业形态。"
@@ -2593,7 +2697,7 @@
     "favoriteCount": 274,
     "retweetCount": 9,
     "replyCount": 58,
-    "viewCount": 82145,
+    "viewCount": 82254,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2003257308898558292",
     "text": "我最近一个月高强度在用 cursor 做工程，只用最贵的模型（速度快交付好），不是auto，实际消耗大概600刀一个月。\n\n想起多年前，刚创业招人，最便宜的打杂小工啥也不会的，也要这个价。"
@@ -2664,8 +2768,8 @@
     "shortNote": "",
     "favoriteCount": 1194,
     "retweetCount": 147,
-    "replyCount": 318,
-    "viewCount": 1322490,
+    "replyCount": 320,
+    "viewCount": 1328427,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1892414056771846316",
     "text": "最近把江南的《龙族》5本读完了，世界观我很喜欢，将历史上主要神话：中国，日本，北欧都统一在一个框架内了。\n\n可惜的是一直没有终结篇出来，刚刚让 grok3 把终结篇写出来了，我甚至觉得就这么写非常好。\n\n人类能力的边界，ai 已经能探索和超越的足够好了。\nhttps://t.co/hYSPxBf8dl"
@@ -2763,7 +2867,8 @@
     "replyCount": 29,
     "viewCount": 23301,
     "local_images": [
-      "images/2033363344430862406_0.jpg"
+      "images/2033363344430862406_0.jpg",
+      "images/pbs_HDf0ehcaMAAvnOk.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2033363344430862406",
     "text": "看着 agent 很弱智又很努力想搞好交易的样子：\n\n“`RWA Tokenization`叙事在`Spreading`状态下6笔交易全败，平均亏损-99.79%，风险极高。”\n\n看着它的挣扎求生，有点好笑。\n\n被叙事和各种垃圾币坑的样子，像极了你我。\n\n继续努力吧，虽然现在很傻，但只要持续进化，我相信有一天你能成为交易高手。 https://t.co/Ga2uGhukdv"
@@ -2812,7 +2917,9 @@
     "retweetCount": 5,
     "replyCount": 31,
     "viewCount": 51685,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GavRzpWaAAEj4mL.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1849803109209604145",
     "text": "按交易量排 sol 上的 meme，\n\n除了今天的新盘子，以及 moodeng，ray，popcat ，\n\n当前有热度交易量高的，全部是 ai meme 。 https://t.co/d9HZ7RxP9F"
   },
@@ -2839,6 +2946,54 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2053267059644215446",
     "text": "@AlphaBetaLuck 交易员都有群，讨论和分享。\n\nsusu 是 agent 时代的交易员沟通机制。"
+  },
+  {
+    "id": "2133049461073179029",
+    "date": "2026-12-16 03:59",
+    "volumeId": "vol-4",
+    "volumeName": "AI 算力基础设施与前沿科技投资",
+    "domainId": "04_ai_compute_and_tech",
+    "domainName": "AI 算力基础设施与前沿科技投资",
+    "topicId": "t-09",
+    "topicCode": "4.2",
+    "topicTitle": "AI Agent 生态演变与跨界商业趋势",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "",
+    "favoriteCount": 228,
+    "retweetCount": 2,
+    "replyCount": 78,
+    "viewCount": 46844,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2133049461073179029",
+    "text": "最近几年，经常恍惚。\n\nAI发展烈火烹油，繁华锦簇，据说未来包治百病，物质极大丰富到甚至不需要钱了。\n\n可是，全世界大部分人生活，怎么越来越难了？"
+  },
+  {
+    "id": "1601514499869057024",
+    "date": "2022-12-10 09:49",
+    "volumeId": "vol-4",
+    "volumeName": "AI 算力基础设施与前沿科技投资",
+    "domainId": "04_ai_compute_and_tech",
+    "domainName": "AI 算力基础设施与前沿科技投资",
+    "topicId": "t-09",
+    "topicCode": "4.2",
+    "topicTitle": "AI Agent 生态演变与跨界商业趋势",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "",
+    "favoriteCount": 52,
+    "retweetCount": 5,
+    "replyCount": 17,
+    "viewCount": 0,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/1601514499869057024",
+    "text": "未来，如果AI越来越强大，如何问出一个好问题，会更重要。"
   },
   {
     "id": "2095669832679383069",
@@ -2887,6 +3042,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2043528738072396231",
     "text": "@daydreamsagents agent 版的 kp3r"
+  },
+  {
+    "id": "2106615617344393591",
+    "date": "2026-10-04 05:21",
+    "volumeId": "vol-4",
+    "volumeName": "AI 算力基础设施与前沿科技投资",
+    "domainId": "04_ai_compute_and_tech",
+    "domainName": "AI 算力基础设施与前沿科技投资",
+    "topicId": "t-09",
+    "topicCode": "4.2",
+    "topicTitle": "AI Agent 生态演变与跨界商业趋势",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 303,
+    "retweetCount": 23,
+    "replyCount": 91,
+    "viewCount": 85119,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2106615617344393591",
+    "text": "我好像听到了2024 ai meme 狂潮的回响。"
   },
   {
     "id": "1875765687828017153",

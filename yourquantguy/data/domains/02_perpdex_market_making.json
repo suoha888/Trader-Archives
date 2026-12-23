@@ -18,7 +18,7 @@
     "favoriteCount": 109,
     "retweetCount": 9,
     "replyCount": 25,
-    "viewCount": 20037,
+    "viewCount": 20142,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1994738913148010645",
     "text": "也许很多人错过了，但 Perp DEX 可能比 美国梦 更 “美国梦”\n\n过去半年我一直在深度参与 perp dex，主要是  @Lighter_xyz 和 @edgeX_exchange\n\n目前我在 Lighter 上的交易量超过了 $30亿，edgeX 参与得晚了一点，但交易量也接近了 $10亿。\n\n虽然我不玩合约，但这是我目前为止在 Crypto 各个赛道里体验最好的一次，不管是从项目方的沟通、产品本身、以及最重要 - 赚钱的机会。\n\n之所以把 Perp DEX 和 “美国梦” 类比，是因为这条赛道：\n1. 只要努力就能有结果 （向上流动的机会）\n2. 有各种不同可参与的选择 （自由选择的人生）\n3. 有足够的确定性 （安稳与富足的生活）\n\n首先要先明确一点：\n这条赛道是偏向散户的，而不是大户，edgeX 和 Lighter 都是这样。\n\n如果把这个赛道分成两部分：套利 和 撸分，\n从套利来说，同样的策略，资金量越小，资金效率越高，收益越高。\n从撸分来说，大户的降权非常厉害，Lighter 1000万的交易量拿到的分可能只是100万交易量拿到的分数的2倍。\n\n再说回“美国梦”\nLighter 的出现很大程度上降低了套利的门槛。以前一些以交易手续费为门槛的策略，现在因为Lighter的零手续费，全都完全开放给了大众。就像我之前分享时说的，只要你是一个合格的程序员，在目前这个阶段实现年化20%的中性套利策略完全没有问题。\n\n如果你没有技术，一样可以靠努力参与这个赛道：\n我在各个群里都看到过一个人管理几十、甚至上百个 Lighter 的账号，每个账号每周可能只有1分，但全部加在一起，假设每周有80分，按照现在场外 $70/分 的价格，就是价值 $6000，一个月就是 $24000。\n\n当然，纯撸分是有成本的，但 Perp DEX 这个赛道的确定性已经非常高了，尤其是现在有高流动性的OTC积分交易作为参考，只要做好成本的控制，被反撸的概率非常小。\n\n我说这些的目的并不是为了“鼓励”大家去参与，尤其是现在最热门的两个项目都已经接近 TGE 了。\n\n只是看到群里一些之前完全没接触过套利的程序员朋友，看了我的文章后开始参与并给出了正向反馈；还有一些努力多号刷 Lighter，每周拿到几十甚至上百分的朋友，让我有感而发。\n\n最后也想真心地表扬一下 edgeX 和 Lighter，这两个项目都非常不错。虽然目前仍在发展阶段，难免会有一些问题，但团队的态度非常积极，而且可以明显看到他们在不断改进和进步。\n\nPerp DEX 这个赛道有这些新的搅局者不断创新、折腾花样，用户肯定是最终受益的群体之一。"
@@ -44,7 +44,8 @@
     "replyCount": 18,
     "viewCount": 15936,
     "local_images": [
-      "images/tw_2024099309285679492_1.png"
+      "images/tw_2024099309285679492_1.png",
+      "images/pbs_HBcLVT1WkAAm9bk.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2024099309285679492",
     "text": "11月底的时候我发过一条推，说「大多数人已经错过 Perp DEX」，因为当时其实已经进入偏后期了。\n\n之后我只零散发过几次邀请码，分别是：\n- edgeX：开源了edgeX的价差套利脚本\n- grvt：开源了v2版本的脚本，市价单刷量磨损0.007%，也就只有手动自成交的成本能比它更低，以及10%利息的理财\n- ethereal/paradex：都是存钱的理财局，只有少赚，没有反撸\n\n后来脚本里又加了 standx 和 nado，我自己也刷了，但没有再发邀请链接，原因大家应该都懂。\n\n我自己其实还在刷edgeX和Backpack，原因很简单：我的成本低，TGE近在眼前。\n\nedgeX最近几周的成本是 1u/xp，backpack的成本是 0.05/分。\n\n除非你有自己的优势，比如技术、内幕消息、天才交易员又吃又拿，否则后面新出来的这些台子真的没必要撸了。\n\n后面的新台子有没有可能出个大毛？当然有可能，在币圈没有什么是不可能的。而且越是无人问津，反而越有可能出大毛。大毛的典型路径一直都是：前期冷 → 中期有人注意 → 后期被疯狂追逐。\n\n但从撸空投的角度来说，Perp DEX 里的新台子已经逐渐从“高确定性不反撸，高确定性高收益”，变成了“低确定性不反撸，低确定性高收益”。\n\n所以对我个人来说，与其在这个阶段到处撒网赌一个“大毛”，不如把时间继续花在套利上至少赚的是u，不是积分。"
@@ -92,9 +93,10 @@
     "favoriteCount": 169,
     "retweetCount": 14,
     "replyCount": 50,
-    "viewCount": 33326,
+    "viewCount": 33474,
     "local_images": [
-      "images/tw_1988574934398816358_1.png"
+      "images/tw_1988574934398816358_1.png",
+      "images/pbs_G5jT3g-WAAAJDjv.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1988574934398816358",
     "text": "如果你现在还觉得这是一篇没营养的广告，看完下一篇详细的技术分享，你就能理解，为什么这个又吃又拿的策略只能在 @edgeX_exchange 上做，而无法在其他绝大多数的 perp dex 上复刻，包括b、g、p、另一个e。 \n\nedgeX 比起其他的 perp dex 是有实质性的优势的。比如，星期一我在币安上套利的单日交易额达到了 $75M (见截图)，而这与币安的流动性和深度息息相关。\n\n这篇主要是铺垫，下一篇我会详细讲解所有技术细节，几乎是手把手教你如何从零搭建一个完整的价差套利架构：从云服务器的搭建，到核心代码、参数调优，再到网络与资金安全的处理。只要你是一个合格的程序员，你就能做到小资金至少20%的年化，小资金指的是50万u以下。\n\n评论区有人说我是广告狗，把我拉黑了，我只是替你惋惜，断了自己的财路。要是多年前的自己看到这么有营养的广告，能走不少弯路。"
@@ -118,9 +120,10 @@
     "favoriteCount": 102,
     "retweetCount": 4,
     "replyCount": 12,
-    "viewCount": 10670,
+    "viewCount": 10880,
     "local_images": [
-      "images/tw_2074287361723150344_1.jpg"
+      "images/tw_2074287361723150344_1.jpg",
+      "images/pbs_HMlTt7OWoAAsH2n.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2074287361723150344",
     "text": "[ 去年疯狂的 Perp DEX summer | Lighter ]\n\n看到 LIT 涨得这么疯，实在没忍住，找出了去年在Lighter做套利顺便挖空投的 Google Sheets 来怀念一下。\n\n我接触Lighter的时间并不早，从2025年5月才做了第一笔交易，然后开始写代码。\n\n那时候的AI还很笨，Lighter的API文档和屎一样，全靠自己手撸的代码，终于6月才开始实盘跑了起来。\n\n一边跑我一边调试一边增加资金，让我意外的是，收益却一路上升。中间还经历了Lighter对免费账户加了300ms延迟的变化，却一点都没有影响收益。\n\n半年下来平均年化100%左右，$七位数的资金量。这应该是我第一公开分享这整段时间的收益率，这只是中性对冲套利的收益，还没有算上Lighter的空投。\n\n今年上半年虽然有赚钱，但都是吃的去年的老本：\n - BP和edgex的空投\n - spacex的ipo（去年年初$400B的估值投的）\n - Derive 上套利（现在也已经没机会了）\n - 其他的合约价差套利（最近收益很低，15%都没有）\n\n看起来好像赚钱了，应该开心，但想象一下从年化100%的大资金稳定策略一下子跌到年化15%。\n\n有一段时间确实特别焦虑，每天都在调试代码，想策略，甚至助眠都是靠闭上眼睛虚空想策略。\n\n直到中途出去度假了一次，发现其实什么都不做也不会怎么样。于是彻底躺平了，不再去卷策略，又回归到了撸毛/理财，交易所里8%的收益我就满足了。\n\n虽然我自己躺平了，但我还是鼓励有冲劲的年轻人们多花时间研究，多动手尝试，只刷推特是找不到属于你自己的机会的。"
@@ -198,54 +201,6 @@
     "text": "现在tge之前贡献手续费刷量的人还是太多了，grvt的tvl大约80m，过去一周交易量有10b。\n\n如果收入按照5b的taker交易量，手续费万3，再去掉35%反佣，5b*0.03%*0.65 = $975,000\n80m的tvl按照10%的APR，只需要付 80m*10%/365*7 = $153,000 的利息。\n\n$153k 利息支出 / $975k 手续费收入 = 15.7%，也就是交易所其实只拿出了16%的手续费收入来补贴这10%的存款利息。"
   },
   {
-    "id": "1988178533936468077",
-    "date": "2025-11-11 09:34",
-    "volumeId": "vol-2",
-    "volumeName": "Perp DEX 做市与开源脚本",
-    "domainId": "02_perpdex_market_making",
-    "domainName": "Perp DEX 做市与开源脚本",
-    "topicId": "t-04",
-    "topicCode": "2.1",
-    "topicTitle": "edgeX 200K 帕拉梅拉与 Lighter 年度战役",
-    "roleOrder": 2,
-    "roleLabel": "实盘案例",
-    "qualityTier": "S",
-    "qualityScore": 90,
-    "dryScore": 90,
-    "shortNote": "edgeX 2个月赚20万刀复盘(上)",
-    "favoriteCount": 563,
-    "retweetCount": 69,
-    "replyCount": 77,
-    "viewCount": 217918,
-    "local_images": [],
-    "tweetUrl": "https://x.com/yourQuantGuy/status/1988178533936468077",
-    "text": "【深度长文】《2个月，我在 edgeX 撸了一辆帕拉梅拉(上) | How I Made $200k with edgeX in 60 Days (Part I)》\nScroll down for the English version. 毫不避讳地说，是的，这是一篇“嘴撸”，但这也是我到目前为止分享过的最硬、技术细节最多的一篇 干货，文中所有的叙述以及技术分享都是 100% 的真实。这篇分享分为“上”和“下”两部分，今天这一部分主要介绍大致的背景，以及 @edgeX_exchange 在各方面所提供的优势；第二篇则会详细分享技术层面的细节。 一。开始 在聊 edgeX 之前，我想先简单聊聊“程序化交易”这件事。 我的启蒙来自一篇 Medium 上的水文。大约十年前，我在纽约早…"
-  },
-  {
-    "id": "1989511712186278020",
-    "date": "2025-11-15 01:52",
-    "volumeId": "vol-2",
-    "volumeName": "Perp DEX 做市与开源脚本",
-    "domainId": "02_perpdex_market_making",
-    "domainName": "Perp DEX 做市与开源脚本",
-    "topicId": "t-04",
-    "topicCode": "2.1",
-    "topicTitle": "edgeX 200K 帕拉梅拉与 Lighter 年度战役",
-    "roleOrder": 2,
-    "roleLabel": "实盘案例",
-    "qualityTier": "S",
-    "qualityScore": 90,
-    "dryScore": 90,
-    "shortNote": "edgeX 2个月赚20万刀复盘(下)",
-    "favoriteCount": 308,
-    "retweetCount": 42,
-    "replyCount": 58,
-    "viewCount": 40330,
-    "local_images": [],
-    "tweetUrl": "https://x.com/yourQuantGuy/status/1989511712186278020",
-    "text": "【深度长文】《2个月，我在 edgeX 撸了一辆帕拉梅拉(下) | How I Made $200k with edgeX in 60 Days (Part II)》\nScroll down for the English version. 在上一篇，我已经提到，我的大部分利润来自于在 @edgeX_exchange 跨所价差套利。在这里我想再次强调：跨所价差套利不是交易所的 bug，而是只有在交易所做得足够好的情况下才会出现的 feature。只有当一个交易所具备： 足够的流动性 足够的订单簿深度 稳定快速的撮合系统 套利的机会才真正“可被捕捉”。 大家常说币安是宇宙第一所，但事实也是——即使我在多个中心化交易所都有负手续费的做市商账户，币安仍然是我套利交易量最高的交易所。所以…"
-  },
-  {
     "id": "2006008217013227675",
     "date": "2025-12-30 14:23",
     "volumeId": "vol-2",
@@ -264,9 +219,10 @@
     "favoriteCount": 250,
     "retweetCount": 14,
     "replyCount": 59,
-    "viewCount": 32732,
+    "viewCount": 33021,
     "local_images": [
-      "images/tw_2006008217013227675_1.png"
+      "images/tw_2006008217013227675_1.png",
+      "images/pbs_G9a7we1W4AMyERz.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2006008217013227675",
     "text": "[ 2025 总结(一) Perp DEX ]\n\nLighter 是我今年在币圈里收益最高的一个项目，包括10万个 LIT 的空投 (5000分)，以及高于空投价值的套利收益。\n趁着今天 Lighter 发币，我也开始写我的 2025 总结系列，从不同的角度对2025进行总结、复盘、分享。第一部分必须是 Perp DEX 了。\n\n1. Lighter\n前几个月 Lighter 积分的场外价格在100u/分的时候，还以为最终空投的收益会惊喜地超过套利的收益，但目前来看还是套利的收益比空投价值更高。\n\n6个月，$30亿交易量，25万笔交易。就像我之前说过的一样，今年大热的 Perp DEX 是给所有程序员的一个福利，只要愿意花时间，就能有结果。\n\n对我来说，整个参与Lighter的过程没有什么遗憾的。我是6月才开始接触 Lighter，然后逐渐开始建立以 Lighter 为中心的套利系统，以盈利为目的，顺便拿积分。这也是为什么有很多人可能会惊讶，觉得我拿到的分应该远不止 5000 分。\n\n我自己也反思过，如果早期把策略调整得更偏向积分，那就能多拿不少分，包括如果我能分更多号，拿分的效率更是能指数上升。但后来想想，这些都是马后炮的说法，我没有牺牲收益来换取积分这件事，是由我的风险偏好决定的。最近两周关于 Lighter 女巫的闹剧也更加让我觉得没什么遗憾的。\n\n空投的 10 万个 LIT 一个都还没卖。长期看好 Lighter，接下来也会继续围绕 Lighter 来改进我的整个系统。\n\n2. edgeX\nLighter 和 edgeX 是过去几个月里流量最高的 Perp DEX。应该有很多人都和我一样，不管对项目本身看不看好，但对他们的空投预期是很高的。\n\n不幸的是edgeX的空投延期到26年3月了，\n\n幸运的是因为我的风险偏好，在刷 edgeX 时也选择了套利收益为重心，顺便拿积分，还卖了3000分的积分套现（具体数字和细节可以看我之前发过的长文）。\n\n目前手上还有3000分，一个NFT，以及30万个MARU（已经卖了50万个）。\n\n虽然大家都很不满，但我就不fud自己的bag了，希望三个月后大家都能有好结果。\n\n3. 其他一众 Perp DEX\n目前还在拿积分的还有：\n - Backpack，目前还没有做到无损刷，成本大约 0.05u/分，每周刷2000万左右来维持在VIP3，因为VIP4就没有反佣了。\n - Extended，负成本刷分，大约是万0.2的收益，但量不大，因为我的策略需要下小单，所以要开多号。但我懒得搞多号，所以就只开了一个号，把参数调整到了在无损的基础上刷最多的量。\n\n其他几个都是存款+开仓位拿利息和积分，包括grvt, ethereal, paradex。\n\n4. 展望 2026\n几乎所有的 Perp DEX 都计划在2026的Q1或Q2发币，但说实话我并不看好发币后的价格表现。\n\n一方面是从市场的角度来看，其实这次 Lighter 的发币后的价格不如预期(现在的价格是50-60u/分，而一个多月前的 OTC 有 100u/分)，又有 edgeX 临时推迟3个月发币。另一方面是从产品本身来看，同质化严重，没有独特的吸引力。\n\n因此，虽然我会继续参与各个项目，使劲拿分，但会更重视真实收益，比如像 grvt 和 ethereal 这样的，存款、开仓就能拿真实利息收益的同时还能拿积分的策略。\n\n当然，这更多的只是我自己的风险偏好下做出的判断，如果明年开启狂暴牛市，说什么都是多余的。\n\nBackpack 是唯一的一个例外，毕竟他是 CEX，有非常不一样的叙事。虽然目前我是在以 0.05u/分的成本刷分，但接下来一段时间其中的一个目标就是改进Backpack的脚本，实现无损。\n\n👉 配图是 Github 的活动记录，整个八月我只有4天没有往 Github 上传代码，而且很可能是我写了代码但保存在了本地而已。所以再说一次，每个努力的码农都能在 Perp DEX 拿到好结果，如果你错过 Perp DEX，还会有下个机会的，但记得要努力。"
@@ -290,10 +246,12 @@
     "favoriteCount": 158,
     "retweetCount": 30,
     "replyCount": 20,
-    "viewCount": 53015,
+    "viewCount": 53332,
     "local_images": [
       "images/tw_1938588008736862435_1.jpg",
-      "images/tw_1938588008736862435_2.jpg"
+      "images/tw_1938588008736862435_2.jpg",
+      "images/pbs_Guc7BalWUAAP1g8.jpg",
+      "images/pbs_Guc7hS7WgAA0b4A.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1938588008736862435",
     "text": "最近还是不务正业地在捣鼓 Lighter 上的套利，来分享一下进展和实测收益数据。\n\n代码已经稳定运行了快一星期了，但套利交易的策略一直在调整，主要在找一个下单量和每单盈利率的一个平衡点，另外还增加一些方便的功能。\n\n策略很简单 - 利用交易所之间的差价，在一边开多，一边开空，等价格收敛后再关仓。在一般情况下，因为手续费的原因，这个套利散户很难做，尤其是像ETH和BTC这种流动性好，滑点低的。之所以能在Lighter上做，是因为 Lighter 没有手续费，且Binance上的USDC合约的maker也不收手续费。在两边都不需要手续费的情况下，套利空间就一下子变大，让我这种非专业选手也能参与一下。\n\n这周的进展：\n1. 增加了可视化的 dashboard 来方便追踪。（图1）\n2. 写了一个 telegram bot 可以收到每一笔交易的推送，同时也支持发命令来终止交易程序，方便出门时处理突发状况。（图2）\n3. 把交易策略的参数从固定参数改成了根据市场情况变化的动态参数，有利于抓住每一个可套利的机会。\n4. 抓了近一周的 order book 的数据，周末可以研究一下其他币种的套利可能性。\n\n目前的一些数据：\n1. 收益：从第一张图里可以看出，运行了10小时，APR约22% ，计算 APR 时已经把两边交易所的保证金（共13万）都算了进去，所以是真实APR。\n2. 交易量：我目前在跑 ETH 和 BTC，两边加起来一天大约150万的交易量，一周大约1000万，但目前还没有完整地跑过一周，这个数字只是估算。\n3. Lighter 积分：因为还没有完整地跑过一周，所以暂时也没有具参考意义的数据，据说taker的积分会比maker少，尤其是像我这样频繁开关仓的。\n\n等下周二Lighter分发积分后我会第一时间分享，也希望正在参与 Lighter 的朋友可以分享一下大概的交易习惯，交易量，以及拿到的积分，大家可以一起试着归纳总结一下。\n\n下一步：\n目前策略和代码都调整地差不多了，等稳定运行几天后就就开始加大杠杆，正式开跑。我目前的杠杆只开到了1.5x，所以加大杠杆后利润空间还很大。"
@@ -314,12 +272,13 @@
     "qualityScore": 85,
     "dryScore": 85,
     "shortNote": "Lighter积分与做市策略",
-    "favoriteCount": 107,
+    "favoriteCount": 114,
     "retweetCount": 1,
     "replyCount": 17,
-    "viewCount": 60632,
+    "viewCount": 62588,
     "local_images": [
-      "images/tw_2088164943342280885_1.jpg"
+      "images/tw_2088164943342280885_1.jpg",
+      "images/pbs_HPqkNP0W8AA38u7.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2088164943342280885",
     "text": "[ Robinhood 链上 Lighter 2500万u 的 LIT 激励 ]\n\n@Lighter_xyz 终于又开积分了，但算不上是S3，因为主网没有积分，只有Robinhood链上的Lighter才有积分。\n\nRobinhood链上的Lighter和主网是完全独立的，流动性极差，点差极高，所以逼得我只能去做市了，为你们提供流动性。\n\n这次的积分分为两部分：\n - 实时显示的积分。只要有交易活动，用户就可以实时看到自己的积分在增加。\n - 每周五一次的额外积分。和以前一样，每周五再给每个用户空投一次积分。\n\n另外，在Robinhood钱包app里进行的交易有双倍积分，只不过就是得手动交易了，所以我还是选择了用API进行做市。\n\n说实话，参与其他一些perp dex还不如参与Lighter的这次积分，至少1100万的LIT是实打实的，积分活动也不至于像其他项目一样一直拖TGE。2500万u，按照10%的空投算，就相当于又一个$250M项目的空投了，不比刷一些野鸡交易所的积分来的可靠吗？\n\n直达链接：\nrobinhoodchain.lighter.xyz/?referral=QUANT"
@@ -343,9 +302,10 @@
     "favoriteCount": 106,
     "retweetCount": 8,
     "replyCount": 28,
-    "viewCount": 34148,
+    "viewCount": 34250,
     "local_images": [
-      "images/tw_1966139568647737646_1.jpg"
+      "images/tw_1966139568647737646_1.jpg",
+      "images/pbs_G0kdfk3W4AA8X34.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1966139568647737646",
     "text": "在edgeX上刷了13天，2万u本金，4600万交易量，1000u浮亏，拿了550分，按场外的12u/分算，价值6600u。今天也终于刷到了VIP3，手续费低了不少。趁着市场涨了一些，我也把策略的参数改得更保守了，目标是降低风险，保持4500万/月的交易量来维持VIP3的费率。先试两周，再根据实际交易量调整参数。\n\n接下来的计划是尽可能每周写一个Perp dex的脚本，然后每个dex都放 1万u 用脚本跑着。\n\n一是因为我相信整体的收益肯定还是很不错的。倒不是认为Perp dex能再有像hype一样的大毛，说实话除了其中一两个perp dex让我觉得很有特色，大多数的dex我都不能理解他的go-to-market，但这不妨碍拿到高收益。在项目前期参与，控制交易成本，只要能发币，收益都不会低。\n\n二是因为很多朋友有脚本的需求，我所有这方面的脚本也都会开源，很乐意能够给大家带来一点点的帮助。"
@@ -369,7 +329,7 @@
     "favoriteCount": 79,
     "retweetCount": 6,
     "replyCount": 20,
-    "viewCount": 51560,
+    "viewCount": 51921,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2026261275529937282",
     "text": "[ Perp DEX 总结]\n\n2026一开年就增加难度，\n稳定币理财找个 8% 都难，\n去年那些随随便便就 30% 年化的 perp dex 理财也没了，\n积分的估值也在不断地跌，\n市场流动性差，套利系统的收益也只能勉强在15%左右，\n就连美股我也没啥想法了，目前只有大概25%的仓位。\n\n至少今年上半年大概率就吃吃去年的老本了，\n等TGE，等 spaceX ipo，等美股回调，等大盘回暖。\n\n总结一下我目前各个perp dex的bag和预期的估值：\n\n1. edgeX \n原来的积分大概3000分不到（不包括已经在场外卖了的3000分），XP又刷了不少。我的预期大概是1B FDV，30u/分，3u/XP。\n也是唯一一个确定在Q1发币的项目了。\n\n2. Backpack\nS4才开始参与，结果刚好碰上了积分成本几乎最低的一个赛季，单赛季拿了中等六位数的分数。现在盘前是500M FDV，0.3u/分，我的预期是0.25u/分。\n\n3. grvt\n大号积分是排行榜上的前 20，我的预期大约是250M FDV，8u/分。\n\n4. Paradex\n没撸很多，分数都卖得差不多了，剩下一点就随意了，现在场外0.13u/分，开盘估计也差不多这个价格。\n\n5. Extended\n也是没撸多少分，随意了。现在场外的最高买价是1.1u/分。\n\n6. Ethereal\n从开放交易的第一天就开始存钱了，平均下来20%左右的年化还是赚了不少的。现在拿了8位数的积分，还有7位数的 Ethena Exchange Point。\n按照投入的资金成本和时间成本来算，Ethereal 可能是我过去六个月里参与的最“大”的毛了。\n\n7. Variational\n上周末刚开始做，已经能做到无损了，应该是我接下来这段时间重点做的项目。\n\n8. Lighter\n我个人认为 Lighter 的新赛季大概率会追溯 TGE 后的所有交易活动。目前我几乎所有的套利和对冲都是用Lighter，10位数的交易量，所以 Lighter 很有可能会是一个大惊喜。\n\n现在这行情，上面的这些交易所都很有可能会延迟发币，可能像 edgeX 那样增加流动，直接再开一个赛季，也有可能像 Backpack 那样拿女巫的分数出来再延期一段时间。\n但至少这两个交易所都已经用了一次“延期发币卡”了，这次请务必准时发币🙂\n\n最后必须要再夸一下 Lighter，准时发币，散户赚到了钱，大户赚到了钱，工作室也赚到了钱，真的很良心了。\n\n谁能想到，去年大火的一个赛道，目前只 TGE 了 Lighter 一个项目，就已经给人一种凉凉反撸的感觉。"
@@ -393,7 +353,7 @@
     "favoriteCount": 51,
     "retweetCount": 1,
     "replyCount": 17,
-    "viewCount": 15970,
+    "viewCount": 16147,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2029874603611328948",
     "text": "[ Perp DEX 两周后再总结，没想到还能更差 ]\n\n[Variational]\n先重点说一下 Variational，我太惨了。\n上周刚测试完各种策略，放了10万u，$21M 交易量，盈利30u，再加上亏损退款和点差退款收入277u，一共300u。几个策略的综合年化16%，再加上送的积分，非常舒服了。\n\n策略就是零损刷交易量拿分，然后靠亏损退款赚现金。\n\n本来想这周开始从策略里调几个收益高的开始稳定跑起来，但是没想到这周项目方就改成一个号一周只能亏损退款一次了。好了，这下得全部策略都推倒重来，重新测试了。\n\n[Backpack]\n(我知道Backpack是CEX，别再来教育我了🤣)\n现在我唯一还在亏损刷的就只有 Backpack 了，反正也只有最后一周了。\n\n虽然是亏损，但目前的成本是 $0.05/分，反撸是不可能的。原来发币的预期是 $0.3/分，现在开盘有个 $0.15 我就满足了。\n\n[其余的Perp Dex]\nedgeX 停了；\ngrvt只存款不开仓，拿11%的利息，连仓位的OI分都不要了；\nParadex 结束了，多亏了tge前 $0.2/分 卖了不少；\nExtended 本来想重新开始做一下套利，但是套利必须得多号小单，看看Polymarket上的FDV概率，还是不折腾了；\nEthereal 的仓位还开着，拿10%的利息，主要是懒得平仓折腾，就放着吧；\nLighter 的S3看项目方的回复，感觉是遥遥无期，我预计就算追溯也不会给太多，反正是套利，如果有分就当是送的吧；"
@@ -441,7 +401,7 @@
     "favoriteCount": 49,
     "retweetCount": 9,
     "replyCount": 12,
-    "viewCount": 11075,
+    "viewCount": 11194,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1993319174827917472",
     "text": "[Perp DEX 赛道撸空投解析]\n\n主要介绍 TGE 时间预期、积分发放情况、拿分方式。\n\n按发币时间预期排序\n\n1. @edgeX_exchange \n\nTGE 预期：\n12月2日 是这一季积分的最后一周，Polymarket 上 12 月发币的概率是 64%。目前每周分发30万分，预计积分总量为730万分。\n\neLP 金库：\n有积分，但很少，10万u 每周只有2分，过去一个月年化12%\n\n获取积分：\n交易是主要的积分来源，可以分为持仓和交易量。\n - 持仓：如果不想交易，可以做资金费率套利，在有收益的情况下顺便拿一些分，但整体而言拿分效率不高。edgeX的 BTC 和 ETH 的费率非常稳定的在 11% 左右，binance平均在6%左右，在3倍杠杆的情况下，年化在7.5%左右。推特上看到有人说持仓1万u的 BTC 每周可以拿1.4分，但我没有实测过。\n\n - 交易量：目前20万-30万交易量/分，用我的脚本和lighter对刷，获取积分的成本在20-35u/分左右。\n\n只剩下最后一周了，大家量力而行。"
@@ -467,7 +427,8 @@
     "replyCount": 8,
     "viewCount": 8131,
     "local_images": [
-      "images/tw_2008865179610530191_1.jpg"
+      "images/tw_2008865179610530191_1.jpg",
+      "images/pbs_G-Dlf3hX0AA6Q9u.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2008865179610530191",
     "text": "[ edgeX pre-TGE 积分赛季]\n\nedgeX 开始了一个 Pre-TGE 积分赛季，与上一赛季的积分独立，新的积分名称为 XP。\n\n根据上个积分赛季结束后的数据，已经为所有活跃用户追溯并分发了70万 XP。\n\nXP 获取方式：\n - 交易赚 XP（现货权重 3×）\n - Perp 交易亏损也有 XP（10% 权重）\n - Vault / TVL 贡献\n - 在现货账户连续持有 ETH 24h+：每 $5,000 ≈ 1 XP + 20 MARU，不足部分自动累计，每日快照 & 分发\n - 手机app新人任务\n\nXP 叠加加成：\n - 手机端交易：1.2× XP\n - 持有 MARU：\n    ≥50k：1.05×\n    ≥200k：1.10×\n    ≥500k：1.15×\n - Messenger 身份：最高 1.10×\n\n除了 XP 以外，还有 MARU 的奖励。\n每周交易量 ≥ 50,000U，周三 XP 结算后，去 MARU 页面 100% 中奖抽取。注意！不抽 = 过期清零。\n\n👉 关于 TGE 和代币分配，edgeX 放出了更多的信息：\n官方确认最晚 TGE 的日期是3月31日，很可能提前，但不会更晚。\n\n根据 TGE 的时间，分配给 Pre-TGE Season 的代币会有不同的占比：\n如果在 2月3日前 TGE：2% 代币分配给Pre-TGE Season\n如果在 3月3日前 TGE：3.5% 代币分配给Pre-TGE Season\n如果在 3月31日前 TGE：5% 代币分配给Pre-TGE Season\n\n另外，为了更大地保障前期用户的权益，在TGE的24小时内，Pre-TGE Season 前的积分用户会先收到代币。Pre-TGE Season的XP对应的代币会在TGE 24小时后分发。"
@@ -497,6 +458,30 @@
     "text": "同意你说的交易品类、安全性、以及手机app的观点，确实在lighter上几乎没法交易小币种，没法和币安比。\n\n我只在lighter和binance交易了大约$3B的btc和eth，所以又被茧房了。\n\n关于零手续费和包含滑点的交易成本，这位量化大佬一直在做分析，不管是 $10k / $100k / $1m的单子，btc和eth在lighter上的交易成本确实要比其他交易所断层的低。但就像你说的，这个交易btc和eth的优势和交易小币种的劣势放在一起，究竟对合约玩家的吸引力怎么样很难说。"
   },
   {
+    "id": "2094458173469933662",
+    "date": "2026-08-31 16:11",
+    "volumeId": "vol-2",
+    "volumeName": "Perp DEX 做市与开源脚本",
+    "domainId": "02_perpdex_market_making",
+    "domainName": "Perp DEX 做市与开源脚本",
+    "topicId": "t-04",
+    "topicCode": "2.1",
+    "topicTitle": "edgeX 200K 帕拉梅拉与 Lighter 年度战役",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "LIT暴涨背后的激励悬念",
+    "favoriteCount": 18,
+    "retweetCount": 2,
+    "replyCount": 4,
+    "viewCount": 23760,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2094458173469933662",
+    "text": "LIT一路涨到了 $3.7\n\n原来1100万个LIT对应的2500万u激励现在已经涨到了4000万u\n\n甚至超越了大多其他 perp dex 的市值\n\n关于这个活动现在主要有三个悬念，或者说是影响积分价值的因素：\n1. 实时积分到底发了多少？\n2. 每周五的积分会一直浮动吗？（上上周发了65000分，上周发了70000分）\n3. 活动持续多久？"
+  },
+  {
     "id": "2006767439116476914",
     "date": "2026-01-01 16:40",
     "volumeId": "vol-2",
@@ -517,7 +502,8 @@
     "replyCount": 0,
     "viewCount": 4527,
     "local_images": [
-      "images/tw_2006767439116476914_1.png"
+      "images/tw_2006767439116476914_1.png",
+      "images/pbs_G9l4NnfW4AAeS-E.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2006767439116476914",
     "text": "感谢 @CS_Don11 提供的信息，Paradex 分2个赛季第一赛季5%，第二赛季15%。\n绝大多数人都只参与了第二赛季，所以已更新表格，只反映 s2 的积分情况。 https://t.co/Bzx1bCqWAl"
@@ -565,12 +551,40 @@
     "favoriteCount": 59,
     "retweetCount": 7,
     "replyCount": 13,
-    "viewCount": 11494,
+    "viewCount": 11562,
     "local_images": [
-      "images/tw_2011372089031152093_1.png"
+      "images/tw_2011372089031152093_1.png",
+      "images/pbs_G-nQi7TWIAAlOGx.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2011372089031152093",
     "text": "[ edgeX PRE-TGE 积分季 | 50u成本, 2700u收益]\n\n这个推文不是为了 CX 大家去无脑刷 edgeX，而是想说，算清楚帐，靠技术领先别人，到处都是确定很高的高收益机会。\n\n我的 edgeX <> Lighter 代码框架都已经开源给你们了，之前花时间去研究的朋友们现在该收获了。\n\n--- PRE-TGE 积分活动基本情况介绍 ---\n之前介绍过， @edgeX_exchange 已经明牌承诺在今年3月31日肯定发币，也就是离发币最远也只有不到2个半月的时间了。\n\nedgeX 也在上周开启了新的一季 TGE 前的积分活动。在上一季积分活动分配 25% 代币不变的情况下，增加额外的 2% - 5% 的代币用于奖励 TGE 前的新一季积分活动。\n\n每周的积分(XP)总量由平台总交易量决定，最高档是 $17.5B 交易量分配 120万 XP。因为 edgeX 每周的交易量远高于17.5B，所以可以理解为每周固定分发 120万 XP。\n\nXP对应的代币奖励份额根据 TGE 时间决定：\n2月3日前 TGE：2% 代币分配\n3月3日前 TGE：3.5% 代币分配\n3月31日前 TGE：5% 代币分配\n\n那么假设未来每周的交易量是 $25B，根据不同TGE时间，每 1XP 对应的 edgeX 代币数量如附图所示：每1XP对应约3.4个代币，如果 edgeX 在 TGE 后的 FDV 是 $1B，1XP 对应的价值就是 $3.4 左右。\n\n--- 我上周的得分 以及 收益 ---\n上周我的交易量是 1500 万，拿到了 810 分，假设发币后是 $1B 的FDV，对应的价值就是约 810分 * 3.4 代币 * $1 = $2700，你也可以根据你对 edgeX 的 FDV 预期调整。\n\n换句话说，如果你认为 edgeX 的 FDV 是 $1B，那么根据上周的数据，交易量磨损的保本线是2700/1500万 = 0.018%，也就是万1.8。\n\n我的磨损是 0.0024%，约350u。另外，交易量超过5万就可以参与MARU的抽奖（我感觉也是根据交易量有基本的参数，而不是完全随机的），我抽到了6000个，对应价值300u，所以实际成本只有50u，但拿到的XP价值2700u，50 倍的收益。"
+  },
+  {
+    "id": "1989322450656514555",
+    "date": "2025-11-14 13:20",
+    "volumeId": "vol-2",
+    "volumeName": "Perp DEX 做市与开源脚本",
+    "domainId": "02_perpdex_market_making",
+    "domainName": "Perp DEX 做市与开源脚本",
+    "topicId": "t-04",
+    "topicCode": "2.1",
+    "topicTitle": "edgeX 200K 帕拉梅拉与 Lighter 年度战役",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "EdgeX套利收益复盘",
+    "favoriteCount": 39,
+    "retweetCount": 2,
+    "replyCount": 11,
+    "viewCount": 22114,
+    "local_images": [
+      "images/pbs_G5t9fdjWAAAG4_C.png",
+      "images/pbs_G5t9-XYXkAE9tTa.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/1989322450656514555",
+    "text": "新鲜出炉的这周的收益\n\n126.5% APR，每周复利，就是 250% APY\n\n当然，套利的收益不能这么算 APY，只是算出来做个参考。\n\nThank you @edgeX_exchange https://t.co/9CRDtWeEWQ"
   },
   {
     "id": "1940131185457603000",
@@ -732,12 +746,13 @@
     "qualityScore": 72,
     "dryScore": 72,
     "shortNote": "Entropy 交易所套利机会",
-    "favoriteCount": 55,
+    "favoriteCount": 56,
     "retweetCount": 3,
     "replyCount": 8,
-    "viewCount": 31200,
+    "viewCount": 32208,
     "local_images": [
-      "images/tw_2090275269059784846_1.png"
+      "images/tw_2090275269059784846_1.png",
+      "images/pbs_HQImDI5WAAAhLuM.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2090275269059784846",
     "text": "[ 新交易所: @entropyIO | 100%反佣 ]  \n\nentropy 是 Hyperliquid 上最新的一个HIP-3的交易所。 \n\n我本来是不看好大多数的HIP-3交易所的，但是 entropy 还是有点不一样的：  \n - entropy 大概率会有空投  \n - Ribbit (也投了Lighter) 领投 $1500万 种子轮  \n - 由 Hyperion 提供了50万个HYPE用于HIP-3  \n - 美国的团队，成员来自Jane Street/Citadel/Polymarket\n - 目前已经在HIP-3上线了ANTH和SNDK  \n\nentropy 会是我接下来多放一些注意力的地方， \n一方面是因为项目背景还不错， \n另一方面是因为hype上的 growth mode 吃单手续费本来就0.01%都不到，entropy还给了100%反佣的邀请码，一下子就有了很多玩法。  \n\n昨天刚上线我就已经捣鼓了一天，因为刚上线，整体的交易量不高，我目前大概占了平台20%的交易量。  \n\n100% 反佣邀请链接（全网最高）：\nentropy.io/?r=yourquantguy \n用网页打开后可能还需要手动填邀请码: yourquantguy\n\n*手续费返佣仅适用于entropy自己的市场(因为其他的市场的手续费是直接给hype的，不是给entropy)，目前有ANTH和SNDK两个市场。"
@@ -785,9 +800,10 @@
     "favoriteCount": 31,
     "retweetCount": 0,
     "replyCount": 6,
-    "viewCount": 5528,
+    "viewCount": 5733,
     "local_images": [
-      "images/tw_2090424827312054480_1.png"
+      "images/tw_2090424827312054480_1.png",
+      "images/pbs_HQKsT4sWAAALB5O.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2090424827312054480",
     "text": "[ 从免费账户到高级账户， @Lighter_xyz  做市玩家的改变 ]\n\n从8月17日到8月19日，Lighter Robinhood的BTC交易量变化不大，都在150M左右，然而订单的结构却发生了很大的变化。\n\n8月17日，62%的maker交易量来自于免费账户，\n8月19日，仅仅24%的maker交易量来自免费账户。\n\nLighter从BTC这个市场的maker订单手续费收入也翻倍，从$5,700上升到了近$13,000。\n\n我的观点可能是来自我身边朋友的信息壁垒，但我认为很大程度上是很多原来用免费账户进行做市的人放弃了，由于Lighter给的积分太少。\n\n以我自己为例，我在8月16日-8月17日，24小时做BTC市交易量为$12m左右，占了约10%，但只拿到了2分，所以就放弃了。\n\n但从项目的角度来看，这个变化是非常有利的，收入直接翻了一倍。\n\n从我自己的角度来说，其实积分对我来说也没有那么重要，只希望lighter能想办法让 Lighter robinhood 的流动性变更好，毕竟我的收益大头还是来自套利。\n\nLighter."
@@ -909,7 +925,8 @@
     "replyCount": 17,
     "viewCount": 14771,
     "local_images": [
-      "images/tw_1993600789705551965_1.jpg"
+      "images/tw_1993600789705551965_1.jpg",
+      "images/pbs_G6qwb0gWIAApL2U.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1993600789705551965",
     "text": "大的真的来了 @edgeX_exchange \n\n今天 edgeX 倒数第二周的积分出来了，7天后，这一积分季就正式结束了，TGE也就在眼前了。\n\n更重要的是 edgeX 悄悄更新了官方文档，放上了代币分配，确认25%空投，更更重要的是，\n\n空投的代币全部无锁仓！\n\n而团队及其他情况下获得的代币都有锁仓。\n\n从去年12月开始 alpha season，到今年6月开始 open season，两季积分季恰好历时一年。\n\n但 edgeX 在 perp dex 这个长周期的赛道其实已经把节奏控制得非常好了，没有拖拉，没有过度承诺，一步一步都踩实了。"
@@ -961,6 +978,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2095145121213804661",
     "text": "@Maomaoyuoxo @variational_io 有没有区别，是不是创新都不重要，就像是说“hyperliquid就是链上永续合约”，它是或不是都不重要。\n\n有市场，有用户，能盈利就可以了"
+  },
+  {
+    "id": "2105091014323298579",
+    "date": "2026-09-30 00:23",
+    "volumeId": "vol-2",
+    "volumeName": "Perp DEX 做市与开源脚本",
+    "domainId": "02_perpdex_market_making",
+    "domainName": "Perp DEX 做市与开源脚本",
+    "topicId": "t-04",
+    "topicCode": "2.1",
+    "topicTitle": "edgeX 200K 帕拉梅拉与 Lighter 年度战役",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 3678,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2105091014323298579",
+    "text": "补充一下，robinhood同时也是lighter的投资人之一"
   },
   {
     "id": "2081878579718066668",
@@ -1029,9 +1070,10 @@
     "favoriteCount": 325,
     "retweetCount": 60,
     "replyCount": 37,
-    "viewCount": 56217,
+    "viewCount": 56470,
     "local_images": [
-      "images/tw_1973549268452389372_1.jpg"
+      "images/tw_1973549268452389372_1.jpg",
+      "images/pbs_G2NxUUaXcAAx64C.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1973549268452389372",
     "text": "[免费开源 perp dex 脚本]\nBackpack | edgeX | Paradex | Aster | grvt | Lighter\n\nBTC 又冲上了最近一个月的高点，这也意味着用我的脚本开多了 BTC 的朋友们都又无损刷了所有的交易量。\n\n目前这个免费开源的脚本已支持6个 perp dex，在这里也放上我的邀请码（全部都是全网最高返佣以及福利）：\n - Backpack(35% 返佣): https://t.co/hPsdi6sDW2 \n - edgeX (直升VIP 1, 10% 返佣, 10% 积分加成): https://t.co/AUEWRSNHcZ\n - Paradex (10% 返佣及潜在福利)：https://t.co/Yr8KdBSptw\n - Aster (30%返佣，1.5x 积分加成)： https://t.co/4GszMkXWVO\n - grvt (官方大使，使用邀请链接获取潜在福利)：https://t.co/L1jPEgtH7O\n - Lighter\n\n脚本链接：https://t.co/4A0l5ABsoC"
@@ -1055,11 +1097,12 @@
     "favoriteCount": 54,
     "retweetCount": 6,
     "replyCount": 11,
-    "viewCount": 12414,
+    "viewCount": 12501,
     "local_images": [
       "images/tw_1985283989754773759_1.jpg",
       "images/tw_1985283989754773759_2.jpg",
-      "images/tw_1985283989754773759_3.jpg"
+      "images/tw_1985283989754773759_3.jpg",
+      "images/pbs_G40jFMHbwAA0Jq1.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1985283989754773759",
     "text": "[Perp DEX 开源脚本 | 社群专属活动]\n\n1⃣先总结一下目前脚本的情况：\n有两种模式：\n1. 经典模式：剥头皮刷交易量，可以做到无损或盈利，但也有可能被套。\n2. 对冲模式：和 Lighter 对冲，基本就是固定 0.01%-0.02% 左右的磨损，用磨损换积分，风险可控。\n（磨损指的是包括手续费和交易磨损的总亏损除以单个交易所的交易量，比如edgex和lighter对冲，两边各交易了100万，交易后两边的账户总余额少了100u，那么磨损就是100u/100万=0.01%。在对冲模式下，lighter能拿到的分很少，所以这么算更合理。）\n\n目前支持的交易所：\n - edgeX (经典模式和对冲模式都支持)\nhttps://t.co/AUEWRSOf2x\n - Backpack (经典模式和对冲模式都支持)\nhttps://t.co/hPsdi6tbLA\n - ApeX (经典模式和对冲模式都支持)\nhttps://t.co/O82NO22Rl7\n - Extended (经典模式和对冲模式都支持)\nhttps://t.co/V0TEgVkKnw\n - Lighter (经典模式和对冲模式都支持)\nhttps://t.co/Vjkq6c4lpe\n - grvt (经典模式和对冲模式都支持)\nhttps://t.co/L1jPEgueXm\n - Aster (仅支持经典模式)\n - Paradex (仅支持经典模式)\nhttps://t.co/Yr8KdBSXj4\n\n2⃣目前正在进行的社群专属活动总结\n1. edgeX (还有一周结束):\n达到一定交易量就可以拿到最高1000u的奖励，只要用我的邀请码的新老用户都可以参加，在edgeX的活动中心已经可以看到具体的要求和奖励，还有一周结束。非常适合配合 edgeX <> Lighter 对冲的脚本，抵扣一些磨损。\n\n2. ApeX (还有一周结束)：\n交易竞赛，只要用我的邀请码的新老用户都可以参加，具体规则见截图，还有一周结束。\n\n即将有更多的社群专属活动上线，关注我，私信我获取加入telegram交流群组的邀请链接。"
@@ -1107,9 +1150,10 @@
     "favoriteCount": 143,
     "retweetCount": 15,
     "replyCount": 21,
-    "viewCount": 20168,
+    "viewCount": 20301,
     "local_images": [
-      "images/tw_1971142704949051546_1.jpg"
+      "images/tw_1971142704949051546_1.jpg",
+      "images/pbs_G1rn1jzWYAEKmZ3.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1971142704949051546",
     "text": "[DEX开源脚本现状更新]\n\n自从两周前开始开源后，目前脚本支持 4 个交易所，在接下来一周内会再增加 2-3 个其他交易所的支持。在这里也放上我的邀请链接，都是全网最高的返佣和福利：\n - edgeX | 永久享受 VIP 1 费率；10% 交易手续费返佣；10% 额外奖励积分:\nhttps://t.co/AUEWRSNHcZ\n\n - Backpack | 35% 交易手续费自动返佣:\nhttps://t.co/hPsdi6sDW2\n\n - Paradex | 10% 交易手续费返佣以及潜在未来福利:\nhttps://t.co/Yr8KdBSptw\n\n - Aster | 30% 交易手续费自动返佣:\nhttps://t.co/4GszMkXWVO\n\n脚本有很多参数可以调整，来适配你自己的风险偏好，但脚本的核心逻辑很简单：\n1. 用maker单挂单开仓\n2. 开仓后马上再挂单关仓，可以选择挂单的价格来决定是磨损\n3. 重复以上两步\n\n这个基础的策略适用于目前支持的四个交易所。因为都是 maker only 的单子，所以相当于是在做市，基本排除了女巫的风险。\n\n[Aster暴力刷量] 另外，应群友的要求，我还单独为Aster增加一个暴力刷量的策略。逻辑也很简单，先挂单，成交后立马市价单平仓。这个策略的损耗在0.025%左右，但因为是用市价单瞬间平仓，有被女巫的风险。\n\n🚨 最后还是风险提示：\n这个策略不是中性策略，本质上是一个以刷量为目的，从单向网格魔改的策略。因为是单向网格，你需要自己选择方向，如果你看多，那么在震荡或向上的市场中你都会有很高的交易量且可以有盈利，但在向下的市场中，仓位会被套住有浮亏。\n\n如果想要更详细的脚本信息或有任何问题，可以私信我加入我的 Telegram 群组。群组永久免费，没有设置公开只是为了防止诈骗和广告。"
@@ -1130,10 +1174,10 @@
     "qualityScore": 85,
     "dryScore": 85,
     "shortNote": "Entropy价差套利框架开源",
-    "favoriteCount": 245,
-    "retweetCount": 33,
+    "favoriteCount": 247,
+    "retweetCount": 36,
     "replyCount": 18,
-    "viewCount": 28289,
+    "viewCount": 30151,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2092743173730628061",
     "text": "entropy 的价差套利代码来了\n\n这是最基础的框架，不要指望跑起来就能盈利。\n\n适合从没接触过价差套利，有心学习和尝试，却又不知道怎么迈出第一步的朋友。\n\n这不是我自己在跑的版本，而是简化后的版本。\n\n可以去优化的几个方向：\n1. 目前只支持entropy和另外一个自选交易所套利，可以改成多个交易所同时大乱斗。\n2. 目前是根据自己设定的价差 开仓/平仓，可以改成动态的。\n3. 滑点的动态管理。\n4. 代码网络环境，降低延迟。\n\n总之你们会遇到很多问题，做很多尝试，且大部分的尝试并不能解决问题，最后也许开始了套利之路，也许一气之下再也不看套利的内容。祝好运。\n\nhttps://t.co/qdB0vz3RtU"
@@ -1157,9 +1201,10 @@
     "favoriteCount": 227,
     "retweetCount": 24,
     "replyCount": 36,
-    "viewCount": 43287,
+    "viewCount": 43590,
     "local_images": [
-      "images/tw_1994075222815682798_1.jpg"
+      "images/tw_1994075222815682798_1.jpg",
+      "images/pbs_G6xeSvpW4AE3BEl.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1994075222815682798",
     "text": "[ 价差套利代码开源 ]\n\n过去十多天都在 Cookie 的 @edgeX_exchange 月榜上排到了榜首，\n\n所以明天我会开源一份最基础版本的 edgeX <> Lighter 价差套利框架，应该是全网第一个？\n\n事实证明分享干货不影响yapping，yapping也不影响分享干货。\n\n这是我自己觉得比较舒服的方式：\n - 读者看到了干货\n - “广告”内容都是真实的，读者甚至可以亲自体验和确认\n - 我也能从中拿到一些奖励\n\n所以 读者、项目方、作者 三赢。\n\n这可能有点半路开香槟了，但还是要感谢大家的支持！"
@@ -1183,9 +1228,10 @@
     "favoriteCount": 70,
     "retweetCount": 9,
     "replyCount": 17,
-    "viewCount": 15138,
+    "viewCount": 15253,
     "local_images": [
-      "images/tw_1978015870489096515_1.png"
+      "images/tw_1978015870489096515_1.png",
+      "images/pbs_G3NScKGWsAAnT7z.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1978015870489096515",
     "text": "[开源脚本更新 | 新增 Extended <> Lighter 对冲模式 | 磨损 0.01%]    \n\nExtended 邀请链接 (10%手续费减免，积分加成):  https://t.co/V0TEgVkcxY\n\n另外，总奖金高达 $7,0000 的社群专属活动也将在不到24小时后结束了（北京时间10月15日早上8点），目前总交易量已解锁第二档奖励，排名前150名的最低奖励为 $175，使用我的邀请链接即可参加。\n\nExtended 和 Lighter 的对冲模式已正式加入脚本。我自己也做了测试，根据每次下单的金额，磨损在 0.008% - 0.015% 之间。每单越小，磨损越小，但交易量刷得也慢，主要是因为 Extended 的流动性和交易量还不大，但也说明交易所还在早期，现在是刷分的最好时机。\n\n测试结果：\n - 耗时：3小时\n - 交易量：$300k\n - 参数：每单 0.01 BTC\n - 手续费磨损：$0，因为Extended挂单零手续费且Lighter吃单零手续费\n - 交易磨损：$36.38 (0.012%)\n\n脚本逻辑：  \n1. 在 Extended 以 post-only 的挂单开仓  \n2. Extended 的挂单成交后马上在 Lighter 以市价单开对冲单  \n3. 在 Extended 以 post-only 的挂单平仓  \n4. Extended的挂单成交后马上在lighter以市价单平仓\n\n示例命令行：python hedge_mode.py --exchange extended --ticker BTC --size 0.01 --iter 200    \n\n如果大家发现有bug或注意到有什么问题，欢迎反馈。谢谢！    \n\n脚本GitHub：https://t.co/4A0l5ABsoC\n\n测试结果： https://t.co/0Cnlll5ufm\n\n私信我加入TG交流群（不发公开链接是为了防骗子和广告）。\n\n脚本以交流为目的，使用脚本交易有风险，请自行评估，为自己的资金负责。"
@@ -1209,9 +1255,10 @@
     "favoriteCount": 176,
     "retweetCount": 23,
     "replyCount": 29,
-    "viewCount": 24087,
+    "viewCount": 24218,
     "local_images": [
-      "images/tw_1974392813010768308_1.jpg"
+      "images/tw_1974392813010768308_1.jpg",
+      "images/pbs_G2ZutafXYAAzZRx.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1974392813010768308",
     "text": "[免费开源脚本已支持 grvt | 搭配全网最高最高积分加成与返佣]\n\n我一直都只是分享脚本，从来都没有刻意推荐过哪个交易所，但我觉得 grvt 真的很适合我们的脚本。\n\n原因：\n1.  grvt 的 marker order 都是 -0.01% 手续费，注意，是负手续费，而我们的脚本刚好都是用 maker order。也就是说，如果你有100万交易量，从手续费就能赚到100u。\n\n2. 现在 grvt 一点都不卷，大家应该都知道，所有现在成熟的交易所，回望早期，都觉得当时的积分好拿得离谱。所以拿分还是要趁早。\n\n用我的邀请码也可以拿到全网最好的福利：\n - 全网最高的 1.3x 积分加成\n - 未来最高手续费返佣 （项目方说返佣系统预计在10月中上线）\n - 即将开始的专属活动与交易竞赛（用我的邀请码注册的用户才能参加）\n\nhttps://t.co/L1jPEgtH7O\n\n对于现在的perp dex的这个风口，我自己的看法是：只要是没有发币的交易所，就没有必要从基本来考虑要不要刷，只需要做好风控，控制好资金量，耐心等待结果。\n\n拿我自己来说，目前脚本支持的所有交易所里，只有aster我没有在刷，因为损耗和收益已经非常清楚了。其他的交易所我都在刷，只是放的资金量不同。\n\n个人意见，仅供参考，非投资建议，为你自己的资金负责。欢迎DM我加入永久免费的 Telegram 交流群。\n\nGitHub地址： https://t.co/4A0l5ABsoC"
@@ -1235,7 +1282,7 @@
     "favoriteCount": 100,
     "retweetCount": 22,
     "replyCount": 19,
-    "viewCount": 62672,
+    "viewCount": 62845,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1967611807725433271",
     "text": "[Backpack | edgeX 脚本]\n\n趁着写 Backpack 的脚本，我把整个代码框架重新写了一下，把 backpack 和 edgeX 的脚本放在了同一个Repo里，以后增加其他的交易所也会更加方便。新的脚本在文末的链接里，以后只会更新这个新的版本，原来的edgex脚本会停止更新。\n\n🚨这次脚本有很大的改变，在用原来脚本的朋友一定要认真阅读🚨\n\n变化：\n1. --exchange： 增加了 --exchange，可以选择 backpack 或 edgex\n\n2. --ticker: 取消了 --contract-id，增加了 --ticker，所有交易所可以直接用ticker，比如BTC, ETH, SOL，脚本会自动找到对应的合约id\n\n3. --take-profit：从绝对的价格改成了百分比。 --take-profit 0.02 代表当价格涨了0.02%时止盈。所以如果你的手续费是0.013%，那么止盈设为 --take-profit 0.026 则刚好覆盖手续费\n\n因为时间有些匆忙，所以我自己只跑了8个小时作为测试，如果有任何问题，请私信我。\n\n最后再再再再再风险提示一下：\n这个策略是有风险的！被套了的话，要么认亏手动平仓，要么像我一样扛单。\n\n本脚本仅供教育和交流目的。加密货币交易涉及重大风险，可能导致重大损失。使用风险自负，切勿用无法承受损失的资金进行交易。\n\nhttps://t.co/4A0l5ABsoC"
@@ -1259,10 +1306,12 @@
     "favoriteCount": 94,
     "retweetCount": 13,
     "replyCount": 20,
-    "viewCount": 15872,
+    "viewCount": 15975,
     "local_images": [
       "images/tw_1976448634456563961_1.jpg",
-      "images/tw_1976448634456563961_2.jpg"
+      "images/tw_1976448634456563961_2.jpg",
+      "images/pbs_G23BjU8XoAAA2cX.jpg",
+      "images/pbs_G23BjU8XkAAh9IV.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1976448634456563961",
     "text": "[开源 Perp DEX脚本更新 | 新增 Backpack <> Lighter 对冲模式]  \n\nBackpack 全网最高自动返佣邀请链接: https://t.co/hPsdi6sDW2 \n\nBackpack 和 Lighter 的对冲模式已正式加入脚本。目前Backpack是第一个支持对冲模式的交易所，后续也会再增加对其他交易所的支持，大家也可以在评论区留言，让我知道你们最希望增加哪一个交易所和Lighter的对冲模式。  \n\n因为时间仓促，没有太多时间测试。我所在的当地时间已经凌晨，所以自己用 0.01 BTC 快速测试了20个循环：\n - 耗时：40分钟\n - 交易量：$48,678 (单所)\n - 交易磨损：-$6.78 (-0.014%)\n - 手续费磨损：大家可以根据自己的手续费计算 (手续费 * $48,678)  \n\n不知道为啥，几个目前最热门的新交易所里，Backpack的交易量也不低 ，但挂单是最难成交的。从上面的数据里也可以看出，20个循环共40单，因为Lighter是秒成交的市价单，所以耗时40分钟全部都是在等待Backpack的40个挂单成交，平均每个挂单需要1分钟才能成交，况且脚本已经为了促进成交而每5秒取消一次订单并重新挂到盘口。  \n\n大家也可以把自己的参数和磨损数据放在评论区交流，尤其是如果你试了BTC以外的交易对，这样对我改进/思考新的脚本也会有帮助。  \n\n脚本逻辑： \n1. 在 Backpack 以 post-only 的挂单开仓 \n2. Backpack的挂单成交后马上在lighter以市价单开对冲单 \n3. 在 Backpack 以 post-only 的挂单平仓 \n4. Backpack的挂单成交后马上在lighter以市价单平仓  \n\n示例命令行： python hedge_mode.py --exchange backpack --ticker BTC --size 0.01 --iter 20  \n\n参数解释： \n - exchange: 交易所，目前仅支持 backpack \n - ticker：交易对，建议选择流动性好的，比如BTC，两个原因：1. 挂单容易成交， 2. lighter市价单磨损小 \n - size：每单的数量，比如 0.01 就是 0.01 个 BTC，一般来说，每单的数量月越小，磨损也越小，因为Lighter的市价单的滑点会变小\n - iter：循环次数，比如 20 就是将交易逻辑中的四个步骤循环20次，在单个所进行40笔交易  \n\n如果大家发现有bug或注意到有什么问题，欢迎反馈。谢谢！  \n\n脚本GitHub：https://t.co/4A0l5ABsoC \n\n私信我加入TG交流群（不发公开链接是为了防骗子和广告）。我先去睡了，醒来回复私信。  \n\n脚本以交流为目的，使用脚本交易有风险，请自行评估，为自己的资金负责。"
@@ -1286,11 +1335,12 @@
     "favoriteCount": 64,
     "retweetCount": 7,
     "replyCount": 19,
-    "viewCount": 11472,
+    "viewCount": 11539,
     "local_images": [
       "images/tw_1983464936258060720_1.jpg",
       "images/tw_1983464936258060720_2.jpg",
-      "images/tw_1983464936258060720_3.jpg"
+      "images/tw_1983464936258060720_3.jpg",
+      "images/pbs_G4arTGZawAAt3ry.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1983464936258060720",
     "text": "[ edgeX 专属活动 | edgeX <> Lighter 对冲模式脚本更新]\n\n这段时间应该是 edgeX 和 Lighter 最后的窗口期了，原因看聊天记录截图（Alan是edgeX项目官方的）。\n\n因为最近在休假，所以没有更新脚本，但今天还是挤时间写了 edgeX 和 Lighter 的对冲模式，不含手续费磨损0.004%-0.006%，所以再加上你的手续费就是最终的磨损，总磨损一般在万一左右（根据市场波动）。\n\n配合明天开始的我的社区专属活动，获得最高1000u奖励（用我的邀请码就能参加），就能将损耗压得更低。\n\n使用我的邀请链接，获得永久 vip 1 的费率，10%返佣，以及 10% 额外奖励积分，并获得参与社区专属活动的资格。\n邀请链接: https://t.co/AUEWRSOf2x\n\n脚本: https://t.co/4A0l5AC0ea\n\n私信我加入 tg 交流群。"
@@ -1340,7 +1390,8 @@
     "replyCount": 5,
     "viewCount": 19272,
     "local_images": [
-      "images/tw_1979774579678781744_1.jpg"
+      "images/tw_1979774579678781744_1.jpg",
+      "images/pbs_G3mSes4XwAA6Vsv.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1979774579678781744",
     "text": "[开源脚本更新 | ApeX 策略支持 | 社群专属交易竞赛]\n\n@OfficialApeXdex 是 Bybit 孵化的去中心化交易所，正在进行交易量挖矿活动。为期12周，每周释放 69,000,000/12 = 5,750,000 积分。\n\n我不仅为大家拿到了全网最高的 30% 返佣 + 5% 手续费减免的福利，还争取到了从 10月20日 至 11月2日 为期两周的专属交易量竞赛，总奖金高达$5500，在交易挖矿的同时享受额外的奖励。\n\n开源脚本也已支持针对 ApeX 的两个策略：\n - 经典策略：挂单开仓，小波动止盈，无止损\n - Lighter 对冲策略：ApeX 挂单开仓，Lighter 对冲\n\nApeX邀请链接： https://t.co/O82NO22Rl7\n（使用邀请链接自动参与社群专属交易竞赛）\n\n脚本链接： https://t.co/4A0l5AC0ea\n\n风险提示：脚本仅供交流学习，如果想要使用脚本，请务必理解脚本逻辑，了解各个参数后再使用，为你自己的资金负责。"
@@ -1388,9 +1439,10 @@
     "favoriteCount": 146,
     "retweetCount": 20,
     "replyCount": 32,
-    "viewCount": 73501,
+    "viewCount": 73666,
     "local_images": [
-      "images/tw_1967889253611835437_1.jpg"
+      "images/tw_1967889253611835437_1.jpg",
+      "images/pbs_G09Vq8oW8AA0_NN.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1967889253611835437",
     "text": "Backpack 的脚本跑了20小时了，没有问题。5000u本金目前刷了170万交易量，从截图里也可以看出，因为刚好是从相对低点开始刷的，我设置的每单止盈比手续费高，所以不仅没有磨损，还有盈利。\n\n如果还没有注册backpack，可以用我的邀请链接，有30%交易手续费反佣（给自己留了5%作为写代码咖啡钱）：\nhttps://t.co/hPsdi6sDW2\n\n另外，有很多朋友问我 Lighter 的脚本，之所以没有把这个策略用到lighter是因为快速开关仓对分数的降权很厉害。我自己有在 lighter 跑量化的策略，主要目的是盈利不是积分，每周的交易额大约一亿u，只能拿200分左右，所以这个刷量的脚本非常不适合lighter。如果想参与lighter，我觉得比较好的办法还是真实交易或者找平台对冲吃合约费率。\n\n下一个脚本是 Paradex，目标是把没发币的交易所都撸一遍。\n\n最后常规的风险提示：这个策略是有风险的！被套了的话，要么认亏手动平仓，要么像我一样扛单。我之所以选择这个策略并选择扛单，是因为： \n1. 这个策略虽然会被套，但能够稳定的有交易量 \n2. 我长期看多，即使被套了，就当做是我现货的仓位放着 \n3. 我有足够的资金来把合约的仓位转换成现货，能够保证不爆仓等着涨回来"
@@ -1414,9 +1466,10 @@
     "favoriteCount": 142,
     "retweetCount": 10,
     "replyCount": 22,
-    "viewCount": 28393,
+    "viewCount": 28470,
     "local_images": [
-      "images/tw_1967519738147303460_1.jpg"
+      "images/tw_1967519738147303460_1.jpg",
+      "images/pbs_G04DSIGXoAAK2xG.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1967519738147303460",
     "text": "Backpack的脚本也写好了，但还需要稍微整理一下代码，今天就会开源。昨晚跑了一晚上作为测试，10000u的本金，设置的是 --quantity 0.4 --take-profit 1.2 --max-orders 40 --wait-time 450\n\n8小时跑了80万交易量，因为碰到下跌，浮亏700u，目前20单被套着，还有20单的开单余量。没关系，只要不平仓，只要涨回来了，就不会亏🥺。因为参数比较保守，虽然现在被套了20单，其实只有大约2.2x的杠杆，所以完全不担心。\n\n如果你还没有Backpack的账号，可以用我的邀请链接，手续费 30% 返佣。我申请到的返佣是35%，所以30%直接返还给了大家，只给自己留了5%作为写代码咖啡钱。\nhttps://t.co/hPsdi6sDW2\n\n再再再再风险提示一下，这个策略是有风险的！被套了的话，要么认亏手动平仓，要么像我一样扛单。我之所以选择这个策略并选择扛单，是因为：\n1. 这个策略虽然会被套，但能够稳定的有交易量\n2. 我长期看好ETH，即使被套了，就当做是我ETH现货的仓位放着\n3. 我有足够的资金来把合约的仓位转换成现货放着，能够保证不爆仓等着涨回来"
@@ -1440,7 +1493,7 @@
     "favoriteCount": 136,
     "retweetCount": 22,
     "replyCount": 19,
-    "viewCount": 89551,
+    "viewCount": 89989,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1963922726810267963",
     "text": "脚本分享 | edgeX 刷分\n\n先放上 edgeX 的邀请码：https://t.co/AUEWRSNHcZ\n使用我的邀请码可以享受以下福利：\n1. 直接升级为 VIP 1 的手续费费率\n2. 享受10%手续费返佣，每24小时自动结算一次，在edgeX网页上直接领取。这是在 VIP 1 的手续费费率的基础上返佣，所以实际手续费是 0.013%*0.9 = 0.0117%\n3. 10%的积分加成\n\n我是在28号开始在 edgeX 上刷分的，用的是和之前分享的币安脚本一样的策略。25000u本金，刷了一周左右，目前3000万交易量，浮亏2000u。因为我是在 ETH $4650 的相对高点开始刷的，有一部分订单被套在了高点，所以说是浮亏。\n\nedgeX的脚本链接放在了文末，但请慎重使用，尤其是对代码不熟悉的朋友。再回顾一下这个策略：\n1. 自己选择方向开多或开空\n2. 脚本会根据你选择的方向、每单金额、止盈线、最大单数来下单\n3. 脚本只挂单，不吃市价单，以此节省手续费\n\n那我自己的设定举例：\npython https://t.co/IEO5EFnInf --quantity 0.8 --take-profit 0.9 --direction buy --max-orders 40 --wait-time 450\n\n开看多的订单单，每单 0.8 ETH，当ETH价格上涨$0.9时止盈（刚好覆盖手续费），最多40单，也就是最大仓位是40*0.8 = 32 ETH。每次下单后，如果成功止盈了，就马上再开一单，如果没有止盈，在等待一定时间后再下单。脚本会根据目前的订单数动态调整等待时间：已下的订单数少，则减少等待时间，订单数多（被套牢的多），则增加等待时间。\n\n我用这个设定，ETH 从 $4650 掉到 $4250，都没有被完全套牢过，也就是说，整个过程脚本一直都没有达到最多的40单。\n\n最后再提醒一次：这不是中性策略，如果币价一直跌，是会爆仓亏损的。用这个策略，赌的就是币价会回到你的开仓点。另外，我这个脚本也写得比较潦草，可能偶尔会有仓位和止盈订单不平衡的情况，有一部分原因是edgex的api每2秒只能下4单。所以我设置了如果不平衡超过2单，则自动退出程序。\n\n请谨慎使用，自己做好研究，如果有问题可以私信我。\n\nGithub链接： https://t.co/tIPAywGg4O"
@@ -1464,9 +1517,10 @@
     "favoriteCount": 134,
     "retweetCount": 7,
     "replyCount": 25,
-    "viewCount": 27868,
+    "viewCount": 28010,
     "local_images": [
-      "images/tw_1975118346422034888_1.jpg"
+      "images/tw_1975118346422034888_1.jpg",
+      "images/pbs_G2kB8aeXUAA0I6o.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1975118346422034888",
     "text": "[Lighter 新策略 | 磨损 0.00085%]\n\n从5月份接触了 Lighter 之后，我就一直在 Lighter 上跑策略，以盈利为目的，顺便拿积分，一直都没有刻意地去刷分。\n\n目前积分有3000分，盈利六位数，但眼看着积分的价值水涨船高，甚至有追上策略本身的盈利的意思。我终于忍不住写了一个以 Lighter 这个交易所自有的特点为出发点的刷量策略，整体的目标的是低磨损，maker单，高频大量。\n\n目前跑了30小时左右，过去24小时用1万u本金跑了$51M的交易量，占 Lighter 上BTC交易额的1%，磨损440u，磨损率 0.00085%，也就是万0.085。从右边的图里也可以看出，磨损是稳定的，而不是大起大落最后靠运气拿到这么低的磨损率。\n\n这个策略的缺点是，1. 标的选的是BTC，因为流动性足，但积分权重低；2. 秒开秒关，导致积分权重低 3. 有35%的taker orders\n\n但我还是期望能通过这个策略用1300u的磨损(对应$150M的交易量)拿到50分以上，因为毕竟量大，且65%的订单都是 maker orders。\n\n最初的目标是在tge之前依靠一直在运行的策略在盈利的同时顺便拿到5000分，但 Aster 这一波带火了 Perp DEX 之后，上周我拿到的积分比以往少了一半，彻底打乱了我的计划。就等着这周出分，看看这个策略能不能弥补一下。"
@@ -1541,7 +1595,9 @@
     "viewCount": 8547,
     "local_images": [
       "images/tw_2001584115200520463_1.jpg",
-      "images/tw_2001584115200520463_2.png"
+      "images/tw_2001584115200520463_2.png",
+      "images/pbs_G8cMxffXEAAWwgN.jpg",
+      "images/pbs_G8cMzbOW8AAtDha.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2001584115200520463",
     "text": "[ grvt 择时对冲脚本已经上线 | 磨损0.0067%]\n\ngrvt <> yourQuantGuy 为期三周的社群专属活动正在进行中，使用我的邀请码注册即可报名参加活动，并享受：\n - 1.3X 积分加成\n - 全网最高反佣\n\n私信我进入 Telegram 社群获取参赛码。\n\n同时我也发布了最新的 grvt 脚本，截图里的数据是运行了12小时，按照 0.039% 的市价单手续费计算。\n\n择时对冲的优点：\n1. 比普通对冲的磨损更小，目前测试12个小时，总磨损在 0.0067%，用35u的亏损，拿了53万的交易量。\n2. 更高的积分效率，因为用的是市价单，而 grvt 市价单的积分权重更高\n\n择时对冲的缺点：\n因为需要等待价差的时机，所以比简单对冲的量要小一些。\n\n运行指令：只需要在原来对冲指令的基础上额外加上 --v2 就行了。\n\n例如截图里的数据是我用下面的指令，grvt和lighter各1万u的本金，最大仓位是4.5倍杠杆，如果你愿意承担更大杠杆的风险，交易量也会越高。\npython hedge_mode.py --exchange grvt --v2 --ticker BTC --size 0.02 --iter 10 --max-position 0.5\n\n--size: 每单开0.02 btc\n--max-position: 最大仓位是0.5 btc\n\n注意这里 --iter 没有实际作用，只是我懒得去掉了。\n\n程序开始运行后需要大约20分钟收集数据，大约半小时后才会开始交易。\n\ngrvt 邀请链接： https://t.co/L1jPEgtH7O\n加入 Telegram 社群请私信我"
@@ -1565,7 +1621,7 @@
     "favoriteCount": 41,
     "retweetCount": 3,
     "replyCount": 13,
-    "viewCount": 9150,
+    "viewCount": 9244,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1965362391195033995",
     "text": "[edgeX 脚本更新]\n\n1. Fork 了edgeX 官方的 Python SDK，并且增加了两个功能：\n - 增加了对 post only 的订单的支持\n - 增加了根据订单号查询订单状态的功能\n\n2. 更新了edgeX的脚本：\n - 使用新的 forked Python SDK，并加入requirements.txt\n - 修复了 Partial Filled 关仓时没有止盈的bug\n - 因为使用了官方的 Python SDK，原来导出在 csv 里的交易记录暂时不支持了\n\n脚本目前只支持 ETH 和 BTC，如果你认为ETH或BTC近期会涨/跌/横盘，我认为这个脚本是无损刷交易量最好的简单策略。比起马丁策略，我认为这个策略风险更小，交易量也更稳定。\n\n如果你还没有使用邀请码，记得加上： https://t.co/AUEWRSNHcZ\n\n使用邀请码有以下福利：\n1. 直接升级为 VIP 1 的手续费费率 \n2. 享受10%手续费返佣，每24小时自动结算一次，在edgeX网页上直接领取。这是在 VIP 1 的手续费费率的基础上返佣，所以实际手续费是 0.013%*0.9 = 0.0117% \n3. 10%的积分加成"
@@ -1612,11 +1668,13 @@
     "shortNote": "Entropy 反佣规则与脚本实测",
     "favoriteCount": 39,
     "retweetCount": 0,
-    "replyCount": 5,
-    "viewCount": 9039,
+    "replyCount": 6,
+    "viewCount": 10344,
     "local_images": [
       "images/tw_2099434227548799260_1.jpg",
-      "images/tw_2099434227548799260_2.jpg"
+      "images/tw_2099434227548799260_2.jpg",
+      "images/pbs_HSKtl4NagAADVZb.jpg",
+      "images/pbs_HSKvCCqWkAQP1Zh.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2099434227548799260",
     "text": "[ entropy 反佣 | 惊喜赚手续费 ]\n\n@entropyIO 的反佣可以领了，以HYPE的形式发放。\n\n3300u里大约一半是我自己的，另外一半是社区朋友们的（记得来找我领，全返！）。\n\n其实直到前几天才发现之前一直搞错entropy的反佣规则了，如果你是tier2或以上，其实不仅是手续费全返，还是赚手续费的。\n\n如果用我的邀请码，我们两边的反佣加起来：\ntier 1: 返佣手续费的80%\ntier 2: 返佣手续费的110%\ntier 3: 返佣手续费的130%\n\n所以如果你是tier 2或tier 3，分别还能赚手续费的10%和30%。\n\n另外，不知道有没有朋友在我开源的那个脚本的基础上做了修改？\n\n我自己小改了一下，放了十几万u一直在运行着，过去一周盈利1%，年化50%左右。\n\ntier 4邀请码: https://t.co/e1rAQFX4ub"
@@ -1666,7 +1724,8 @@
     "replyCount": 6,
     "viewCount": 10002,
     "local_images": [
-      "images/tw_1971015664015114430_1.jpg"
+      "images/tw_1971015664015114430_1.jpg",
+      "images/pbs_G1pzZp3XEAAexYf.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1971015664015114430",
     "text": "目前我自己还是在用我开源的脚本稳稳的刷，得益于这两天BTC整体的上升趋势，不仅无损刷了1000万交易量，还有一千多u的收益。\n欢迎使用我 30% 的返佣链接，以及下周1.5x的积分加成，加群请私信我（永远免费，没有公开只是为了防止骗子加入）。\nhttps://t.co/c7wlyAYCEe https://t.co/WQHUONAoby"
@@ -1740,7 +1799,8 @@
     "replyCount": 18,
     "viewCount": 19295,
     "local_images": [
-      "images/tw_1975748417985880110_1.jpg"
+      "images/tw_1975748417985880110_1.jpg",
+      "images/pbs_G2tDT42XYAEN3t4.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1975748417985880110",
     "text": "[免费开源脚本又又又新增一所：Extended]\n\n脚本目前已支持市场上大多数未发币的 Perp DEX：\nBackpack | edgeX | Paradex | Aster | grvt | Lighter | Extended\n\nExtended 还相对比较早期，团队背景靠谱，也将是我接下来重点撸的一个交易所。\n\n我的 extended 的邀请码也是官方大使： https://t.co/V0TEgVkcxY\n\n使用我的邀请码可以获得：\n - 10%手续费的立即减免（项目方也说了马上会推出自动返佣机制）\n - 积分的加成\n - 参与目前正在进行的专属交易量竞赛，最高奖池$70000，竞赛将于10月15日结束\n\n开源 Github 地址: https://t.co/4A0l5ABsoC\n\n私信我加入免费TG交流群组。"
@@ -1788,7 +1848,7 @@
     "favoriteCount": 57,
     "retweetCount": 8,
     "replyCount": 7,
-    "viewCount": 16682,
+    "viewCount": 16761,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1991436856186020207",
     "text": "[Backpack S4 | 免费对冲脚本更新]\n\n@Backpack 的第四季开始了，创始人确认这是最后一季了。\n\n我自己这段时间也是趁着 Backpack 不怎么卷，买了个 NFT 在猛刷。\n\n脚本更新内容：\nBackpack 的对冲模式新增了 --max-position 参数，实现了大家一直想要的「逐渐建仓并持仓」功能。\n\n示例命令：\npython hedge_mode.py --exchange backpack --ticker BTC --size 0.01 --iter 10 --sleep 600 --max-position 1\n\n解释一下这个参数组合的效果：\n - 使用对冲模式交易 BTC：在 Backpack 上挂多单的同时，在 Lighter 上做对冲；\n - 每次下单 0.01 BTC（--size 0.01），逐渐把仓位加到 1 BTC（--max-position 1）；\n - 仓位达到 1 BTC 后，脚本会暂停 600 秒（--sleep 600），然后开始减仓，每次减 0.01 BTC，直到 bp 上的仓位达到 -1 BTC；\n - 如此「加仓 → 减仓」为一个循环，共重复 10 次（--iter 10）；\n - 在第 10 次循环结束时，bp 的仓位会回到 0，脚本自动退出\n\n-----分割线-----\n\n根据S3最后几周的数据，大约1000-2000u交易量可以拿到一分，100u的持仓可以拿到1分，所以以这个模式进行对冲理论上可以提高得分效率，同时也能在lighter稍微拿一点分（可以忽略不计）。\n\nbackpack 全网最高反佣：https://t.co/hPsdi6sDW2\n\n开源脚本：https://t.co/4A0l5ABsoC\n\n免责声明：使用脚本有风险，请自己做好研究和学习，DYOR。"
@@ -1884,9 +1944,10 @@
     "favoriteCount": 104,
     "retweetCount": 7,
     "replyCount": 11,
-    "viewCount": 29419,
+    "viewCount": 29568,
     "local_images": [
-      "images/tw_2002395553389240696_1.jpg"
+      "images/tw_2002395553389240696_1.jpg",
+      "images/pbs_G8ntdxKWAAAHERj.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2002395553389240696",
     "text": "最近套利的收益越来越低，所以开始扣细节了。\n\n首先就是花时间研究了一下我一直都注意到但没有时间去仔细分析的一件事：Lighter 虽然是用USDC，但 Lighter 上合约的价格似乎更多的是跟着USDT。\n\n下面的图中，我们以币安的 ETHUSDT 和 ETHUSDC 作为基准，比较 Lighter 上 ETH 合约价格与 Binance 合约价格的价差，图中是过去一周的数据。\n\n绿色的线是USDC/USDT的汇率，对应右边的坐标轴。\n\n橙色的线是Lighter的ETH合约价格与币安 ETHUSDT 的价差。\n\n蓝色的线是Lighter的ETH合约价格与币安 ETHUSDC 的价差。 \n\n通过过去一周的数据，可以清晰地看到，随着USDC相对USDT越来越贵，Lighter 上的 ETH 合约价格与币安上的 ETH 的 USDC 的合约价差越来越大，而与USDT合约的价差却基本在同一个区间内变化。\n\n理论上来说，Lighter用的是USDC，所以 Lighter 上的合约价格随着USDC/USDT汇率的变化，更应该跟着币安上USDC的合约价格走。但至少在过去一周里，Lighter上的合约价格更像是以USDT结算的价格。\n\n这是做价差套利中需要考虑到的因素之一，尤其是当市场竞争变得更加激烈，收益更是由这些细节决定。"
@@ -1964,6 +2025,30 @@
     "text": "不会造成亏损的，因为 grid-step 是开仓时应用的条件，不是止盈时。假设grid-step设置为0.1（也就是0.1%），标的的价格是2000，0.1%对应的价值就是$2\n\n比如第一个单子在$1990下单，挂单$2000止盈。第二个单子直到标的跌到1888（$1990-$2）之前都不会下单，除非突破$2000，或跌破1888。\n\n这样的目的是防止价格一直保持在1900时，在同一价位下太多单，这时候如果一跌，就套住一把的单子。当然，这样也会让交易量减少，因为下的单变少了。就是风险和交易量之前权衡的问题。"
   },
   {
+    "id": "2094441827612987860",
+    "date": "2026-08-31 15:06",
+    "volumeId": "vol-2",
+    "volumeName": "Perp DEX 做市与开源脚本",
+    "domainId": "02_perpdex_market_making",
+    "domainName": "Perp DEX 做市与开源脚本",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "订单簿微观结构、API 排障与撮合细节",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 84,
+    "dryScore": 84,
+    "shortNote": "Entropy的PreIPO预言机算法",
+    "favoriteCount": 27,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 8834,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2094441827612987860",
+    "text": "这是entropy的CEO的一篇文章，entropy 对 pre-ipo 的oracle 的算法挺有意思：根据订单簿深度动态调整所以价格和外部价格的权重，流动性越好，市场自身的定价权越高。\n\n当流动性足够好时，oracle 会更接近市场自身形成的价格，从而减少市场价格与 oracle 之间的偏离，降低资金费率。\n\n从套利角度来说，entropy的资金费率可能会更低一些，所以未来可能会有一些机会。\n\n从用户的角度来说，希望未来能加上一个UI，把oracle复杂的公式可视化，让用户看到实时的oracle组成比重。"
+  },
+  {
     "id": "2100881387293229464",
     "date": "2026-09-18 09:35",
     "volumeId": "vol-2",
@@ -2027,14 +2112,15 @@
     "qualityScore": 80,
     "dryScore": 80,
     "shortNote": "Lighter 交易所延迟优化周报",
-    "favoriteCount": 179,
+    "favoriteCount": 180,
     "retweetCount": 13,
     "replyCount": 17,
-    "viewCount": 64544,
+    "viewCount": 64717,
     "local_images": [
       "images/tw_2005662189709939074_1.png",
       "images/tw_2005662189709939074_2.jpg",
-      "images/tw_2005662189709939074_3.jpg"
+      "images/tw_2005662189709939074_3.jpg",
+      "images/pbs_G9WKNrtWUAA-M20.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2005662189709939074",
     "text": "[ Lighter Latency Report - Week Dec 22 ]\n\nAnother week of significant improvement in execution latency on Lighter.\n\nPart of this may be due to a quieter holiday market, but the data shows clear, measurable progress across the entire latency distribution.\n\nHigh-level comparison vs last week (Dec 15):\n• Average latency: ↓145ms; 315ms this week from 460ms last week\n• Median latency (P50): ↓7ms; 305ms this week from 312ms last week\n• Median latency (P70): ↓32ms; 308ms this week from 340ms last week\n• Median latency (P95): ↓250ms; 366ms this week from 820ms last week\n• Median latency (P99): ↓1130ms; 456ms this week from 1588ms last week\n\nDistribution & ECDF (attached charts)\n• The latency distribution is now tightly concentrated around ~300ms\n• The ECDF shows a strong left-shift vs both Dec 08 and Dec 15\n\nHeavy tails are largely gone under normal conditions\nThis indicates that execution latency is no longer dominated by sporadic multi-second stalls in typical market environments.\n\nThis is a night-and-day difference compared to the earlier “perfect storm” weeks.\n\nI’ll keep posting these weekly so we can track how the system behaves as volatility and volume pick back up.\n\n* Latency = \"timestamp when FILLED update received\" - \"timestamp when order was submitted\" for market orders from standard accounts.\n\nIt would be more accurate if I could get the actual FILLED server time from lighter, but the WebSocket updates only include second-resolution timestamps, meaning timestamp, created_at, and updated_at all fall within the same second.\n\n@Lighter_xyz"
@@ -2055,12 +2141,13 @@
     "qualityScore": 80,
     "dryScore": 80,
     "shortNote": "币安做市商占全平台2%交易量",
-    "favoriteCount": 136,
+    "favoriteCount": 137,
     "retweetCount": 5,
     "replyCount": 31,
-    "viewCount": 50432,
+    "viewCount": 50513,
     "local_images": [
-      "images/tw_1988858851299348711_1.jpg"
+      "images/tw_1988858851299348711_1.jpg",
+      "images/pbs_G5nWbrrW0AAS2qr.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1988858851299348711",
     "text": "这是币安每天发给做市商账户的交易数据总结邮件。\n\n第一次做到我的 BTC、ETH 单币交易量占到币安整个平台本周单币挂单成交量的 2% 🎉\n\n（顺带抱怨一句：维持币安的做市商资格真的太难了 😭 https://t.co/YkWWnw16Z0"
@@ -2084,11 +2171,12 @@
     "favoriteCount": 130,
     "retweetCount": 9,
     "replyCount": 16,
-    "viewCount": 76932,
+    "viewCount": 77107,
     "local_images": [
       "images/tw_2003102240609911141_1.png",
       "images/tw_2003102240609911141_2.jpg",
-      "images/tw_2003102240609911141_3.png"
+      "images/tw_2003102240609911141_3.png",
+      "images/pbs_G8xyYCgXMAIvIWH.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2003102240609911141",
     "text": "[ Lighter Latency Report (week Dec 15) ]\n\nThe overall execution latency this week is significantly better than last week, so I felt obligated to post an update. I think it’s helpful (and fair) to keep sharing these stats on a weekly basis.\n\nHigh-level comparison vs last week (Dec 08):\n• Avg latency: ↓ 161ms; ~459ms this week from ~620ms last week\n• Median (P50): ↓ 13 ms; ~312ms this week from ~325ms last week\n• P70: ↓ 68ms;  ~340ms this week from ~408ms last week\n• P95: ↓ 1372; ~819ms this week from ~2191ms last week\n• P99: ↓ 2857; ~1588ms this week from ~4445ms last week\n\nThe ECDF comparison shows a clear left-shift this week — both typical latency and tail latency improved materially. This lines up with the infra improvements mentioned earlier.\n\nThat said, tail risk still exists. The last screenshot shows the top 10 highest-latency executions this week, and 7 of them occurred during a short window when ETH moved ~1% within ~3 minutes.\n\nIn other words:\n• Normal conditions → execution is much more stable\n• Extreme volatility → latency tails can still spike into multi-second territory\n\nOverall, this is a meaningful improvement week-over-week, especially in P90/P95. Still watching how the system behaves during high-stress market conditions, but credit where it’s due — progress is clearly visible.\n\nI’ll keep posting these weekly for transparency and tracking."
@@ -2112,11 +2200,12 @@
     "favoriteCount": 77,
     "retweetCount": 4,
     "replyCount": 9,
-    "viewCount": 12237,
+    "viewCount": 12325,
     "local_images": [
       "images/tw_2015802911519879313_1.png",
       "images/tw_2015802911519879313_2.jpg",
-      "images/tw_2015802911519879313_3.jpg"
+      "images/tw_2015802911519879313_3.jpg",
+      "images/pbs_G_mQ7riXIAAqKL3.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2015802911519879313",
     "text": "[ Lighter Latency Report - January 2026 ]\n\nHoliday season is over, volumes are back, and latency has normalized a bit - but the overall performance is still materially better than early December.\n\nI’ve been busy, so posting a monthly update instead. The analysis is based on 10k+ trades in January so far. I actually did 15k+ trades, but some data went missing during a DB migration… (let’s say my intern deleted it - except the intern is me 😅)\n\nKey takeaways:\nAvg latency: ~332ms (vs ~620ms in early Dec)\nMedian (P50): ~307ms, still very stable\nP95: ~473ms (vs ~2190ms in early Dec)\nHeavy tails remain largely under control\n\nCompared to the boring holiday weeks, latency moved slightly higher - which is totally expected as volume + volatility return. More importantly, the system no longer shows the extreme multi-second spikes we saw in early December.\n\nNet:\nExecution latency has structurally improved, not just temporarily masked by low activity.\n\nECDF + distribution charts attached.\n\n* Latency = \"timestamp when FILLED update received\" - \"timestamp when order was submitted\" for market orders from standard accounts.\n\nIt would be more accurate if I could get the actual FILLED server time from lighter, but the WebSocket updates only include second-resolution timestamps, meaning timestamp, created_at, and updated_at all fall within the same second.\n\n@Lighter_xyz"
@@ -2140,7 +2229,7 @@
     "favoriteCount": 21,
     "retweetCount": 0,
     "replyCount": 7,
-    "viewCount": 5920,
+    "viewCount": 6014,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2062106413267066941",
     "text": "- 修复了 Binance 经典账户和统一账户的问题\n- 增加了对aptos链的支持\n- 增加了出入金的手动记录，这样就可以看真实的盈亏变化了，而不仅是总资产\n\n就像我之前说的，网站还有很多bug，因为我只测试了我自己的use case，比如币安我是统一账户，所以就没有测试经典账户。所以有任何feature request或是bug，随时欢迎反馈。\n\n下一步是优化移动设备上的体验。"
@@ -2166,7 +2255,8 @@
     "replyCount": 1,
     "viewCount": 7229,
     "local_images": [
-      "images/tw_1952721672609366247_1.png"
+      "images/tw_1952721672609366247_1.png",
+      "images/pbs_Gxl17WhXcAAIDQK.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1952721672609366247",
     "text": "updates:\n1. 增加了自定义时区，方便根据当地时间查看交易记录和log\n2. 增加了一个 telegram bot，每小时自动发一个报告，需要自己setup一个tg bot，很方便，可以问chatGPT怎么用。\n\n今天市场有了一些回撤，我也回吐了一些收益，目前盈利 $1600。 https://t.co/zCW8h140hi"
@@ -2196,6 +2286,30 @@
     "text": "刚才又更新了一下脚本：\n1. 修复了一个由于官方sdk更新导致的bug\n2. 将动态的最低下单间隔调整为waittime/4\n3. 修复了csv交易记录，现在每笔交易都可以直接在本地的一个csv文件里看到\n\n非常好奇究竟有多少朋友用了我的这个脚本，本金、交易量以及浮亏/浮盈分别多少？方便的话可以评论区留言。"
   },
   {
+    "id": "2134283779174797787",
+    "date": "2026-12-19 13:44",
+    "volumeId": "vol-2",
+    "volumeName": "Perp DEX 做市与开源脚本",
+    "domainId": "02_perpdex_market_making",
+    "domainName": "Perp DEX 做市与开源脚本",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "订单簿微观结构、API 排障与撮合细节",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 92,
+    "dryScore": 92,
+    "shortNote": "剖析Hyperliquid高频撮合延迟",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 95,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2134283779174797787",
+    "text": "hyperliquid 官方websocket的BBO是每3个block推送一次，每个block 70ms，“消失”的那个价格最多存在140ms。\n\n然而hyperliquid吃单延迟 400ms，所以对于taker套利而言，吃掉中间“消失”的那次推送的价格的人并不是竞争对手，自己也不可能在收到推送后吃到那个“消失”的价格。\n\n对于你说的第二层，是把两个概念混淆了：\n96ms是官方推送的延迟，每个第三方服务商都能缩短这个延迟，与我们讨论的“两次推送之间会消失的价差”无关。\n\n我们讨论的不是推送的延迟，而是推送的频次。你想说的应该是官方没有推送的那次bbo与后一次推送的bbo之间的时间差。\n假设联系三次bbo是下面这四种情况：\n<有价差> <无价差>(官方没有推送) <有价差>\n<有价差> <无价差>(官方没有推送) <无价差>\n<有价差> <有价差>(官方没有推送) <有价差>\n<有价差> <有价差>(官方没有推送) <无价差>\n\nhyperliquid 每个block 70ms，taker延迟500ms，只要是在第一个有价差时发出了订单，后面的推送其实都没有影响了，只能听天由命。\n\n只是单纯讨论taker价差套利，对你们的产品没有意见，以后也可能会试用一下，但目前来说还是太贵了，和其他提供商的价格差距稍微有点大"
+  },
+  {
     "id": "1994040462043124040",
     "date": "2025-11-27 13:47",
     "volumeId": "vol-2",
@@ -2214,9 +2328,10 @@
     "favoriteCount": 67,
     "retweetCount": 4,
     "replyCount": 28,
-    "viewCount": 28283,
+    "viewCount": 28412,
     "local_images": [
-      "images/tw_1994040462043124040_1.jpg"
+      "images/tw_1994040462043124040_1.jpg",
+      "images/pbs_G6w94TlWoAA3uJh.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1994040462043124040",
     "text": "今天的价差套利，我是那个利\n\n被套了1650u\n\n原因是 Lighter 的 websocket 的订单簿推送疑似有问题 ，\n说“疑似”是因为团队还没有公开声明，但Discord的API频道里有很多人表示有一样的问题。\n\n我昨天开始感觉到磨损变大，还以为是因为流动性差。\n\n今天早上起来一看，发现亏了1650u，算上机会成本，实际的损失更大。\n\n一看 log，得了，一直在高买低卖。\n\n这也是我为什么一直不在我开源的脚本里加入自动平衡仓位的原因 - API 返还的数据不一定是对的，程序自动化管理仓位平衡是非常危险的，不适合开源给大家。"
@@ -2246,6 +2361,54 @@
     "text": "另外总结一下一些朋友目前碰到的几个问题。\nedgeX：\n1. Websocket Error 400：如果你遇到这个报错，是由于你还没有开通edgeX的api白名单，需要你在edgex的discord开票并申请白名单，一般需要1-2天的时间处理。\n\n2. 仓位失衡导致程序退出主要是有三个潜在的原因:\n - 价格变化过快导致 post only (maker) 的订单无法成交，当连续失败15次后会放弃下单。针对这个问题，我会在这周内改进。我的解决方案是在下单时用 while loop，当发生post only (maker) 的订单无法成交时，无限重试，当发生其他问题时重试固定的次数或直接报错。\n - 关仓的限价单自动过期，导致关仓的数量和仓位不对等：这个问题主要存在于早期的脚本中，因为官方的 python sdk 默认每个订单的时间只有3天左右，3天后自动过期。在最新的sdk中我已经修复这个问题，将每个订单的过期时间改为50天。\n - 误报订单成交：这也是早期的脚本中的一个bug，最新版的脚本中已修复。\n\nBackpack：\n1. 网络不稳定导致脚本退出：不知道为什么edgex基本没有这样的问题，但backpack对网络稳定性特别敏感，很多用vpn的朋友都碰到了这个问题。最新版的脚本已经应用了 @Anti_Oracle 增加的重试机制，虽然不能百分百避免网络问题导致的退出，但已经是目前最好的办法了。有能力的朋友建议用云服务器，我的backpack脚本在云服务器上已经连续跑了快两天了都没有出问题。\n2. 仓位失衡导致程序退出：Backpack这边没有像edgeX那样代码有bug导致仓位失衡，主要还是网络问题导致下单失败，最终仓位失衡。增加了重试机制后应该会好一点，但最好的解决办法还是用云服务器。"
   },
   {
+    "id": "2130640018612072464",
+    "date": "2026-12-09 12:25",
+    "volumeId": "vol-2",
+    "volumeName": "Perp DEX 做市与开源脚本",
+    "domainId": "02_perpdex_market_making",
+    "domainName": "Perp DEX 做市与开源脚本",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "订单簿微观结构、API 排障与撮合细节",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 86,
+    "dryScore": 86,
+    "shortNote": "AI写代码查限额的搞笑延迟",
+    "favoriteCount": 73,
+    "retweetCount": 0,
+    "replyCount": 14,
+    "viewCount": 18515,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2130640018612072464",
+    "text": "最近的AI用量不大，于是让fable 5.2自己去改进一个他自己写的策略，目标是减小延迟。\n\n干了两星期的活，结果延迟还是很高\n\n我自己查了一遍下单的时间线才发现，他写的代码在下单前会先给交易所发一个请求查一下rate limit还剩多少，然后再下单，这么一个请求就是十几ms。\n\nfable，你是最坚固的盾吗？"
+  },
+  {
+    "id": "2133710922132881467",
+    "date": "2026-12-17 23:48",
+    "volumeId": "vol-2",
+    "volumeName": "Perp DEX 做市与开源脚本",
+    "domainId": "02_perpdex_market_making",
+    "domainName": "Perp DEX 做市与开源脚本",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "订单簿微观结构、API 排障与撮合细节",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 83,
+    "dryScore": 83,
+    "shortNote": "探讨Taker套利与官方WS推送",
+    "favoriteCount": 7,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 1477,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2133710922132881467",
+    "text": "@kentlinyy \"很多价差在官方 WS 两次推送之间就消失了，能看见这部分空白，本身就是纯 Taker 套利最值钱的边际。\"\n\n这个没想明白，如果是两次推送之间会消失的价差，对于taker套利来说本来也是噪音吧？请教一下这部分消失的价差数据对taker套利的价值在于？"
+  },
+  {
     "id": "2000933283312357876",
     "date": "2025-12-16 14:17",
     "volumeId": "vol-2",
@@ -2264,7 +2427,7 @@
     "favoriteCount": 322,
     "retweetCount": 20,
     "replyCount": 32,
-    "viewCount": 79239,
+    "viewCount": 79612,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2000933283312357876",
     "text": "Hey @vnovakovski , I’ve traded $3B+ on Lighter since June, and wanted to flag an execution issue that has significantly deteriorated over the past few weeks.\n\nFirst, credit where it’s due: Lighter is a genuinely great product with a strong long-term vision. Zero fees, clean UX, and a model that scales. Funny enough, I’ve never traded on Hyperliquid but I've traded $3B+ on Lighter.\n\nTL;DR: Average latency looks fine, but during volatile markets execution reliability breaks down. P90/P95 blow out to seconds, sometimes even up to 10 seconds, making execution unpredictable when speed matters most.\n\nAccording to the documentation, there's a 300ms latency for market order from a standard account. That’s roughly true in calm markets. \n\nHowever, using my 10,000+ ETH trades from the past week, the picture changes materially once the market becomes volatile — exactly when latency matters most:\n• Median latency (P50) stays around ~325ms\n• But tail latency degrades non-linearly\n• P90 and P95 jump into seconds during high short-term volatility\n\nData and insights in 🧵👇"
@@ -2288,13 +2451,39 @@
     "favoriteCount": 53,
     "retweetCount": 10,
     "replyCount": 3,
-    "viewCount": 11808,
+    "viewCount": 11867,
     "local_images": [
       "images/tw_1958080606836871240_1.jpg",
-      "images/tw_1958080606836871240_2.jpg"
+      "images/tw_1958080606836871240_2.jpg",
+      "images/pbs_Gyx9dK9W4AA0D2O.jpg",
+      "images/pbs_Gyx9hT_WEAANydP.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1958080606836871240",
     "text": "给跑量化或者大资金交易(>$100m)的朋友分享一个小小的alpha：\n\n如果你在任意主流 CEX 的合约交易量 30 天超过 $100m，就可以在币安申请为期一个月的做市商流动性等级体验。期间挂单的手续费是按照流动性计划的tier 2 返佣（具体费率可以看截图），以ETHUSDC为例，是-0.006%，假设你交易 10万u，不仅不需要付手续费，还给你返现 6u。我是在三个星期前申请的，下周就到期了，不确定现在条款是否还有变化。\n\n如果想长期保留做市商等级，最低要求是维持币安整体交易量的 0.1%。我认真尝试了，把维持最低等级作为目标，但发现难度太大了。比如我昨天单日 $50m 的交易量只占 0.05%，也就是说要做到单日 $100m 才能保住最低档的做市商身份。\n\n最后发现还是卷不过宇宙第一所里的专业玩家，于是前几周就乖乖逃去其他所了。\n\n活动链接： https://t.co/6IX58pCmRB"
+  },
+  {
+    "id": "2120854426915393811",
+    "date": "2026-11-12 12:21",
+    "volumeId": "vol-2",
+    "volumeName": "Perp DEX 做市与开源脚本",
+    "domainId": "02_perpdex_market_making",
+    "domainName": "Perp DEX 做市与开源脚本",
+    "topicId": "t-06",
+    "topicCode": "2.3",
+    "topicTitle": "订单簿微观结构、API 排障与撮合细节",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "RFQ买卖报价来自不同做市商",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1735,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2120854426915393811",
+    "text": "@0xpsyche1 报价是只有一个，但是买和卖的报价来自不同的做市商，导致了这个价差"
   },
   {
     "id": "2002901074722672716",
@@ -2339,7 +2528,7 @@
     "favoriteCount": 37,
     "retweetCount": 1,
     "replyCount": 7,
-    "viewCount": 30690,
+    "viewCount": 30812,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2002759870773121453",
     "text": "Lighter 在今天的更新后将 Order Book 的推送改成了50ms，而不是每一次Order Book 的变化。\n\n但这这次更新后，lighter并没有同步更改 order book sequence的推送方法，导致sequence 可能从 100 直接跳到115。因此，我代码中的sequence检查会报错。\n\n如果在用我的脚本，建议大家先把脚本都停了，等我代码的更新。\n\n如果会代码的朋友可以自己disable order book sequence check，就可以继续运行了。"

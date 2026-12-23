@@ -24,6 +24,30 @@
     "text": "为什么交易所（比如 @binance ）的“默认”永续合约交易设置都是“全仓” + “20x杠杆”？ \n\n这里是有什么讲究吗？ \n\n其实这里面是经过计算的“经济学”与“心理学”的双重设计 （每一步都是算法哈啊 🤣）\n\n一、平台偏好“全仓”的原因\n\n机制上：全仓模式共享账户全部保证金，可用盈利仓位抵消亏损，降低强平风险、让用户能玩得久一点；逐仓则限制在每个仓位。\n\n经济动机：\n1. 资金留存：新手操作更简单，鼓励多存资金当“缓冲垫”，增加平台沉淀。\n\n2. 交易活跃：延长仓位生命周期，增加交易频次与手续费收入。\n\n3. 集中爆仓，平台获益：极端行情下风险集中，爆仓带来清算费。\n\n心理动机：\n1.默认效应：用户倾向接受默认设置，将“全仓”视为推荐方案。\n\n2. 降低学习成本：对新手更友好，减少认知负荷。\n\n3. 虚假安全感：盈利仓位可“救”亏损仓位，迎合用户的“扛单”心理。\n\n二、20倍杠杆：诱导暴富的心理锚点\n\n机制上：仅需5%保证金即可操作20倍名义价值，但 > 5%波动就会爆仓。（从统计来看，主流币的 4.5%单日波动1年中只有30天）\n\n经济动机：\n1. 放大交易量：手续费按名义价值计，杠杆越高，平台收益越多，但是又不会马上爆仓\n\n2.营销吸引力：展示“高杠杆=高收益”，吸引用户。\n\n3. 延长用户生命周期：20倍处于“既刺激又不立即爆仓”的甜蜜区，让新用户更易上瘾。（50倍太极端，5倍不刺激）\n\n心理动机：\n1. 锚定效应：默认20倍成为心理基准，影响后续决策。所以大部分人的杠杆都是10倍\n\n2. 激发贪婪：暴富幻想驱动交易欲望。\n\n3. 游戏化体验：交易被“赌局化”，鼓励冲动与频繁操作。\n\n你以为在操盘，其实早已被默认设置操控。平台利用经济动机与心理偏误，将新手引入高风险环境。真正成熟的交易者，应从“不默认任何默认”开始，主动调整设置，以防人性弱点被平台收割。"
   },
   {
+    "id": "2129515006031245791",
+    "date": "2026-12-06 09:55",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "爆仓复盘：BTC价格背后的杠杆危机",
+    "favoriteCount": 15,
+    "retweetCount": 3,
+    "replyCount": 3,
+    "viewCount": 5009,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2129515006031245791",
+    "text": "50万人爆仓给我们的反思是：\n\n这个不到18岁的资产是不是承受了太多不符合他这个年纪（流动性）的杠杆\n\n其实深究这次出问题的不是BTC，而是BTC的价格 aka 就是杠杆\n\n围绕着BTC的杠杆太严重了\n这些杠杆超过了资产自身的原生流动性的承受能力\n\n而且大多数人对BTC的共识基础根本就不是什么去中心化，稀缺性，抗审查… 而是价格 — 觉得它10年后能到10万，100万…（你看看那些DAT，就是这个逻辑；这也是OG们为啥还会继续加仓的区别：因为价格下跌并不会带走抗审查的前提，你说被监控但资产还是你的）\n\n所以当价格下跌- 持有的基础就消失，所以波动就大，波动一大，成为交易标的 - 一成为交易标的就会有杠杆 - 加上永续和质押借贷，杠杆放大 \n\n比起什么四年周期，我更相信是杠杆的积累程度，杠杠程度越高，越会引发下一轮的下行，然后价格下行，所以“信仰”又没有了，遂引发n次抛售"
+  },
+  {
     "id": "2017792693330399589",
     "date": "2026-02-01 02:50",
     "volumeId": "vol-6",
@@ -166,7 +190,8 @@
     "local_images": [
       "images/2090453126025531638_0.jpg",
       "images/2090453126025531638_1.jpg",
-      "images/2090453126025531638_2.jpg"
+      "images/2090453126025531638_2.jpg",
+      "images/pbs_HQLH8VJbwAAS_H6.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2090453126025531638",
     "text": "作为一个老韭菜，我说一个我的亲身经历+观察：\n\n国家一把手喊crypto asset这个事情并不是第一例。。\n\n其实早在2019年10月，中国的国家领导人也说过类似的话（不过指的是区块链技术，而且当时的 $btc 是7400+）\n\n当然你可以说这么多年过去了，etf也有了，基建也有了，交易所也接上股票了 etc - 这次不一样\n\n但我的观察是：\n凭什么熊市是各种软磨硬泡、山峦崎岖泥泞不堪。。甚至都一片死寂；\n而牛市是平地一声雷，一马平川，一步到位。。\n就这个有点反常识的\n\n你可以说现在机构都在进入，国家也在加仓等等，但一步登天，一幕翻牛？是不是好有点太草率了\n\n我说这么多是想说力量正在积蓄，别被特朗普一嗓子就all in\n有计划的按照计划执行，没计划的也该开始计划了\n\n在星辰大海面前，你今天投入10还是5的区别不大，重要的是你能一直拿着"
@@ -215,7 +240,9 @@
     "retweetCount": 4,
     "replyCount": 10,
     "viewCount": 13462,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HNKFWwKa0AAFBR4.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2076869011480949000",
     "text": "一个多月前写的，你看了吗？跟着做了吗？\n\n投资里，'不行动'经常是最强的行动。\n\n1.先有世界观，再有股票。 没有世界观的买入，本质上是赌博。\n\n2.跟着 capex，不要跟着言论。 一个人愿意花多少真金白银，决定他对未来的真实信念。\n\n3.钱不是急着投的。机会永远会有，但本金只有一次。\n\n你要知道，AI不会被带你带崩；AI更不会因为你晚进场三个月就跟你无关——但你的本金一旦在错误时点 all-in 进去，可能要花五年才能回本。"
   },
@@ -406,10 +433,12 @@
     "favoriteCount": 38,
     "retweetCount": 6,
     "replyCount": 57,
-    "viewCount": 40158,
+    "viewCount": 40179,
     "local_images": [
       "images/2077986003835560197_0.png",
-      "images/2077986003835560197_1.jpg"
+      "images/2077986003835560197_1.jpg",
+      "images/pbs_HNZ9QQebIAAbeMA.png",
+      "images/pbs_HNZ9QQXbQAABNxE.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2077986003835560197",
     "text": "来，各位，7月中旬了 - 时间差不多了\n\n好多x上的明星标的 $mu $sndk $mrvl $aaoi 已经距离六月高点回撤了30%～50%\n\n我不懂半导体，但我懂人性，我看财报周期\n\n我开始逐步1/6 凯莉进场了\n\n买在无人问津，甚至唾弃之时\n\n8月中旬再看 https://t.co/AFFKn1k7OS"
@@ -434,7 +463,9 @@
     "retweetCount": 3,
     "replyCount": 6,
     "viewCount": 6482,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HNZcxVeacAA4b_B.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2077951361120170129",
     "text": "用数学替代情绪来思考和做决定，不是因为算法更好，而是你再给自己找个结构化+合理化撑下去、放下或者减仓的理由，找一个“心安”\n\n你以为的一万亿是线性的？no，是坑坑洼洼，各种回撤，各种fud，各种怀疑组合起来的\n\n你以为你的损失只是金钱/纸面上的？no，还有你的机会成本，你内心的煎熬，无力感，失眠，自我怀疑...\n\n人生还很长，你现在要的是如何跟自己和解\n而这篇文刚好能给你个公式去代入参数"
   },
@@ -461,6 +492,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1988854696711450968",
     "text": "背水一战的关隘在“一战”而不是“背水”\n\n相信大家都听过韩信“背水一战”的，大意就是当年井陉之战时，韩信背靠着河水跟赵国决一死战，置之死地而后生，绝地反扑云云，最后韩信打赢了，所以被后世传诵，奉为经典\n\n但，真的是因为背水？所以爆发出以一当十的战斗力？或者说，真的是靠以一当十的战斗力赢下了战役？ 其实不是的。 背水一战是一个连环计，而不是一个战法，好多人都没学到精髓\n\n兵法来说，背水是一个很差的站位，不止是意味着你没有退路，还意味着你的站位是开阔的，没有腹地就没有战略纵深，没有掩体就没有埋伏之机\n\n背水一战有几个关键点\n第一，让敌人轻敌，或者说诱导敌人犯错误，韩信在跟赵军对打的过程中，先是假装佯败，且战且退，再假装自己“慌不择路”来到河边，赵军一看： o ho～ 战斗力不止不行，还来到了绝境，一看架势，这是一个“有可能”一举歼灭韩信的机会，千载难逢啊！所以全军出击（all in）\n\n第二，绝处确实能让人爆发战斗力 —— 但是这不持久，就类似肾上腺素暴涨，但是凭着这股爆发短时间，赵军还是奈韩信无可奈何，为了韩信军团拖延了宝贵的战机\n\n此外，赵军久攻不下，也觉得事有蹊跷，原来必胜的信念随着时间慢慢减少\n\n第三，趁赵军全军出击，韩信把事前埋伏在一旁的部队，直接把赵军的老家偷了，史记白话原话是：汉军直接把赵军军营的旗帜都换成了汉军的\n\n随后的故事大家都知道了，有人大喊赵军军营被汉军偷家了，赵军一回头，果然军营的旗帜都换了颜色，原来心里就犯嘀咕，阵型四散逃离；\n\n汉军一看，我去，居然打赢了，胜利在望，原来快消失的肾上腺素又再爆发，杀得更起劲了\n此消彼长下，赵军大败\n\n背水只是形式，“一战”的示弱策划、心理锚定、战术埋伏、最后的高声一呼——这一切的有机联动才是全部的过程\n\n后话\n有人说，那假设最后没能把旗帜换成汉军的，那结果会不会不一样了？ 就算攻不下军营，但是从后方突袭的话，也能造成赵军阵型混乱，虽不及大胜，但是至少打个55开，，最不济仍自保有余 —— 关键是就算打不赢，一定能走得掉\n\n操盘如行军打仗，你看懂了吗？"
+  },
+  {
+    "id": "2128477681549443076",
+    "date": "2026-12-03 13:13",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "情绪化下跌时，别急着接飞刀",
+    "favoriteCount": 10,
+    "retweetCount": 2,
+    "replyCount": 0,
+    "viewCount": 3753,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2128477681549443076",
+    "text": "赞同这个观察\n\n情绪+基本面+ xxx （随你编）基本都位了 - 相当于地下室充满了各种沼气\n \n这个“量子危机”就是那个“火柴”（理由）\n\n理由是什么不重要 ，开了个头就行\n\n理性的跌是有底的，比如平仓线在哪里？贷款多少等等\n\n但情绪的跌法 - 还是看看就好 ，下行通道接飞刀就有接不完的飞刀"
   },
   {
     "id": "1980598849346629745",
@@ -602,7 +657,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1145,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvlZ6efW8AEcC-O.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1943683821356077165",
     "text": "随着 $btc ATH，又有圈外的小伙伴来问我，该买什么呢？我们可以做什么项目服务圈内呢？有什么资源吗？ 🤣😂\n\n我还记若干年前，在我还不是这么油腻的时候，教练跟我说的：\n\n空气相对速度决定升力\n\n飞机需要升力来起飞，而升力由机翼穿过空气产生（这个东西跟地面风没什么关系，关键是“相对于空气”的速度）。\n\n如果风是逆风，那飞机只需要达到更低的地面速度，就能达到相同的升力阈值。你试想一下，如果一直达不到这个速度，飞机不够升力起飞，又接近跑道尽头..... \n\np/s：所以绝大多数的机场跑道通常设计成顺应常年主导风向，各位别怕\n\n所以：逆风适合起飞和降落，顺风起降增加危险系数\n\n那顺风呢？\n顺风适合在巡航的时候，假设顺风，飞机就会更快、更省油；相反，如果是逆风巡航，那飞机需要更大推进力去“穿风”\n\n总的来说：\n逆风起飞/降落更短距离、更快达到“升力”、更安全\n顺风巡航，更快、更省油、更有效率\n\n说了这么多，聪明的你，get到了吗？ \n\n乘风而起，be like a 潮汕人"
   },
@@ -629,6 +686,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1991680121703702842",
     "text": "新手一般死于追高，而老手一般死于抄底\n\n进场？等到无人问津之时，等到你都不想聊这个事情的时候\n\n等到时间抚平伤口之前"
+  },
+  {
+    "id": "2109963015177347398",
+    "date": "2026-10-13 11:02",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 64,
+    "dryScore": 64,
+    "shortNote": "用流动性数据看清“牛回”真相",
+    "favoriteCount": 43,
+    "retweetCount": 5,
+    "replyCount": 5,
+    "viewCount": 12022,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2109963015177347398",
+    "text": "所以，牛真的要回了吗？！\n\n怎么说呢？这才刚要恢复到一年前的流动性水平而已\n\n别听别人说什么牛回，速归的情绪… 多看看数据 多吃点好的吧\n\n应该是全网第一篇用实证数据看盘面和流动性的研究报告啦"
   },
   {
     "id": "2053374435273453870",
@@ -823,6 +904,30 @@
     "text": "@PhyrexNi @qinbafrank @TJ_Research 我的修为不足，我反正是觉得晒单很影响心性\n而且晒单晒得多了，也会让人眼红，出门在外感觉也不太安全 还是静静的做一个小卡拉米"
   },
   {
+    "id": "2131234738350469311",
+    "date": "2026-12-11 03:48",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 58,
+    "dryScore": 58,
+    "shortNote": "",
+    "favoriteCount": 110,
+    "retweetCount": 15,
+    "replyCount": 14,
+    "viewCount": 16847,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2131234738350469311",
+    "text": "几个规律：\n1. 打仗大概率会引发通胀\n2. 抑制通胀就要加息\n3. 加息周期下基本不会会有牛市的。。\n4. 两党博弈下的行业，尤其是风险资产，也就更难会有牛市的\n5. 债和股只能选一个高，两个高，就是哪里不对了。。\n6. 国债太高，受伤的都是风险资产和黄金\n\n认清趋势"
+  },
+  {
     "id": "2058744156412133584",
     "date": "2026-05-25 02:57",
     "volumeId": "vol-6",
@@ -934,10 +1039,10 @@
     "qualityScore": 55,
     "dryScore": 55,
     "shortNote": "",
-    "favoriteCount": 208,
-    "retweetCount": 34,
+    "favoriteCount": 219,
+    "retweetCount": 35,
     "replyCount": 15,
-    "viewCount": 31490,
+    "viewCount": 32804,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1985662815454265578",
     "text": "抄底的精髓不是“底”，而是无人问津\n\n高卖的精髓不是“高”，而是人声鼎沸\n\n没有声/量都是虚的\n\nonly few understand\n\n原来是放在订阅频道的内容，今天发出来，缓解一下大家跃跃欲试的手\n\n且看且珍惜"
@@ -1039,6 +1144,32 @@
     "text": "有些人苦苦寻找alpha\n有些人就是alpha\n\n有些人在石头堆里找金子\n有些人则是摸到什么，什么就是金子\n\n问题是，你相信这世上真有点石成金？"
   },
   {
+    "id": "2133923981430608341",
+    "date": "2026-12-18 13:54",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 52,
+    "dryScore": 52,
+    "shortNote": "ANT合约交易的拥挤度判断",
+    "favoriteCount": 5,
+    "retweetCount": 1,
+    "replyCount": 1,
+    "viewCount": 6839,
+    "local_images": [
+      "images/pbs_HZ04evSbUAAwiUH.png"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2133923981430608341",
+    "text": "想多还是想空 $ANT 都可以看看\n\n多空其实都对，就是不同时间做不同的选择而已\n\n你说 $ANT 在永续合约出现拥挤交易？！ \n\n别傻了，孩子，这才哪儿到哪儿～ https://t.co/cipd2vfuD6"
+  },
+  {
     "id": "1938110618097307954",
     "date": "2025-06-26 05:42",
     "volumeId": "vol-6",
@@ -1085,6 +1216,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1906026460638482596",
     "text": "此时此刻想对e卫兵们说\n有一种英雄主义，就是我们看清了加密世界的真相后，依然选择热爱生活，珍惜生命，hodl\n\n我称之为e雄主义\n\nin #eth we trust"
+  },
+  {
+    "id": "2133770542926983266",
+    "date": "2026-12-18 03:45",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "C",
+    "qualityScore": 46,
+    "dryScore": 46,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 3141,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2133770542926983266",
+    "text": "@dotyyds1234 牛市都是大周期的产物\n微观的事件在大周期面前最多就是导火索 \n\n加息周期之下，大v向上的概率太小了"
   },
   {
     "id": "2010385941899452872",
@@ -1135,6 +1290,30 @@
     "text": "专注.专注.专注.\n\n市场机会其实很多，就看你能不能专注在一个赛道/生态，就能获得超额回报（前提是你要肯出手）\n\n这个道理在 @EnHeng456 身上就体现的淋漓尽致\n\n除了be like water外，李小龙的另外一个金句：不怕一年练十招，就怕你十年练一招"
   },
   {
+    "id": "2117652036695326906",
+    "date": "2026-11-03 16:16",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "C",
+    "qualityScore": 38,
+    "dryScore": 38,
+    "shortNote": "",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2283,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2117652036695326906",
+    "text": "站在非共识一侧是普通人最容易获得超额收益的方式，没有之一"
+  },
+  {
     "id": "2082981283270156775",
     "date": "2026-07-31 00:06",
     "volumeId": "vol-6",
@@ -1153,7 +1332,7 @@
     "favoriteCount": 109,
     "retweetCount": 28,
     "replyCount": 23,
-    "viewCount": 68168,
+    "viewCount": 68363,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2082981283270156775",
     "text": "有人总结了Leopold基金爆仓时间线\n\n7月1日：Situational Awareness 规模冲到 450 亿美元，年内涨幅 450%,风头无两。\n\n7月10日：SK海力士赴美 IPO 敲钟——AI 板块的顶,就敲在这一下。\n\n7月10—20日：AI 股全线跳水,多数两周内跌掉 30% 以上。\n\n7月10—20日：与此同时,他的空头仓位开始往上走(他空的是 Adobe 和一堆软件股),两头挨打。\n\n7月24日：给 LP 写信,把这轮暴跌称作”绝佳的抄底窗口”,顺手再要一笔钱。- 大家都知道就差最后一击\n\n7月27日：Citadel Securities 放风:美联储要来一次意外加息。\n\n7月28日：市场应声再杀一波。他一边募资,一边借钱,但收效甚微\n\n7月29日：银行margin call电话打进来了。\n\n7月30日：Citadel 登场,骨折价把他整个组合打包端走。\n\n抓住机会，一击毙命\nbe like Citadel"
@@ -1178,9 +1357,38 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 2113,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtXl-vzbMAAO0DG.jpg",
+      "images/pbs_GtXl-vwbIAAHQ9Q.png",
+      "images/pbs_GtXl-u0bMAQ2-gn.jpg",
+      "images/pbs_GtXoASba4AA7Fs0.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1933707702951424236",
     "text": "这就破案啦？！ 看起来困扰大家已久的 ”@JamesWynnReal 是否有对冲的都市传说“有个说法了\n\n根据 @dethective 的调查：\n他列举了三个关键点：\n1. 怎么找到关联钱包：他是从James的referral收入栏入手，在总共44k的返佣中，有个地址很奇怪，单一钱包贡献了16k的手续费收入，交易量达到1b \n\n2.于是他就去调查这个钱包，结果发现这个钱包与James的主钱包 trade的币中高度重合（尤其是那些James 发推的）\n\n3. 关键的来了：对比两个钱包的开仓时间，虽然不是前后脚，但是时间间隔都在30m-4小时之内，都是在有价格波动的时候才会反向操作。（意味着他不扛单）\n\n严格意义来说，这个不能算是“对冲”单子，而是一个根据不同波动和市场行情做不同的策略和调整\n\n如果是真的话，James根本不是情绪上头，相反的他很理性，情绪上头只是他留给吃瓜群众的侧脸而已\n\n4. 多说一句，这个hidden地址现在盈利4m+ - 不是只有“巨鲸”跟James反着开单，James狠起来连自己的单子都“fud” 🤣\n\n5.James没这么傻，站着把钱挣了的同时还收获了流量密码，"
+  },
+  {
+    "id": "2134111507265003893",
+    "date": "2026-12-19 02:20",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "做空失败复盘：止损是必须的",
+    "favoriteCount": 10,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3573,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2134111507265003893",
+    "text": "🤣 昨天140做空 $ANT 失败了 150损了\n周末不开盘，加上资金费率还高，就先不搞了\n\n可以参考 $SPCX 的套路\n小心猜想 设好止损 大胆验证"
   },
   {
     "id": "1975153798256746782",
@@ -1399,6 +1607,30 @@
     "text": "@BTCdayu 说人话就是，当你没办法每天盯盘/枯坐，既不是iq50也不是iq150，也不是庄/内幕方\n\n就当你想买把这笔钱拿来买meme，打狗的时候就扇自己两巴掌- 然后拿着这笔钱去买btc\n\n买不下手时，就买点eth"
   },
   {
+    "id": "2121093290242310569",
+    "date": "2026-11-13 04:10",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 67,
+    "dryScore": 67,
+    "shortNote": "反思：重仓如何毁掉交易判断",
+    "favoriteCount": 84,
+    "retweetCount": 4,
+    "replyCount": 12,
+    "viewCount": 14145,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2121093290242310569",
+    "text": "在反思自己为什么不敢果断地早点布局空仓…\n\n我们很早就知道\n1. 中期会输掉两院\n\n2. 债高股也高 - 一定是哪里不对，且不可持续\n\n3. AI不断融资的不可持续性\n\n4. 高利率+高通胀下，普通工薪阶级和普通企业很难受\n\n但是就是没能及时且果断地转换过来思维 哎\n\n还是仓位太重影响了判断 \n要反思自己"
+  },
+  {
     "id": "1990047161678201281",
     "date": "2025-11-16 13:19",
     "volumeId": "vol-6",
@@ -1465,7 +1697,7 @@
     "favoriteCount": 194,
     "retweetCount": 16,
     "replyCount": 14,
-    "viewCount": 48539,
+    "viewCount": 48559,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1947131172183740885",
     "text": "牛市最忌讳因为连赢（胜率提高）而盲目加大杠杆和扛单\n\n说一个反直觉的：\n牛市不是胜率更高，收益更好，而是机会更多，波动更大\n\n不要把市场带来的beta当成是自己能力的alpha"
@@ -1537,11 +1769,12 @@
     "favoriteCount": 63,
     "retweetCount": 5,
     "replyCount": 30,
-    "viewCount": 20826,
+    "viewCount": 20856,
     "local_images": [
       "images/2068847291214262566_0.jpg",
       "images/2068847291214262566_1.jpg",
-      "images/2068847291214262566_2.jpg"
+      "images/2068847291214262566_2.jpg",
+      "images/pbs_HLYFbS8aAAAc4Ee.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2068847291214262566",
     "text": "冷知识：\n不看 MMR 维持保证金率去开妖币仓位的，基本上就是送钱 https://t.co/eUQBonDHsj"
@@ -1619,6 +1852,30 @@
     "text": "看到timeline都在喊 $nbis - 我感觉可以空进去了\n\n老祖宗都说了：卖在人生鼎沸"
   },
   {
+    "id": "1965439063185654048",
+    "date": "2025-09-09 15:36",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 53,
+    "dryScore": 53,
+    "shortNote": "交易原则：不入必杀之局",
+    "favoriteCount": 99,
+    "retweetCount": 17,
+    "replyCount": 4,
+    "viewCount": 17661,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/1965439063185654048",
+    "text": "如果你觉的文章很长，不想看，啰嗦，那就记住一点： 别参与这种明知是”必杀之局“的交易"
+  },
+  {
     "id": "1971492478047093036",
     "date": "2025-09-26 08:30",
     "volumeId": "vol-6",
@@ -1643,6 +1900,30 @@
     "text": "比起追高，更重要的是不要去抄底\n\n大多数人都恐高，或多或少而已，你恐惧的时候，风险承受度就会小一些，下跌的时候就更难受，好处是跑得更快\n\n抄底的时候就就感觉站在平地（自以为的），心里不会有什么太强的反应，会比较舒服，但就是因为舒服，会一直抄\n\n抄到不甘心，抄到最后深陷其中，难以自拔"
   },
   {
+    "id": "2115317978606780534",
+    "date": "2026-10-28 05:41",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 52,
+    "dryScore": 52,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 2799,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2115317978606780534",
+    "text": "这个就是属于宁愿相信出生时候手掌默认掌纹的原生家庭传承，\n但不去相信，也不去训练自己的握力\n\n后者才是抓住机会的关键\n\n看 @BNBStandard 有感- 这就是像是仓位过大，沉默成本过重，而不得已继续往前付出更多成本的一笔交易\n\n按照现在的策略和侧重，nav能回到1就有鬼了…. 🤣"
+  },
+  {
     "id": "1911643717540479151",
     "date": "2025-04-14 04:52",
     "volumeId": "vol-6",
@@ -1665,6 +1946,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1911643717540479151",
     "text": "真的是这样\n禁止的作用不大，而是应该教育，树立适合自己的交易系统。这种事情越早撞到南墙越好。 \n\n 我举个不太恰当的例子——性教育 \n我们没办法禁止学生上色情网站，能做的就是在家庭和学校教育正确的性知识  \n\n你让一个盈利机构做教育或者眼睁睁看着市场份额被抢走，这个就有点强人所难了。\n\n走了一个交易所还有另一个交易所会干这个事情"
+  },
+  {
+    "id": "2134142523476250699",
+    "date": "2026-12-19 04:23",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "C",
+    "qualityScore": 46,
+    "dryScore": 46,
+    "shortNote": "",
+    "favoriteCount": 11,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 2996,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2134142523476250699",
+    "text": "市面上大家都在传：富贵险中求\n\n很多人估计都奉为圭臬\n\n但你知道这句话的后半部分是什么吗？\n\n富贵险中求，也在险中丢\n\n求时十之一，丢时十之九\n\n在求大财的路上失败是常态"
   },
   {
     "id": "1966794570303238558",
@@ -1835,6 +2140,54 @@
     "text": "认识 @Scallop_io @djchrisssssss 是在 2023的tbw上，当时跟 kriss一个panel\n\n非常有活力和谦逊的年轻人，业务上非常实诚踏实，宁可慢一些也不要出错\n对于借贷协议而言，慢就是快；充值了tvl到今天都没拿出来，买和奖励的 $sca 也一直持有到今天\n\n加油👏"
   },
   {
+    "id": "2124520614891540920",
+    "date": "2026-11-22 15:09",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 58,
+    "dryScore": 58,
+    "shortNote": "大跌行情下的市场冷清",
+    "favoriteCount": 11,
+    "retweetCount": 1,
+    "replyCount": 7,
+    "viewCount": 3733,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2124520614891540920",
+    "text": "看起来大家都被这波下跌搞得都没心情刷推看文了。。\n这种文放在以前就是“引战帖”。。流量蹭的就上来了。。\n现在真的是无人问津 \n哎 \n\nbinancecoin:native 还有增长点吗？"
+  },
+  {
+    "id": "2123809001192501369",
+    "date": "2026-11-20 16:01",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 57,
+    "dryScore": 57,
+    "shortNote": "血洗行情下的止损与和解",
+    "favoriteCount": 16,
+    "retweetCount": 0,
+    "replyCount": 5,
+    "viewCount": 2561,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2123809001192501369",
+    "text": "今天真的是bloodbath\n这几天最重要的两门课：\n1.  交易纪律 - 该止损止损，该止盈止盈\n2. 学会跟自己和解 \n\n原来是今晚要发《Binance的9年产品进化论》 的 \n看着今天这个行情，还是明天发吧～ 🤣"
+  },
+  {
     "id": "2060905124290302064",
     "date": "2026-05-31 02:04",
     "volumeId": "vol-6",
@@ -1857,6 +2210,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2060905124290302064",
     "text": "在咖啡店惊闻隔壁的uncle 在讨论存储和芯片了…\n\n兄弟们，我们的六月份还能好起来吗？\n\n现在美股已经到了把beta当alpha的地步了吗？ 如果你fomo，要不等七月再瞅瞅？"
+  },
+  {
+    "id": "2104363237391339779",
+    "date": "2026-09-28 00:11",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 32,
+    "retweetCount": 1,
+    "replyCount": 6,
+    "viewCount": 8501,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2104363237391339779",
+    "text": "看走眼了 ethereum:0x4a220e6096b25eadb88358cb44068a3248254675 ，太早下车了\n果然是熊市久了，看什么都像是rug，全是paperhand的操作\n\n有点思维惯性，看到币价和oi没有“同比例”增加，觉得里面是不是有古怪\n\n哪知道这就是纯正的现货硬生生拉起来的\n\n看合约交易看多了，觉得哪里都有鬼👻\n\n熊市久了总觉得消息面利好不会掀起太多波澜，但是我错了.. 要敢于拥抱新的叙，感受新的资金流向\n\n怀着敬畏之心，更要怀着对市场对新趋势的渴望"
   },
   {
     "id": "2030644212241416434",
@@ -1926,7 +2303,9 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 4239,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GvjO61aX0AABSpR.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1943530794703573369",
     "text": "这轮 $btc 的ATH 总感觉哪里怪怪的\n\n不是因为美股市值也新高了\n不是因为u的借贷利率只有5-6%\n不是因为pump/linear要发币了\n更不是因为ethereum也跟着涨了\n\n而是因为时间线和各种群居然没有各种\nkol ： “牛回速归”的po\n\n太奇怪了\n\n这个情绪不对啊\n难道都亏完啦？！退圈啦？ https://t.co/WbFNd5OLQb"
   },
@@ -1973,7 +2352,7 @@
     "favoriteCount": 91,
     "retweetCount": 3,
     "replyCount": 18,
-    "viewCount": 26373,
+    "viewCount": 26378,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1966547912596635991",
     "text": "跟一个OG大哥聊天，主要做mm，他钟爱6这个数字，挂的单子的尾数一般都是是6，什么1块的单子，挂个0.96；890u 的单子，挂个886之类的\n\n究其原因是因为\n十分太满\n一分敬天地\n一分敬父母\n一分敬市场\n\n瞬间酒醒了"
@@ -2025,6 +2404,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2087351634347380988",
     "text": "@Michael_Liu93 同感 底部就是不痛不痒的震荡\n好像是前天才看到华尔街把btc etf的赎回金额从25m降到1m，其中一个无人问津的信号"
+  },
+  {
+    "id": "2134862664270766358",
+    "date": "2026-12-21 04:04",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 44,
+    "dryScore": 44,
+    "shortNote": "",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 2946,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2134862664270766358",
+    "text": "美股这周就是在流动性不足的漩涡🌀里做各种空头回补的反抽\n\n好好享受这种震荡走势吧\n\n要开单前，不妨耐心一些，等个反抽再进去，农了一点就走，别恋战"
   },
   {
     "id": "1943636454053392649",
@@ -2165,7 +2568,7 @@
     "favoriteCount": 4,
     "retweetCount": 1,
     "replyCount": 0,
-    "viewCount": 620,
+    "viewCount": 766,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2102427089517588822",
     "text": "@ZTZZBTC 找到自己的生态位和舒适的击球区\n\nweb3很大，赚钱安身立命的方式有好多；\nweb3很小，亏完上头的方式就是哪几个"
@@ -2291,6 +2694,30 @@
     "text": "@0xcryptowizard 不碰不懂的东西，已经跑赢80%的币圈人了"
   },
   {
+    "id": "2123633363169038684",
+    "date": "2026-11-20 04:23",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-14",
+    "topicCode": "6.1",
+    "topicTitle": "杠杆风控、市场周期与交易纪律",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 35,
+    "dryScore": 35,
+    "shortNote": "",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3169,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2123633363169038684",
+    "text": "x上看看市场情绪就行\n决策还是要相信数学规律\n剩下的就是纪律\n\n多动不如少动，少动不如不动 🤣"
+  },
+  {
     "id": "2091558860955980141",
     "date": "2026-08-23 16:11",
     "volumeId": "vol-6",
@@ -2315,6 +2742,33 @@
     "text": "最美的叙事套最多的人\n\n还有什么比牛市回来了更让人难以自拔 🤣"
   },
   {
+    "id": "2109893957870358593",
+    "date": "2026-10-13 06:28",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "交易所竞争的核心：损管能力",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2273,
+    "local_images": [
+      "images/pbs_HUfZXTeagAAicOq.jpg",
+      "images/pbs_HUfZXTMbsAEb_aX.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2109893957870358593",
+    "text": "说一个损害管制 aka 危机处理地位的重要性\n\n二战期间美军舰队有几个日军的梦魇 - 打沉的航母又跑回来战场的鬼故事\n\n在中途岛战役，美军其实有好几艘战舰的船头都被打爆了，弹药库都着火了，还能硬撑到港口，然后换个船头继续航行\n\n大名鼎鼎的约克城号甚至在大爆炸后，在72h后又重返战场\n\n凭啥呢？就是船上的损管人员- 出事之后灭火灾隔补救顶住…\n\n有个数据就是二战期间 美国损失了11艘航母，日本损失了24艘航母… \n\n这是因为日本把所有技能点都加在了攻击上（美国航母配备的损害人员是300+，而日本不到50）\n\n现代中心化交易所的竞争已经进化到比拼损害管制的效率了\n\n有些是主动，有些是被动的\n\n主动的就是各种风控策略，储备金，清算冻结，执法机构关系维护，舆情控制等等\n\n被动的就是明知可为，但不为之；明知不可为外人道也，说白了，其实就是管住嘴，顶住诱惑\n\n“损管仙人”将成为下一个红利洼地 ，不管是工作人员，agency还是kol（把自己磨练成这个方向的箭头）\n\n毕竟出事是常态，不管是被动被盗，还是主动挑事🤣； 出事之后不倒才是下一阶段的真·功夫\n\n说道这里，你心中的“损管仙人”是谁呢？"
+  },
+  {
     "id": "1913252760906309836",
     "date": "2025-04-18 15:26",
     "volumeId": "vol-6",
@@ -2334,7 +2788,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1393,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Go089vvasAAL3w8.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1913252760906309836",
     "text": "《币圈的私人订制：为什么讽刺卖得比信仰快》\n\n在中国电影史上，有这么一部极具“黑色幽默”意味的作品——《私人订制》。它由冯小刚执导，演员阵容强大、节奏轻快、笑点密集、广告密度令人发指。18个品牌争相植入，110分钟的影片里，平均每6分钟就跳出一个，仿佛一场金钱狂欢的盛宴。\n\n可讽刺的是，这样一部铜臭味十足、游戏感十足的“定制之作”，不但观众买账，而且还创下了冯导当时最高的票房纪录，7.1亿人民币。而他真正倾注心血、试图唤醒历史记忆、用尽情感力气拍摄的《1942》，却票房惨淡（2.1亿成本，3.6亿票房），华谊兄弟为之血亏。\n\n庆功宴上，冯小刚自嘲：“我认真拍《1942》，没人看；我随便拍《私人订制》，反倒大卖，真是讽刺。”随之留下那句千古回响：“有了垃圾观众，才有垃圾电影。”\n\n这句哀叹，本该属于电影，却同样可以印在币圈的墓志铭上。\n\nMeme当道，理想入土\n\n在这个“图狗即正义”的时代，发币不再需要代码，只需要一张表情包；不再需要愿景，只需要一句slogan。你苦心孤诣，熬夜debug，写一份细致入微的白皮书，没人读。你做一个Layer 2、搞一个AI数据、实现一个链抽象协议……没人看。\n\n但你要是整一个meme币，配个名字叫$WOOF、$POOR、$JEETS，再把Telegram群名改成“撸毛起飞俱乐部”，一夜之间百倍起飞，瞬间链上热搜，媒体竞相报道。\n\n不是他们傻，是他们清醒得令人心寒。他们只问一句：能不能涨？能不能提？\n\nbuilder 是厨神，观众却偏爱煎蛋\n\n慈禧太后的一桌满汉全席中，有道菜叫“镶银芽”，用肉丝精心塞入豆芽之中，刀工如诗，火候如画，出神入化。但太后偏爱的是一旁的一盘平平无奇的煎鸡蛋。\n\n在链上建协议的builder，又何尝不是这位大厨？在模块化架构里一丝不苟地缝合每一行代码，在DA层与AI agent之间反复测试兼容性，像炼金术士一般孜孜不倦。但观众眼里，只剩：这项目能空投吗？\n\n你是镶银芽，世界却更想吃煎鸡蛋。\n\n需要“叫好不叫座”的理想主义者和交易所/VC的支持\n\n《1942》虽败，冯小刚却未倒。他之后的电影轨迹反而因这部作品而走得更远、更深。（后续的版权费收到手软）\n\n币圈亦然。我们当然需要$DOG、$PEPE来调剂生活的辛辣与快感，但更需要那些沉默地构建底层逻辑的理想主义者——他们是Solidity/Rust里的匠人，是IPFS里的摆渡人，是L2桥梁上的孤独守夜人。\n\n他们的代码可能无人fork，论坛提案门可罗雀，市场流动性干涸如沙漠。但当我们能给予足够耐心，人们站在那个起点向后望时，会发现，是这些静默无闻的builder，筑起了这片闪耀的数字国度。\n\n《九龙城寨》面对的外敌哪是什么黑帮强盗，分明就是好莱坞/日本/韩国的文化冲击，没有文化自信何来自立自强。\nfbi/sec/fed经过这么多年都没能毁灭我们，我们现在就要浮躁，缺乏耐心自毁长城吗？\n\n市场可以浮躁，但我们不能苍白\n\ne卫兵的幻影，FDV的泡沫，撸毛的集体高潮，是币圈这部“私人订制”的背景音。\n\n而builder，交易所，vc和那一个个长期主义者，必须是那个不被掌声诱惑、不被价格迷惑的造梦者。\n你要相信，哪怕你做的是《1942》，而世界却正在热捧《私人订制》，只要你不放弃，总有一天——\n\n观众会长大。\n\n我们不求现在的掌声，只希望未来，当孩子们在链上奔跑的时候，不会忘记曾有一代builder，在夜里点燃了通往新世界的微光。\n\n愿这个行业，仍能容得下几部《1942》。\n\n哪怕，叫好不叫座。\n\np/s：不知道Zerobase，是否能弥补GPS留下的空洞？另一部1942和私人订制？who knows？"
   },
@@ -2479,7 +2935,8 @@
     "replyCount": 20,
     "viewCount": 23914,
     "local_images": [
-      "images/2002255907376578917_0.jpg"
+      "images/2002255907376578917_0.jpg",
+      "images/pbs_G8lxIbbbAAAvYMS.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2002255907376578917",
     "text": "哈哈哈 如果你觉得最近自己发的内容没什么流量，然后有点小焦虑？ 别担心😉\n\n我那些几十万浏览量的长文（都不是长推）都是突然不知道有一天，突然就有人冲进来 \n\n可能是被某个大v转，可能是市场结构，可能是某个事件，可能是x的算法更新，可能是x的dev休假回来….\n\n比如这篇讲清算机制的，就是突然有一天市场突然崩了，大家才意识到重要性，才恍然大悟（下次大跌，这篇一定过10w+）\n\n有些话题能火是因为发帖的那个人，是影响力带动；\n\n有些内容能火是因为那篇文能带来价值，能产生共鸣，是情绪驱动\n\n要分清楚影响力、价值和情绪的差别\n\n如果不是生活所迫，那至少在网络世界活成为那个你喜欢的样子"
@@ -2581,6 +3038,30 @@
     "text": "我个人觉得25年加密行业里十件最具有里程碑意义的事件\n\n大家看看是不是老灯所见略同 😂\n\n25年的主旋律就围绕着\n\n一个人展开 - 特朗普\n两个资金池 - 美股和国家战略储备\n三个管辖权 - Genius MiCA 香港稳定币\n四次大血洗 - 10.11， Bybit 15亿被盗， $Trump 和DATs的大逃杀"
   },
   {
+    "id": "2129222058366431434",
+    "date": "2026-12-05 14:31",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "对市场利空消息的审美疲劳",
+    "favoriteCount": 29,
+    "retweetCount": 4,
+    "replyCount": 10,
+    "viewCount": 9315,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2129222058366431434",
+    "text": "什么量子攻击，什么中本聪地址异动，什么og开始转币。。等等\n\n其实就跟年初Trump的关税taco，伊朗战争taco类似 - 它会一直出现，时不时来这么一下 \n\n刚开始的时候，大家会很紧张，很在意，k线来个天地针\n\n但是人除了会审美疲劳，还会警觉疲劳 \n第一次，第二次，第三次，第四次 - ei，人们就开始习惯了 ，开始脱敏了 （有点吃抗生素的原理，产生耐药性了都）\n\n量子威胁，加密学崩盘，AI干掉人类的论调会一直出现 - 现在还是绝佳的开空理由 ，但多几次之后 - 呵呵～\n\n大多数人是没什么韧性的\n但是大多数人都会脱敏\n\n对抗情绪最好的方法，就是脱敏 - 而我们的对手正在做这个工作"
+  },
+  {
     "id": "2042423973083058312",
     "date": "2026-04-10 02:06",
     "volumeId": "vol-6",
@@ -2603,6 +3084,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2042423973083058312",
     "text": "徐总，我真的觉得你的账号被盗/劫持或者AI接管了…\n\n书中说的事情是关于huobi李总给cz看截图和你的事情- 按理说，只有这个事跟你有关系啊？怎么说着说着，到了是否离婚/财产分割了？\n\n按你对事的严谨态度，应该是针对这个事情（李总给cz看截图）要求进一步求证/澄清/道歉\n\n坦白说，只有这个事情你可能才有胜算- 因为这个不是cz能控制的\n\n先不说离婚/财产分割是两方的事情，江湖规矩也云：不波及妻儿，你这个翻出来说，对前妻难道不是另一种伤害吗？不是另一种消费吗？\n\n如果你想针对cz的话，能不能换一种只针对个人的啊…\n\n其次，不论是离婚还是财产分割这个是难得可以意定>法定的事情- 爱怎么约定都可以，除非你有内幕？要不然你这么质疑的话，胜算几乎微乎其微，因为都在别人的掌握中  - 你打的是一个一开始就会输的战\n\n像你贴文说的- 你开贴的原因是因为新书“造谣”你了，就事论事，一码归一码；那你要做：应该是找huobi李总的证词来反驳\n\n然后正当地入禀公堂要求cz更改书的内容，赔礼道歉\n\n打一场你有机会赢的战"
+  },
+  {
+    "id": "2009495324319207791",
+    "date": "2026-01-09 05:19",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "中外Meme圈的注意力博弈",
+    "favoriteCount": 80,
+    "retweetCount": 5,
+    "replyCount": 29,
+    "viewCount": 22864,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2009495324319207791",
+    "text": "不是，各位是没玩过meme吗？\n英语meme 不是也是各种屎尿屁嘛… 不是也各种名人名言币嘛？不也是各种舔狗elon toby brian jesse 吗？就瞅着他们的推文发布？不是也各种假死诈骗自杀？\n\n怎么到了中文meme就这么激动啊？不是都是同一个路径吗？\n\nelon/toby/brian/Trump/jesse说了啥，咱就跟啥？\n中文叫山东学；英语叫犹太学\n\n玫瑰就算换了名字还是一样的芬芳\n\n不是谁说meme是注意力经济吗？影响力经济吗？币圈新媒体吗？咋啦？换个你熟悉的语言就变味啦？\n\n还是说，因为你看得懂反而你没赚到钱？\n\n我是潮汕学。反正我在这上面亏得我都神智不清了，早就不参与了"
   },
   {
     "id": "1987030402801017298",
@@ -2869,6 +3374,30 @@
     "text": "9/ 📉 Bear Market Who?\n\nVC funding still flowing: $18B raised in 2023.\nBuilders are shipping. Hype projects? Rugged.\nSurvival of the fittest means real products are winning.\n2024 ain’t about vibes—it’s about utility."
   },
   {
+    "id": "2109524032202928374",
+    "date": "2026-10-12 05:58",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "Token2049：行业常识竟成卖点",
+    "favoriteCount": 38,
+    "retweetCount": 0,
+    "replyCount": 89,
+    "viewCount": 9270,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2109524032202928374",
+    "text": "今年token2049的见闻：\n\n在新加坡餐馆叫一碟炒粿条： 现做现炒，居然成为了一个特点？！\n\n在交易所做合约交易：不吃客损，没有b book，创始人名气大，居然成为了优势？！\n\n稳定币项目：我们的转账记录公开透明，合法合规有牌照，居然成为最大的卖点？！\n\n这都是什么和什么啊….. 难道真的是因为我是老登，所以看不懂了么…"
+  },
+  {
     "id": "1922689159086387201",
     "date": "2025-05-14 16:23",
     "volumeId": "vol-6",
@@ -3133,6 +3662,30 @@
     "text": "我认真觉得 @LeePima 和 @fishkiller 这次的 podcast确实有深度，也有广度，很难的听到条理清晰的podcast，节奏感好，有理论有实践有数据有反思。我原来整理了个浓缩文字版给内部看的，也顺便发出来吧\n\nMeme币投资现状与逻辑\n。Meme币在Solana生态尤为活跃，头部项目占公链市值约1%-5%，呈现强烈的马太效应和流动性虹吸...\n。投资Meme币应聚焦头部龙头币，避免盲目追逐补涨币，因补涨币涨跌波动剧烈且难以落袋为安...\n。Meme币市场极度情绪化，投资者多采用快节奏短线操作，但pima认为中大型投资者应关注长期趋势及市场核心逻辑（就是看业务数据的增长）\n。Meme币体现行为金融学的特征，结合理查德·塞勒的“储蓄账户”与“娱乐账户”理论，满足投资者情绪化和快速反应的需求 （我觉得用心理账户的概念更好一些） \n💡 Key Insight: Meme币市场是行为金融学的盛宴，投资者的非理性行为和信息噪音极大地影响市场表现。（与行为金融学的假设一致）\n\nMeme币市场的社会与经济背景\n。Meme币热潮反映全球逆全球化、民族主义兴起及社会阶层固化的深层次社会现象，投资者多抱有“一把梭”的心态...\n。散户投资者具有高度金融化特征，愿意为交易和投机支付高额费用，推动了Meme币及其发射平台的发展...\n。社区认同感强烈但自我意识强化，导致部分投资者陷入恶性循环，难以理性分析和坚定持有...（就是你看到你身边的人暴富了，结果你没有，一攀比之下就陷入死循环） \n\nMeme币投资策略与风险管理\n。pima强调投资Meme币的核心是Beta策略（稳健基础投资）与Alpha策略（高风险高回报尝试）并重，Beta打底后才尝试Alpha （举个例子，你就拿着你defi挖矿的利息去交易meme）\n。浮盈容易落袋难，市场7×24小时波动频繁，投资者需有承受大幅回撤的心理准备\n。投资Meme币需关注时间维度，绝大多数市值爆发需半年以上，速通现象为极端案例，不宜盲目模仿... （当然你就是赚20%的可以略过）\n\nMeme币发射平台的生态与投资逻辑\n。典型发射平台如https://t.co/NN70nB6g0L、Virtuals和Believe，分别针对Meme币、AI Agent及传统互联网开发者，满足不同细分市场的资产发行需求 （现在的ai agent在pima眼里也是 meme） \n。发射平台的核心价值在于交易费的现金流，类似DEX和公链，成功与否取决于能否吸引优质开发者和丰富资产品种\n。Believe专注于独立开发者和小微企业，解决融资难题，通过分摊费用和精心包装实现正向现金流，符合当前AI及互联网趋势\n❗ Important: 发射平台的估值基于其未来的持续营收能力和交易量，而非短期市值或炒作。\n\n公链发展趋势与挑战\n。公链盈利模式主要依赖Gas费和优先费（MEV/REV），但Gas费边际成本趋近于零，未来盈利将更多依赖MEV等高附加值服务...\n。以太坊Layer 2方案被认为削弱了以太坊的经济价值，导致资金分流给“地方诸侯”，影响公链生态的健康发展ss\n。公链的护城河在于开发者生态，决定公链成败的是B端开发者的选择而非C端散户，开发者的流入是核心竞争力.（pima是 $sol 的持有人，有利益相关，但是不妨碍他的论证逻辑 - 都可以财务数据量化）\n\n投资者结构与市场成熟度\n。投资者群体趋向成熟，投资逻辑从盲目追涨转向关注基本面、现金流和估值合理性，市场对高估值的公链和平台开始“成长性祛魅” （哪里有这么高的pe）\n。投资者注意力极度分散，情绪化和片面化严重，需培养辨别噪音和独立思考的能力\n。未来稳定币规模有望大幅增长，链上资产交易将持续活跃，交易费仍是Crypto领域最核心的商业模式.\n\n对未来的展望与总结\n。Meme币及其发射平台将持续发展，反映社会结构和投资者心理的深层变化，伴随AI和互联网创新，市场将呈现多样化生态...\n。投资应坚持以结果为导向，关注现金流和营收质量，避免被大饼和趋势迷惑，选择具备持续竞争力的项目...\n。pima 强调投资需“躬亲钻研”，认清市场本质和投资逻辑，避免幻想逆袭，理解公链生态的稳定格局和投资机遇...\n\n最后一句：大局已定，只是你的仓位还未定\n\n原podcast：https://t.co/s8yfDKq9B0"
   },
   {
+    "id": "2116477080904798710",
+    "date": "2026-10-31 10:27",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "欧洲战备物资抢购与BTC抗跌",
+    "favoriteCount": 12,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 6788,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2116477080904798710",
+    "text": "说一个中文区基本没有人提的事情\n\n英国这里在几天前发布了 be ready的运动\n\n号召民众准备好至少3天的物质，面对未来可能发生的网络攻击/武装冲突/战争\n\n起因是因为目前俄罗斯/伊朗的局势不太明朗 \n\n英国官方呼吁民众要做好72小时的物质准备，其他国家也发出类似的通知….人们肯定都慌了啊～\n\n货架上的罐头手电发动机 等等物质都被抢购一空\n\n从新闻中看到，这个 be ready 活动已经蔓延到欧洲其他国家了\n\n看到这里的小伙伴估计也联想到了- 为啥美股跌成这样，binance被黑客攻击， 这么多事在一起 $BTC 的价格还这么坚挺了吧？\n\nps：在欧洲的小伙伴赶紧搬来亚洲吧"
+  },
+  {
     "id": "1950911174348067318",
     "date": "2025-07-31 13:27",
     "volumeId": "vol-6",
@@ -3181,6 +3734,30 @@
     "text": "首先是因为bybit没有什么请求权基础（当然我这里假设bybit没有付费给safe，就是双方没有签订服务合同之类的） ，所以我估计safe会给的赔偿就比较少，就是人道主义或者象征性，盲猜可能远<10m；而bybit现在最缺的不是钱（而且10m估计也帮不了什么），而是信心和品牌形象。\n\n而且就算硬要索取赔偿，就相当于要了safe的命 - 还真没有必要。所以我估计拿着这笔所谓的“赔偿”做做公益，促进行业发展换取大度的名声可能会更好一些。\n\n这篇报告的主要意义在于：首先bybit没有出事故，其次即使不是 因为bybit原因出的事故，bybit也照单全收，甚至还推动行业的正外部性 - 这个就跟binance的safu一样朗朗上口"
   },
   {
+    "id": "2126520100824219994",
+    "date": "2026-11-28 03:34",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 67,
+    "dryScore": 67,
+    "shortNote": "欧美土特产在亚洲的悲伤故事",
+    "favoriteCount": 13,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 5346,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2126520100824219994",
+    "text": "抛开创始人的人IP，实际的产品应用 - pearl-2:native 的持仓分布情况跟当年的 TON （现在的 the-open-network:native ）不敢说一模一样，但可以说是像模像样\n\n欧美吃得开的玩意儿，在亚洲却是一个勾起悲伤回忆的故事\n\n旧金山的眼泪不值钱"
+  },
+  {
     "id": "1893111338458869762",
     "date": "2025-02-22 01:31",
     "volumeId": "vol-6",
@@ -3205,6 +3782,54 @@
     "text": "@colinwu 我再补一个观察\n@Bybit_Official 出事之后， @Mantle_Official 的财库居然没有转账来帮补，换做是FTX的时候，那是有什么转什么\n资产隔离. 法人人格独立.\n也算是行业的一个进步吧"
   },
   {
+    "id": "2121848696015094219",
+    "date": "2026-11-15 06:12",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "全球战备联动与市场定价异象",
+    "favoriteCount": 12,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 6083,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2121848696015094219",
+    "text": "我去… 有点细思极恐啊\n上个月的欧洲多地发生骚乱\nbe ready活动在英国 欧洲等地开始\n多国政府呼吁民众在家储备粮食和饮用水\n接着是前几天多国的银行网络遭到攻击\n然后美国的空管系统出问题\n现在是这个\n\n市场难道在为ww3定价？\n不能吧…. \n那应该 bitcoin:native 会涨啊？"
+  },
+  {
+    "id": "2131752411308196113",
+    "date": "2026-12-12 14:05",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "美联储RMP操作与流动性博弈",
+    "favoriteCount": 97,
+    "retweetCount": 15,
+    "replyCount": 6,
+    "viewCount": 27617,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2131752411308196113",
+    "text": "哇塞 写得比我还好 就不重复造轮子了\n大家自己看\n\n美联储昨天rmp操作的前因后果\n\n一句话，用降准换降息 - 好精巧的操作\n现在就看中间人 - aka 做市商们，能不能好好把这个事情服务好"
+  },
+  {
     "id": "2059305082534150570",
     "date": "2026-05-26 16:06",
     "volumeId": "vol-6",
@@ -3225,7 +3850,8 @@
     "replyCount": 36,
     "viewCount": 70734,
     "local_images": [
-      "images/2059305082534150570_0.png"
+      "images/2059305082534150570_0.png",
+      "images/pbs_HJQe0o_bEAAU1WH.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2059305082534150570",
     "text": "难道整个ct就只有我一个人在空 $mu ？！\n\n我的逻辑很简单：\nmicron 美光无疑是很好的标的，但是这次破万亿就是特朗普周末喊出来的，然后周一美股不开市，周二开始“补涨”\n\n美光，存储都有美好的未来，但是是靠业绩打出来的\nearning call在6月尾呢～ \n\n我蚂蚁仓试试水温，大家当看个笑话就好 https://t.co/FRYZcaMQfx"
@@ -3301,6 +3927,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1916794805742403975",
     "text": "给正在来或者已经在 Dubai token 2049 的小伙伴提个醒（重要的事情说三次）\n\n一定不要随便链接不知名public wifi！\n\n一定不要随便链接不知名public wifi！\n\n一定不要随便链接不知名public wifi！\n\n真的不得已的话，拜托至少用下vpn\n也不在会场用自己的钱包和交易所账号\n\nps：希望是我看错了，我刚才貌似看到有人背着伪基站的设备包在我面前走来走去\n\n#dubaitoken2049\n#Token2049 \n#dubai"
+  },
+  {
+    "id": "2129071826160763033",
+    "date": "2026-12-05 04:34",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "盘点潜在黑天鹅大雷",
+    "favoriteCount": 12,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 5582,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2129071826160763033",
+    "text": "量子威胁之后，还有哪几个潜在的大雷？\n\n1.  $MSTR 暴雷？\n2.  tether 暴雷？ \n3. 某交易所暴雷？ \n4. 中本村夫复活？ \n5. 特朗普被清算？ \n\nps：这个时候居然还没有量化机构，还是交易所暴雷，也是神奇了。。"
   },
   {
     "id": "2100161962227487043",
@@ -3519,9 +4169,35 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 6364,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HCUu5xSaQAAhGr7.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2028078783924941191",
     "text": "我之前有个影响力主体+ 影响力内容的暴论\n\n大概是说如果由有影响力的主体发有影响力的内容 ，爆款的机率更大\n\n我这一年的感受下来，我真的是老天爷赏饭吃，有很多文其实一开始没啥流量，然后突然莫名其妙就起来了 ，结果一看原来是大v评论还是转了\n\n同样的倚天剑，在你手里和他人手里的威力是不同的\n影响比较深刻的是去年 @Web3Feng 写Huma和payfi的… 哇塞，原来还能这么玩啊～ 🤣\n\n我举几个例子“推背感”，第一次是 @colinwu 的转发，我才知道文章可以有过完的浏览；之后是 @BTCdayu 的转发我才知道超过300字的推文也能有10w+的浏览\n\n然后就是不知道咋滴有一天 @hongkongdoll 转了一篇文，原来默默无名的文章瞬间400k的浏览\n\n最夸张的还是 @heyibinance  - 一瞬间可以有几百个new followers\n\n我幸运的一批，老天赏饭吃\n\n感谢大家这一路的支持"
+  },
+  {
+    "id": "2105854234042552691",
+    "date": "2026-10-02 02:55",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "韩国KBW见闻与金奇溢价归来",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 3538,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2105854234042552691",
+    "text": "这几天在kbw的感触就是官方对crypto管制的不确定性在上升，好多草案都没通过或者卡着\n\n但这个就是契机。 韩国crypto市场就是自下而上的市场，一管就死，一松就活\n\n韩国市场这个kimchi premium，哦，不，这个屠龙少年，将会在Q4卷土重来\n\n面对疾风吧～ 各位老登们～"
   },
   {
     "id": "1985376738315309427",
@@ -3591,7 +4267,9 @@
     "retweetCount": 0,
     "replyCount": 5,
     "viewCount": 2154,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GqzE3cWbAAADtfE.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1922127623213482026",
     "text": "如果批评不自由，那赞美将无意义\n\n有看过我的推的小伙伴都知道，我说业务和产品的事情都很直（但是都是我个人的观点，与是非对错无关）\n\n所以我得罪了好多博主/项目方/交易所/基金，好多还拉黑我 😄\n\n今天居然看到 @ethsign @sign like了我的comment （不得不说 橙色的logo确实很显眼，一眼就看到），毕竟咱也不是什么名人大v\n\n就冲这个格局和包容度， @sign 的接纳程度甩好多项目方至少三条街\n\n不怕产品有bug，就怕bug就是产品\n\n就冲这个，我尝试为 $sign 写个token model 分析 \n\nps： 截止本文发布，我已经清仓所有 $sign 无利益相关\n\npps：想找我写广子/分析的朋友，都可以免了，我写的东西你们都不爱看的，就别花冤枉钱了"
   },
@@ -3615,7 +4293,11 @@
     "retweetCount": 1,
     "replyCount": 17,
     "viewCount": 31240,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G5uRbw6bUAEM2hZ.jpg",
+      "images/pbs_G5uT1EqbEAAN2nQ.jpg",
+      "images/pbs_G5uT1ElbQAAVVKb.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1989347014161903780",
     "text": "well，直到这一刻，我开始相信——我2025年可能真的不太适合自己出来做业务了.....\n\n有兴趣看我悲惨经历的小伙伴，可以看下文 😭\n\n事情是这样的，虽然项目在经历被韩所下架后进展得不是很顺利，但是我们觉得应该还能再“抢救一下”，所以我们还在做业务、谈合作、创造收入、甚至还在上所 （对，你没看错，就这个流动性环境，我们还在坚持上所；是的，我知道这有点傻，但是我们还没弃疗）\n\n老粉都知道我们基本没什么上升空间，也没什么油水，所以上所是一件非常困难的事情，什么bd/材料/公关一堆事，一直拖到最近才说服了一家tier2的所\n\n而且我们还留了个心眼，要等到美国政府开门之后再上，估计会好一点，所以就定了今天下午上线\n\n之后的事情，大家也都知道了.... 今天大盘崩塌，btc都跌了7.5%，看heatmap都不是一抹红，而是满江红。。。真的是有点崩溃了，你说怪谁都不对，但是就是不对。。。\n\n一些朋友知道我这段时间花了多少心力在上所，毕竟要从我们那个位置回来，真的很难，都劝我不要不这么轴，但是老会觉得，劳资还能再来，就抱着好像再试一次的心态，结果就是，不管怎么选，你就还是会遇上今天这种事情\n\n从年初的关税战到今天的政府开门崩盘 - 我真的是服了，怎么老能碰上\n\n然后就有朋友说，要不你用他们发的dapp烧个香，打个小人，发泄、去霉运一下。。。（你们别笑，还真的有人发这种dapp在链上！） 我特么差点气笑了 🤣\n\n都有点怀疑自己，要不干脆转行算了"
   },
@@ -3640,7 +4322,8 @@
     "replyCount": 29,
     "viewCount": 16283,
     "local_images": [
-      "images/2093364136851698075_0.jpg"
+      "images/2093364136851698075_0.jpg",
+      "images/pbs_HQ0cxbnaMAA_GXH.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2093364136851698075",
     "text": "哈哈哈 我反向蹭一波孙哥的流量吧\n\n1. 孙哥的长文里有个细节是说A330的汽油损耗要100万美金…貌似说的是只有30人为了平衡啥，所以要多加油.. \n\n其实吧，可以通过调整汽油在机身的分布来平衡的（A330是有六个油箱的）真的不需要多加油的\n\n再来就是，不是飞机上有多余的油就要放掉的… 这个真不是必要的\n\n2.  2026年的香港元旦是没有烟火秀的\n\n3. 去过Tenerife的都知道…. 那里怎么可能会有零下的温度…..\n给你看下地图直观感受一下…\n\n应该就是纯属虚构 要不然就是AI幻觉…嗯 孙哥的助理可不敢糊弄孙哥吧（？）\n\n反正是真是假都不重要，当个段子乐呵乐呵就行 🤣🤣"
@@ -3737,7 +4420,10 @@
     "retweetCount": 1,
     "replyCount": 22,
     "viewCount": 8577,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKDlMrEawAEhEjF.jpg",
+      "images/pbs_HKDlMrEbcAAvKzT.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2062900643036369285",
     "text": "果然评论区比我的推文有意思得多了 🤣\n\n首先我不是什么密码专家，我只是一个zashi的用户，还曾经为了搬砖 $zec 去看过这玩意儿是怎么转账，还帮过矿工把 $zec 做进帐本\n\n懂得确实不多 - 但是问题来了：\n这些事情完全不需要你有什么专业知识，就稍微要求你有点耐心看文档，仅此而已\n\n另外，关于什么叙事崩塌… come on baby\n都2620年，谁家炒币还看叙事啊…\n别的地方我不知道啦，但是在币圈，如果只有\na 相信鱼只有7秒的记忆 vs \nb 家暴只有一次和无数次\n\n我肯定选前者 🤣"
   },
@@ -3766,6 +4452,34 @@
     "text": "如果币圈有什么相爱相杀的桥段\ncz和star绝对能算一对 🤣 \n真·穷追不舍啊～ 🤣🤣🤣\n\n还记得在技校的时候，导师说过，最了解你自己的很可能不是本人，而是你的对手\n\n如果你要知道自己还有什么需要进步，完善的地方，或者薄弱的环节 —— 你看看你的对手是怎么搞你的？\n\n现在看起来真的是如此啊"
   },
   {
+    "id": "2045517887792930953",
+    "date": "2026-04-18 15:00",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 57,
+    "dryScore": 57,
+    "shortNote": "RaveDAO：在莲香楼蹦迪的体验",
+    "favoriteCount": 72,
+    "retweetCount": 2,
+    "replyCount": 21,
+    "viewCount": 70947,
+    "local_images": [
+      "images/pbs_HGMjpcFa4AAM3eK.jpg",
+      "images/pbs_HGMjpcDakAALZOk.jpg",
+      "images/pbs_HGMjpcGbQAAwlLU.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2045517887792930953",
+    "text": "今天开了两次眼了\n\n白天被 $rave 的k线震惊 ，晚上被 @RaveDAO 的活动震惊\n\n该说不说 @RaveDAO 的活动真的是厉害\n\n在香港百年老字号的莲香楼办DJ party - 对白天还是点心楼，晚上秒变DJ 厅\n\n注意，来的都是付费用户… 付费的non crypto用户 刚才在门外还有人问，能不能现场买票进来，结果sold out\n\n加价都没门儿… \n\n感谢 @onchainmeow 带老灯见见世面 \n一边蹦 一边喝酒的 我看过\n一边蹦 一边吃叉烧包的 我反正第一次见\n\n上午是会完？现在是会玩 ～"
+  },
+  {
     "id": "2031378070855365099",
     "date": "2026-03-10 14:34",
     "volumeId": "vol-6",
@@ -3788,6 +4502,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2031378070855365099",
     "text": "今天有小伙伴说我的更新速度都快赶上媒体/撰稿人了 🤣 \n\n我说这个有点难吧🤣 我不看时辰春光，就是瞎写，有些跟业务有关，或者经历过看过，然后看到想到就写写…. but 经过分析尝试，我也知道我这种风格和内容是很难有泛流量和爆款的\n\n所以也就看开了，流量就是个数字，如果不能变现，那至少也要让自己开开心心，写完每篇都有所精进\n\n我的路子在x也是个例外，对一般人没什么参考价值\n\n然后话题就到这个版本哪个账号紧跟时代又有内容的？\n\n我就说有个博主半年后一定是个超级大KOL @linwanwan823 ，大家现在快去跟她混个脸熟吧，现在已经高攀不上了，以后就更是了"
+  },
+  {
+    "id": "2103333652516180074",
+    "date": "2026-09-25 03:59",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 56,
+    "dryScore": 56,
+    "shortNote": "巨鲸空单与黑客洗币剧本",
+    "favoriteCount": 21,
+    "retweetCount": 2,
+    "replyCount": 21,
+    "viewCount": 25891,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2103333652516180074",
+    "text": "bitfinex的 $eth 巨鲸空头仓位来到了51周的高点\n加上 bitget被盗事件后，黑客把资金都换成了 ethereum:native \n这个剧本我貌似在哪里看过啊。。"
   },
   {
     "id": "1951195948648112379",
@@ -3833,9 +4571,36 @@
     "retweetCount": 1,
     "replyCount": 47,
     "viewCount": 11650,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HPvIaqGbIAAUgL-.png",
+      "images/pbs_HPvI0uWaIAAIDQD.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2088484284176965825",
     "text": "其实还满遗憾+搞笑的。。这篇如此硬核的调研文，居然被大家拿来发meme  哎。。\n\n还好，好东西没放在里面 🤣🤣😂\n\n关于perp和bstock的交易策略，我放在substack了\n要正经八百薅bstock羊毛的有福咯～ \n\nhttps://t.co/w7b8P3HF1t https://t.co/3fmBtuPF5L"
+  },
+  {
+    "id": "2111741137795060178",
+    "date": "2026-10-18 08:48",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 53,
+    "dryScore": 53,
+    "shortNote": "欧洲动荡下的资金流向猜想",
+    "favoriteCount": 44,
+    "retweetCount": 0,
+    "replyCount": 17,
+    "viewCount": 21042,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2111741137795060178",
+    "text": "那啥，现在欧洲乱成这个样子… 你要是基金经理/家办，你觉得资金会流去哪儿？\n\n反正国债爆炸是基本的，股市也好不到哪儿去，那撤出来的钱去哪儿呢？\n\n美债？黄金?  $BTC ?"
   },
   {
     "id": "2028854350785675644",
@@ -3857,9 +4622,62 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 3117,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HCfwRgdboAAXoQ8.jpg",
+      "images/pbs_HCfwRhcbQAAvoWi.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2028854350785675644",
     "text": "比你还自己还了解你的人，除了是各种商城的算法、竞争对手、敌人外，大概就是你的推文下的投放主\n\n我的推文下一般都是这种“墨迹的勿扰懂得看”，基本每篇都有\n\n经小伙伴提醒，这种黄推的机器人算法是很敏锐的，会自动匹配相应的客户群\n\n反推回来，大概率就是看我的推文的受众都是有钱，有闲，事业成功的单身人士，想感受一下推特上的空虚寂寞冷…. \n\n我当然知道你们不会上这个当，就是换个方式来赞扬你们而已 🤣🤣"
+  },
+  {
+    "id": "2116808611980824827",
+    "date": "2026-11-01 08:24",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 53,
+    "dryScore": 53,
+    "shortNote": "法国互联网数据税的槽点",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3047,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2116808611980824827",
+    "text": "不能只有我一个人笑出声来。。。\n话说法国政府这里刚颁布了互联网数据税\n\n是的，你没看错。。 互联网数据也要缴税\n\n如果通过后，互联网巨头们 @netflix @YouTube @Meta 等供应商都要为用户在法国境内使用的每GB的数据支付0.55欧元的税\n\n据说这样可以给法国政府创收120亿欧元。。"
+  },
+  {
+    "id": "2122585916887679082",
+    "date": "2026-11-17 07:01",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 52,
+    "dryScore": 52,
+    "shortNote": "曼谷BBW边会邀约",
+    "favoriteCount": 27,
+    "retweetCount": 2,
+    "replyCount": 10,
+    "viewCount": 10881,
+    "local_images": [
+      "images/pbs_HXTt1PHaIAA1Ptv.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2122585916887679082",
+    "text": "对的，你没看错 ，binance blockchain week期间 @binance 都来赞助的边会～ 你们真的不好奇吗？真的不过来看看吗？\n\n当当当～ 具体的细节终于下来了\n就在11月27日 下午2点开始 （bbw的前一天），场地就在bbw的主会场附近，非常方便\n\n这次的主题是 tomyam 配酒 - 算是挑战各“胃”的承受能力，辛辣+酒，算你厉害～ 🤣🤣🤣 \n\n这个活动有一个比较有意思的地方就是找来了 @FinTax_lab @ambergroup_io @binance @Aster_DEX @PANewsCN 一起来合办这个活动 - 到时候会来好多各个领域的专家还有他们带来的大瓜小瓜 🤣\n\n这次有别于之前的纯吃纯喝 - 我会找几个大家比较关心的话题（如何少亏钱、少花钱）给大家找几个专家跟大家讲讲 - 大家评论区也可以告诉我，你们都关心些什么问题？\n\n报名链接： \nhttps://t.co/p98ShRvJ6e"
   },
   {
     "id": "1921831717444145648",
@@ -3910,6 +4728,30 @@
     "text": "@linsajiao 没有谁比谁高贵\n\n哈哈 我倒是对指手画脚无感\n\n公开发表言论就是为了关注\n你可以不同意他人的看法，但要尊重他人发表观点的权利\n\n毕竟你也有看不过眼就“hide” 或者 “？block” post的权利\n\n两者不冲突"
   },
   {
+    "id": "2122341851781013862",
+    "date": "2026-11-16 14:51",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 51,
+    "dryScore": 51,
+    "shortNote": "预告：代币经济学进化论",
+    "favoriteCount": 84,
+    "retweetCount": 4,
+    "replyCount": 8,
+    "viewCount": 18421,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2122341851781013862",
+    "text": "啊哈 我花了一周调研的《代币经济学 tokenomy进化论》终于到尾声了\n\n争取这两天给大家发出来看看 \n\n本文可以说是币圈汇总大经典：涵盖了btc,peer, master到xrp, eth,bnb , ht, aave , crv, uni, stepn, gmx, hype, aster, 各种NFT ）差不多系统性归纳和总结了近13年的的项目 🤣🤣 —— 你们想想工作量\n\n全文大概1.5万字，在想要不要一次，还是分两次发 ？ \n\n大家有空可以关注看看哈 https://t.co/oWfm2IKoZs \n\n不日发表哈～ 值得期待一波"
+  },
+  {
     "id": "2026671054715023673",
     "date": "2026-02-25 14:50",
     "volumeId": "vol-6",
@@ -3929,9 +4771,61 @@
     "retweetCount": 2,
     "replyCount": 10,
     "viewCount": 11418,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HCAsb-hbUAAUULZ.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2026671054715023673",
     "text": "反正也劝不动大家，我把原来做给小伙伴的clawbot 🦞tg bot分享给大家看看吧。。 \n\n限定：现阶段给那些“只是想尝鲜”的小伙伴而已 - 毕竟token太贵了，太多了咱可负担不起\n\n就是一键安装（无代码、无须适配环境，真·懒人版本），里面的skill都是我过了几遍的，基本可以放心食用（我反正我用到现在是没事的）\n\nhttps://t.co/5R3t31la0A\n不要你3000，不要你300，也不要你99\n邀请码pm我\n\n也算是 $pundix $pundiai 春节之后新产品的小小剧透吧"
+  },
+  {
+    "id": "2117840913007600059",
+    "date": "2026-11-04 04:46",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 49,
+    "dryScore": 49,
+    "shortNote": "曼谷书友会招募赞助商",
+    "favoriteCount": 24,
+    "retweetCount": 3,
+    "replyCount": 4,
+    "viewCount": 8824,
+    "local_images": [
+      "images/pbs_HWQVFQZbkAAnOXK.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2117840913007600059",
+    "text": "【寻找赞助方在曼谷bbw期间办书友会】\n\n哈哈哈 没想到一个月的时间我的substack增加了300个subscriber，各位抬爱了\n\n实在是有愧啊…… 10月份因为频密出差+生病+忙新项目耽误了更新，还有这么多朋友支持\n\n为了回馈各位读者，我计划在来临的曼谷binance blockchain week期间（11月尾）再办个类似的书友会，也会邀请各位书友来参加\n\n上次活动蛮多人的反馈是吃吃喝喝挺好的，但没有知性的雅 ，硬核的纯粹，总觉得少了点什么😄 好的，这次安排\n\n形式的话会，前面会花个30-40分钟跟大家分享大家最关心的问题/话题（感兴趣的话题评论区见啦），只要你们想知道的，我不知道的也给你们找到专家来，保证纯干货 🤣\n\n看下有没有金主爸爸们要赞助，一起办这个活动的，pm我哈\n\nps：要硬推项目/代币的就别来了，我的书友们都是人精"
+  },
+  {
+    "id": "2103349155372716405",
+    "date": "2026-09-25 05:01",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 49,
+    "dryScore": 49,
+    "shortNote": "Bitget被盗三亿只是毛毛雨",
+    "favoriteCount": 17,
+    "retweetCount": 0,
+    "replyCount": 9,
+    "viewCount": 12568,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2103349155372716405",
+    "text": "那些说 @bitget 被盗300m 不行的人.. 你们在想什么呢？ 这对bitget来说就是毛毛雨… \n\n人家的业务收入摆在那里呢…这种程度会肉疼但不会出事\n\n缓过来了就行"
   },
   {
     "id": "2002569989602357458",
@@ -3979,7 +4873,9 @@
     "viewCount": 35185,
     "local_images": [
       "images/2038243228458315863_0.jpg",
-      "images/2038243228458315863_1.jpg"
+      "images/2038243228458315863_1.jpg",
+      "images/pbs_HElLaSwa8AAGaZI.jpg",
+      "images/pbs_HElLaSraUAAeaPl.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2038243228458315863",
     "text": "哈哈哈 评论区很多人也知道了 这个哥们叫张雪\n\n他做的机车，刚在WSBK世界超级摩托车大赛夺冠🏆，比第二名快3.685秒\n\n这个速度是什么概念呢.. 白话大概就是你看不到车尾灯\n\n张雪本人也是个神人，大家有兴趣的可以去看他早期湖南台的访问..\n\nwell 为什么我会说25h后呢？我猜 一定会有币圈的大佬/交易所争着去赞助张雪车队，估计现在忙得不知道咋谈\n\n别的人我不知道，但 @justinsuntron 一定在路上了\n\n有梦想就要去追\n有流量就要去蹭"
@@ -4057,6 +4953,54 @@
     "text": "做支付的都不靠支付挣（大）钱，就好像交易所都不靠交易挣大钱一样"
   },
   {
+    "id": "2105153104991932877",
+    "date": "2026-09-30 04:29",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "跨境支付老币与回调预判",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2261,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2105153104991932877",
+    "text": "@Laaaaacieee cross border payment的老币 🤣 \n这个我熟啊～ \n\n觉得10月中下旬会有一轮大回调 到时再看看"
+  },
+  {
+    "id": "2111388708784222677",
+    "date": "2026-10-17 09:27",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-15",
+    "topicCode": "6.2",
+    "topicTitle": "行业快评、热点短评与社区交锋",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "Pre-IPO评级标准科普",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 802,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2111388708784222677",
+    "text": "@sleepy0x13 啊？ 那啥，哥们，你是不是对pre ipo的bb+ 有什么误会啊。。 对于pre ipo来说，这是个很不错的评价了啊。。\n\n给你个参考吧，连字节都是bb+ 的level"
+  },
+  {
     "id": "2054078230366196037",
     "date": "2026-05-12 05:56",
     "volumeId": "vol-6",
@@ -4076,7 +5020,10 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 6991,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HIGNQddWcAA6lh5.jpg",
+      "images/pbs_HIGNQdfWAAAALYZ.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2054078230366196037",
     "text": "还是web3的容忍限度高啊…\n\n你可以想象因为一个宣传文案-，被降级处罚的嘛？\n\n有，还真有，还是规模很大的企业\n\n不要老抱怨圈子脏乱差 https://t.co/SKmEKbLOAy"
   },
@@ -4171,7 +5118,7 @@
     "favoriteCount": 91,
     "retweetCount": 11,
     "replyCount": 17,
-    "viewCount": 33968,
+    "viewCount": 34045,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1992598113836757156",
     "text": "情绪也有肌肉，且需要锻炼\n\n前几天偶然听到 @0xPickleCati 的podcast，他谈自己如何克服焦虑\n\n这让我想起n久以前看过的一本关于情绪管理的书，书名我忘了，大概意思是，情绪就跟人的身体一样，也是由骨骼、水分、肌肉和脂肪组成的\n\n当人的身体需要举起重物，面对危险，或者对抗外力时，就需要肌肉和骨骼提供（爆发）出力量与之抗衡，免于身体受伤，或者才能完成特定的事情 \n\n其实情绪也是如此的，情绪也有肌肉和骨骼，当你的情绪长期处于一个比较好的状态，在面对突如其来的烦恼、问题，甚至焦虑的时候，情绪的处理才会变得游刃有余。\n\n什么是情绪肌肉？说白了，就是对抗情绪的能量（耐心/细心/韧性/同理心/风险意识和灾后准备等等），它们平常存在于我们的情感、思维框架、风险准备中，当需要调动的时候就能够为我们所用，当然这个是有个限度的，比如你平常卧推100kg，今天出了个50kg的硬拉要求，那你应对起来就游刃有余；反之来个200kg的卧推，你估计直接就gg了.....\n\n就像你从来不运动，今天要你硬拉100kg，这基本是不可能的（除非你天赋异禀）？！这种思想准备、物理准备都是需要积累和练习的，你很难让一个合约爆仓100u的人去理解一个每天承受100万u波动仓位的心态变化；但是你能让一个100万u上下波动的交易员很容易地去处理1万u的爆仓心态变化\n\nwell 如果道理是肌肉的话，那该怎么让情绪”长肌肉“？关键是三个，一个是练习，你要做足够多的“抗阻力训练”，由小的压力开始做测试，慢慢去测试自己的阈值并不断提升 -  这也是为什么很多交易guru都让你去用你能“输得起”的钱来交易，而且是失败之后先复盘后再决定是否再来\n\n二、营养摄取，平常多摄取一些”正能量“，多跟乐观的人打交道（找个gym buddy），多做灾后准备（吃点补剂）等等；你老是摄取油炸食物、高糖高盐饮食，除了你是三体人之外，怎么可能有马甲线？\n\n三、肌肉放松，健身/运动前后要拉升，放松紧绷的肌肉，情绪也是一样的 \n\n还有一个可怕的事情，随着人的年龄增长，骨骼肌肉会一直流失；随着你交易/工作/消耗的时间越长，情绪肌肉也会一直流失，你就需要一直保持锻炼 + 摄取足够的营养\n\n🤣 辛苦大家看我一本正经胡说八道了，反正我这几年经历了n多事情，虽然遇上今年 pundiai的种种，但总归心态还是比较平和的"
@@ -4199,7 +5146,8 @@
     "local_images": [
       "images/2034259903385350248_0.jpg",
       "images/2034259903385350248_1.jpg",
-      "images/2034259903385350248_2.jpg"
+      "images/2034259903385350248_2.jpg",
+      "images/pbs_HDsjjXraAAARays.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2034259903385350248",
     "text": "可能很多人不知道治安世界一流的新加坡在60年代也经历过种族暴乱。\n\n新加坡建国初期的真正危机：不是贫穷，是各民族之间的割裂感\n\n大多数人谈论新加坡奇迹时，关注的是经济增长。但李光耀本人反复强调，建国初期最凶险的敌人不是贫穷，而是种族撕裂。\n\n1965年的新加坡，华人占约75%，马来人约15%，印度人约7%。三个族群语言不通、信仰不同、互相猜忌。新加坡之所以被踢出马来西亚联邦，导火索之一就是华人和马来人之间不可调和的种族矛盾——1964年的种族暴动中，23人死亡，434人受伤。\n\n独立后的新加坡面对的是一个残酷的现实：这个岛上的人根本不觉得自己是\"新加坡人\"。华人认同中华文化，马来人认同马来联邦，印度人心系印度。没有人对\"新加坡\"这个概念有归属感，更谈不上愿意为它牺牲。\n\n李光耀需要解决的根本问题是：如何让一群互不信任（在web3就是逐利）的人，自愿留在同一个屋檐下，并且愿意为维护这个屋檐而付出？\n\n答案是新加坡的HDB组屋政策——这可能是人类历史上最精妙的团结社会工程之一。（当然还有语言政策：英语）\n\n表面上看，组屋解决的是住房问题。1960年代的新加坡，大量人口住在棚户区和贫民窟。政府大规模兴建公共住房，以远低于市场的价格卖给公民，并允许使用公积金（CPF）支付房贷。到今天，超过80%的新加坡人住在组屋里。\n\n但组屋的真正天才之处在于它背后的政治逻辑。李光耀说过一句极其坦率的话（大意）：\"一个人在一个地方拥有资产，他就更愿意保卫它。\"\n\n组屋制度至少同时实现了三个战略目标：\n\n第一，制造\"利益相关者\"。 当你只是一个租客，城市的兴衰跟你关系不大——大不了搬走。但当你拥有一套房子，你的身家就和这个国家的命运绑定在了一起。房价涨，你的净资产涨；国家乱，你的资产缩水。每一个组屋业主都成了新加坡国运的\"股东\"。\n\n第二，强制种族融合。HDB实行严格的族群配额制（Ethnic Integration Policy）：每个组屋社区中，华人、马来人、印度人的比例都有上限，确保不会出现单一种族聚居区。你的邻居一定跟你不一样。孩子们在同一个楼下玩耍、在同一所学校上课。一代人之后，种族隔阂被物理空间的强制混合慢慢溶解了。\n\n第三，将个人财富与国家治理质量挂钩。 组屋的升值依赖于新加坡的持续繁荣和良好治理。政府治理得好，地段发展，配套完善，你的房子就升值。这创造了一种强大的正反馈循环：公民有动力支持好的治理，因为好的治理直接提升他们的资产价值。\n\n一套组屋，同时完成了\"绑定利益—消除隔阂—激励治理\"三重任务。\n\n这不只是住房政策，更是国家基石。攘外必先安内，李光耀深谙其道。\n\n各个公链、甚至交易所的大佬们，你们的“HDB组屋政策”在哪里呢？\n\n文章有更多细节，值得大家花时间阅读。\n\n标题写的是solana，但实际上是所有想构建生态的上位者们"
@@ -4223,7 +5171,7 @@
     "favoriteCount": 74,
     "retweetCount": 10,
     "replyCount": 8,
-    "viewCount": 22714,
+    "viewCount": 22731,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1959951469421212046",
     "text": "不知不觉《合约算法镰刀》系列也写到了第10篇，持续更新了近3个月的时间。\n\n最开始受 @OwenJin12 12 启发开始写这个“赛道”的长文，持续写了几个cex和dex的机制和算法，举了几个例子，也开始分享一些数据指标的解读和看法。这其中我也写了很多错误的信息，解读也不到位，也很感谢读者们（比如 @mia_okx @Haoskionchain ) 的评论和指正，让我意识到自己的不足和错误，进而修改和进步。我是真的心怀感激\n\n我写的东西其实都是基本原理，都是数据面板上的东西，只是这个市场太过浮躁，大家都想的如何快速致富、看到他人暴富的焦虑后也觉得自己能行、尤其是好多新人朋友们，觉得进入圈子就是拥抱财富密码。你以为是概率，实际上，你看到的“大结果”都是幸存者偏差。\n\n我当年还在技校的时候，老师就常跟我们说 —— 结论和结果都是“身外之物”，唯有论证和思考的逻辑和框架是自己的。\n\n知其然，且知其所以然 - 这个导师的口头禅 😄\n\n我跟很多人一样，都是老韭菜，入圈早，也玩合约、也亏钱、也维权；可能稍微不同的是，我会习惯性地问“为什么”是这个样子？然后就开始去看文档，看算法，操作之后一笔笔交易去推导回测... 我自己并不是交易专业从业人员，而且我的“合约战绩”也很差，属于大家眼中的永亏人设，我只是希望通过我有限的知识储备、有限的信息收集、不专业的观察视角和浅薄的理解让更多的人理解这些机制、算法背后的意义和功能— 不希望你能看完能赚到钱，但是肯定能帮你少亏点钱\n\n像我的twitter介绍一下：Not here to give answers—just vibing through different angles and perspectives. 都是瞎编，笑笑就好\n\n没有结论和定论，只希望给大家每次读的时候都有种“再见老友”（温故知新）的感觉。\n\n江湖再见了，老友们"
@@ -4296,7 +5244,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 3205,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKLmAkObYAASIJD.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2063464866455957893",
     "text": "你们知道替尔波肽（Tirzepatide）的副作用是啥吗？\n\n居然是：更容易怀孕？！\n\n2026年5月，ACOG 年度临床与科学会议有篇研究：长期使用替尔波肽等 GLP-1 类药物期间或停药后，女性确实可能更容易怀孕 （学界称之为Ozempic Babies）\n\n当然不是说替尔波肽能直接提高怀孕，而是因为\n1. 体重减轻恢复了卵巢功能 + 改善胰岛素敏感性\n2. 药物影响了口服避孕药的药效 \n\n替尔波肽通过改善代谢、减重、改善胰岛素敏感和恢复排卵，确实让很多肥胖或 PCOS 女性变得“更容易怀孕”，同时也可能让口服避孕药失效。但因其潜在的胎儿毒性，备孕期禁用，确诊怀孕后必须立刻停药。\n\nbiotech确实是很神奇的事情 😂😂\nAI时代，做多医疗、医药"
   },
@@ -4320,7 +5270,9 @@
     "retweetCount": 0,
     "replyCount": 14,
     "viewCount": 7119,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G9BfJJzb0AcgGCj.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2004211827367162173",
     "text": "来给大家讲一下，封面图的故事，有点小务虚和装b，槽点低的，可以略过\n\n封面是江蕙的《家后》，家后在闽南语就是媳妇/妻子的意思\n\n当然我这里不是说ethereum就是妻子啦～ 🤣 主要是歌词很符合\n\n封面图的歌词的大意是\n我把青春交给你（家）\n我从年轻就就一直跟你到老\n\n我从2017年入圈就就跟ethereum产生了牵绊\n2017年的ico募集的就是 $eth\n第一个上的币对是 xxx/eth \n项目起飞也是因为 ethereum上的稳定币\ndefi summer也在上面渡过.... \n有太多了\n我到今天拿的工资还是 $eth \n\n在我懵懂的年纪，我把青春都压在了这条道上，一直到8年后的今天，我还是在条“不归路”上\n\n有人说我是路径依赖，其实超越二级市场的价格，应该说是对于去中心化这个乌托邦的想象、奢望和尝试（所以我才在文中用了新加坡安乐岛无高墙监狱为引，没想到吧？😂 这里有两层意思）\n\n不是我们不愿意放弃（而去找其他的标的），而是我想要的更多；如果不是生活所迫，谁不想为自己的梦想坚持一把？谁心里还没有个热血少年\n\n我是见过有人因为ethereum东上再起、也见过把命悬一线给救过来、也看过全家老小因此重燃生的希望、也看过一个家族留下火种、也看过企业抗了过去。。。\n\n普通人别说什么万亿的rwa了，当你无人可信的时候，当你的国家、警察、家族、家人、女朋友都不站在你这里的时候 - 你才会发现这个事情的伟大之处\n\n是区块链把信任无处，不在；变成，信任无处不在\n\n最后再放一个配图：\n才知幸福是吵吵闹闹\n\n在这个行情里，我们还能吵吵闹闹，才是一种幸福\n共勉"
   },
@@ -4421,6 +5373,54 @@
     "text": "在少不更事的时候，学过一点点🤏武术，学习地点是在家里附近的一家道观（对，就是这么神奇….）\n\n那时候觉得最烦的不是各种基本功，而是一堆礼仪…. 尤其是出去打比赛（是当年的大哥哥/姐姐们）出征的时候，你还以为是拜堂呢，敬天敬地敬父母（😝）\n\n当时候没看懂，直到其中一个大哥日后出国打职业mma的时候，才知道这些仪式的重要性- 时刻保持“敬畏”\n\n对对手/比赛/胜利，甚至生命的敬畏\n\n有人说挨打（抗击打）是第一课，要我说，树立一颗始终“敬畏”的心才是第一课\n\n此文写给 @BrianCCCCCCC \n愿你始终保持对市场的敬畏之心，不论输赢对错\n\nps：只是越早输了能让你更早地体会到"
   },
   {
+    "id": "2078875171671445893",
+    "date": "2026-07-19 16:10",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "对圈内流量与价值观的思考",
+    "favoriteCount": 67,
+    "retweetCount": 1,
+    "replyCount": 38,
+    "viewCount": 31459,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2078875171671445893",
+    "text": "我是觉得人获得他人认可的方式有很多啦，不是一条道而已，条条大路通罗马\n\n不是谁的交易厉害？谁赚的多，谁就是对的；谁有流量，谁说的精彩就有理 - 别欺负我读书少啊，是非对错黑白，应该不是这样判断的吧～\n\n不知道什么时候开始脏话连篇就是接地气：交易赚了很多钱就是圣人；有流量就是道理… \n\n或许是熊市吧，之前不被注意的事情，在这个时期就变成了敏感词 - 你的不如意就是我的兴奋剂\n\n当然这个圈子很透明，即使不装，不端着，也不一定能过得舒坦\n\nps： 😂 即使是这条推文也不一定经得起推敲"
+  },
+  {
+    "id": "2123018593357242381",
+    "date": "2026-11-18 11:40",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "人性脆弱与战时特工复盘",
+    "favoriteCount": 13,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 11726,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2123018593357242381",
+    "text": "以前在技校上课的时候，看过一部纪录片，说的是二战期间的xx特工队们，真的是太猛了… 直面生死的钢铁之心\n\n由于武器装备的差异… 日本为了击溃敌人的战舰/坦克只能人肉绑炸弹，同归于尽\n\n基本上都是抱着必死的信念去执行的- 你说一个两个五个十个勇士，我是能理解这种深入骨髓的意志力，但你说数以万计的人前赴后继…\n\n这是需要如此强大的洗脑能力才能直面内心的恐惧 （不信，你去看看有多少在蹦极跳台前临阵下来的人）\n\n这种心理素质可不是装备，即插即用 - 有这种胆识的肯定是万里挑一，但问题是要如何大批量的培养这种过硬的心理素质呢？ 如果这个可以复制.. 你想想这该多可怕\n\n后面大家就开始分析- 什么军国主义，什么武士道精神，心灵操控，什么个人的意志会被大众操控之类的理论…\n\n当然或多或少都有点关系\n\n但后来你们知道老师怎么说的吗？\n\nps：真相简单得令人发指…\n\n什么陆军海军空军，还是水军 - 其实没这么复杂，都是人们用自己的既定观点立场印象去评判和分析\n\n人性虽然很复杂但（大多数人）没那么坚强"
+  },
+  {
     "id": "1995036770619007317",
     "date": "2025-11-30 07:46",
     "volumeId": "vol-6",
@@ -4469,6 +5469,32 @@
     "text": "还记得在技校混日子的时候，那是一个初夏的下午，那时候教室的空调还没开，空气中弥漫着一股难以言喻的泡菜坛子，又刚吃完牛肉拉面和煎饼果子，意识恍惚间听着老师在台上讲解啥叫“故意”\n\n刑法上，除了结果、行为外，还有个东西叫意图（mens rea），这个东西可以讲三天三夜，这里就讲个大概，大家看个乐乎就行～\n\n这个“意图”可以区分为故意和过失，再根据预见能力、意志及放任程度再区分为：\n故意：这个很好理解，就是故意的，明知自己的行为必然或可能发生危害社会的结果，并希望或有意使其发生\n\n间接故意：明知自己的行为可能发生危害社会的结果，但对结果的发生持放任、漠视的态度，虽然不追求，但是也不积极避免\n\n过失是“不希望发生，或者觉得能躲过去”\n认识过失：已预见危害结果可能发生，但轻信自己能力，盲目自信，认为可以避免，实施行为后发生危害结果\n\n无认识过失：按行为人的常识和情理应预见危害结果，但因疏忽大意没有预见，以致发生\n\n从考试的角度，一般来说比较难区分的是【间接故意】和【认识过失】\n为啥呢？\n因为行为人都预见到了危害结果可能发生，区别全在于意志因素即：心里到底是怎么对待这个（可能发生的）结果的？ \n\n举几个例子：\na. 某匪徒抢劫后驾车逃窜，警察在后紧追。正前方是闹市区，人流密集。\n\n匪徒想：“不管前面有没有人，我也不能停车，撞死人算他们倒霉。”然后一脚油门冲过去，撞死路人。\n\n他预见到可能撞死人，但为了逃跑，他容忍了这个结果的发生。这是间接故意。\n\nb.某飞刀高手在表演飞刀射苹果，助手头顶苹果。\n\n高手想：“虽然有风险，但我练了三十年，从未失手，这次肯定也稳稳扎中苹果，不可能扎到人。”结果手一抖，扎死了助手。\n\n他预见到可能扎死人，且他极度排斥扎死人，且相信自己的技术能避免。这是过于自信的过失。\n\n所以看到这里你觉得除了亏钱，还有什么意义吗？"
   },
   {
+    "id": "2114575589776801959",
+    "date": "2026-10-26 04:31",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "放下仓位偏见，迈向本质规律",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2362,
+    "local_images": [
+      "images/pbs_HVh7ST4aMAA5G1H.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2114575589776801959",
+    "text": "其实门内门外都有雨\n只是你花了力气跑出门外\n\n是你付出的成本决定了你的心理感知，所以觉得门外的雨小一些\n\n就跟你的仓位决定了你的观点是一样的\n\n放下仓位/成本（沉没成本）的偏见就是迈向第一性原理的第一步\n\nps：香港的空气质量也很一般啊啊啊啊…. https://t.co/VeVJXugYWJ"
+  },
+  {
     "id": "2005477225160937933",
     "date": "2025-12-29 03:13",
     "volumeId": "vol-6",
@@ -4515,6 +5541,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1978058414967210384",
     "text": "@thankUcrypto 可能是因为老灯的关系，我更喜欢蹲在“店里”数数来计算那家店的成长空间 - 朴实无华且低效😄\n\n久而久之，也会开始看店长的讲话，谈吐举止，以及店长的钱的流向\n\n有时候店长不方便买奶茶，还会让他的伙计出来点外卖，这个时候你还要能区分这份外卖里，有哪一些是店长点的，哪一些伙计要的\n\n可别搞混了哈"
+  },
+  {
+    "id": "2113932164714860648",
+    "date": "2026-10-24 09:54",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "经典书籍与信息共振的思考",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 3487,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2113932164714860648",
+    "text": "哈哈哈 原谅我是一个老登，我终于知道最近那些xxx理论都是从哪里冒出来了…🤣\n\n每一代人都有自己的“老中医” - 就是都有自己愿意相信的“模版”\n有些是有钱人/学术背景/头衔/年纪，甚至是着装？！排行榜？\n\nz时代的年轻人可能更愿意相信与自己年龄相仿+互联网话语权； 中年中登可能更愿意相信来自xx机构的专家等等\n\n每个年龄段都有“我听我的朋友说” - 只是信息密度和信息共振的渠道不太一样而已\n\n那你问我，这该咋办？\n多看好书，好书里啥都有 - 那问题来了，好书是啥？ 嗯，那你就多看经典\n\n前段时间有小伙伴感慨，还是以前的经典歌好听…\n\n我就说，有没有可能这里隐含的逻辑是：不是好听的，根本传不到今天 😄"
   },
   {
     "id": "1929196181650837712",
@@ -4659,6 +5709,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1975096478793433433",
     "text": "我是唯基因论\n有些事情在你出生下来就决定好了\n你生下来就不能吃这个，不能碰那个，iq没有180…. \n\n你天生哮喘，怎么跑完马拉松；你天生泪腺不足，怎么通宵盯盘等等诸如此类\n\n好在赚钱这个事情各式各样，五花八门，门槛可高可低，不拘泥于特定条件\n\n做一些你能“生理性接受和喜欢”+ 刻意练习的事情，赚不赚钱不知道，但是至少能持久"
+  },
+  {
+    "id": "2109677818980569526",
+    "date": "2026-10-12 16:09",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 53,
+    "dryScore": 53,
+    "shortNote": "聊斋背后的正外部性思考",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2616,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2109677818980569526",
+    "text": "币圈就是喜欢看聊斋\n不瞒你说，我也喜欢看聊斋的\n猎奇好玩不费脑嘛 🤣\n\n但比起聊斋，我更喜欢聊聊斋背后的原因\n\n在失望之时，还能心存希望才能吸引更多正外部性"
   },
   {
     "id": "1989567693712703684",
@@ -4919,10 +5993,12 @@
     "favoriteCount": 8,
     "retweetCount": 0,
     "replyCount": 27,
-    "viewCount": 3316,
+    "viewCount": 3838,
     "local_images": [
       "images/2102686662128222305_0.png",
-      "images/2102686662128222305_1.png"
+      "images/2102686662128222305_1.png",
+      "images/pbs_HS4861obkAA6cYx.png",
+      "images/pbs_HS4861PaQAAka39.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2102686662128222305",
     "text": "给打GLP1 / 司美格鲁肽的朋友们，提个醒哈\n\n现在在美国算是闹得比较凶残的一个医患纠纷，大意是说长期打GLP1 可能会造成诱发NAION 突发眼疾，这个事情或造成永久失明。。\n\n这个现在还没有定论，正在走司法程序，而且这类的研究一般都耗时耗力，暂时也不用太惊慌。。 不过对于 $NOVO.NE 的股价就有点小伤"
@@ -5043,7 +6119,12 @@
     "retweetCount": 5,
     "replyCount": 17,
     "viewCount": 27804,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFcPGOGa8AQ-cwS.jpg",
+      "images/pbs_HFcQjIrboAAo3qi.png",
+      "images/pbs_HFcQjIsagAARYpL.png",
+      "images/pbs_HFcUE-jbEAAmj9s.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2042126825435099367",
     "text": "一姐写的序可能比我们想的要沉重\n\n我刚扫完中文版，可能我比较老灯，注意到的是一姐在“大年初一”写的序 （谁家大过年写文章的啊。。）\n\n大年初一，”何“其有幸 ，与他同行🤣  你品，你细品 - 连写个序都要藏头一下，说句是恋爱脑可能都不过分吧。。\n\n不知道是不是受英文进步的影响，还是编辑后的效果，一姐的这篇序开始有点”英语思考“写中文的感觉了😂😂  \n\n书中对于一姐的出境频率蛮高的（但都是工作上的），但是写的角度感觉有股疏离感，说的文绉绉一点：写了有好多细节，但是没有情绪的共振感，更像是一个“信得过的工作伙伴”，但是这个描述似乎缺少了什么？！\n\ncz书中写了好多关于petition letter的事情，那cz肯定看了，一姐的陈情信开篇就是“同时也是他三个孩子的母亲” - 但是你在说中只说了你有两个孩子的事情。。come on,bro ,你这个就不地道了？！ \n\n你跟原配离婚的事情（在书里也用了“前妻”） 也是新加坡这个圈子大家都知道的，不知道是出于书本的focus考虑还是怎么样。。这个写的就稍微有点差点意思了\n\n另外，还有一个书中没写的细节 -当cz接受美国调查、去应付律师、在美国“游山玩水”的时候，其实是谁撑起binance这面大旗的？  明眼人都知道刚上任的Richard能做的事情有限，那是谁呢？ \n\n我反正是猜不到？🤣 而且能承受这么大的压力，一姐展示出来的能力、耐心、坚韧可见一斑（大公司遇到危机的震荡程度比大家想得要更惊心动魄）\n\n但是到最后着墨多少，写了什么，这重要吗？\n\n当我结合着一姐写的petition letter和序的时候： \n有一句话触碰到我了\nPetition letter（2年前），孩子们总问爸爸为什么不在家？Why is Dad not at home? When can Dad come back?\n\n书本的序（2年后），他总是问孩子好不好？\n\n但是有没有人问过，一姐，你过得好不好？"
   },
@@ -5114,10 +6195,12 @@
     "favoriteCount": 67,
     "retweetCount": 4,
     "replyCount": 22,
-    "viewCount": 40345,
+    "viewCount": 40568,
     "local_images": [
       "images/2027943752304869499_0.jpg",
-      "images/2027943752304869499_1.jpg"
+      "images/2027943752304869499_1.jpg",
+      "images/pbs_HCSzWbhaMAA9NjW.jpg",
+      "images/pbs_HCSzdv8awAAjouG.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2027943752304869499",
     "text": "不忘与回响 —— 这个账号的来时路\n\n不知不觉也做这个账号做了1年（25年3月1号开始）\n\n一开始的时候是11k粉，一直到今天差不多30k （大概15%的订阅账号）\n\n这12个月共发了1950个推，平均每天发5.34条（辛苦我了～）共发文章：99篇；总浏览量在30m左右；平均互动率在3.5%（100w左右的互动） ，我问了一下AI，对这个内容和数据评价还相对比较正面 🤣 \n\n我还记得我第一篇长文（25年3月1号）： https://t.co/gPuVBrwCsm ，当时被 @colinwu 点赞转发后，第一波流量的推背感，觉得还蛮有成就感的。就是这一篇长文的推动给予了很大的鼓励。也很感谢 @wublockchain12 随后多次转发我的文章，给予我这个账号很多的曝光机会。\n\n随后就开始慢慢写，但是流量都十分惨淡。\n\n第一篇过30万的推文: https://t.co/5pxP1GJ3mD ，是关于 $ACT 崩盘的分析，当时候一大早起来一看流量，我都惊呆了，大家这么感兴趣的吗？\n\n第一篇10万+的文章：https://t.co/r9h2aLQOMi  ，当时也是感觉莫名其妙的，觉得大家对这类型的文章是不是比较感兴趣？然后因为这篇文我认识了 @OwenJin12 ，与他的交流里，我开始感受到市场对于合约交易、内容的缺口，但是当时没什么感觉\n\n陆陆续续也写了一些文章，但是效果都差强人意\n其中花了大精力写了这篇我觉得比较有文学+纪实价值的文章：https://t.co/P4GPhFLQAm，但是效果不太好，所以就没继续了。但是因为这篇文让 @tongtongbee 看到了我，随后就在 @PANews 开了个专栏（在这里特别感谢PA news 慧眼识猪 🤣）\n\n第一篇真正意义上引起讨论/注意的是我的“潮汕学” 😂： https://t.co/P4GPhFLQAm 看看有多少人是因为这篇文认识我这个号的，举个脚？当时候我记得我午餐时间发，当时候的notification一直提醒，晚饭时间浏览就超过了10w+\n\n之后也陆陆续续发了几篇类似的，但是没什么波澜。直到有一天我忘了我跟 @OwenJin12 在讨论什么合约的事情，我注意到他有一篇说 binance和okx的合约机制文章，我就想着照着他的模式写一次 BN和OK的合约机制： https://t.co/nuBACLIVQO ，我原来就抱着试试看的心态，哪知道反响不错，也引发了很多讨论，我记得okx的mia还特地找来说，我好多地方写的不准确，我还特地写了个更新版\n\n也让大家知道，我也是一边学些一边写的，我懂的也不多，也不全，一定有会写的不对，不好的地方，请大家见谅。\n\n随后我调研了一下关于x上的内容，发现道了这部分的内容是非常有需求的，而且恰巧我自己也在交易，所以就有了之后的《合约算法镰刀》系列，有多少人是这个系列注意到我的，举个手 🤣\n\n其实刚开始写的《合约算法镰刀》系列的时候也有点不太适应，也没什么正反馈，也不知道能不能给大家提供价值，一直到这篇讲资金费率的 https://t.co/t7fJdPVPMq 有人真的会pm我说，真的学到了好多东西，“我就觉得哎呀，还真的是能帮到人” 因为这篇文还认识了 @Web3Feng @thankUcrypto 等等大v\n\n之后就保持着一周一篇的进度，一直写到第10篇：https://t.co/Spq7Aonwqo，就觉得再写就要挡别人的财路了，我就停更了。\n\n可能是因为《合约算法》积累写长文的经验，这个时候开始我的长文逐渐地都稳定在10w+浏览量\n\n之后就开始看到什么热点，还是接触到什么事情，就以此写文章 - 凡是与交易类相关的文章，出奇地浏览量还不错\n\n随后我的流量在10月开始爆发，准确的来说是10.11之后开始（看图）—— 我站在“风口浪尖”面对大家的质疑（可能是因为之前写的合约文章，大家觉得我的话还有点参考价值？！）https://t.co/vhp9VUReGL\n之后我的流量与大盘每一次大跌，还是什么妖币崩坍呈反向趋势，妖币崩得越狠，我的流量越好？ 🤣\n12月份的时候x的推荐算法开始变化，我就尝试写一些没这么硬核带一点历史故事的文章，但效果也是差强人意\nhttps://t.co/OCD3QwzMvL\nhttps://t.co/R29AARVH14\n\n26年1月份的市场环境不太好，也写了一些提振士气的：\nhttps://t.co/nfBf6j6jXo\nhttps://t.co/TJ8LYMKBO3\n\n之后看到鸡汤和道理文大行其道 - 我也尝试写了几篇\nhttps://t.co/caviOKnKte \n其中最好笑的是这篇以《繁华》黄河路为引的文章，居然被打成meme了：\nhttps://t.co/qbi0JMoQr1 \n\n还有这种被各位嘲笑说“考公”“考编”的文章 🤣：\nhttps://t.co/9ZaqP9y2Js\n\n我近期写的比较有意义的文章是这篇我耗费巨资的：\nhttps://t.co/wr0QfPavW3 \n被 @tongtongbee 评价说，做一个媒体人应该做的事情 - 那一刻，我觉得自己写的东西好像还真的有那么一点点用\n行业很短，短的只有7秒的注意力；行业很长，长的容得下宏观微观大小观。\n\n最后\n没想到写着写着，就创造出这么多电子垃圾，真的是辛苦各位了\n\n我就是一俗人，也想要吃好喝好玩好；肯定会犯错写错，还有点小脾气；但是各位要想到我就是一老灯，我都这么老了，犯点错怎么啦？\n\n流量是光，而光不公平。 它只照亮那些站在高处的人，至于下面那些试图发声的影子，除非足够吵，否则没人会在意。\n一年前，我觉得这个世界已经不是“是金子总会发光”的世界了；\n\n一年后，我开始觉得如果你愿意大声喊，总会有人放慢脚步，去倾听你微弱的声音\n\n最后打个广告，我的项目 @pundiai @marginx_io 马上就要上新产品了，麻烦大家多多关注 - 这次我们将重构合约算法镰刀的博弈和血腥，让PVP来得更猛烈一些吧"
@@ -5190,7 +6273,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 542,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GlKbeD5bcAAFuzZ.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1896749341139935685",
     "text": "刷推https://t.co/w6Cqhu1GM8的时候，看到 @_FORAB  和@colinwu 在分析Ripple的业务和收入结构，作为早期能落地支付项目的我也浅浅地分享了一点观点，这些当然都不太重要，我们又不是要打广告。重要的是分享一下当年流传在民间的都市传说.......\n\n就如同你画月亮，你就不能只画月亮，你要画月的阴晴圆缺、明暗交错、沧海桑田、深邃静谧、悲欢离合 etc\n\n就如同你聊 @ripple $xrp #XRP 你一定聊@StellarOrg $xlm一样，然后这就离不开 Stellar的创始人 @JedMcCaleb（这位大哥是真·一代神人） - 私底下是真·放荡不羁，对物质要求基本=0 （饿不死就行，车只能动就行，一辆10年日本轿车趴趴走）但是对冲浪是真爱，参会的地方要是没有冲浪就不考虑了....\n再说个无关紧要的事情就是 Jed也是大名鼎鼎的 #MtGox （中文社区说的门头沟）的创始人 - 对了，就是三天两头说要砸盘还债的交易所....\n\n2012年的时候，@chrislarsensf ，Arthur和 Jed联合创办了@Ripple，Jed和Arthur负责技术，Chris负责商务。年轻的Jed真的是意气风发，基本上以一己之力把ripple最早的区块链账本搭建出来，地位丝毫不输今天的V神。Ripple成立之初就是为了要优化POW的区块链结构，让转账更快、便宜和便捷（当年的bitcoin转账至少1小时），但是当产品真的做出来之后，Jed和其他人就产生了分歧。\n\n主要的分歧点有两（三）个，第一、Jed要觉得这套技术应该to c，开放给普通人；Chris却认为应该to b，就是要卖给银行爸爸们 ，做银行间的结算系统（当年没几个人看得懂这玩意儿）\n\n第二、去中心化的治理。Jed是bitcoin的拥护者，所以从token allocation和治理的角度都希望系统是去中心化的 （但是银行爸爸们肯定不买单啊，去中心化治理的话，我怎么做交易回滚？！）\n\n矛盾很快爆发，2013年6月Jed就离开Ripple，然后转头就创立了Stellar - 基本上跟ripple一样的架构，但是服务对象是普通人p2p转账，代码和节点都open source，主打为第三世界国家的转账支付 （冷知识：Ripple和Stellar的共识层并非pow/pos） Stellar也是早期设立NGO arm的先行者项目 （Respect）\n\n当然，坊间传闻第三个爆发点是办公室男女关系，因为xxx跟xxx走了.... 我这里就不评论了，反正也是道听途说\n\n背景说完了。现在说一下有意思的。\n前面说了Jed是技术大神，底层什么的基本都是经过他的手，token的分发/解锁也是出自他的手，而Jed作为联合创始人自然手上有一大把token（分给团队就20%，他自己拿9%），而且因为是区块链不可篡改，所以即使Jed离开了Ripple，这些token依然在他手上 ，离开之时差不多9b 的XRP（今天大概值200+亿美金）\n\n然后从2013年开始就出现了一场旷日持久的“抛盘战”，只要Jed心情不好-卖；Jed心情好-卖；今天下雨-卖；今天的咖啡很难喝 - 卖...... 以至于Ripple烦的不行，只能跟Jed打官司，在2016年的终于达成协议要求他在规定的时间内“定量”的卖 （我今天查了一下，Ripple的官网还有这个事情的链接：The Stand is Finally Out of Tacos | Ripple） 影响力之大，可见一斑\n对于刚上车XRP的小伙伴，第一个好消息是：这些XRP已经交给第三方托管了；第二个好消息是：在2021年的时候都已经卖完了\n\n#XRPArmy #XRP #XLM #XLMUSDT"
   },
@@ -5214,7 +6299,9 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 1919,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_Gq5d95takAAr98k.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1922579735009435977",
     "text": "召北指南，柳园太难\n\n我与 @Master_Jobber 召北老师素未谋面（也不知道以后有没有机会碰面），但是流传在外的各种金句、段子、梗和理论可以说打开了我对中文推特圈新世界的大门\n\n我还记得2月份的时候还求着别人拉我进去召北老师的群一睹风采，终于在我死皮赖脸的磨蹭下进入了老师的群。我印象很深的两件事：一是进群之后先发红包庆祝一下；二是询问学历如何？\n\n之后的时间就在群里浮潜，看着各种搞笑的对话和有趣的分析，不失为茶余饭后的谈资和消遣，比较有印象的是老师与另一位美女老师的纠葛；另外一个就是调侃eth\n\n泰国地震之后，当大家都在关心老师的情况时，老师来了一句“没有什么能把老师埋了，除了 $eth \" 我至今想起，仍能会心一笑\n\n初时只觉调侃，看到基金的策略之后，才理解这是老师的豁达\n\n我的交易水平一般，没办法对基金的表现作出相对客观的评价（我不懂什么三种性xxx），我朴素地认为老师只是犯了每个交易员都会犯的错，那就是没有抵挡住市场的诱惑，用同样的路径和方法去对待已经变化的市场环境。\n\n我常告诫自己：在不心存敬畏市场的那一刻，其实赌和投资的界限就会非常模糊。"
   },
@@ -5238,7 +6325,9 @@
     "retweetCount": 0,
     "replyCount": 19,
     "viewCount": 6229,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G70VxKia8AAFZ1g.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1998781122063511569",
     "text": "你敢信？币圈真的有跟我年龄相仿的粉丝在看我的推文？！\n\n我原以为我的twitter账号的粉丝年龄段统计就是随便搞搞的\n\n毕竟x说我有5%的粉丝是45岁以上，即1300人，你敢信？反正我是很怀疑的？！我的内容是非常币圈/web3 focus的，怎么说呢？到了我们这个年纪，谁没事还刷twitter？ 🤣\n\n直到前段时间有粉丝私信我，说他看了我7月分发的关于”爱的可能“这首歌曲解释的推文之后，决定在他女儿的婚礼上也唱这首歌送给他的女儿。。。\n\n他一直都听叶倩文的歌曲，但是一直没把这首歌往亲情、往对孩子的爱去想，看了我的推文后，才”惊为天人“！ 🤣🤣 soga，原来是这样～ 也希望像歌曲唱的一样\n\n”因為你有你的人生我有我的旅程\n在前方還有等著你的人\n你會哭會笑會愛會傷神 你會不會敲我的門\n\n雖然你對我的認真我也感動萬分\n你終究不是屬於我的人(屬於我的人)\n但記得在你孤單的時候 我會伸出雙手\n我就是你朋友到永久“\n\n我还在期待他之后的表演，😂 但是不重要了。\n\n 不知道你们能不能想象到我看到这个私信的感动，是那种超越金钱、ego、出了一口气的满足感，就是那种“哎呀。真的有人懂我。真的有人信我。 而且也有人去实践的感觉“\n\n币圈复杂，我的事业也一塌糊涂，生活也坑坑洼洼，但总有束光告诉你，你别tm想太多了\n\n因為你有你的人生我有我的旅程"
   },
@@ -5285,7 +6374,7 @@
     "favoriteCount": 18,
     "retweetCount": 1,
     "replyCount": 65,
-    "viewCount": 10372,
+    "viewCount": 10396,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2090822669570904254",
     "text": "新加坡有家海鲜大排档，开在工厂区，特色之一就是允许客人自带食材来店，老板每次就收个加工费就好 - 要知道一条鱼从清洗，去鳞，去内脏，腌制，料理等等，每一步可能看着都很简单，但这其实都是功夫和成本；\n\n老板人也怪好，偶尔遇到熟人，或者老板心情好，连加工费都免了，久而久之，这就成了一个习惯 ；直到有一次，客人带了几只大虾来，要老板做一道脆皮百花鸡\n\n这下老板坐不住了。。要知道百花鸡是一道工序非常复杂的菜品。。就在账单上加了超额加工费。。\n客人一看账单，这不就是一道菜嘛？怎么还要收加工费，而且还比一般加工费贵这么多。。 \n\n老板os：要不是看在你是熟客，我都费事做你这道菜，浪费食材还要倒贴人工，纯赔钱\n\n客人os：好家伙，这家伙儿是不是看我是熟客，要宰我啊\n\n所以你看：\n一道费尽心机的菜，老板做得委屈，客人吃得也不开心。\n\n能点出百花鸡的，怎么可能不知道工序之繁琐，用料之讲究。。\n能做百花鸡的，怎么可能是一般厨师。。还需要挣客人的加工费营生？\n\n何苦呢？\n\n还不如一开始就盘一下总价。要就来，不来就拉倒。要是关系好的，或者心情好的时候，再结账的时候再送你点东西就好\n\n道不相赠，医不叩门\n\n所以要嘛很贵，要嘛更贵"
@@ -5334,7 +6423,11 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2063,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GqBO68xa0AAB9r-.jpg",
+      "images/pbs_GqBO68ta4AELmZB.jpg",
+      "images/pbs_GqBO68-aIAAcVol.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1918620229330182221",
     "text": "重生之假装在币圈装kol（二）\n\n在汇总4.1-4.30的twitter数据\n这30天从13.6k 涨到了15.7k左右，一个月涨粉2k左右，整体来说，数据都有很好的反馈和不错的提升\n\n这个月尝试了好几个不同的策略\n1. 前10天就是吐槽一下行业格局，主要是针对我比较熟悉的支付，比如u卡，payfi，出入金 - 这个就一般般，大家对基础类的设施可能还不太关心\n\n2.中间10天主要是分析一下市场比较热门的崩盘币 + 分析市场 - 这个还不错，主要也契合市场热点\n\n3.后面10天主要是试下做交易，看看这种永赚人设能不能吸引眼球 - 这个有点失败，可能是赚的太少吧？ 😄\n\n数据上，这个月的impression突破一百万了\n但跟上个月不太一样的是，少了好几个大v的转载，每一条推文的流量都比较平均（除了4.19，后面会说）\n这个月的策略还是差不多，就是努力去各大博主下留言，回复，蹭流量\n这中间我就发现其有一些博主是真有流量，有一些就😂\n\n举个例子： @colinwu @jason_chen998 @0xcryptowizard @broleon @0x0xFeng @thecryptoskanda 等等等 这些个大v 只要转你，跟你互动，这推背感妥妥的\n\n最后说个极值：我看数据图，我在4.19一天就多了500粉- 就是底下这条推，95k的浏览量，我都惊呆了（内容是关于我编的om的分析，大家不要全信啊，我一定要稍微改编一点，但是主体框架是没问题的）\n\n市场稍微有点起色了，我估计我五月份开始比较忙一些，也没办法做比较多的分享，还请大家多多体谅\n\n五月想了两件事：\n1. 我这里准备着 #币圈大败局 第二章，但是时间关系可能需要找有缘人一起撰写，看看大家谁有兴趣无偿奉献\n\n2. 我打算也走走打狗的路线，看看哪个老师/打狗群愿意带带我，成为大家的退出流动性也无所谓，就是想学习，尝试一下- 结合我对行业的认识和链上mm的操作技巧的认识，应该能大幅提高大家的胜率\n\n以上"
   },
@@ -5363,6 +6456,32 @@
     "text": "我偶尔也在想，身为老登的我，到底要如何在这个AI高速发展的时代自处、自洽、自给。\n\n我自认为这篇文真的写得挺好的，有一种从今天的点点滴滴看未来的自己的感觉，反正我自己写完之后感触颇深的。。 作为一个普通人，车贷房贷家庭工作等等。。 到底我们是怎么选择的\n\n所以才选择在周五/六发出来，让读者们可以静下心来看\n\n不过后来的事大家都知道了，各种链上的兵荒马乱，注意力都不在这种文绉绉，没什么财富密码的长文，可惜了\n\n建议大家有能力的话，都去读英文的原版，了解一下新加坡视角下的AI“困境”和“迷茫”\n\n🤣 难得这篇不用付费，真的值得你花个20分钟来阅读"
   },
   {
+    "id": "2127435474461753640",
+    "date": "2026-11-30 16:11",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "自费参加大会的OG社交感悟",
+    "favoriteCount": 94,
+    "retweetCount": 1,
+    "replyCount": 28,
+    "viewCount": 19440,
+    "local_images": [
+      "images/pbs_HYYrSLFbsAAQ_n6.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2127435474461753640",
+    "text": "这几天被问得太多次了 我在这里统一说一下吧\n\n1. 各位大神似乎对我的咖位有非常大的误解… 你们能上桌吃饭/参加活动/门票啥的都是被邀请，而我真的是硬蹭而已\n\n我这趟来bbw 真的是自费来的… 我连门票都是自己花了59u买的（就喝了两瓶矿泉水，血亏🤣）\n\n所以拜托各位大神… 你们去什么vip kol 大户活动别问我在不在哪儿？ 劳资我进不去… \n\n2. 我真的不是在抱怨哈.. in fact @moonkimbinance @pear_bnb @yayabinance 对我都照顾有佳，基本上在能力范围内有啥好事都想到我，我这里真的很感谢的\n\n3. 每个活动都有对应的目标预期预算等等等 - 有这么多人事物，不符合要求和标准是常态\n\n4. 当然不排除大部分人就是场面话说一下，让我心里好受一点 🤣 \n\n5. 那有人就要问了，那为啥你自费来参加活动还要帮别人写东西.. 你是不是别有用心，是不是要蹭…\n\n6. 如果有人认真对你提出的问题和论证的逻辑给予反馈和讨论？你会不会回应？ \n理性讨论让人进步，难道你不想进步吗？\n\n礼尚往来，你敬我一尺，我敬你一丈，这不是人之常情嘛… \n\n7. 那为什么我一般只讨论那几个交易所？ 因为人家尊重我啊，不会一上来就：求互关啊，你错了，要删稿，多少钱一篇，你能给我带来什么效果… come on 我可没有求你啊…\n\n我这个时候一般都会让你：滚\n\n8. 我很高兴可以这个账号的形式认识更多的人，但尊重是相互的\n\n我心情好的时候，我会多说一点- 白嫖就白嫖呗，开心就好\n但我心情不好的时候就不好意思了\n\nps：我最近受了点伤，状态是比较差一些，大家见谅哈\n\n深度的东西还是会放在substack\n如果有机构还是交易所员工要订阅的，pm我哈 我给个团购价 🤣"
+  },
+  {
     "id": "2095365722017079758",
     "date": "2026-09-03 04:18",
     "volumeId": "vol-6",
@@ -5378,12 +6497,13 @@
     "qualityScore": 62,
     "dryScore": 62,
     "shortNote": "新加坡股市新高冷知识",
-    "favoriteCount": 115,
-    "retweetCount": 13,
+    "favoriteCount": 117,
+    "retweetCount": 14,
     "replyCount": 40,
-    "viewCount": 32534,
+    "viewCount": 35666,
     "local_images": [
-      "images/2095365722017079758_0.jpg"
+      "images/2095365722017079758_0.jpg",
+      "images/pbs_HRQ8BA5b0AE5EKc.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2095365722017079758",
     "text": "冷知识：新加坡的海峡时报指数 STI也已经创历史新高了\n\n历史上STI新高一般都是兵荒马乱之时… 上一次破新高是2007年10月，之后发生啥，各位老登估计都还记得吧？\n\n各位注意啦～"
@@ -5411,6 +6531,33 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1977587822426304974",
     "text": "@tmel0211 我老项目方了，当初来到这个圈子就是带着一点天真+稍微改变市场的事情，结果这么多年后， 圈子还是那个圈子，但是做的事情已经去去中心化，抗审查的初衷渐行渐远了\n\n之前写过一篇，去中心化的大门，再难出贵子，大抵就是对我这种老灯的无声咆哮吧\nhttps://t.co/OGkLCoM7Q9"
+  },
+  {
+    "id": "2115675534806204735",
+    "date": "2026-10-29 05:22",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "上海见闻：海派钱庄与生活碎片",
+    "favoriteCount": 38,
+    "retweetCount": 0,
+    "replyCount": 6,
+    "viewCount": 13898,
+    "local_images": [
+      "images/pbs_HVxjrjZbgAAf90B.jpg",
+      "images/pbs_HVxjrjaakAAI_Kz.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2115675534806204735",
+    "text": "上海确实是一个很神奇的地方\n\n1. 年轻人可以走两百米去找斑马线过马路；但爷叔们可以不看交通灯横穿马路\n\n2.  饭店的服务员操着一口流利的俄语/英语跟顾客谈笑风生；超市的阿姨只会跟你说沪语\n\n3. 人民广场有20个出入口，浦东机场光是走到登机口就要半小时…\n\n4. 海派钱庄距离海外银行只有200米，资产规模差了20倍\n\n5. 新开的白玉兰广场；倒闭的白玉兰食品店\n\n6. 黄浦江两侧的大型商场人流寥寥无几，但后街三楼的台球厅人流攒动\n\n7. 最容易遇见顶美的地方居然是医美医院 🤣🤣 而且有些还开始收u了…. \n\n8. 猫山王榴莲炖鸡汤，居然是上海名菜！！！ （这个在新马一代是要遭报应的啊…..🤣）"
   },
   {
     "id": "2024739807784534208",
@@ -5552,7 +6699,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 2976,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HIxXE_RaYAAFxOi.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2057114879090417923",
     "text": "没想到我能以这个形式薅到孙哥的羊毛 🤣\n\n事情是这样的，前几天有个粉丝私信我，说要给我寄点从火币拿到的周边，然后还建议我可以拿去抽奖吃点流量…\n\n我在那一瞬间其实还蛮感动的，就大家都在等着看我笑话的时候，还是有人想着怎么能让我能好起来；在这个流量焦虑，利益至上，跟博主维权的时候，居然有粉丝想给博主谋福利，属于是倒贴了🤣\n\n我其实也在反思：有没有可能是我的影响力不太行，流量也很一般，也没能给大家赚上钱，所以大家也不太看得上我的项目，吆喝了半天啥动静没有，以至于粉丝实在是看不下去了，帮我出谋划策，甚至具体到礼物和方法都帮我准备好了（os：我到底是混成啥样了都…）\n\n哎，要什么520，这不就是满满的感动嘛\n\nps：你的心意我心领了，最近确实比较累，但看到你的留言，我又可以放开手脚大干一场了 🤣🤣"
   },
@@ -5598,8 +6747,8 @@
     "shortNote": "新加坡咖啡店的细节美学",
     "favoriteCount": 4,
     "retweetCount": 0,
-    "replyCount": 12,
-    "viewCount": 3694,
+    "replyCount": 82,
+    "viewCount": 5031,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2102965248110260480",
     "text": "教大家在新加坡海南咖啡店点单的小技巧\nkopi 就是带奶+糖的咖啡 （这里的奶=炼乳）\nkopi o 就是不带奶 带糖 \nkopi o kosong 就是咖啡，不带糖不带奶\n\nbeng/ice 就是冰\n\n所以如果你要带走一杯冰美式 alike的传统海南冰咖啡就是 kopi - o - kosong - beng dabao \n\n另，建议如果你有时间，可以去亚坤的店里喝杯热的kopi，感受传统的海南风味细节\n\n这个细节就是温杯\n\n师傅在泡的时候会先把热水倒在咖啡杯里，然后依据当时候店里的人数决定热水在杯里停留多久再倒掉，再把咖啡液倒在里头\n\n服务员把送到你的桌子再到你的手碰到咖啡杯的柄就正好是35-40度左右…\n海南咖啡的温度\n\n这是你在星巴克感受不到的细节"
@@ -5627,6 +6776,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2058517074624860516",
     "text": "很多人估计不知道，除了AI之外，Google还有一个子公司是生产“蚊子”的\n\n对，就是那个生物- 蚊子，严格来说是雄蚊🦟\n\nGoogle利用AI培育和筛选符合标准的雄蚊. 他的作用也很简单，就是让蚊子绝育，进而减少蚊子的数量\n\nGoogle每周大概在新加坡释放一千万只雄蚊\n\n比起替代白领，智力成果，Google确实在AI逐渐改善人类的生活环境"
+  },
+  {
+    "id": "2134958764457427368",
+    "date": "2026-12-21 10:26",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 59,
+    "dryScore": 59,
+    "shortNote": "买菜与坐庄的视角错位",
+    "favoriteCount": 15,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 6322,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2134958764457427368",
+    "text": "终于理解为什么只有小孩会挑食…\n\n去超市买菜\n一个妈妈在挑水果，遂叫女儿（约莫8-10岁）去挑今晚要吃的蔬菜🥬\n\n女儿开开心心的挑了袋小白菜\n\n妈妈：这个菜不好吃的，吃这个芥兰吧 这个炒起来好吃\n\n于是转身把小白菜放回去，拿了袋芥兰，牵了女孩的手就走\n\n还说：你要多吃蔬菜\n\n我没看到小女孩的眼神…但我能想象这得有多哀怨…\n\n不是小孩挑食，而是大人只会买他自己喜欢吃的东西…\n\n不是散户老抱怨，而是庄家总不干人事"
   },
   {
     "id": "1938804843755512257",
@@ -5696,7 +6869,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 5250,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HBqwu_2bIAAxOJ6.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2025125989056209104",
     "text": "一个人的n个面\n\n还在技校上学的时候，有一次来了一位台湾学者，贪吃的我跟着导师去蹭饭\n\n席间也是两杯酒下肚，导师就问学者：怎么评价国内最近出台的xxx规定？\n\n不知道是出自于政治敏感性，还是学者对于精确描述的自我修养，老师来了一句：世上哪有全知全能之人，哪能知道世间万物的方方面面，凡人只能是从不同的角度和方面来窥见世间一二，结论、观点、评价不同只是人们对信息解读的缺陷而已。。。后面具体说了什么，我早就忘了\n\n站在不同的角度，看待的人、事、物都会不同，我们看到的，或者得出的结论只是这一个面的结论，毕竟谁又能知道一个人、一件事的全貌呢？\n\n下次我们再遇到，你或许可以这么说：\n \n这个事情有它不利于他人的一面；\n他这个人有他不诚实的一面；\n这个规定有xxxx的一个方面\n\n包容，不是懦弱，而是承认自己不能看清全貌的事实\n\n事情或许有结论，但人不一定\n因为人是有弹性的，而且人会成长\n\nps：我跟enheng萍水相逢，线下见面也是点头而已，他估计也看不上我，也不会记得我是谁；我们的风格也不一样，我就是觉得：\n银信海海，甘需要拢了解"
   },
@@ -5749,6 +6924,30 @@
     "text": "不知不觉从我决定更新这个号开始也已经半年了（3月开始）时间是真快啊\n\n之前我会很关注数据（粉丝/流量/浏览etc），觉得是一种正反馈机制，像是有人给你打分；再之后成了一种“回应”式激励，就是到底谁给你留言/点赞；再之后就是谁能跟产生了共鸣和连接\n\n虽然粉丝仍然没有多少，但是我收获的是这一路上跟我互动、愿意听、愿意提点、不屏蔽我、花时间转/赞/评论，从字里行间能跟你产生共鸣之思想的载体，不论是文字/梗图/图表，也不论内容是抽象/玄学/八卦/分析/广告 etc—- 我逐渐意识到我这种发文后的内求（心安）可能就是在找这种连接感，素未蒙面，但他就是懂我\n\n说的俗一点：文字之上，拥抱未满；只愿我的文字能给带来一丝温暖阳光，如果还能解惑就更好了\n\n更新了这么些时日有什么收获呢？\n有，变得更有“网感”一点了，或者说更能深层次的理解这个号（人）的商业模式/思维方式/目的/价值观 - 这个决定了他的内容/表达方式/信息源\n\n另外我去参会的时候也能快速“识别”哪些是kol，及从谈吐中猜到其输出内容的方式 - 毕竟人设与商业模式是相辅相成的\n\n最后回过头看半年前写的文字，依然适用：\n\n流量是光，而光不公平。 它只照亮那些站在高处的人，至于下面那些试图发声的影子，除非足够吵，否则没人会在意。\n\n180天前，我觉得这个世界已经不是“是金子总会发光”的世界了；\n\n180天后，我仍然觉得如果你愿意大声喊，总会有人放慢脚步，去倾听你微弱的声音"
   },
   {
+    "id": "2125539475925459220",
+    "date": "2026-11-25 10:37",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 57,
+    "dryScore": 57,
+    "shortNote": "交易员的韧性与涅槃重生",
+    "favoriteCount": 31,
+    "retweetCount": 3,
+    "replyCount": 4,
+    "viewCount": 5629,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2125539475925459220",
+    "text": "尼采在《偶像的黄昏》写道：\n一个人知道自己为什么而活，就可以忍受任何一种生活。\n\n说实话看 @thankUcrypto 赚到这么多钱，我是完全不眼红的。。甚至都有点佩服的\n\n这哥们儿的“耐操”程度真的不是一般人能比的，属于是天崩开局，然后热血归来，之后心魔缠身，再然后就是涅槃重生\n\n验证了那句：打倒你自己的，就只有你自己\n\n这段故事不只是赚钱和运气，还有木剑少年跌倒后，爬起来，回击的勇气"
+  },
+  {
     "id": "2006276585771655528",
     "date": "2025-12-31 08:09",
     "volumeId": "vol-6",
@@ -5793,7 +6992,8 @@
     "replyCount": 7,
     "viewCount": 3937,
     "local_images": [
-      "images/2068560935158161435_0.jpg"
+      "images/2068560935158161435_0.jpg",
+      "images/pbs_HLUBM80aIAAryrC.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2068560935158161435",
     "text": "又到了榴莲季节，今年的猫山王榴莲大丰收（尤其是文东高山区）\n\n各位路过路过新加坡和马来西亚的，欢迎品尝，价格应该是covid之后最便宜的（指的是猫山王，其他的品种基本没什么变化）\n\n为什么会这样呢？因为猫山王产量过剩\n事情要说回到covid之后，猫山王榴莲获准出口到中国大陆，所以好多人在covid之后看到这个商机，扎堆嫁接猫山王种（新树猫山王），而今年呢？ 刚好到了成熟期，万树齐开\n\n所以造就了只有猫山王榴莲价格下降的奇景\n\n这个时候吃老树猫山王就很爽了，因为整体价格下来了，连带老树价格也下来了\n\n此情此景- 就要吃点好的\n\n怎么看老树呢？\n刺相对来说没这么扎手\n果柄比较粗，有点沙沙感\nplus 果肉有点“黑青色”的 -恭喜你\n口感苦甜绵密（拉丝的基本就呵呵呵了）\n有点类似吃冰淇淋的感觉\n最后：产地请认准彭亨劳勿 Pahang Raub （20年以上）\n\n风险提示\n吃老树猫山王有一个后遗症：\n就是吃了老树以后，你就回不去了🤣"
@@ -5841,7 +7041,7 @@
     "favoriteCount": 156,
     "retweetCount": 11,
     "replyCount": 26,
-    "viewCount": 104179,
+    "viewCount": 104281,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2006948555194548319",
     "text": "做对这三件小事，控糖水平超过90%的人（非常简单版本）\n\n😂 应该就是我老了 timeline居然开始推给我bio hack的推文\n\nwell 作为一个过来人（虽然我看起来没什么说服力）告诉你三个，不需要你额外做什么/吃什么，也能控糖立竿见影的效果\n\n1.  改变吃饭顺序\n先吃蔬菜 - 蛋白质 - 最后再吃主食 （如果有汤的话，放在蛋白质之后）\n\n2. 专心吃饭 - 远离蓝光\n吃饭就专心吃饭，别玩手机/pad\n\n3. 吃原型食物\n吃水果/蔬菜，别喝什么果汁蔬菜汁- 果汁跟全糖可乐差不多\n吃肉，别吃什么腌肉肉干\n\n就是这么简单，效果立竿见影\n吃饭也要刻意练习"
@@ -5866,7 +7066,12 @@
     "retweetCount": 0,
     "replyCount": 5,
     "viewCount": 1881,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HAzmUzVbMAAw-9C.jpg",
+      "images/pbs_HAzmUzRawAAUQmD.jpg",
+      "images/pbs_HAzmUzZbYAArTWe.jpg",
+      "images/pbs_HAzmUzVaYAAvqT3.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2021244195705585941",
     "text": "我居然觉得小腿肌肉有点紧….\n作为一个不咋运动的老灯… 我的身体也开始焦虑了…. 还以为发生了什么….\n\n然后回酒店休息一看：哇靠…今天走了38k步，33.5km\n\n其实也没干什么啊\n凌晨跟某位大神喝东西侃大山然后徒步回酒店\n早上跟着 @KuiGas @qinbafrank 的脚步徒步上山…然后就是走走停停去找各位老板蹭吃蹭喝\n\n最后谢谢 @bitget @xiejiayinBitget 投喂的好饭，bitget感觉要大干一场了啊 ，产品矩阵拭目以待\n\n真·proof of work （walk）🤣\n\n明天要去 @chessxyz 的ice bath dao恢复一下了"
   },
@@ -5914,7 +7119,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 1051,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtdK1KZaIAAOr_N.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1934096858760323331",
     "text": "当我们在说父爱的时候，我们到底在说什么呢？（长子视角）\n\n在亚洲语境下，父爱大多是严谨不苟言笑不可置疑，他会犯错，但被惩罚的是你的皮肉；他会失误，但被埋的还是你；他会鼓励，但买的礼物都不是你想要的；他也知道你的不容易，当大的苹果还是要给你弟妹….\n\n你说他错了吗？ 他也是从他有限的视角出发，想为你好，做出他能力范围之内最好的选择。毕竟他也是第一次当“父亲”….\n\n他表现的方式是如此的拙劣，以至于我们总错过，直到上过四川人的饭桌后\n\n饭馆.点了一道我很喜欢吃的菜，母亲会一直往我碗里夹菜，而父亲则是自那道水煮肉片上桌后就不碰那道菜，直到所有人都吃饱喝足，才默默翻找残羹剩饭 — 即使喜欢在意，也绝不说出口，直到尾声\n\n爱，就在无声中，不经意之间流露，只是我们习惯性地归咎于“父亲的迟钝/固执”\n\n或许是我们让父爱承受了太多"
   },
@@ -5943,6 +7150,32 @@
     "text": "这题我熟啊 🤣\n我感觉没这么多规矩- 就两条，不扫兴和包容\n\n包容就是可以接受不同的事物/视角/观点，哪怕是你不赞同的，你也聆听他人的观点和想法；更高级的就是敢于在年轻人/下属/同事承认自己错了\n\n结论每个人都会下，但理由不是每个人都听得进去 - 你懂我，就是这么来的\n\n不扫兴就是字面上的不扫兴（只要不影响安全和健康）你可以不参与，但是别阻止人家，更别指手画脚，说这个不好，说那个更好的…. 能力允许的情况，浅浅尝试一下也无妨\n\n世界这么大，总有人要跟你对着干，你干的完吗？\n\n世界这么小，总有好玩的你想尝试，你试的完吗？\n\n拥抱这个世界吧～ 进击的老灯们～"
   },
   {
+    "id": "2106950958639149244",
+    "date": "2026-10-05 03:33",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 54,
+    "dryScore": 54,
+    "shortNote": "安利一份高性价比人生指南",
+    "favoriteCount": 25,
+    "retweetCount": 2,
+    "replyCount": 4,
+    "viewCount": 9432,
+    "local_images": [
+      "images/pbs_HT1kj4la0AAaCAi.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2106950958639149244",
+    "text": "给大家安利一个我最近看到好玩的“人生指南” —— 高性价比人生指南\n\n作者找了一堆论文+学说来论证很多生活，乃至人生的大小事的高性价比选择\n\n有点当代齐民要术的感觉🤣 🤣 \n\n不过博主对于crypto的抵触还是比较深的。 第五章 的第45节 https://t.co/niSsiMH2J8 \n\n全文：\nhttps://t.co/eGyoOLWeKT \n可以跟资治通鉴+史记 （放在大陆语境下）食用"
+  },
+  {
     "id": "2027760272182809011",
     "date": "2026-02-28 14:58",
     "volumeId": "vol-6",
@@ -5962,7 +7195,9 @@
     "retweetCount": 1,
     "replyCount": 4,
     "viewCount": 7227,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HCQNM1SbEAEs1Ev.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2027760272182809011",
     "text": "铛铛铛～ 又到了揭晓封面图的时刻～\n看看有没有人认识（认识的年纪应该都不轻了）- 对的，他就是张国荣\n\n封面图来自《东邪西毒》的其中一幕\n洪七（张学友）与欧阳锋（张国荣）的对话\n\n背景：洪七被砍断了一只手指，无法使快刀，有点沮丧，想出去闯闯\n\n洪七：（指了指）这个沙漠的后面是什么地方？\n\n欧阳锋：是另一个沙漠（背着洪七）\n\n欧阳锋os：我想告诉他，可能翻过山后面，你会发现没什么特别，回头看会觉得这边更好，但是他不会相信，以他的性格，自己不试试是不会甘心的\n\n原意其实是沧海桑田后的回望\n\n我放在这里的意思是：不撞南墙不回头\n\n即使我告诉你，前方是深渊，是泥泞，是刀山是火海 - 你还是会前仆后继，“来都来了”，“试试看嘛”\n\n- 你就说，这是不是像极了韭菜…. 以及那个硬要装clawbot的你\n\n沙漠（后监管时代无水的cex） - 桃花（是整部电影贯穿始终的花），你看懂了吗？"
   },
@@ -5986,9 +7221,36 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 3068,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G9kOpPWaMAITPwy.jpg",
+      "images/pbs_G9kOq7daMAAwyd-.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2006654137195499903",
     "text": "老灯行动迟缓，一直对插件都不太感冒 （出于隐私和安全的原因） 姗姗来迟\n\n但是架不住大家都在分享，尤其是 @thecryptoskanda 的山东 x 潮汕学 🤣，激起了我的好奇心，我就抱着试一试（用了个虚拟机）的心态看了一下 @xhunt_ai 的评价 \n\n除了iq帮我加了100之外，年龄也把我写小了。。。这点差评\n\n不过触动我的点是年度回顾的部分：\n\n只有鬼知道我因为这两件事被骂成狗了🐶 压力有多大\n\n如果2025年有什么是让我一夜长大的事情 嗯 这两件肯定在里面\n\nps： @DeFiTeddy2020 模型训练得很好啊"
+  },
+  {
+    "id": "2122553902889660548",
+    "date": "2026-11-17 04:54",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 54,
+    "dryScore": 54,
+    "shortNote": "",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 3902,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2122553902889660548",
+    "text": "海外华人对于祭祀神明/宗教的实用主义\n\n如果你有机会去曼谷 Grand Hyatt旁边的四面佛- 你就会发现，在哪里花重金礼谢神明的除了本地人外，大多是华人，区别是来自大陆新马台湾菲律宾印尼等等等地方\n\n这对于有虔诚宗教信仰的人来说- 其实是很难理解，不是说华人都信佛吗？ 怎么，看到庙就进去拜啊？！\n\n底层是因为华人骨子里的实用主义 （当然还是有好多人是虔诚的信徒）- 就是哪个灵，我就拜哪个；哪个对我有恩，我就拜哪个 （我还记得以前在北京的时候，我有个朋友为了过科目三，还特地翻山越岭去拜观音…）\n\n所以你会看到台湾/新马供奉的都是神明和祖先 ，按照籍贯行业不同，供奉的神明都不一样（一直到今天很多地方的宗祠地位还是很高的，你动一个试试看）\n\n而且一般直接到具体的神明，比如观音堂，财神庙这些，你去到厂房会看到老板供奉土地公；去海运公会看到妈祖像；去物流看到关公像等等\n\n而且不同神明的祭拜仪式和时间等细节都不太一样\n\n为啥这个事情在海外华人心里分量不小- 因为文化认同\n\n古时候的信息传递闭塞，怎么看出是不是自己人，除了熟人介绍，就是看这些细微的小事\n\n只要在同一个环境里长大，沟通成本就会大大降低（虽然都是南方，但广东话和海南话是两个语言）\n\n我一看到你拜关公- 我就知道你跟我是一挂的\n\n然后这个时候就有人说：都2620年了，怎么还有人信这个？！\n\n嘿 你别说.. 还真有\n\n你不信的话，你去问问台积电的员工 - 为啥要在机器旁放个叫“乖乖”的零食，还必须是绿色包装 椰子味的？\n\n管他是不是都市传说，只要灵，我就做"
   },
   {
     "id": "1922287585340322206",
@@ -6035,7 +7297,8 @@
     "replyCount": 1,
     "viewCount": 3046,
     "local_images": [
-      "images/2100850583326626279_0.jpg"
+      "images/2100850583326626279_0.jpg",
+      "images/pbs_HSez7m8aYAAGzPH.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2100850583326626279",
     "text": "如果搬到现实中，大家不会觉得《头文字d》的拓海在凌晨4点是真的在送豆腐的吧？\n\n玩过漂移的都知道，这玩意儿有多废轮胎，你一个豆腐店，开这么快漂移送豆腐，还是凌晨在送。。 你想想，这送的就不是豆腐吧。。。 \n\n然后大家就会说，哎呀，都是漫画嘛。。必须要天马行空。。要不然怎么引人入胜 ，推进剧情，制造冲突感，有传播度\n\n这个道理每个人都知道，要区分现实 vs 想象\n\n但是人很奇怪，到了利益足够大的时候，人又反而愿意去相信“想象”的事情，而不去看现实"
@@ -6063,6 +7326,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1934075690443571317",
     "text": "@yuyue_chris @PlasmaFDN 我猜有两个原因\n第一是致敬btc的xbt，uxto之类的，因为plasma这个技术就是从btc衍生出来的\n\nplasma这个技术在18/19年就有了\n\n二是属于老人的记忆和对X的执着，“老一辈的”对加密货币都有X的情节，比如XRP，XLM 等"
+  },
+  {
+    "id": "1946825632060735574",
+    "date": "2025-07-20 06:52",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 53,
+    "dryScore": 53,
+    "shortNote": "",
+    "favoriteCount": 211,
+    "retweetCount": 2,
+    "replyCount": 51,
+    "viewCount": 64408,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/1946825632060735574",
+    "text": "离了大谱了… 完全是反直觉\n\n刚才跟一个OG聊起他“半隐退”后干嘛去了… 他以前是在新疆开矿场的，之后因为一些众所周知的原因只能关闭..\n\n然后大家猜他之后转型干什么？ 你一定想不到！\n\n他在新疆养“虹鳟鱼” trout（类似三文鱼）\n\n是的，就是内陆区的新疆，是不是很神奇……. \n\n据说是在高山区的湖泊养殖（火焰山那里），然后产量还很大，现在占了大陆1/3的产量\n\n从挖矿到养鱼 🍣\nweb3回归web0"
   },
   {
     "id": "2006407372273852566",
@@ -6108,7 +7395,9 @@
     "retweetCount": 0,
     "replyCount": 11,
     "viewCount": 32324,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HDQxDdPbQAcp74i.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2032303280605249800",
     "text": "春江水暖酒先知\n\n怎么知道新加坡🇸🇬消费力减弱了\n- 30年的Hibiki居然机场有现货….\n\n怎么知道新加坡🇸🇬消费降级了\n- 30年的Hibiki居然会打折？！？！\n\n中东局势虽然不稳定，但大佬们慢点来啊… 我好久没看到不加价的Macallan 30了\n\n去他的什么房屋租金指标，在新加坡你就看酒的价格，这就是经济晴雨表 https://t.co/8YZt1T3vAh"
   },
@@ -6156,7 +7445,9 @@
     "retweetCount": 0,
     "replyCount": 10,
     "viewCount": 7440,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G7vHkQab0AAf8nN.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1998413524528509189",
     "text": "不知道有没有小伙伴对这个封面图产生疑问？ - 陈雷的《欢喜就好》跟长文的内容有什么关系？！ 🤣 \n\n目的就是要调侃和鼓励那些还相信“去中心化故事”的老灯梦，给那些正在经历挫折、不顺、被网暴、被胁迫、被咒骂的人们 “有人讲好，就有一定有人叫歹（坏）“ \n\n事情都是两面的，我们坚持我们的原则，虽然得不到市场的关注和支持，但是我们得自己活得”欢（高）喜（兴）就好“ \n去他的token倾销，去他的vc攒局，去他的叙事无敌。。。\n\n你说我们没有压力吗？你说我们不眼红吗？怎么可能不？但是每次看到的时候，就想起这首魔性的歌（https://t.co/jS6gNNXg4y） - 你想不通的时候，就想想要让自己“欢喜就好”\n\n接下来的问题，那你原来要放的原图是啥？\n\n就是这个啦～ \n\n“我们就别再奢求了 \n会走到这一刻\n你和我都该负责”\n\n挺合适的吧？作为一句话概括\n\nps：看看有没有小伙伴知道出处的，毕竟这个是暴露年纪的事情？ 🤣"
   },
@@ -6179,7 +7470,7 @@
     "favoriteCount": 15,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 6412,
+    "viewCount": 6574,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2101918989358412169",
     "text": "🤣 我觉得维持自律这个事情最好的方式还是要形成习惯，肌肉记忆，甚至去爱上这个感觉… 之后就不需要再消耗你的意志力去“纠正” \n\n而这个形成习惯的手段很大程度上是基因决定的… https://x.com/thedankoe/status/2101361833940791607"
@@ -6233,6 +7524,30 @@
     "text": "@CryptoSociety42 长文的门槛原来就高\n而且我还喜欢往细节讲\n也不说赚钱 交易的事情\n受众就更窄了\n\n难理解吗？我其实觉得还行，但通读下来就是长\n可能之后换成消息量少点的短文"
   },
   {
+    "id": "2117606226758684864",
+    "date": "2026-11-03 13:14",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 52,
+    "dryScore": 52,
+    "shortNote": "币圈高强度工作下的精致感",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 552,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2117606226758684864",
+    "text": "@yuexiaoyu @TC8880 @predictdotfun 就我有限的接触下来\n精致只是当事人在币圈最不值得一提的优势 \n\n普通人估计没办法想象在高强度工作下还能保持精致的难度和为此所需要付出的代价\n\n都有这个能耐了，做啥不行啊～"
+  },
+  {
     "id": "2069922354642534850",
     "date": "2026-06-24 23:15",
     "volumeId": "vol-6",
@@ -6251,7 +7566,7 @@
     "favoriteCount": 137,
     "retweetCount": 8,
     "replyCount": 31,
-    "viewCount": 127336,
+    "viewCount": 127423,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2069922354642534850",
     "text": "很多人可能不知道，新加坡的“空调政策”（冷气机）是李光耀当年建国的国策之一\n\n对，是国策，高度就是这么高\n\n都知道新加坡常年湿热，而中午/下午的高温除了影响心情，还会让人昏昏欲睡\n\n当年为了提升公务员的工作效率，提高有效工作时间X李光耀上台后要求为每个政府大楼安装冷气\n\n细节决定效率\n适宜的温度（环境）决定了效率\n李很早就知道了"
@@ -6473,6 +7788,32 @@
     "text": "@cyodyssey @BNBCHAIN 如果在别人眼里做什么都是错的，那不如找一个自己心安理得、舒坦的做法 🤣"
   },
   {
+    "id": "2130887163353141653",
+    "date": "2026-12-10 04:47",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 48,
+    "dryScore": 48,
+    "shortNote": "文章转付费及英伟达后续看法",
+    "favoriteCount": 4,
+    "retweetCount": 1,
+    "replyCount": 1,
+    "viewCount": 2592,
+    "local_images": [
+      "images/pbs_HZJuQ7Xa8AEmapp.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2130887163353141653",
+    "text": "好啦～ 距离文章发布也有好一段时间了，现在换成付费阅读模式啦\n\n之前看到的就是有缘人 😂 \n\n至于英伟达的事情，是不是就此打住？！ \n只能说还有后续 - 就看当局还要不要继续深究\n但是目前来看已经没有必要再追究了，毕竟目的已经达到了\n\n全文：\nhttps://t.co/SPKFuEZ51Y https://t.co/wrRyTP7Ok3"
+  },
+  {
     "id": "1997205144287445341",
     "date": "2025-12-06 07:23",
     "volumeId": "vol-6",
@@ -6539,7 +7880,7 @@
     "favoriteCount": 72,
     "retweetCount": 4,
     "replyCount": 91,
-    "viewCount": 18503,
+    "viewCount": 18727,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2097907096931156069",
     "text": "作为一个油腻的过来老登对各位老中登的建议是，比起什么薄肌厚肌小肌大肌，更重要的是控制血糖和内脏脂肪\n\n而如果你说运动很难、挨饿不易、没办法吃干净、不想吃水煮食物等等，其实有两个超级简单的习惯，改了效果立竿见影：\n\n1. 吃原形原味食物\n就是吃苹果，不喝苹果汁；吃鸡肉，不吃鸡肉香肠\n就是不吃超加工的食品；调味料用盐、胡椒、香料，而不是xx酱 \n\n2. 吃饭的顺序换一下：先吃菜 - 蛋白质 - 碳水\n血糖会感谢你；升糖会平缓好多\n\n3. 做点抗阻力训练\n\n健康最重要"
@@ -6588,9 +7929,61 @@
     "retweetCount": 0,
     "replyCount": 70,
     "viewCount": 4708,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HPLZA90aEAAsK6T.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2085968199628276170",
     "text": "我去….不行了，不能只有我辣眼睛！\n\n什么榴莲pizza 榴莲蛋挞我也就忍了\n\n你这个榴莲煲仔饭是个什么鬼！！\n\n你这样吃榴莲是要遭报应的啊，你们有考虑过榴莲的感受嘛…  太可怕了😱 https://t.co/rT9Zy5hugG"
+  },
+  {
+    "id": "2113146028836921760",
+    "date": "2026-10-22 05:50",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 8,
+    "retweetCount": 1,
+    "replyCount": 2,
+    "viewCount": 2439,
+    "local_images": [
+      "images/pbs_HVNnG26acAA0rSA.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2113146028836921760",
+    "text": "如果你之前就听过Pokemon（宝可梦）的话，今天请允许我再跟你介绍这个系列的另一只精灵：许愿星—— 基拉祈（Jirachi），这背后有个感人的故事。\n\n有一位叫Avery的小孩，自四岁开始就饱受抗癌疗程的煎熬，而Pokemon card就是他在煎熬时刻的心灵寄托，而他最喜欢的卡片就是基拉祈（Jirachi），但很可惜一直未能如愿。\n\n就在他走入生命的最终时刻，终于，他开到了Jirachi。\n\n这是他生前的最后一次开卡\n\n在漫长而冰冷的化疗岁月里，正是这些卡牌给予了他支撑下去的力量。\n\n传说基拉祈千年沉睡，仅苏醒短短七日，唯有清澈纯粹的声音方能唤醒它，愿屏幕前的你能始终保持着这份纯粹的热爱。\n\n因为纯粹，所以才看得到希望。 \n\n@Plus_Ultra_715 在我抽到这个Wish Granter的时候，告诉我- 你今年的愿望要实现了～ \n\n叫我好好加油，要撑住呀"
+  },
+  {
+    "id": "2108747663550365928",
+    "date": "2026-10-10 02:33",
+    "volumeId": "vol-6",
+    "volumeName": "交易纪律、周期体感与 OG 随笔",
+    "domainId": "06_discipline_market_notes",
+    "domainName": "交易纪律、周期体感与 OG 随笔",
+    "topicId": "t-16",
+    "topicCode": "6.3",
+    "topicTitle": "个人思考、读书观影与生活随记",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 45,
+    "dryScore": 45,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2311,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2108747663550365928",
+    "text": "最近也有这个感觉\n速度只是一个相对概念\n商业上的事情，没有这么多东西是你必须在这一秒就all in的\n\n动作优雅就会稳\n稳才会顺\n顺才会快"
   },
   {
     "id": "1905986205197742118",
@@ -6614,7 +8007,9 @@
     "viewCount": 497,
     "local_images": [
       "images/1905986205197742118_0.jpg",
-      "images/1905986205197742118_1.jpg"
+      "images/1905986205197742118_1.jpg",
+      "images/pbs_GnNsF2YagAAPyHT.jpg",
+      "images/pbs_GnNsIOqbwAATtIW.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1905986205197742118",
     "text": "Feeling exhausted after the Hong Kong Web3 Festival? Come join us for some sizzling hotpot chicken! 🍲🔥\n\nA huge thanks to @PundiAI and @zetachain for sponsoring this private late-night chicken pot gathering on April 8th from 9 PM to 2 AM.\n\nThis is an exclusive event with industry OGs, media, KOLs, project teams, exchanges, tools, VCs, and more — a chance for old friends to catch up and unwind.\n\nDue to limited space, we can only invite a select number of guests. Apologies in advance!\n\nBut hey — I'll be selecting 5 lucky participants from those who actively engage with this post to join us for some delicious hotpot chicken.\n\nPlease help me out by sharing this post (boss asking) 🙏🙏🙏\n#HongKongWeb3Carnival #Web3Festival"
@@ -6783,7 +8178,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 1585,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HN7HH1IbEAAa9mr.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2080319022772670974",
     "text": "《十间敢死队》\n推荐大家把2小时空出来，静静地看完\n\n死了其实不可怕，难的是那些还活下的人要怎么面对这个事情\n\n时间是不会治愈伤痛的，但是转移注意力会；\n让你不再去想起遗憾和惆怅的是那些不断向你涌现的新事物 https://t.co/GLR1hUrGPZ"
   },
@@ -6808,7 +8205,8 @@
     "replyCount": 1,
     "viewCount": 1127,
     "local_images": [
-      "images/1938836187869044782_0.jpg"
+      "images/1938836187869044782_0.jpg",
+      "images/pbs_GughOxAXQAAS46m.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1938836187869044782",
     "text": "“我的人生，从不设目标，因为光是活着，就已经是奖励。”\n\n就如同他的后事，“我死了不占你们的地儿 ”\n\n洒脱，敢爱敢恨，果决\n\n1955年14岁的蔡澜在《南洋商报》的开山之作，“导演怕是把胶片当泡面煮了，软趴趴的”\n\n原来以为是哗众取宠，那知道人家坚持了70余年，装的真特么彻底\n\n原谅我，就是这样的一个“蔡澜”"

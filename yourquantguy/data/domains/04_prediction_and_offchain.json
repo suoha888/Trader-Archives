@@ -18,7 +18,7 @@
     "favoriteCount": 124,
     "retweetCount": 8,
     "replyCount": 27,
-    "viewCount": 16604,
+    "viewCount": 16778,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2005252017384558985",
     "text": "[ 预测市场 与 Perp DEX ]\n\n过去一两周都在研究预测市场，写代码收集数据监测市场，观察高手的交易记录，思考套利的机会。\n\n整体来说，想要做到像合约交易一样完全对冲的策略很难，无损很难，想要套利就更难了。如果打开一点风险敞口，机会就会多一些，但并不是我的风险偏好。\n\n流动性差，bid/ask spread 大，手续费高。\n\n从平台来说，Polymarket 的空投预期不明朗，Opinion 上全是刷子，非常卷，其他几个BSC上的预测市场就更不用说了。\n\n目前最容易实现的是和欧洲当地合规的线上博彩平台进行体育赛事的对冲。数据监控下来，不仅无损，还能有收益，且下单的窗口期都不短。最重要的是当地的税法规定博彩收入不需要交税。\n\n但有两个主要的问题让我没有进行下一步：\n1. 合规的线上博彩平台不支持API，只能用脚本监控并提醒，然后手动下单。\n2. 合规的线上博彩平台只能用法币入金，也就意味着在对冲套利时，需要频繁地在 usdc/usdt 和法币之间兑换，中间会有很多潜在问题。\n\n至于 Perp DEX，主要有两个方向：刷分 和 套利。对我来说其实是一回事，套利顺便刷分。\n\n不管接下来 Crypto 会怎么发展，大家的信仰落在哪里，唯一已经被反复验证过的，始终是交易所。无论是 CEX 还是 DEX，它们都有真实的交易需求、持续且可观的有机收入，也经受了十几年的周期检验。\n\n接下来这段时间，我会持续关注预测市场。我认同预测市场会是下一个大热的赛道（也许已经是了？），尤其是在明年世界杯的加持下，但实在找不到太好的切入口。\n\n所以我还是会把主要的精力放在 Perp DEX，改进以 Lighter 为中心的套利系统，毕竟1积分=1积分，1u=1u，到手的u才是真的赚到。"
@@ -114,7 +114,7 @@
     "favoriteCount": 40,
     "retweetCount": 2,
     "replyCount": 29,
-    "viewCount": 14787,
+    "viewCount": 14839,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2008140457797431365",
     "text": "最终 Lighter 真的在12月30日发币了，如果拿到了最后，就是20倍的收益。因为我在分批不断卖出，所以最后的收益是1500u，7倍左右。\n\n我的逻辑很直接明了。我并不是赌 Lighter 真的会在12月30日发币，而是在赌“12月30日发币的概率应该更高”。\n\n当时12月29日发币的概率是60%，而12月30日发币的概率只有5%，其余日期分别还有1-3%左右的概率。随着时间慢慢接近12月29日，其他日期逐渐归零，那么剩下的日期的概率只能慢慢变高。\n\n假设12月27日还没发币，12月29日的发币概率还是60%，那么12月30日发币的概率怎么可能只有5%呢？\n\n同理适用于12月31日，事实也是这样，在后期，12月31日的发币概率一度从2%飙升到了10%以上。\n\n当然，最终的一切都是赌。我不是合约玩家，所以也没有放大资金玩Polymarket的心态，但用小资金娱乐一下还是挺有意思的。"
@@ -141,7 +141,9 @@
     "viewCount": 24407,
     "local_images": [
       "images/tw_2040021954350998010_1.jpg",
-      "images/tw_2040021954350998010_2.jpg"
+      "images/tw_2040021954350998010_2.jpg",
+      "images/pbs_HE-YxQ2bkAAW5VM.jpg",
+      "images/pbs_HE-dBDcbQAAmHwj.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2040021954350998010",
     "text": "[ SpaceX IPO closing market cap > $3T ]\n\n有没有懂的来说一下，\"SpaceX IPO closing market cap > $3T\" 的概率真有 15% 这么高吗？\n\n之前的消息都是大约 $1.75T 的IPO估值，昨天看到新闻说有可能是 $2T，但 $3T 说实话真不在我的认知范围内。\n\n$3T 意味着 SpaceX 将成为英伟达 ($4.3T)、苹果 ($3.76T)、谷歌 ($3.58T) 之后估值第四高的美股上市公司，而 SpaceX 的营收 ($15B) 却只有这些公司的5%。\n\n当然不能通过现在的营收来给 SpaceX 来估值，但是对这未来展望也有点太远了，甚至 Tesla ($1.3T 估值; $100B 收入) 和 SpaceX 之间相差了几个 Tesla 叙事。\n\n我并不是不看好 SpaceX，当初我买 SpaceX 就是打算拿上个10年的。但如果今年就以 $3T 的估值上市，是不是透支了太多未来的预期了？\n\n另外，千万别学我买NO，我不是在为我的认知买单，而是在给我的 spaceX 股份套保。\n\n如果最后的估值真的超过 $3T，我买的pre-ipo带来的额外价值远远超过我买NO的本金。如果没有到3T，那么三个月额外15%的理财收益也是挺可观的。"
@@ -165,9 +167,10 @@
     "favoriteCount": 120,
     "retweetCount": 22,
     "replyCount": 53,
-    "viewCount": 69165,
+    "viewCount": 69342,
     "local_images": [
-      "images/tw_2007774528391561543_1.jpg"
+      "images/tw_2007774528391561543_1.jpg",
+      "images/pbs_G90KmCLbMAAEAvr.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2007774528391561543",
     "text": "[ 预测市场 | Opinion ]\n\n上周 Opinion 的分数暴击了，不到四万的交易量拿到了 80 分。\n\n预测市场研究了两周，实在是没找到什么容易的套利切入口，各路大神都很厉害，也特别卷，所以没打算刷。上周 Opinion 刚好有个圣诞活动，所以就参加了一下，没想到运气爆棚，分数暴击了。\n\n所以这周开始会用一样的策略继续手刷 Opinion，看看下周能不能延续这样的高效率。\n\n说来滑稽，这个策略是一位在Lighter的女巫时期闹得沸沸扬扬的当事人给我的灵感，我有和他交流过。\n\n最关键的就是，如果每个用户都有一张 baseball card，上面有各种指标，每周的分数会根据每个人的 baseball card 上的数值分配。当你每项指标都超过大多数用户，那么你的 baseball card 就成了“六边形战士”。这时候如果你还拿不到比其他人更高的的积分效率，那这就是项目方的问题了。"
@@ -193,7 +196,8 @@
     "replyCount": 5,
     "viewCount": 14234,
     "local_images": [
-      "images/tw_2065172409900990680_1.png"
+      "images/tw_2065172409900990680_1.png",
+      "images/pbs_HKj2v7bXYAAwyn4.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2065172409900990680",
     "text": "SpaceX 的 IPO 价格板上钉钉了，$135，没有上浮。\n\n已经确定配额的可以考虑套保(除非币圈的交易所不做人，强行浮动价格)。"
@@ -219,7 +223,8 @@
     "replyCount": 28,
     "viewCount": 43364,
     "local_images": [
-      "images/tw_2046578680978137155_1.jpg"
+      "images/tw_2046578680978137155_1.jpg",
+      "images/pbs_HGbodnOWEAAPOA5.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2046578680978137155",
     "text": "假设，我们说假设哦\n\n假设你有价值 $60M 的SpaceX的股票，马上就要ipo了。干等着有点无聊，你想利用手上的SpaceX赚点钱，咋办呢？\n\n我这有个想法：\n1. 和一个加密货币交易所合作，以$1.55万亿的估值卖给交易所。\n2. 交易所再以$1.5万亿的估值卖给币圈韭菜，因为这对交易所来说是个非常不错的营销、吸引注意力的方法。\n2. 韭菜们想要买就得先存钱，帮交易所吸储，然后再按比例分配。\n3. 韭菜们都是撸毛的，没人真的想买，所以大部分人一拿到份额肯定就都卖了，价格就又砸回认购的$1.5万亿了。\n4. 你再以$1.5万亿的价格从韭菜们手里买回来。\n\n这么一来，就是三赢：你在几天里赚了3%，交易所赚了注意力和存款，韭菜们以为抓住了一个赚快钱的机会，虽然最后没赚到，但也没亏，所以夸交易所有格局。\n\n嗯，我就是这play中重要的一环，那棵韭菜。"
@@ -243,9 +248,10 @@
     "favoriteCount": 73,
     "retweetCount": 2,
     "replyCount": 9,
-    "viewCount": 65809,
+    "viewCount": 66035,
     "local_images": [
-      "images/tw_2001645972674273565_1.jpg"
+      "images/tw_2001645972674273565_1.jpg",
+      "images/pbs_G8dCz82W8AAde7L.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2001645972674273565",
     "text": "[ Polymarket 娱乐局 ]\n\n前几天花几百u以 $0.05 的价格买了 5000 shares Lighter 会在12月30日发币，逻辑是：\n1. 12月29日的概率有40%，那么12月29日附近的日子的概率比起其他日子也应该高一些。\n2. 随着时间一天天过去，最后几天以及25年不发币的概率就会越来越大，这是与时间做朋友的。\n3. 不需要真的等到12月30日发币了再卖出，等再过几天，概率上去了就可以卖了（现在已经赚了50%了）\n\n别笑话我就几百u在这分析的头头是道的，大家就以娱乐为目的乐一乐吧。\n\n往polymarket里冲了3000u，现在余额4100u。最近几天越玩越觉得有意思，尤其是在自己熟悉的市场，比如 Lighter 和 edgeX 的 TGE 市场。\n\n已经联系了之前买 spaceX 的 VC，问他们有没有 Polymarket 的 deal。前几天看到有个链上项目有 $13B 估值的deal，但这种需要经过链下实体的投资(通常是SPV)，我还是偏好直接走tradFi，更可靠一些。这也是为什么我之前非常看好 robinhood 做 pre-ipo 的 tokenization，可惜被openai和不懂的人以谣传谣，现在似乎没啥声音了。\n\n非投资建议。"
@@ -271,7 +277,8 @@
     "replyCount": 6,
     "viewCount": 29775,
     "local_images": [
-      "images/tw_2041226228628357505_1.jpg"
+      "images/tw_2041226228628357505_1.jpg",
+      "images/pbs_HFPjZRbakAAJ9Yd.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2041226228628357505",
     "text": "SpaceX IPO closing market cap > $3T, NO 的概率今天到了20%，虽然我是hedging，但我还是觉得这个价格可以说是错误定价了：\n1. 榜一的 YES 买家包揽了 90% 的 YES\n2. 目前在市面上买 SpaceX pre-ipo 的价格还是在 $1.7T 左右\n3. 几周前的消息是 SpaceX 将以 $1.75T 的价格 IPO，前几天的消息是将以 $2T 以上的价格IPO，如果要在IPO当天达到$3T，需要 50% 的涨幅。这对于一家普通上市公司来说不难，但对于一家已经 $2T 估值的公司要到 $3T，并不容易。\n\n另外在这里顺便分享一个套利机会：\n - 在 hyperliquid (ventual) 开多spaceX\n - 在 polymarket 买 NO\n算上3个月的资金费率成本，只要达到$1.3T就能保本，如果高于$1.3T则年化基本在50%-100%之间，最大的风险是：\n1. 资金费率。目前是按照30%年化计算的。\n2. SpaceX 无法在近期完成IPO。\n\n具体数据看配图。\n\n仅供参考，DYOR。"
@@ -321,7 +328,8 @@
     "replyCount": 9,
     "viewCount": 7921,
     "local_images": [
-      "images/tw_2035509610434679078_1.jpg"
+      "images/tw_2035509610434679078_1.jpg",
+      "images/pbs_HD-Rm2vaQAA9mYl.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2035509610434679078",
     "text": "[Backpack 预测市场 $610,000 的赌注]\n\n有人在 Polymarket 上花了 $610k 赌注 Backpack FDV $100M, $200M, 300M, 500M 的 YES。\n\n最终的FDV和收益的关系：\n$100M - $200M: 亏损 $600,000\n$200M - $300M: 亏损 $200,000\n$300M - $500M: 盈利 $135,000\n> $500M: 盈利 $250,000\n\n目前浮亏 $86k。\n\n佩服！祝好运！"
@@ -372,7 +380,9 @@
     "viewCount": 15752,
     "local_images": [
       "images/tw_2066432275303075906_1.jpg",
-      "images/tw_2066432275303075906_2.jpg"
+      "images/tw_2066432275303075906_2.jpg",
+      "images/pbs_HK1xEFWWgAAka78.jpg",
+      "images/pbs_HK1xFYMXkAAa63E.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2066432275303075906",
     "text": "[ 一周亏完20万美金的SpaceX榜一大哥 ]\n\n这是当时榜一的YES买家，一个人包揽了Polymarket上90%的“收盘市值>3T”的YES。有一段时间 >3T 的概率达到了20% （我发上上个推特的时候），都是因为他的买单支撑着。\n\n在过去半年里，他依靠在Polymarket的其他市场，盈利稳步上升，并在6月初达到5万美金的总收益。\n\n然而SpaceX IPO后，由于SpaceX IPO相关市场的预测，他不仅亏完了盈利的5万美金，还亏损了15万美金。"
@@ -420,9 +430,10 @@
     "favoriteCount": 40,
     "retweetCount": 0,
     "replyCount": 14,
-    "viewCount": 23055,
+    "viewCount": 24399,
     "local_images": [
-      "images/tw_2101634317432590496_1.jpg"
+      "images/tw_2101634317432590496_1.jpg",
+      "images/pbs_HSp_e3uWAAA6Nvv.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2101634317432590496",
     "text": "都在说要冲币安alpha的 polymarket\n\n如果一上线就有流动性可以卖了赚一笔快的，那可以考虑。\n\n但如果得长持，看这polymarket的市场份额的走势，最近出的各种问题，以及完全不明朗的ipo情况，是真的不敢拿着。\n\n我是在今年3月买的polymarket，当时还和kalshi大约各占一半的市场份额。然而现在：\nPolymarket(包括美国市场)：16%\nKalshi：79%"
@@ -592,7 +603,8 @@
     "replyCount": 0,
     "viewCount": 1929,
     "local_images": [
-      "images/tw_2095664395523064318_1.jpg"
+      "images/tw_2095664395523064318_1.jpg",
+      "images/pbs_HRVLkJ_aoAApYyG.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2095664395523064318",
     "text": "以上推特来自一位望子成龙的Polymarket投资人 https://t.co/Ab3hpuGvxH"
@@ -618,7 +630,8 @@
     "replyCount": 3,
     "viewCount": 1127,
     "local_images": [
-      "images/tw_1922813277454860383_1.jpg"
+      "images/tw_1922813277454860383_1.jpg",
+      "images/pbs_Gq8zgAvW0AAAutH.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1922813277454860383",
     "text": "今天顺便再推荐一下 @TermMaxFi 。主打固定利息借款，并且支持pendle PT 循环贷。比如截图中的PT-sUSDe，5%固定利率循环贷 79 天，年化收益 28%，这种好事在TradFi中是不可想象的。\n\n作为一个从 TradFi 跳进 DeFi 已经有一段时间了的人，我每天还是默默感叹：DeFi 的机会实在太多了。\n\n我说的不是哪个 meme 币暴涨，也不是哪种空投超级能薅，而是那些相对稳定、收益可观、风险可控的策略。\n\n我在 DeFi 的投入从最初试水，到超 $1M，现在已经和我在美股的资金规模持平。\n\n以后会记录和分享我的一些想法和操作，推荐一些好的项目，每条po文都会是干货，没有废话。"
@@ -692,10 +705,37 @@
     "replyCount": 9,
     "viewCount": 4146,
     "local_images": [
-      "images/tw_1929860449643696194_1.png"
+      "images/tw_1929860449643696194_1.png",
+      "images/pbs_Gsg8fQUWsAE0ne3.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1929860449643696194",
     "text": "百万美金 DeFi 记录 - Day 6\n\n今天没有什么操作，来介绍一下 @sparkfinance \n\n🚨 先厘清一个很容易搞混的概念：\n因为 Pendle 上的池子是 USDS，所以不少人以为自己在挖 USDS 的积分，其实不是！\n\nSpark 是 Sky 的一个 子DAO，主要专注于去中心化借贷业务。Sky 的前身是 MakerDAO，MakerDAO 是稳定币 DAI 的发行者，而稳定币 USDS 则是由 Sky 发行的 DAI 的继任者。Sky 已经有了自己的代币 $SKY, 目前市值二十亿美金， $MKR 则是 MakerDAO 时代的代币。\n\n关系链如下：\nMakerDAO → 更名为 → Sky\n$MKR（老代币）→ 升级为 → $SKY（新代币）\nDAI（老稳定币）→ 升级为 → USDS（新稳定币）\nSpark → Sky 生态中的子 DAO，专注于借贷业务\n\n🔎 Spark 到底是干什么的？\n\nSpark 有两个核心业务，共同构建了一个围绕 USDS 的借贷与收益系统：\n\n1. 存款（Savings）| TVL：$3.37B\n\n用户存入稳定币，Spark 将其投入 Sky 的 SSR（Sky Savings Rate）协议赚取利息，目前年化约 4.5%。\n简单来说，这是一个封装了 SSR 的用户友好入口。\n\n2. 借贷（Sparklend）| TVL：$3.2B\n - Spark Borrow： 类似 Aave，用户存抵押资产（如 ETH、wstETH）借出 USDS、DAI、USDC。借出的稳定币由 Sky 提供。\n\n - Spark Liquidity Layer： Spark 还会把资金流动性外包到其他协议（如 Aave、Morpho）赚利息，资金同样由 Sky 注入。\n\n所以，Spark 实际上是 Sky 出钱、Spark 出力。它管理的 TVL 总规模已达 65 亿美金，本质上是 Sky 在 DeFi 借贷领域的主力打手。\n\n✈️ 积分与空投机制（$SPK）\n官方信息：\n - Spark 的代币是 $SPK，总供应 100 亿枚\n - 65 亿枚将分配给社区\n - 第一年释放 16.25%，即 16.25 亿枚\n - 早期活动已释放 1.5 亿枚\n\n个人推测：\n当前这季活动从 5 月到 8 月，持续 4 个月\n若这轮分配 5 亿枚 $SPK，则对应 FDV 的 5%\n当前总积分约 250 亿，假设活动结束达到 1000–1500 亿\n\n以 Pendle 存 10,000 U LP 为例，每天约拿 25 万积分\n三个月约可积累 2,250 万积分\n若空投按 5% 分配，则预估空投价值约 $750，对应 年化收益约 35%\n\n📊 下图展示了不同总积分和 TVL 假设下，从今天开始在 Pendle 存三个月 LP 的预估积分收益情况，仅供参考（基于 5% 空投假设）\n\n如有错误请指出，有问题请留言，大家一起学习！"
+  },
+  {
+    "id": "2117875578087014500",
+    "date": "2026-11-04 07:04",
+    "volumeId": "vol-4",
+    "volumeName": "预测市场、Pre-IPO 与 DeFi 日志",
+    "domainId": "04_prediction_and_offchain",
+    "domainName": "预测市场、Pre-IPO 与 DeFi 日志",
+    "topicId": "t-11",
+    "topicCode": "4.2",
+    "topicTitle": "百万美金 DeFi 实盘日志与 Pre-IPO 避坑",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "聊聊Pre-IPO转正股的仓位规则",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 8455,
+    "local_images": [
+      "images/pbs_HWQ0hmhWIAAMCvt.png"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2117875578087014500",
+    "text": "我比较喜欢entropy和币安的仓位\n\n币安经过几次pre-ipo转正股，规则和流程已经很透明了\nentropy则是把规则在文档里写的非常清楚（见配图）\n\n风险也是有的，比如anthropic上市失败。dyor https://t.co/uQbshegEsD"
   },
   {
     "id": "1932731851774312701",
@@ -718,7 +758,8 @@
     "replyCount": 2,
     "viewCount": 13095,
     "local_images": [
-      "images/tw_1932731851774312701_1.jpg"
+      "images/tw_1932731851774312701_1.jpg",
+      "images/pbs_GtJs7WdWgAANg31.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1932731851774312701",
     "text": "百万美金 DeFi 记录 - Day 14\n\n今天没啥新的挖矿动作和分享，补充一组昨天提到的在 Dune 上抓的稳定币 FDV/TVL 数据：\n - 橙色是 USUAL 的 FDV/TVL，蓝色是 Ethena 的 FDV/TVL\n - 下方柱状图显示两者的偏离百分比\n - 自 2 月以来的最大偏离是 20%，也就是说，如果 Ethena 的 FDV/TVL 是 1，USUAL 的从没脱离 0.8 - 1.2 区间\n\n之后可以在图里加上 Resolv，看看 TGE 过后沉淀一段时间，三者是否会出现收敛。\n\n其实我在对冲基金的第一份工作就是 data engineer，我知道数据里有很多巧合和噪音。我并不是说这组数据一定能说明什么。但如果一个趋势持续存在，并且背后有逻辑能解释，那长期来看，在没有其他大的变量的情况下，相信这个趋势会继续存在的期望值就是正的。"
@@ -744,10 +785,37 @@
     "replyCount": 7,
     "viewCount": 3086,
     "local_images": [
-      "images/tw_1928084814969852223_1.jpg"
+      "images/tw_1928084814969852223_1.jpg",
+      "images/pbs_GsHkkTgXcAAWJI5.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1928084814969852223",
     "text": "百万美金 DeFi 记录 - Day 1\n\n2025.05.29 Snapshot｜账户资产 $1M｜预计年化收益 15.39%\n\n今天是记录的第一天，主要解释一下记录的图表和收益的计算方式。接下来我会每两周更新一次资产详情，并实时分享每天的操作思路。\n\n📊 图表顶部是账户总览，包括：\n - 当前总资产（约 100 万美金）\n - 每月预估收入（约 $10,968）\n - 总年化收益率（目前为 15.39%）\n\n收益我分为两部分：\n - 基本收益：包括 PT 增值、LP 收益等。\n - 积分收益：根据当前 YT 市场情况估算出的积分价值。\n\n所有收益都换算成 APR，便于横向比较。\n目前总 APR 偏低，主要因为还有 11 万 USDC 没部署。\n\n📌 简单讲下当前的持仓情况（项目详情后续会单独介绍）：\n1. 最大仓位是 Noble 的收益池子，放弃积分换取约 14.5% APY。我也存了两万到积分池做对冲。\n\n2. PT-cUSDO：在 Napier 和 Spectra 分别买了 PT，临近到期，收益约 20%。\n\n3. Sonic aUSDC：Pendle 上的 LP，基本收益 10%，积分预估 2%。最近在考虑撤出，因为LP收益下降明显。\n\n4. drUSD：质押到 Dolomite 后再存到 Infrared，APR 在 10%-15% 区间波动。\n\n5. LP sUSDe：Pendle 上的 sUSDe LP，不解释了。\n\n6. Fluid USD0/USDC：约 14%，等研究一下其他项目后会移走，收益其实不差，但是我在其他账户的USUAL仓位已经很多了。\n\n7. Usual USD0++ USL：在 Euler 上拉满杠杆，收益爆炸。\n\n8. Termmax：固定利率循环贷，进得早，锁定了 22% APR。\n\n9. Huma：主池存了 4 万，羽毛池存了 1 万，都锁仓了半年。\n\n10. Ethereal：这个项目还是得参与一下，Pendle 上存了 LP，约 2 万。\n11. Hyperliquid：存了约 1.3 万进金库。\n\n12. Perena：很早期就参与，项目进度缓慢，好在只投了 1 万 LP 放在 Exponent，放到到期再说吧。\n\n🔚🔚🔚🔚\n\n接下来我会实时分享操作逻辑和新项目的研究，也会每两周更新一次像这样的账户总结。如果有好的项目请推荐给我，也欢迎一起交流。\n\n#DeFi #CryptoYield #RealYield #Pendle #NobleFi #USUAL #HumaFinance #DeFi实盘 #链上收益 #稳定收益"
+  },
+  {
+    "id": "1956353113318654407",
+    "date": "2025-08-15 13:51",
+    "volumeId": "vol-4",
+    "volumeName": "预测市场、Pre-IPO 与 DeFi 日志",
+    "domainId": "04_prediction_and_offchain",
+    "domainName": "预测市场、Pre-IPO 与 DeFi 日志",
+    "topicId": "t-11",
+    "topicCode": "4.2",
+    "topicTitle": "百万美金 DeFi 实盘日志与 Pre-IPO 避坑",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 91,
+    "dryScore": 91,
+    "shortNote": "百万美金DeFi实盘第79天",
+    "favoriteCount": 59,
+    "retweetCount": 4,
+    "replyCount": 7,
+    "viewCount": 12204,
+    "local_images": [
+      "images/pbs_GyZZECUXgAYfFcb.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/1956353113318654407",
+    "text": "百万美金 DeFi 记录 | 账户更新 - Day 79\n\n这应该会是最近的最后一次系统地更新这个理财账户的情况了，因为上次也说过，我从这个账户挪了些资金去跑量化策略，且收益很高。这个账户里剩下的一些仓位也不会去动了，因为都是我比较看好的或是临近TGE的一些项目。\n\n过去两周这个 DeFi 账户总额少了$1700，因为USD0++的波动。除去USD0++的仓位，整体其实是收了$3000左右的利息，符合预期。另外，我又挪了$10万去跑量化策略，所以这个账户实际还剩下约 $55万。\n\n账户主要的变化：\n1. 把一些小仓位都关了，比如Noble的积分池，Perena的LP， Liminal\n2. 从 infinifi 取出了$5万拿去跑量化，但是买了同样数量的YT来补充\n\n账户里剩下的仓位就真的是我当做 DeFi Saving's account 在存的了：\n1. MMT - 应该还有一两个月赛季就结束了，就存到TGE吧，主打一个存都存了\n2. Huma - 非常好的 DeFi 理财项目，10%稳定收益 + 年化不低的空投预期\n3. infiniFi - 介绍过很多次了，也是非常非常好的 DeFi 理财项目。优质底层资产，全部链上透明，一周锁仓的有13%收益，再加上空投，收益很不错\n4. fxSAVE - 直接存或者放在Pendle LP，17%的收益非常香\n\n虽然近期不再系统地更新这个(假)百万理财账户的情况了，但我还是会关注新的defi项目，更新我所有的操作。肯定会有把资金重新挪回defi的那一天，毕竟量化策略会失效，defi永远都在（希望是）。"
   },
   {
     "id": "2059868305335144618",
@@ -768,7 +836,7 @@
     "favoriteCount": 77,
     "retweetCount": 2,
     "replyCount": 6,
-    "viewCount": 12527,
+    "viewCount": 12708,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2059868305335144618",
     "text": "[ 过去一个月 | 赚钱版 ]\n\n虽然过去一个月错过了很多机会，但也还是赚到了自己能赚的钱。这里也算是总结一下最近在干啥：\n - Pendle上的 PT-apxUSD，年化15%。\n - 以Lighter为中心的多个交易所价差套利，年化约15%\n - Variational上的套利，套利年化约15%，如果按照盘前20u/分的价值来算积分年化，大约是120%，总年化135%。实际上我自己算帐时是按照保守的5u/分来算的，年化45%。\n - 在Extended上存了金库，并保持仓位拿OI分。金库本身的收益大约9.5%，积分按照0.3u/分算，大约是5%（其实还能更高，但我仓位开得不大）。总年化15%。\n - 还有其他的我称之为exotic套利，一些偶发的另类套利，比如之前发过的一晚上在derive套利了55万u，最后还回去了30万u。\n\nps: 不建议任何人再去derive套了，因为事情发生后，他们在5月9日修改了“服务协议”以及“交易规则与市场公平政策”，直接把保护做市商的错误报价写进了协议。\n\n虽然是熊市，但市场上还是有适合不同人的各种机会。昨天和一位朋友吃饭，他提到了他身边有人在做一个项目，也是类似Lighter那样的机会，一天手撸100个号拿积分。\nLighter那时候我就说过这种机会就是纯靠执行力、毅力、还有时间，我是真做不到，也是真佩服能做到的。\n\n中登总结：多动手多尝试，找到适合自己的路径，是消减焦虑最好的方法。"
@@ -794,7 +862,8 @@
     "replyCount": 8,
     "viewCount": 6958,
     "local_images": [
-      "images/tw_1945011191509585930_1.jpg"
+      "images/tw_1945011191509585930_1.jpg",
+      "images/pbs_Gv4QM0mW8AAe4Db.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1945011191509585930",
     "text": "百万美金 DeFi 记录 | 账户更新 - Day 48\n\n以后(尽量)固定每月 1 号和 15 号更新一次账户总结。\n\n过去两周账户总额上涨了 $8,200，Google Sheets 中也新增了每月的账户变化，以及对应 15% 年化收益目标下的“应有账户余额”一列。由于积分收益在空投前无法体现，当前总额会低于目标值，这是预期之内的。\n\n账户主要的变化：\n1. 把 Morpho 里的资金全部分配到了其他项目\n2. Term AVAX USDT vault 投入了$150k (激励只持续7月一个月)\n3. Huma Classic 的6个月锁仓增加了 $60k\n4. fxSAVE 全部移到了 Pendle 的 LP，因为 fxSAVE 本身有11%的收益，放到 Pendle 后还有额外激励\n\n另外，我套保质押了30万的 HUMA 来增加 Huma LP 的收益，保守估计大约能增加5% APR。\n\n注：像我最近在做的 Lighter 套利和这波 pump 的收益都没有计入这个账户。这个账户只统计账户内真实的稳定币理财(wa kuang)收益。\n\n#DeFi #稳定币 #链上理财 #Pendle #Huma #TermFinance #fxSAVE #百万美金计划 #CryptoYield #OnchainIncome"
@@ -820,7 +889,8 @@
     "replyCount": 8,
     "viewCount": 10045,
     "local_images": [
-      "images/tw_1936043567341818189_1.png"
+      "images/tw_1936043567341818189_1.png",
+      "images/pbs_Gt4vhgrXAAAQB7J.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1936043567341818189",
     "text": "正在撸 OpenEden 积分，或者打算参与的朋友，这里有一个「拿分+赚收益」的机会，比直接买 YT 拿积分还划算。\n\n🔹基本介绍：\n@TermMaxFi 是一个固定利率借贷平台，支持用 cUSDO 抵押借出 USDC：\n - 借款利率仅 2.48%，固定利率\n - 抵押的 cUSDO 有 4x OpenEden 积分\n - 抵押的 cUSDO 自身还有约 3.9% 的收益，相当于撸积分的同时还能拿利息，“倒贴”你收益\n\n目前有 $1.1M 的流动性，支持最高 LTV 0.91，即使借50万也只需要3.5%的利息，所以循环贷的空间也很大。\n\n🔹收益以及积分计算：\n下图是以 $10,000 为例计算的循环次数、实际收益和可获得的积分：\n - 杠杆最多可以开到 10 倍，在本金的基础上 40x OpenEden 积分 + 固定收益，比直接买 YT 拿积分更划算\n - 如果只循环2-3次，在拿积分和收益的同时，还留下本金70%-80%的 USDC 可以投到别的项目\n\n🚨风险提示：\n - Smart contract risk 每个项目都会有，自己权衡。\n - 清算风险。以配图中的 0.9 ltv 举例，当 cUSDO (目前$1.016) 脱锚至 $0.97 时会有清算风险。\n - 特别重要！！！因为是固定期限的固定利率借贷，必须在到期前还款，否则会有清算罚款。\n\n配图数据： https://t.co/XVX7bQ7Ee0\n\n#termmax #defi #openeden"
@@ -940,9 +1010,10 @@
     "favoriteCount": 62,
     "retweetCount": 4,
     "replyCount": 6,
-    "viewCount": 17191,
+    "viewCount": 17646,
     "local_images": [
-      "images/tw_2094711125245857824_1.png"
+      "images/tw_2094711125245857824_1.png",
+      "images/pbs_HRHmzb3XsAABN6Q.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2094711125245857824",
     "text": "昨天发完推特就赶紧加到了100万u，过去24小时2000u收益，年化73%。\n\n之前想把这个策略停了只因为收益从几个月前的几百年化降到了最近几周只有10%左右的年化，且没有任何的额外积分收益。\n\n10%左右稳定的年化听起来好像还不错，但其实收益远不如去一些有积分的交易所做一样的策略，比如Entropy，Lighter Robinhood，或是Variational。\n\n但是对我来说，超过30%年化以上的现金收益比什么积分都更来的实在，所以赶紧又把一部分资金挪回这个策略了。"
@@ -966,7 +1037,7 @@
     "favoriteCount": 44,
     "retweetCount": 5,
     "replyCount": 12,
-    "viewCount": 14015,
+    "viewCount": 14086,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1965716160709575085",
     "text": "[ENA S4 收益预估 & 各种稳定币空投备忘录]\n\n手上一大把的积分，各个项目也在陆陆续续发币，又有锁仓/分批发放等等，所以我整理了一下，算了大概的APR，也方便大家查看。\n\n1. Ethena S4\n9月24日结束，最少分配3.5%代币，具体领取时间还没公布。目前总积分40t，如果按照结束时45t总积分估算，每100万分大约可以领 11.67 ENA，约$9.5。\n\n如果按照积分倍数来换算成年化：\nPendle上USDe的LP积分是60x，sUSDe的积分是30x，对应的APR分别是20%和10%。这仅仅是没有算上任何加成的积分的收益，再加上LP本身的收益以及积分的加成，20%+的年化轻轻松松。没想到S4了还能有这么高的收益，从挖矿的角度看，从第一季到现在，Ethena确实是一代神矿。\n\n2. Huma Season 1\n根据你的锁仓和HUMA质押量，年化在15%-20%。分两期发放：\n - 第一期已经可以领取，10月26日截止。\n - 第二期9月26日开始领取。\n\n3. Reservoir\n分三期发放：8月18日，9月1日，9月15日。\nReservoir是我当时在Berachain存rUSD吃利息顺便拿的积分，当时利息大约是13%左右，积分大概5%，所以年化大约在18%左右。\n\n4. Resolv\n第二季已在9月8日结束，第三季紧接着开始，暂时还没有公布关于第二季的空投发放时间。\n第二季发放5%的代币，暂时看不到总积分，所以没法算大概的年化。\n\n5. Openeden\n9月底TGE，具体细节还得再等等。\n\n6. Sonic\n25%即时解锁，剩下的75%分270天线性解锁。我当时存了Pendle aUSDC LP，积分部分的年化12%左右，LP收益10%左右，总收益年化22%。\n\n目前有积分但离发币还早着的：\n1. infiniFi\n2. Momentum\n3. Strata\n4. Ethereal\n5. Falcon\n6. infrared\n7. Level\n8. Noble\n9. Perena\n10. TermMax"
@@ -992,7 +1063,8 @@
     "replyCount": 9,
     "viewCount": 7659,
     "local_images": [
-      "images/tw_1930599098891038945_1.jpg"
+      "images/tw_1930599098891038945_1.jpg",
+      "images/pbs_GsrdnLJW8AAdrWm.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1930599098891038945",
     "text": "百万美金 DeFi 记录 - Day 8  \n\n昨天读完了 @infinifilabs 的白皮书。有时间的朋友可以当作闲时读物来看一看，内容不算轻松，但思路非常有意思。我这篇文章会总结一下白皮书内容，介绍这个项目的整体机制。 \n\n当前项目还在白名单阶段，如果你也想参与研究，可以使用我的邀请码：HPNS2CWZ  \n\n项目目前有积分活动，但不在这里介绍了。因为项目本身结构较复杂，所以内容会稍长。如果没有耐心阅读全文，建议直接看 (3) 部分了解核心机制和文章最后我的看法和评估。 \n\n(1) 背景：从银行系统的问题出发\n白皮书花了很多篇幅解释一个传统银行系统的核心问题：期限错配（短期负债 vs. 长期资产）。\n简单说，银行拿我们的活期存款（可以随时取出），去做长期贷款（几年才回款）。只要大家不一起取钱就没问题，但一旦发生挤兑，就容易崩盘。\nInfiniFi 的目标，就是在链上构建一种不会因为期限错配而系统性失控的“新型银行架构”。\n\n(2) DeFi 中的“机会”其实是一样的问题\n所有 DeFi 存款型协议，其实和银行一样：\n用户存入资金 → 协议把它们拿去投资 → 赚收益。\n但只要是投资，就有锁仓或赎回延迟的问题。比如：\n - 存 AAVE 是短期资产，流动性好、收益低；\n - 买 Pendle 上的 PT 是长期资产，收益高，但流动性差。\n\nInfiniFi 的野心就是：\n在控制流动性风险的同时，把 PT 的高收益分给大家。\n\n(3) 核心机制：锁仓 × 收益乘数 × 自我匹配\n在 InfiniFi 里，用户用稳定币铸造 iUSD，之后可以选择：\n - 不锁仓：流动性用户\n - 锁仓：非流动性用户，获得时间乘数（如1年 = 2x收益）\n\n这些锁仓时间信息，构成了系统的“负债期限结构”。\n系统再根据这些数据去匹配不同期限的资产（短期资金去 AAVE，长期资金去 Pendle），实现自我资产负债匹配（self-laddering）。\n\n🧠 打个比喻：\n你和一群人走进链上银行，手里拿着稳定币准备存款。\n银行问你：“你多久不会来取钱？”\n - 如果你说“随时可能取”，那你的钱就放在 AAVE；\n - 如果你说“我1年内不取”，那你的钱就可以拿去放长期贷款，并获得收益乘数加成。\n锁仓时间越长，乘数越高，收益也越多。\n\n(4) 投资透明 + 投票负责 + 风险共担\n传统银行的存款人对资产配置一无所知，也没有决策权。\n而在 InfiniFi，锁仓用户有投票权，每周参与投票决定资金流向。\n\n特别巧妙的是：损失首先由锁仓用户承担，且按投票权比例分担。也就是说，谁投票、谁负责。锁得越久，收益越多，但亏损时承担得也越多。\n\n这机制强化了系统的内生风控：\n有收益也有责任，才能真正让“投票”成为有意义的行为。\n\n(5) 如何稳定 iUSD 的价格\niUSD 是系统核心，自然必须保稳。InfiniFi 提出了两个机制：\n✅ Curve 二级市场流动性池：可供用户临时退出\n✅ 动态增长的保险池：每次 depeg，系统都会回购 iUSD，并把回购的代币放入赎回队列，同时增强保险池\n\n这样做的结果是：\n每一次 depeg，保险池更强，系统更稳。利用的正是 DeFi 系统中套利会自发修复价格这一机制。\n\n(6) 锁仓机制的一个特别设计\nInfiniFi 的锁仓，是从申请提款开始计时，而不是存入那一刻就锁。\n比如你选择“锁1个月”，实际意思是：\n在你主动申请提款前，你的资金不会被锁，仍享有完整的收益（例如15.8%）\n一旦申请提款，收益开始线性下降（在这一个月里从15.8%降到当前流动性收益 8%）\n\n这样做有两个好处：\n - 提高了资金利用效率\n - 避免用户因“锁死资金”产生焦虑\n\n📘总结一下 InfiniFi 的亮点设计：\n - 锁仓时间 × 收益乘数 × 投票权紧密绑定\n - 投票用户承担风险，非投票用户兜底在后\n - 用真实用户行为构建负债期限结构\n - 自梯度匹配资产，实现收益最大化\n - Curve + 保险池双重机制维护稳定币 peg\n\n🚨最后是我的一些看法：\nInfiniFi 的设计非常有意思，机制复杂但逻辑清晰。它最大的优势之一是链上几乎100%透明：从存款、取款、收益分配，到资金的实际投资去向，所有信息都可以在链上公开验证，且资产配置由存款用户投票决定，真正实现了去中心化的资产管理。\n\n如果你本身就是一个 Pendle 的重度用户，那 InfiniFi 非常值得关注。它可以在不改变你风险敞口的前提下，分散平台风险，并获得相同甚至更高的收益。\n\n而如果你习惯使用 Aave / Morpho / Fluid 等平台来存款，那你也可以选择不锁仓参与 InfiniFi，获得高于这些平台的收益，同时由锁仓用户承担主要风险。\n\n当然，任何新的 DeFi 项目本身都意味着额外风险，尤其是 InfiniFi 目前还处在早期阶段。对我而言，即使项目已经过审计，在 DeFi 世界，时间才是最有效的风控机制。\n\n因此，我会考虑先投入一小笔资金进行试水，观察其实际运作表现。\n\n附图是我根据链上数据核验的收益情况：\n目前系统年化收入约 $1.17M，而覆盖当前存款需求所需的年化回报为 $1.12M，说明收益结构是健康的，不存在透支分配的情况。"
@@ -1042,7 +1114,8 @@
     "replyCount": 4,
     "viewCount": 6765,
     "local_images": [
-      "images/tw_1960261692627026415_1.jpg"
+      "images/tw_1960261692627026415_1.jpg",
+      "images/pbs_GzQ80fGXsAAm3RH.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1960261692627026415",
     "text": "Huma @humafinance Season 1 的空投今天开放领取了。我自己算下来年化大约 20%，完全在预期内，非常满意。\n\n虽然我留在 DeFi 的资金不多，大部分都用去跑量化套利了，但还是在 Huma 放了十几万美金，原因很简单——收益高，又省心。几次 AMA 听下来，我觉得创始人 @DrPayFi 很靠谱，也真诚愿意听取社区意见。从 TGE 到 Season 1 的空投，没有任何拖延或小动作。在 TGE 时承诺三个月后发放 Season 1，今天如期兑现。之前在质押 $HUMA 的机制设计上，也参考了社区反馈并及时调整。\n\n至于币价，有人可能会吐槽，但大家心里应该都清楚：项目方当然希望币价上涨，但这不是靠拍脑袋就能实现的。项目方能做的，能控制的，就是持续打磨产品、真诚沟通社区，而 Huma 确实做到了。更何况在当前的币价下依然能有 20% 年化，我愿意一直挖下去。\n\n这次空投我一共能领 96,822 $HUMA ($2300)，我的存款：\n- 有 $50,000 存满了Season 1，约90天\n- 有 $64,000 存了约40天\n都是 Classic 锁仓6个月，没有 OG 徽章，底层收益10%年化，羽毛收益10%年化，总收益 20% 年化。\n\n另外我还质押并套保了33万的HUMA来实现收益最大化，在计算年化时，我把这部分的资金成本也已经计算进去了。"
@@ -1068,7 +1141,8 @@
     "replyCount": 9,
     "viewCount": 7243,
     "local_images": [
-      "images/tw_1934893408075530508_1.jpg"
+      "images/tw_1934893408075530508_1.jpg",
+      "images/pbs_GtocX5MWcAAHTyE.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1934893408075530508",
     "text": "百万美金 DeFi 记录 - Day 20\n\n今天 @sparkfinance 的 $SPK 正式开盘，当前 FDV 在 $600M - $800M 之间。现在价格已知，接下来决定空投收益的核心因素就是：空投比例 和 积分活动持续时间。\n\n我也同步更新了 Google Sheets 里的数据。\n\n按照计划第一年还有约 9% 的$SPK 没有分配，其中包括：\n - 正在进行的 SparkLend 以及 AAVE 上的代币激励\n - cookie 上的 snap campaign 的奖励\n - Spark points 的空投\n\n📊 截图中左边是 SparkLend 和 AAVE 上的存款激励收益。这部分因为激励额度是公开的，现在又有了确定价格，收益可以精准计算。\n\n📈 截图右边 是在 Pendle 做 LP 或买 YT 的预期收益估算。我假设以下两点：\n - 空投比例为 1%\n - 活动在 8 月 31 日结束（参考官方「8 月结束」的说法）\n\n如果按照当前积分增长速度，最终总积分约为 800b - 900b，目前的 FDV 为 $600M - $800M，那么 LP 的预计积分收益在 6% - 9.5% 区间。目前 YT 的价格是 6% 左右，考虑到越来越多的人参与，积分膨胀加速，YT的价格差不多符合1%空投的预期。\n\n但是如果你更乐观，认为空投比例能达到 2%，那收益就上升到 12% - 19%。\n\n#DeFi #SparkFi #CookieFun"
@@ -1092,7 +1166,7 @@
     "favoriteCount": 114,
     "retweetCount": 10,
     "replyCount": 16,
-    "viewCount": 24123,
+    "viewCount": 24495,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2061806856217968990",
     "text": "[ 币圈资产 portfolio tracker 开源 ]\n\n一个月前 vibe coding 把这个portfolio tracker做出来了，基本满足了我自己的所有需求，一直没提起是因为一直没时间整理出一个开源的版本。\n\n目前的这个版本终于可以事实追踪到我在币圈的全部资产了，再也不用手动算账了 🥹\n\n已有的功能：\n1. 支持所有debank上支持的资产\n2. 支持 solana, sui, cosmos 上的资产\n3. 支持 Binance, OKX, Bitget, Gate, Hyperliquid, Extended\n4. 支持增加自定义钱包和资产，比如你持有1个BTC，就可以直接添加1 BTC的资产，价格会自动引用coinmarketcap上的数据。\n5. 支持将钱包分组\n6. 每天自动将所有账户的资产快照一次，并可以查看每个钱包/分组的历史数据\n\n代码多多少少还有很多可以改进的地方，比如每天的快照会在历史数据上产生多个不同的总余额，但整体来说我觉得够用了，所以就没有再花时间。以后会再慢慢改进。\n\n网页版目前注册会有100点免费的credit，每添加一个钱包会扣除1点，主要是防止有人来撸我的毛。但其实以后都会给大家免费使用的，如果哪天真的用的人太多了，我就加一个众筹的按钮，毕竟如果使用量大了，各个api也确实不便宜。如果credit用完了可以私信我，我给你无限加。\n\n从我个人的需求来说，下一个会添加的功能是出入金的记录，这样就不仅能看到整个portfolio的“balance”，也能看到去除出入金后的“performance”。其实是用AI一句话的事，但我就是一直拖着。😅\n\n这个本来就是给我自己用的，顺手免费分享给大家，如果哪里可以改进，欢迎留言，很乐意为你们的需求做调整。\n\n网页版的网址是：\nhttps://t.co/9wv3vFsFIA\n\ngithub 开源代码自托管版：\nhttps://t.co/fpmTRZL2fZ"
@@ -1116,9 +1190,10 @@
     "favoriteCount": 33,
     "retweetCount": 3,
     "replyCount": 7,
-    "viewCount": 16593,
+    "viewCount": 16657,
     "local_images": [
-      "images/tw_2001982896790216849_1.jpg"
+      "images/tw_2001982896790216849_1.jpg",
+      "images/pbs_G8h4GfOX0AAnMoW.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2001982896790216849",
     "text": "说想要买点 Polymarket 我是认真的，可惜只有 Kalshi，$11B的估值，一次性10%的fee, $250k minimum。\n\n我应该不会投，考虑到两个原因：\n1. 我没用过kalshi，还是偏好投真实使用过且喜欢的产品\n2. 最接近预测市场的美国上市公司应该就是DKNG了，这几年做得非常好，营收也很稳定，但市值也只有 $17B\n\n顺便吐槽一下现在链上做 pre-ipo 的几个项目，给出的估值都比传统金融的deal高不少，收费也高。\n\n昨天看了一个链上的Polymarket的deal，2.5%的一次性管理费，另外 carry 有10%，也就是说每年要交投资额10%的费用，要是迟迟不能变现，那三年的费用就要30%了。当然优势就是链上的pre-ipo投资的 minimum 要小很多，高估值和高手续费算是小额投资的premium了。"
@@ -1166,7 +1241,7 @@
     "favoriteCount": 79,
     "retweetCount": 8,
     "replyCount": 17,
-    "viewCount": 12843,
+    "viewCount": 12925,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1933686592570339688",
     "text": "百万美金 DeFi 记录 - Day 17\n\n这两天花了点时间整理了一个 Google Sheets，主要包括两部分内容：\n\n1️⃣ 我的公开账户的当前持仓和历史持仓（每两周更新一次，月底会补上钱包地址）\n2️⃣ 我每篇推文里用到的所有数据，方便大家复查，或复制后修改参数做自己的判断\n\n欢迎大家引用和分享里面的数据，但希望在分享时能标注我的账号 @yourquantguy 给我 credit，感谢！\n\n祝大家周末愉快 🫶\n\n📊 Google Sheets 链接：\nhttps://t.co/CMBjRXJyEQ"
@@ -1192,7 +1267,8 @@
     "replyCount": 30,
     "viewCount": 12070,
     "local_images": [
-      "images/tw_1939637594452557962_1.jpg"
+      "images/tw_1939637594452557962_1.jpg",
+      "images/pbs_Gur4IUiWAAA2pAb.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1939637594452557962",
     "text": "百万美金 DeFi 记录 - Day 33\n\n今天兑现6月底承诺公开钱包地址的计划，所有仓位在 Google Sheets 中都已经附上对应地址。目前共有四个地址，分别对应 Noble、Sui、Solana 和 Ethereum 四条链。除了两个因锁仓暂时不便转出的较小仓位，其他都已迁移至公开账户。\n\n趁着周末 gas 较低，我也顺手整理了一下仓位，目前大约有 23 万 USDC 存在 Morpho 上吃利息。主要是最近确实没时间研究项目，也没看到特别值得下手的机会。\n\n💱以下是自上次账户总结（15天前）以来的变化：\n1. 七月到期的 sUSDe LP 已关仓，收益偏低；\n2. Ethereal LP 也已退出，今天是 1.6x 积分的最后一天，且整体收益低；\n3. HLP 全部转入 Morpho，近期收益下滑，与风险不成正比；\n4. Sonic aUSDC LP 已关，第一季积分结束、收益低、空投预期也差；\n5. USDS LP 也关了，LP 收益太低。如果要拿积分博空投，不如直接买其他项目 10% 的 PT 再来买 USDS 的 YT；\n6. infiniFi 的仓位从 2 万美金加仓到了 15 万。\n\n📒接下来的计划：\n1. 仍然看好 infiniFi，如果没有发现更合适的项目，考虑再加到 20 万；\n2. Huma 可能加仓 5 万，总仓位 10 万；\n3. MMT 稳定币 LP 也在考虑再加 5 万，总仓位 15 万。\n\n退出了这么多存款项目另一个重要原因是最近实在太忙，没有时间盯这么多项目，所以把账户整理得简单点。\n\n现在整个市场的收益水平确实处于一个低点，如果你有发现年化10%以上的矿，欢迎推荐，感谢！（不考虑浮动利率的循环贷）"
@@ -1290,7 +1366,8 @@
     "replyCount": 6,
     "viewCount": 9818,
     "local_images": [
-      "images/tw_1950889315677917330_1.jpg"
+      "images/tw_1950889315677917330_1.jpg",
+      "images/pbs_GxLnTfsWUAAanUQ.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1950889315677917330",
     "text": "百万美金 DeFi 记录 | 账户更新 - Day 64\n\n又是月底的账户总结时间了，最近没怎么发推特是因为一直在埋头写代码。这里也要说声抱歉，因为我从这个 DeFi 账户挪了大概 $35万 过去跑策略，所以现在暂时变成了 “65万美金 DeFi 记录” 了。一会儿也会发一个推，简单说一下目前我正在跑的几个交易策略的大概情况。\n\n过去两周这个 DeFi 账户总额上涨了 $4,300，在 Google Sheets 中，我把转移出去的资金放在了 Withdrawn 一栏，方便记录和比较账户总额。\n\n账户主要的变化： \n1. 把 Noble 收益池的 $27万 全部提了出去，用于跑策略\n2. Term AVAX USDT vault 的激励今天到期，我也提前提了 $8万 出去用于跑策略，剩余的资金放到了 Strata 的Pendle LP\n3. TermMax 的循环贷到期了，资金也放到了 Strata 的Pendle LP\n4. 放了 $10万 在 Strata Pendle LP\n5. 领了Sonic $1000 的空投，还有约 $3000 vesting\n\n今天刚好是记录的两个月左右，账户实际收益 $13k，如果算年化的话，只有7.8%。主要有两个原因：\n1. Usual 的 USL 浮亏 $10k，这是整体收益低最主要的原因，如果没有这 $10k 的浮亏，那目前年化大约有13.2%\n2. 收益没有计入任何的积分/未领取空投收益，包括过去一个月存在 Term 的 $15万 15% 年化的激励（明天发放），以及 Sonic 还在锁仓的 $3000 空投也没有算进去。\n目前这个账户的一些积分：\n - MMT\n - InfiniFi\n - Huma\n - Noble\n - Perena\n - Ethena\n - Ethereal\n - Strata\n - Spark\n - TermMax\n - Sonic\n\n手上这么一大把的积分，有些是有确定价值的，比如Huma，Ethena，Sonic。所以我觉得整体来说还是符合 15%-20% 年化的预期的。"
@@ -1316,7 +1393,8 @@
     "replyCount": 2,
     "viewCount": 4531,
     "local_images": [
-      "images/tw_1936229485503828282_1.jpg"
+      "images/tw_1936229485503828282_1.jpg",
+      "images/pbs_Gt7eYPvWkAA_Heh.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1936229485503828282",
     "text": "这个机会已经过去了，现在的借款利率是5%了。我发的时候就算借50万u也只有3.4%的利息。 https://t.co/DbTfNQH1vF"
@@ -1366,7 +1444,8 @@
     "replyCount": 3,
     "viewCount": 12713,
     "local_images": [
-      "images/tw_2037520379531383115_1.jpg"
+      "images/tw_2037520379531383115_1.jpg",
+      "images/pbs_HEa5HUBacAAICb1.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2037520379531383115",
     "text": "我最近刚买了些 Polymarket 的 pre-ipo，这周刚把钱转过去，但交易还没有完全settle。卖家不会反悔吧？\n\n但我看新闻里好像也没说估值的变化\n\n已经碰到过类似的事情了， 前几周在谈一个 kalshi 的offer，本来已经谈好了，结果突然爆出 Kalshi 正在以 $22B 的估值融资，导致卖家反悔了 （见邮件截图）😭\n\n其实我个人更看好Polymarket，但Kalshi的合规肯定做得更好。考虑到IPO作为退出的流动性，Kalshi大概率会比Polymarket 早很多。\n\n所以我的打算是两个公司的pre-ipo都买一些，希望kalshi能在风口IPO让我退出变现，Polymarket继续好好build，作为长期投资。"
@@ -1392,7 +1471,8 @@
     "replyCount": 12,
     "viewCount": 36450,
     "local_images": [
-      "images/tw_2023011893489594476_1.jpg"
+      "images/tw_2023011893489594476_1.jpg",
+      "images/pbs_HBMtpgXbsAAV4bo.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2023011893489594476",
     "text": "孙哥，评论区部分评论是认真的，大多都是瞎建议的，我也买了小$1M的pre-ipo了，分享一下我的经验：\n\n1. 链上的基金根本不用考虑，纯纯的宰区块链的散户的，本身估值高，手续费高，每年的管理费高，甚至还有carry（盈利退出后要给分成）\n2. 链上 tokenized shares 也不用考虑，估值高，资金费高\n3. 评论区里很多人说 spv，当然是要spv，99%的pre-ipo的股份都是通过spv持有，但spv只是持有的方式，和去哪里买是完全两回事。\n\n另外，正经的pre-ipo的spv一般都只收一次性的手续费，如果碰到每年还需要收高额管理费和利润分成的，基本不用考虑。你想想，这个spv唯一的功能就是持有pre-ipo，其他啥都不用做，即使有股份的买卖，收一次性手续费就行了，收啥管理费和利润分成啊。\n\n另外还分成single layer spv 和 double layer spv，本质上没啥区别，就是多了一层持有关系，也多了一层风险。最优的当然是single layer spv，但有些公司，比如spacex，小于$1m的基本没法进single layer spv，只能走double layer spv。\n\n靠谱且长期有效的渠道只有两个：\n1. Hiive、Forge global及其他web2平台：评论区有人说挂单深度差，其实根本不需要考虑网站上显示的挂单。注册后会有人直接来联系你，或者你主动联系客服，说明你的需求，比如关注的pre-ipo公司、行业。以后一旦有符合你要求的公司的股份，他们就会直接发你邮件联系你，或者他们也会直接去帮你找货源。我在hiive和forge global都买过，可能看起来觉得他们比较偏向散户，但其实size也不算小了，我最近在forge上成交的一笔最低要求也需要$25万了。我参与的所有的spv都是0管理费，0 carry，只有一笔一次性的费用(3%-6%)。\n\n2. 找VC买：但是找VC买有两个问题 1. 靠谱的大vc要求的size太大（一单几个$m），2. 支持几十万u的小额的vc又担心他们的spv不靠谱。\npre-ipo的风险，除了你投的公司本身以外，最大的风险就是SPV了，因为SPV持有股份，你持有SPV的股份，要是SPV做恶，那就麻烦了。hiive和forge global的spv你基本不用担心，但是小VC的spv总还是是会让人不放心。\n所以可以找行业内的人问问有没有认识的靠谱的vc在卖的，或者自己发邮件找vc问问。\n找vc的好处是，他们货源多，联系了一次后，定期就会来找你兜售。（见附图，0/0 就是0管理费，0 carry）"
@@ -1418,7 +1498,8 @@
     "replyCount": 0,
     "viewCount": 2512,
     "local_images": [
-      "images/tw_1935326717511651732_1.jpg"
+      "images/tw_1935326717511651732_1.jpg",
+      "images/pbs_GtuoxCxXUAACill.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1935326717511651732",
     "text": "infiniFi 的 创始人确认了 - 即使是infiniFi被hack所造成的损失也是由锁仓用户承担。\n\n这意味着对于普通质押（非锁仓）用户来说，smart contract risk 降低了不少。对原本在 AAVE 存 U 的用户来说，infiniFi 也因此具备了一定的吸引力。 https://t.co/1JmEO3Jgq0"
@@ -1442,7 +1523,7 @@
     "favoriteCount": 134,
     "retweetCount": 15,
     "replyCount": 21,
-    "viewCount": 25811,
+    "viewCount": 25950,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1940332583981666533",
     "text": "百万美金 DeFi 记录 - Day 35\n\n感谢所有在推特和私底下给我推荐矿的朋友，今天总结一下所有我目前没有在挖的矿。我还没有时间每个项目都看一眼，所以在这里随机排序，只是归纳总结，没有推荐和偏好。\n\n- @EchelonMarket  存 USDC: 10%+\n- @kai_finance_sui suiUSDT/USDC: 10%+\n- @hyperion_xyz 稳定币 LP: 20%\n- @TakaraLend 借出稳定币：13.5%+\n- @yalaorg 存Stability Pool：10%\n- @MidasRWA mF-ONE: 15% (这名字能更搞笑一点吗？)\n- @aave sGHO: 8.4%\n- @ton_blockchain 上的 USDe：15%（$10k 限额）\n- @maplefinance 存稳定币：9.8%\n\n另外我也贡献一个我昨天刚才开始存的，虽然容量小，但还是无私分享了: @term_labs 在 Avalanche 上的 Term USDT Meta Vault， 21.82%，高收益来自 $20k AVAX 的激励，只持续7月一个月。\n\n再次感谢大家的推荐，也欢迎大家在以后随时留言分享好矿或套利机会。因为我并不是全职做web3，除此以外我还得盯着美股，另外还有两个公司的运营，所以可以用于发掘好矿的时间有限，但我保证会100%分享所有的机会，我认为这样的交流对大家都会有帮助。"
@@ -1466,7 +1547,7 @@
     "favoriteCount": 75,
     "retweetCount": 3,
     "replyCount": 9,
-    "viewCount": 13116,
+    "viewCount": 13273,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2076578711139225831",
     "text": "最近的财富密码 (都有门槛)\n\n1 - 在 @variational_io 上的套利，吃套利收益的同时拿积分。门槛是技术（或时间，如果你现在还没有技术）。\n\n用我的邀请码直升银，+15%积分加成：OMNIQUANT\n\n2 - 套韩股的费率，门槛是买韩股的渠道。\n\n3 - (如果你是天才交易员) Robinhood 链上的meme"
@@ -1494,10 +1575,61 @@
     "local_images": [
       "images/tw_1985159544482492858_1.jpg",
       "images/tw_1985159544482492858_2.jpg",
-      "images/tw_1985159544482492858_3.jpg"
+      "images/tw_1985159544482492858_3.jpg",
+      "images/pbs_G4y0FIvaEAAry2l.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1985159544482492858",
     "text": "过去几周在度假，所以只做了必要的一些操作，没有学习新的东西，经常一觉醒来看到一些陌生的名词都看懵了，比如x402啥的。\n\n今天开始逐渐回归工作状态，总结一下过去几周度假时的一些操作。\n\n一。Defi\n - 领了 Monad 的空投。我是完全没有参与Monad，只靠着defi上其他项目的交互拿到了50000个币，算是报销了一部分度假的机票费。\n\n - 领了 @noble_xyz 的空投。当时在收益池里存了三十多万u，收益吃得非常舒服。在积分池里存了2万u参与了一下，最终空投价值也无所谓了，应该不是大毛了。\n\n - 在 buidlpad 参与了 MMT 的打新\n\n - 领了 MMT 的NFT，注册了 MMT 的空投\n\n - 参与了一个项目的 KOL 轮\n\n - 归集了资金，为下一轮机会做好准备\n\n二。Perp Dex\n - 社群的一些基础维护，回答社群里朋友的各种问题\n\n - 和项目方保持联系，为群友争取各种权益和社群专属活动\n\n - 对使用了我 grvt 邀请码的朋友们进行了价值$1500的现金抽奖\n\n - 推出了edgex和lighter对刷的脚本\n\n - 维护我自己正在运行的各种脚本，目前十几个服务器，虽然有一个中心程序控制，但还是经常需要手动操作\n\n接下来主要的重心还是在 perp dex，会有更多的开源和分享。大家可以期待一下。"
+  },
+  {
+    "id": "2117859761073070357",
+    "date": "2026-11-04 06:01",
+    "volumeId": "vol-4",
+    "volumeName": "预测市场、Pre-IPO 与 DeFi 日志",
+    "domainId": "04_prediction_and_offchain",
+    "domainName": "预测市场、Pre-IPO 与 DeFi 日志",
+    "topicId": "t-11",
+    "topicCode": "4.2",
+    "topicTitle": "百万美金 DeFi 实盘日志与 Pre-IPO 避坑",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 90,
+    "retweetCount": 9,
+    "replyCount": 6,
+    "viewCount": 17564,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2117859761073070357",
+    "text": "经过前几次pre-ipo的永续合约转换成上市后的股票合约，流程和规则其实都很清楚了。\n\n应该是最近难得可上的套利群车了"
+  },
+  {
+    "id": "1993468050314506433",
+    "date": "2025-11-25 23:53",
+    "volumeId": "vol-4",
+    "volumeName": "预测市场、Pre-IPO 与 DeFi 日志",
+    "domainId": "04_prediction_and_offchain",
+    "domainName": "预测市场、Pre-IPO 与 DeFi 日志",
+    "topicId": "t-11",
+    "topicCode": "4.2",
+    "topicTitle": "百万美金 DeFi 实盘日志与 Pre-IPO 避坑",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 41,
+    "retweetCount": 1,
+    "replyCount": 10,
+    "viewCount": 18597,
+    "local_images": [
+      "images/pbs_G6o4RmYWEAERuHL.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/1993468050314506433",
+    "text": "目前我还参与的两个 defi 项目今天都有了好消息，但我的 defi 仓位基本清零了。\n\n@humafinance 又空投了，第二季，还是先发一半，一个月后发另一半。\n\n@infiniFi 也发布了关于 TGE 的信息，这一季积分将于12月结束，并在明年年初发币。\n\n这两个项目的存款到期后，我也打算都取出来了，取出来后，defi 仓位正式全部清仓了。\n\nstable 卡在了kyc，megaeth直接没有存，所以可能会考虑存一下arc。\n\n刚好快年底了，归集一下资金算一下账，给套利的账户加点保证金，继续刷 perp dex，准备过个好年吧。\n\n然后就等着 @edgeX_exchange 和 @Lighter_xyz 出结果了。"
   },
   {
     "id": "1881811174498676768",
@@ -1564,11 +1696,12 @@
     "dryScore": 85,
     "shortNote": "美国线上赌场合法套利实战",
     "favoriteCount": 568,
-    "retweetCount": 46,
+    "retweetCount": 47,
     "replyCount": 89,
-    "viewCount": 103884,
+    "viewCount": 106027,
     "local_images": [
-      "images/tw_2047616414656208942_1.jpg"
+      "images/tw_2047616414656208942_1.jpg",
+      "images/pbs_HGqW7e2WAAAIx5Z.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2047616414656208942",
     "text": "[ 给居住在美国的朋友们送钱了 ]\n\n疫情期间我住在美国，意外发现一个合法套利机会，前后大概赚了 $100k。\n\n这个机会现在依然存在，只是利润没那么夸张了。\n\n核心很简单：撸线上赌场的 welcome bonus。\n\n在美国很多州，线上赌场是合法的，而且竞争非常激烈，所以每家都会给新用户送钱，比如：\n充值 $5,000，送 $5,000 credits，但需要下注比如 10x 的流水才能提现\n\n关键就在这里。\n\n套利方式主要两种：\n\n1）体育博彩对冲（最稳）\n如果平台支持 sports betting，可以在不同赌场之间对冲下注，把流水刷掉，基本接近无损，有时候还能两边赌场一起完成任务。\n\n2）概率优势（casino games）\n如果只能玩老虎机 / blackjack，就用数学来算。\n\n举个例子：\n充值 $5,000，送 $5,000\n要求 10x 流水 → $50,000\n老虎机 RTP = 98%\n那么期望亏损：\n$50,000 × 2% = $1,000\n\n最终收益：\n$5,000 - $1,000 = $4,000\n\nBlackjack 按 strategy chart 打，理论最优，但需要人工操作，为了接近期望值，需要小额多单，很费时间精力。\n\n老虎机可以挂机甚至自动化，效率更高，但期望收益会低一些。\n\n👉 最重要的 alpha 来了：\n美国是按州监管的，每个州的数据是独立的，同一个平台，在不同州就可以重新撸一次\n\n也就是说：一个赌场开 3 个州 = 你可以撸 3 次\n\n所以我当时去哪玩就顺手把当地所有线上赌场撸一遍。\n\n如果你有家人一起做，收益直接 ×2 。\n\n这个套利最大的坑就是terms of service了，如果你想去试试的话，一定要读！且认真读！比如如果比赛取消了，两边平台处理的方式可能不一样；比如送的credits除了完成下注量，可能还有其他的要求。\n\n另外就是要管住自己的手，别赌！你是来赚套利的钱，别最后把本金都赌进去了。\n\n最后附一张我当时在 NJ 做的表，我一个人的收益 $25000。可以看到有负的，一般都是体育博彩对冲，一边输了，一边赢了。"
@@ -1616,9 +1749,10 @@
     "favoriteCount": 214,
     "retweetCount": 13,
     "replyCount": 10,
-    "viewCount": 43780,
+    "viewCount": 44291,
     "local_images": [
-      "images/tw_2070100235771060585_1.jpg"
+      "images/tw_2070100235771060585_1.jpg",
+      "images/pbs_HLp0c-DXcAAdDhW.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2070100235771060585",
     "text": "[ 曾经的北美搞钱“奇技淫巧”之三 - 推荐奖励 ]\n\n之前分享过，从大学开始我就没安分过，从大学的时候倒买倒卖supreme、球鞋，赚到了人生的第一笔六位数。\n\n也分享过在美国的博彩网站那撸了$100K+，合法合规。\n\n今天再来分享一下北美的另一个搞钱方法：推荐奖励。虽然搞到的钱不多，大约四五千美金，但我只花了大约10分钟。\n\n原理很简单：你在北美的优惠码网站上po自己的邀请链接，使用你邀请链接的人可以拿10%折扣，而你则可以拿10%的credit。\n\n我只po了两个公司的邀请码，一家是三星，另一家是一个早餐订阅的公司的（名字都不记得了）。\n\n先站在消费者的角度，在google上搜coupon code，然后在所有能找到的网站上po上你自己的邀请码，其中优惠的内容得写得抓眼球但又真实。并不是一上传就会开始有收获，这和网站本身的推荐机制也很有关系，有时候给你的推荐码推到前排了，积分就哗啦啦的来。\n\n试想一下，别人用你的推荐码买一个1000刀的大彩电，你就能拿100刀，还是不错的吧。\n\n当时想到做这件事也是因为想买一个三星大彩电，所以就去找了一下折扣码，于是想到我也可以po我自己的邀请码。随手po了几个网站，没想到有一天开始就突然开始疯狂收到邮件（见配图）。因为这个积分只能用于抵扣，不能直接变现，所以我在三星官网上买了几个折价率最低的手机，然后在eBay上卖了变现。\n\n在三星有了收获后，我又po了一家做早餐订阅的公司的邀请码。因为收到的credits只能自己用，最后到离开美国都没把credits用完（后来上市了，然后出了一个食物安全的事故，现在好像已经倒闭了？）\n\n现在甚至可以考虑用AI作为工具，帮你做一些重复的事情。但是不是还有这样的机会，我也不清楚了，就当是分享一下我自己的经历吧。"
@@ -1639,12 +1773,13 @@
     "qualityScore": 75,
     "dryScore": 75,
     "shortNote": "etherfi U卡消费返现实测",
-    "favoriteCount": 57,
+    "favoriteCount": 58,
     "retweetCount": 1,
     "replyCount": 24,
-    "viewCount": 26789,
+    "viewCount": 27502,
     "local_images": [
-      "images/tw_2087319835671740432_1.jpg"
+      "images/tw_2087319835671740432_1.jpg",
+      "images/pbs_HPekN1RXwAAB3Hd.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2087319835671740432",
     "text": "[ etherfi U卡 10% 返现活动 ]\n\n我最近几乎所有的日常开销都用etherfi，确实是美元区和欧元区最好的U卡了：\n - 3% 实时返现，且额度管饱(最低等级每月前2000u)\n - 美元和欧元消费完全零手续费，1 USDC = 1 USD\n - 无缝支持Apple Pay和Google Pay\n - 消费退款实时到账，消费欧元退欧元，完全没有磨损\n - 刷到现在还没碰到过被拒刷的\n\n我也测试了人民币支付：\n- 可以直接把卡加进支付宝\n- 我给自己充了100话费作为测试，扣费15.02U，另外还有0.45U的返现，也就是说 100人民币=14.57U -> 1U = 6.86人民币\n- 折算下来大约是按照Google的汇率（6.75），额外还有1.5%的返现\n\n所以我也和etherfi联系，给大家弄了个活动，只要用我邀请码注册的，每个人前600U的消费有10%的返现，也就是60U。\n\n活动有时间期限，在9月12日前的消费才有效。\n\n我是真的觉得etherfi的卡好用才来推广的。我作为邀请人，只能收到你们消费0.1%作为奖励，也就是说你们消费100万u，我也只有1000u奖励。\n\n邀请链接：\nether.fi/@quant \n邀请码：QUANT"
@@ -1716,9 +1851,10 @@
     "favoriteCount": 32,
     "retweetCount": 0,
     "replyCount": 21,
-    "viewCount": 19678,
+    "viewCount": 20163,
     "local_images": [
-      "images/tw_2091886348399509630_1.jpg"
+      "images/tw_2091886348399509630_1.jpg",
+      "images/pbs_HQfd5pCXMAAdXh8.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2091886348399509630",
     "text": "[ etherfi: 最强u卡]\n\n我现在只刷 etherfi 的u卡了，美国的信用卡也不用了。\n\n这是这个月我自己消费的返现，900u\n不是反佣，是我的刷卡消费返现。\n\n是真的自己觉得好用才推，尤其是在美元/欧元区\n\n用邀请码有额外的10%返现（根据KYC地区不同，最高$40-$60 额外返现）\n消费\nhttps://t.co/vQbLxfkUjs https://t.co/LYyNS6mRZE"
@@ -1744,7 +1880,8 @@
     "replyCount": 2,
     "viewCount": 10823,
     "local_images": [
-      "images/tw_1971223445192180163_1.jpg"
+      "images/tw_1971223445192180163_1.jpg",
+      "images/pbs_G1sxRoSXcAApvvr.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1971223445192180163",
     "text": "之前存了币安的XPL活动的，如果还没有赎回，就会自动升级为币安的链上赚币XPL池子，本质就是现在大热的aave的usdt0池子，目前还没有公布除了基础收益外的额外奖励。\n\n预计收益不会太高，因为存款没有限额，但我还是先放着等具体细节出来，毕竟现在赎回也要等3天。 https://t.co/NrgYgngIRs"

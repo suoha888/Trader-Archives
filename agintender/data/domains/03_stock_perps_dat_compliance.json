@@ -18,9 +18,10 @@
     "favoriteCount": 100,
     "retweetCount": 9,
     "replyCount": 31,
-    "viewCount": 25690,
+    "viewCount": 25818,
     "local_images": [
-      "images/2092576919581872395_0.jpg"
+      "images/2092576919581872395_0.jpg",
+      "images/pbs_HQpTnVZaQAAVB9c.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2092576919581872395",
     "text": "不知道各位是否遇到在周末期间，明明binance的nvda已经250了，但是你180的仓位就是不爆仓？\n\n或者交易所的场内价格是200，但是mark price显示是250，而你的仓位已经无了….\n\n各位观众久等了，这篇关于stock perp休市期间的oracle price算法文章终于发出来了\n\n你们想知道的交易所在休市期间是怎么（操）生（纵）成场内价格的吗？是怎么做到价格传导的？ \n\n全文差不多3万字，我会分成上中下三卷 发出来，本期主要是介绍相关的背景，算法基础，拆解Binance 和Bitget的算法\n\n本文不止是摆公式和讲算法这么粗暴，而是一步步地带着你去演算，代入场景去看，为什么同一个标的在同一时间内会出现3-4个不同的价格？\n\n内容非常硬核，非常的干涩，大家看的时候务必拿上纸巾和温水\n\nhttps://t.co/G7xlMKooVr"
@@ -92,10 +93,12 @@
     "favoriteCount": 48,
     "retweetCount": 10,
     "replyCount": 29,
-    "viewCount": 13928,
+    "viewCount": 13994,
     "local_images": [
       "images/2088656165898977525_0.png",
-      "images/2088656165898977525_1.png"
+      "images/2088656165898977525_1.png",
+      "images/pbs_HPxfc6pbIAAoUEP.png",
+      "images/pbs_HPxiYqOasAA4E3D.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2088656165898977525",
     "text": "看到评论区，有人说nasdaq要开始上7*23 ，5*23了，那么是不是意味着binance这波“休市”后的红利快要结束了？！ \n\n我原来想说是不是你们没有认真读文章，（连标题都没看么？）后来一想，应该也是文章写的太长，信息太多，所以模糊了重点。。是我的锅\n\n我要说的是：binance或者说币圈的交易所，会用perp 逐步获得股票的定价权，至少是短期的定价权\n\n我在这里“用人话”说一下原因：\n\n1. 一般来说，衍生品的交易量是现货的n倍 - 但这不是说期货的价格决定了现货，只能期货起到了引导/驱动/博弈作用，尤其是在短期内（什么squeeze，逼空之类的）\n\n现在短期的热门股，大多是期货驱动，因为现货流通不多\n\n2.为什么这篇文的标题：用perp做出一条定价权之路\n因为perp太好用了，要是放在股票市场真的就是大杀器了（下面会解释原因），而perp恰恰是币圈交易所，或者说binance的舒适区\n\n3.首先 perp能做什么呢？ \n各位还记得 $alpaca 吗？ 不知道的小伙伴可以去重温：https://t.co/7ENIn8g5tq \n这杀伤力太可怕了\n\n4. 如果放在股票，perp有什么优势\n就说一点：信息披露\n\n如果在股票市场，你想要买卖股票都是有限制的，比如创始团队减持，要发公告；要回购，发公告；连散户不小心买到了x %也要披露。。 \n\n但是你要是转换成合约的oi 就不同啦，想怎么样搞都可以 （参考3）\n\n5. 接着4，最有意思的是，除了隐蔽，操作perp可以在你不需要稀释控制权的情况下赚到钱（不需要怎么卖现货，发个公告就可以了），这在股市就很好玩了。。（有些市场连卖空都需要你手里现有现货，而perp？ 呵呵）\n\n6. 后续的优势还有不少，比如操作更为隐蔽，免税。手续费更低，不用t+1 等等，我就不细说了\n\n7.  那你说这得等到猴年马月才有人进来？ \nno no no - 你知道有多少华尔街的mm也同时在币圈活跃吗？ 你知道多少妖币的mm也同时是股票市场的金融巨鳄吗？ \n\n8. 你再瞅瞅图表2.。 这个方向性的准确率，你还觉得远吗？ （ps 这篇文的每个图表都很有深意，值得大家去思考）\n\n9. 管你nasdaq 是5*23，7*23，还是7*24 - 这个跟营业时间无关，这个是产品形态的事情\n我自己认为：perp就是比spot正股好玩\n\n直白一点：bstocks是服务perp用的，文章说的borrow，PUNDI X BASKET 等等都是围绕着这个事情\n\n10.  现在回来最初的问题，如果perp真的能起来？ 你说最大的收益方是谁？ \n\n11. 最后吐槽一下，这篇文的含金量其实真的很高，尤其是里面的逻辑和数据\n\n你要是认真看的话，这篇文让binance 给我100个bnb的奖励其实都不过分 （如果你仔细看图表2，这个对于量化团队来说就是钱啊） - 你知道这篇文能吸引多少团队进驻 bstocks 吗？ 赚多少钱吗？\n\n结果好多人放着这些信息，去冲meme？！我也是醉了。。。"
@@ -147,10 +150,35 @@
     "local_images": [
       "images/2091795645954990568_0.png",
       "images/2091795645954990568_1.jpg",
-      "images/2091795645954990568_2.png"
+      "images/2091795645954990568_2.png",
+      "images/pbs_HQeDBmEboAAwfM9.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2091795645954990568",
     "text": "给大家大致写一下这篇文的幕（成）后（本）花（账）絮（单）\n\n背景大概是在6月中的时候我开始跑bn stock现货和perp的策略 - 然后再7月初的时候有人问我要不要写一下bstocks，我那时候没怎么在意，一直到7月中旬偶然一次聊天被提起，刚好那时候出了点事，要找点事情分散一下注意力\n\n为了保持独立性，我全程没有跟bn沟通过策略，测试标的、时间、使用的账号等等，所以你们说有什么特殊权限，安心，那是没有的\n\n七月中旬开始测试btsocks的时候是需要v3账号的，那时候有个政策就是存入1m 美金就能开通，之后弄了个账号，放了1.x m ，终于开通了\n\n我还记得bstocks那时候还没有开放api交易，我真的是醉了。。 还好不久就有了。 之后就开始了我漫长的链上+cex测试\n\n我最开始也不知道这篇bstocks的文会写成什么样的，就是带着几个假设和前提来做，一边交易一边测试一边修正研究思路，为了尽量符合散户的习惯，尽量模仿散户的交易习惯（比如taker，周末挂单子等周一开盘，看到消息后交易等等）-后来发现道，按照现有的手续费结构和流动性，会被耗死\n\n才逐步转向stock+perp的结构 - 这才开始好转（冷知识不是每个stock perp的maker都是0哈），之后就发现一些有意思的现象 - 如果能把链上的流动性打通会怎么样？尤其是在是周末。 🤣🤣然后就开始了被坑惨的周末，尤其是借贷侧。。（不过链上的套利还是可以做的）\n\n在这个不断修正的过程中，我就逐步形成了一些看法 - 在bn现有的生态体系、产品结构和流动性深度情况下，到底bstocks承载着什么作用？ 到底什么才是bn的战略目的？btsock适合什么人群？要达到既定的战略目标，目前还欠缺什么？等等\n\n在这个过程中才逐步了解为什么 $sndk 的交易量一直是top1/2，为什么bn上了这么多指数产品？为什么stock的保险金共用一个池子？为什么周一开盘的插针的规律如此类似等等\n\n还有就是把交易数据和orderbook的data放在一起坐纵向比较的时候，你会发现好多好有意思的事情 - 原来，周末的定价权已经开始转移。。。\n\n这些假设的打破再重建，都是一步步交手续费亏钱骂娘然后归纳总结出来的 - 从觉得bstock就是个链上stock，到衍生品，到粘合剂，到库存层，到定价权的转移。。每回看数据和策略的表现都能刷新认知  （btw:https://t.co/iXGeWBukhP 这篇bn research写的文还是很不错的） \n\n所以我一直说这种文真的很“贵”，不只是表面的手续费+滑点+gas fee +token。。 还有资金占用成本，机会成本等等，这都还不加上我的时间和精力 ——用兴趣的小伙伴可以预估到底要花多少万u来做？关键是有这个能力的，还来帮你做调研写文章？ 🤣\n\n说这么多只是想告诉大家，好的独立研究是非常烧钱的，所以请大家好好珍惜\n\n然后有小伙伴估计也留意到我在推我的substack https://t.co/oWfm2IKoZs - 起因有两个，第一个是我写完这篇文一算账把我吓了一跳，居然花了这么多钱，得赶紧想个办法回回血 🤣 太tm伤了。。；\n2. 花这么多心血的文章应该被尊重 ，别人尊不尊重不要紧，但首先你自己得把它当回事\n懂的人都知道我不靠写文发广告挣钱（给我钱是很难的事情），但不能这样子\n\n这次不做老好登了，各位等我substack的订阅费攒够了我再给大家做个深度的调查开开眼 🤣🤣 \n\nps：各位在看的时候不觉得很奇怪吗？为什么数据总结完之后 —— 一下子就跳到了bstocks的borrow属性？！ 11-12章之间是不是缺了什么啊？ bingo ～ 缺了orderbook的流动性分析 🤣 （有空给大家单独讲讲）"
+  },
+  {
+    "id": "2127345260879622623",
+    "date": "2026-11-30 10:13",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 81,
+    "dryScore": 81,
+    "shortNote": "BNB在美股打新中的",
+    "favoriteCount": 27,
+    "retweetCount": 3,
+    "replyCount": 5,
+    "viewCount": 5209,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2127345260879622623",
+    "text": "嗯 昨天听 @heyibinance 的中文ama，算是回答了 binancecoin:native 在来临pre ipo道路上的赋能问题\n\n就是承销商， aka 分发入口 ，你就想一下19年的ieo ，现在是iso （stock），用bnb参与\n\nbn现在矛盾点就在分发能力过剩，但可供分发优质的资产不足\n\n现在是adgm，之后可以是sgx asx 甚至是lse — 我理解，这个才是真·农村包围城市\n\n打骨折的ieo ，配合low float ，low fdv\n 配上合约，和币圈 all in的效应 - 未来实现一股的交易量占原生整个股票交易所50%的梦是不远的\n\n再之后呢？就是自己的msci指数  - 新一代小盘股的定价权将来自于衍生品\n\n我不会说 哎呀，一姐，你辛苦了，要多休息这种话 - 要做大事就要承担相应的代价，这是这条路上的收费站和内容物— 你要做的是多找几个人来帮你\n\n不只是那些华尔街精英，而是敢于把币圈衍生品的想象力转化成华尔街的交易语言"
   },
   {
     "id": "2066912352696488064",
@@ -193,12 +221,14 @@
     "dryScore": 79,
     "shortNote": "美股休市算法与套利",
     "favoriteCount": 410,
-    "retweetCount": 69,
+    "retweetCount": 70,
     "replyCount": 21,
-    "viewCount": 84601,
+    "viewCount": 85255,
     "local_images": [
       "images/2093980212031848817_0.jpg",
-      "images/2093980212031848817_1.jpg"
+      "images/2093980212031848817_1.jpg",
+      "images/pbs_HQ9OZUoaIAA8UGh.jpg",
+      "images/pbs_HQ9OZURb0AAAD3-.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2093980212031848817",
     "text": "你假设知道binance的休市算法的话，其实周一到周五只做1-2分钟的交易就可以当成是理财来做 ，比什么新闻交易、k线交易稳定得多、回撤还小\n\n把这两篇文的机制和统计吃透就可以了\n1. https://t.co/wUYtAyJGnq\n\n2. https://t.co/9yD65W9O8b https://t.co/LlTqoCUyNs"
@@ -226,7 +256,8 @@
     "local_images": [
       "images/2070350124354883879_0.jpg",
       "images/2070350124354883879_1.jpg",
-      "images/2070350124354883879_2.jpg"
+      "images/2070350124354883879_2.jpg",
+      "images/pbs_HLta6HfbgAAJTtJ.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2070350124354883879",
     "text": "这几天有小伙伴问我： @okx和ice的这招会不会卡 @binance 的脖子？！ \n\n因为ice是清算机构，未来binance的bstock是不是有可能通过okxice进行链上美股的清算？—— 答案是：不会的，清算机构可不止ice一家呢 （大家自己去问AI，但grok就算了。。）\n\n在都是7*24，都是链上美股（正股）的情况下，那okxice的真正优势是啥？\n\n答案：与传统银行打通的结算体系，7*24的那种\n你想象一下，有个机构在链上穿仓了，周末银行不开门，怎么补保证金？用okxice可以做到。。。\n\n看到差异了吗？"
@@ -252,7 +283,8 @@
     "replyCount": 50,
     "viewCount": 9894,
     "local_images": [
-      "images/2088884735334666296_0.png"
+      "images/2088884735334666296_0.png",
+      "images/pbs_HP0cVjLbIAENhQP.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2088884735334666296",
     "text": "这篇文有好多有意思的事情了\n\n你看下这张图表：\n你可以看到（美股）在早上4点 premarket的时候，方向准确率是在64%；到了8点（距离开盘时间90分钟前）就是84%，误差在66bp\n\n各位都知道polymarket吧？开盘前的预测在15分钟都没这么准，而且误差控制在100bp以内。。你知道这意味着什么吗？？ \n\n聪明的你会怎么做呢？以binance/币圈的价格为reference然后去其他交易所/券商xxx\n\n我在文章里特别提了一句：流动性深度的前提是要能反映市场价值。。。\n流动性/深度固然重要，但不是越深越厚越好"
@@ -276,7 +308,7 @@
     "favoriteCount": 165,
     "retweetCount": 24,
     "replyCount": 22,
-    "viewCount": 48128,
+    "viewCount": 48346,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2090682708414623799",
     "text": "前段时间跟几个做量化mm的小伙伴聊天，才知道原来专业如他们都不知道在股市休市期间为什么是 Hyperliquid的mark price先动？然后才在各cex传导\n\nstock perp的mark price是怎么计算和传导的？🤣🤣\n\n为什么周末bn和okx的场内价格老是被薅羊毛？ 老被牵着鼻子走\n为什么gate的交易量和深度在周末更好？\n\n这期的内容非常的硬核，非常的干。大家准备好点温水\n\n这几天整理好后发在substack给付费的群友开开眼：\n\nsubstack.com/@agintender"
@@ -301,9 +333,40 @@
     "retweetCount": 2,
     "replyCount": 60,
     "viewCount": 24150,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HPhffRlbUAAXOWg.png",
+      "images/pbs_HPhfxmKbwAApl2Y.png",
+      "images/pbs_HPhf4JNbEAAyOhX.jpg",
+      "images/pbs_HPhgSZYbkAAiMgG.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2087528536286625887",
     "text": "在binance用一个v3账号干了近45m的交易量后，我看到了什么？！\n\nbinance在讨论 #bstock 的时候，它们到底说的是什么？战略意图是什么？bstock到底是来干什么的？为什么有了direct stock还需要bstock？ 是吃饱了撑着？🤣 是在布局什么？ 有什么优缺点？不足之处？对于交易员来说有什么机会？\n\n我把bn股票的perp-stock-bstock都系统性地跑了近一个月的时间，花了大价钱给大家实测bstock这套体系的点点滴滴——\n给各位带来了 #bstock 的b面\n\n这两天给大家发出来，大家可以期待一波\n是时候给 bstock带来点“舆情”了 🤣🤣🤣\n\nps：这次我准备了两个版本，专业版本我除了会放在我的付费substack之外：https://t.co/oWfm2IKoZs ，看下那个老师要独家发的，我需要回点血。。。 🤣"
+  },
+  {
+    "id": "2108592900779233723",
+    "date": "2026-10-09 16:18",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "OKX做RWA的本质规律",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 6,
+    "viewCount": 3448,
+    "local_images": [
+      "images/pbs_HUM6D6WbAAADq7_.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2108592900779233723",
+    "text": "well 我大概知道 @okx 在做rwa/tradfi的底气在哪里了\n\n以前是不做更好，只做不同，现在是不止做不同，还要只做唯一\n\n与其说是产品导向，其实更像是 @star_okx 对于币圈未来应该长成什么样子的具现化投射\n\n所以当你在讨论产品/功能，甚至调整数值的时候，最苍白的理由往往都是“这是因为友商上/有了，效果不错，所以我们也xxx” - 这种大概率就会被pass掉\n但你要是从第一性原理出发去论证，把你对未来的想象，结合现有的资源，和独特的优势来发力可能就会不同了\n\n其实okx不缺好产品，流动性，引流策略，还是好的机制- 其实考的是如何把这些东西联动起来的能力\n\n单独看起来都是问题的问题，其实合起来之后就不是了\n\n拭目以待哈 @Haiteng_okx @Mercy_okx"
   },
   {
     "id": "2091180261979697415",
@@ -402,6 +465,58 @@
     "text": "看着大家评论的怨气比较重，我统一回复一下昨天说的Binance tradfi和pre ipo上市较慢的原因。。\n\n先声明一下：我很久没看ADGM的规则了，我大概说一下我还记得的事情，肯定会有偏差，大家看个大概就行\n\n1. 永续合约在ADGM大概率被归类为 Contract for Differences (CFD) 或类似的衍生品——因为它没有交割，只是基于标的资产价格波动结算。\n\n然后根据FSP Scope，Dealing in Investments (Derivatives) 是单独的permitted activity\n\n我没仔细看，但Binance在ADGM的现有牌照大概率目前只覆盖Crypto Spot或Crypto Derivatives(以加密资产为标的)，那做美股/原油/Pre-IPO为标的的衍生品时，标的资产类别变了，就需要扩展scope。（你可以理解标的范围）\n\n这一点很重要:FSRA给的permission是按\"标的资产类别 + 活动类型\"两个维度切的，标的从Crypto扩展到Traditional Assets(equity、commodity、index)是一次实质性的scope变更，从框架不是\"反正都是衍生品就一起做了\"的即视感。\n\n2. 还有一个就是Underlying Asset的数据源、价格发现机制要审\n\n这是衍生品监管的核心关注点之一：你的标的价格从哪来?\n\n美股永续 → S&P / Nasdaq的官方行情授权?还是用Chainlink这种聚合预言机?\n原油永续 → 用WTI / Brent的期货价?用什么数据源?\n\nPre-IPO永续 → 这是最敏感的，因为Pre-IPO根本没有公开市场价,价格发现完全是黑箱。FSRA几乎肯定会问：你怎么定义结算价?有没有操纵风险?出了事咋办？\n\n3. 除了以上这两个大项，还有其他什么retail保护，杠杆设置 etc有的没得的细节\n\n反正这个“合规”真的不是调侃，是真的需要做的东西\n\n4. 说一个有意思的事情\n你们知道ADGM在2019年颁布的监管框架是谁写（主持）的吗？🤣🤣\n\n对了，就是BN现在的co- CEO @_RichardTeng 就是这么巧～ 😂🤣"
   },
   {
+    "id": "2127269094768693472",
+    "date": "2026-11-30 05:10",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 77,
+    "dryScore": 77,
+    "shortNote": "美股延长交易对衍生品利好",
+    "favoriteCount": 14,
+    "retweetCount": 2,
+    "replyCount": 2,
+    "viewCount": 3021,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2127269094768693472",
+    "text": "华尔街 5*23之后是利好币圈的永续合约交易的\n\n已知开市期间的交易量是闭市期间的n倍\n\n其次闭市期间的mark price都是ewma的- 说白了就是交易所的折衷方案，是不是公允价值是有的argue的\n\n现在延长交易时间不是更好嘛\n- 一箭多雕\n\n更多的交易量\n更稳定的oracle\n这两者将催生更多的defi 应用\n\n对于小盘股来说，衍生品价格主导现货价格是大势所趋\n\n而且对于永续合约来说- 交易时间的长短不是重点，是多空回补和资金费率的机制"
+  },
+  {
+    "id": "2106662772897640472",
+    "date": "2026-10-04 08:28",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 77,
+    "dryScore": 77,
+    "shortNote": "CME撤回原油7/24合约的深意",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2267,
+    "local_images": [
+      "images/pbs_HTxaMz_bYAEixVC.jpg",
+      "images/pbs_HTxauePaoAAyGk6.jpg",
+      "images/pbs_HTxb-0obYAA_PB4.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2106662772897640472",
+    "text": "昨天其实有一了一个比较重要的事情，就是cme这里撤回了原油10-Barrel Crude Oil 交易7/24合约的申请\n\n理由也很简单：就是要不，咱们还是再看看？\n\n管他外面吹的是什么东西南北风，我就是不想\n\n其实也容易猜测：就是各位能源定价权的机构和大佬们觉得周末的价格变动还不足以影响，现在去调整7/24的成本大于带来的收益 （看的人多的话，我再说下里面的故事） \n\n要注意的是cme占到了crude oil 10%+的交易份额，基本上相当于这个品类暂时就不会有7/24\n\n有意思的是，binance之前在9月中旬也发了关于大宗商品的交易时段的公告 - 虽然当时候看不痛不痒，但是现在回过头看就忒有意思了 🤣\n\n不管是 #stockperps #tradfiperps ，看得不只是标的自身和交易机制，还有政策和大环境，感觉看这种东西就到了我们的舒适区 🤣"
+  },
+  {
     "id": "2062415952739000601",
     "date": "2026-06-04 06:07",
     "volumeId": "vol-3",
@@ -494,10 +609,35 @@
     "replyCount": 58,
     "viewCount": 4802,
     "local_images": [
-      "images/2097182170179895554_0.jpg"
+      "images/2097182170179895554_0.jpg",
+      "images/pbs_HRqu64QacAE763K.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2097182170179895554",
     "text": "又给substack上新了：Nasdaq关门以后，谁来报价：Stock Perp、Oracle和一场24/7的股票定价战争（三） ，是这个stock perp oracle系列的终章\n\n这一期给大家讲：\n@binance @okx @Bybit_Official @bitget @tradexyz @MEXC @Gate 这7家交易所在休市期间的stock perp价格算法是如传导的？共振的？\n\n不同的算法和交易所都适用什么交易策略？有什么风险？各位量化交易员如何应用算法的差异做对应的交易策略等等\n\n内容也是非常的干涩，建议阅读前先准备好纸笔和咖啡\n\nhttps://t.co/4DJUNT9lmf"
+  },
+  {
+    "id": "2108392835968029183",
+    "date": "2026-10-09 03:03",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 69,
+    "dryScore": 69,
+    "shortNote": "正规军杀入，交易员身价涨",
+    "favoriteCount": 22,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 4801,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2108392835968029183",
+    "text": "我自己觉得今年token 2049较之去年最大的改变是对于rwa/tradfi 资金的流向，之前是主动花大力气招揽，今年是被动就有人来\n\n去年：我们要想办法吸引圈外的资金，什么股票/tradfi/rwa来crypto\n\n今年：谁不来谁吃亏，正规军正以肉眼可见的速度杀进来crypto了\n\n在这个窗口期内，那些有专业交易能力的从业人员的身价会吃到一波（大）红利，建议交易所们对核心人员都涨涨工资/福利吧"
   },
   {
     "id": "2101615951229956212",
@@ -518,7 +658,7 @@
     "favoriteCount": 29,
     "retweetCount": 4,
     "replyCount": 1,
-    "viewCount": 16461,
+    "viewCount": 19817,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2101615951229956212",
     "text": "不好意思啊各位，这篇文估计要明后天才能发出来了… \n\n加入了新的参数和模型之后，结论有一点太炸裂了，超乎我的预设，我需要多花点时间来验证一下猜想，以防误伤binance\n\n如果假设和数据没错的话，stock perps在目前最好的应用其实是pre ipo perps - 将近300倍的杠杆\n\n大家可以提前去阅读这篇，当作复习一下背景知识：\n\nhttps://open.substack.com/pub/agintender/p/nasdaqstock-perporacle247-5da?r=8gs9xi&utm_medium=ios"
@@ -638,7 +778,7 @@
     "favoriteCount": 44,
     "retweetCount": 6,
     "replyCount": 34,
-    "viewCount": 12181,
+    "viewCount": 12293,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2097528759083790788",
     "text": "好几个小伙伴都不约而同给我发消息：stock perp真的有这么厉害吗？！ 😂 我对于meme反向挤压华尔街的态度大概是25:75，但我真的认为stock perp 100%可以反向带货\n\n接下来就是：stock perp要怎么操作？要上什么标的？怎么利用休市的算法？\n\n大家如果对stock perp的底层算法感兴趣的，可以看看我的substack上对于stock perp算法的三部曲，x上不太合适太技术的东西：\n\nhttps://t.co/d7rGiysgWg\nhttps://t.co/3RJj9q3iwd\nhttps://t.co/hV8x86o6of\n\n友情提醒：substack的内容对新手非常不友好，就是深入深出，觉得自己没耐心，不愿意自己拿纸笔作计算的人就不要订阅了，别浪费这个钱了"
@@ -776,13 +916,13 @@
     "roleOrder": 2,
     "roleLabel": "实战案例",
     "qualityTier": "S",
-    "qualityScore": 92,
-    "dryScore": 92,
+    "qualityScore": 93,
+    "dryScore": 93,
     "shortNote": "币安蚕食美股纳斯达克周末定价权",
-    "favoriteCount": 73,
+    "favoriteCount": 74,
     "retweetCount": 10,
     "replyCount": 42,
-    "viewCount": 13780,
+    "viewCount": 13858,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2088270280942858657",
     "text": "这篇文是我近期的真·硬核长文，1万多字，认真看完差不多40分钟\n\n我追踪了binance 20个股票交易对（现货+合约+链上）的差不多50天的数据（中间还触发了rate limit…） ，攒了差不多10gb的数据；然后做了大概近50m的交易量\n\n给大家带来这一篇跟市面上（应该是独一份）完全不同角度的长文，从交易量，orderbook，周末-开盘的价格，给大家解读，bStock大张旗鼓搞了几个月，到底个是什么东东？\n\n是不是就只是一个tokenized stock？ 是不是就是一个正股的影子？Binance是不是就像也让用户在这里交易股票而已？\n\n不，当你把数据放大来看的话，这已经不是“美股的另一个券商？SNDK的另一个交易所？”No no no，这就太肤浅了\n\n相反的，Binance正在蚕食“Nasdaq不开门时的定价权”了… 这个才是最有杀伤力，最有意思的叙事\n\n但是距离这段路，Binance还缺了….."
@@ -807,7 +947,9 @@
     "retweetCount": 2,
     "replyCount": 4,
     "viewCount": 5525,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKBXqeibQAAaZlC.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2062747779764715659",
     "text": "在 solana:PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh 上市之前，说一个有钱真的能为所欲为的故事 😂\n\n当我们在说这么大的IPO有谁会来接盘的时候？你们想到了谁？是高盛？东方的神秘力量？crypto？\n\n事情大概是这样的：纳斯达克在2026年5月把 Nasdaq-100 （纳指100）的规则改了。（不要小看这个纳指100，很多被动基金就是盯着这个指数买的）\n\n从官方文档来，这是一个“技术性”+\"现代化\"的指数调整 —— 但是你认真去看的话，它们指向的是同一类标的——一家体量巨大、创始人控盘、上市时只放出极薄流通盘的公司。\n\n目前符合这个画像、且所有人都在等的，只有一个标的：SpaceX。\n\n第一步，资格和排名的口径从\"只算挂牌交易的股\"改成\"上市股加未上市股\"的完整市值。这一改，elon手里那些带超级投票权、根本不在二级市场流通的大宗股份也被计入体量。（翻译成币圈的黑话就是low float high fdv）一家把绝大部分股权锁在创始人手里的公司，在排名上反而被还原成它\"真实的大\"，排进现有成分股的前40。\n\n第二步，前40名的标的豁免三个月观察期，IPO 之后约15个交易日就能进指数，不必再等一年一度的12月重构——纳斯达克自己都承认，旧规下一家全美最大之一的公司可能挂牌数月仍被挡在指数外。\n\n第三步，权重被锁在自由流通盘的3倍以内，免得被动基金被逼着去抢市场上根本不够卖的那点薄流通盘。（假设spacex是1.5万亿，流动盘是5%，那么就按照1.5T*5%*3 =2250亿来算）\n\n包装这套动作的说法，是\"让被动基金也能及时参与到新兴产业、参与到那些最重要的新上市公司\"。这句话本身是没错啦，但它把因果讲反了。\n\n真正被照顾到的，不是那个被动持有 QQQ、想分一口创新红利的散户——他买到的是一家按完整市值能排进前十、实际却只贡献半个百分点权重的公司，名义上拥有 SpaceX，经济敞口被砍成一个零头。\n\n真正被照顾到的，是发行方和它身后那批 pre-IPO 投资人：规则给他们预先铺好了一条不看价格也得买的承接盘，而且铺成了台阶——只要流通盘还在33.3% 以下，每一次锁定期到期、每一笔二次配售放出的流通盘，都会按3倍把指数权重往上抬一档，对面永远站着那些要接盘的指数基金。\n\n在人类史上最大的IPO + 特朗普不可预测的政治局面面前，大家都知道流动性其实很紧，把纳指100做成了\"被动资金的强制买盘\"，这也是一个人才的做法\n\n指数行业整体都在朝这个方向改——重构时点、自由流通处理、纳入节奏——理由都是\"市场结构变了，公司更晚上市、上市即巨兽\"。这个解释是真的。\n\n但市场结构变了之后，谁来定义\"代表性\"、这套被动机器最终在替谁的流动性买单，是另一个问题。纳斯达克这次很诚实地把门开了，只是没有把门后站着谁说清楚而已。"
   },
@@ -829,10 +971,11 @@
     "shortNote": "实测：AI美股永续的流动性真相",
     "favoriteCount": 11,
     "retweetCount": 3,
-    "replyCount": 4,
-    "viewCount": 6562,
+    "replyCount": 6,
+    "viewCount": 11230,
     "local_images": [
-      "images/2102021121302532606_0.jpg"
+      "images/2102021121302532606_0.jpg",
+      "images/pbs_HSvhCJPbwAADceA.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2102021121302532606",
     "text": "大家知道在一般的交易时间段内， @OpenAI 在binance pre ipo perps的盘口有多少钱的单子吗？🤣🤣🤣 \n a. 100万美金 \nb. 10万美金 \nc. 5 万美金 \nd. 2.6万美金  \n\n观测到的数据可能真的会出乎你的意料～ 所谓万亿AI龙头的perps也不过如此～   \n\n这篇文应该又是一个ct上唯一一篇讲 #stockperps 流动性的实证文章  \n\n除了各种看似高级但一点也没用的算法和数据统计之外，本文的亮点之一，就是用真金白银去实 @OpenAI和 @AnthropicAI 的orderbook厚度，看下能击穿多少格，将价格推向多远，并且观察之后是否有做市商补单子的情况。。。  \n\n你们知道一个挂在 1% 的100万的挂单要多久才能完成交易吗？10万的市价单能把价格推多远吗。。。。   \n\n我预想了很多结果，但最后测下来的结果还是让人有点惊讶的～ 毕竟这可是binance 的orderbook啊，那其他所该咋办啊  \n\n好啦，有兴趣的小伙伴，substack终于上新啦～ \n\n给大家带来本期的 《小马拉大车：2.6 万美元的盘口，能给万亿级的公司定价吗？》   \nhttps://agintender.substack.com/p/openai-anthropic-pre-ipo-stock-perps?r=8gs9xi&utm_campaign=post-expanded-share&utm_medium=web \nhttps://substack.com/@agintender   \n\n最后，要再次感谢各位付费订阅我的 substack 的读者朋友们，因为你们的支持，我才能去做更多更有意思、更真实的独立研究（ps：做这种真枪实弹的实测研究确实很贵。。。）  \n\n enjoy reading"
@@ -905,7 +1048,10 @@
     "retweetCount": 11,
     "replyCount": 26,
     "viewCount": 80168,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HJ3kyAKbMAACE0G.png",
+      "images/pbs_HJ3kyAPb0AAB13M.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2062057910788911555",
     "text": "哈哈哈 其实现阶段直接买 binancecoin:native 就行\n\n很多人可能不知道：\n1. Binance 是 Alpaca的小股东\n\n2.  Alpaca 收 PFOF(订单流支付)，Binance 拿其中 50%。你可以理解bn和alpaca用 PFOF 变现，然后五五分\n\n3. 证券借贷——用户 opt-in FPSL 后,股票被借出去(给做空者等)，产生借券费。\n\nAlpaca 收到全部借券报酬(remuneration)；\nAlpaca 先付给你\"利息\"(就是按照前端页面展示你的那一份，一般是固定数额)；\n付完你之后剩下的叫 excess(超额部分)，Binance 再拿走其中 65%\n\n我这么一看， @binance 取消这个0.1%的手续费可能就是迟早的事情，量大之后肯定有得赚"
   },
@@ -928,12 +1074,39 @@
     "favoriteCount": 5,
     "retweetCount": 2,
     "replyCount": 1,
-    "viewCount": 4147,
+    "viewCount": 4322,
     "local_images": [
-      "images/2102234686252875905_0.jpg"
+      "images/2102234686252875905_0.jpg",
+      "images/pbs_HSyht3tbwAA6x9A.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2102234686252875905",
     "text": "上次说的 #stockperps 的流动性调查报告有个阶段性成果了 \n\n这次的对象找的是最难弄的，pre ipo标的：@openai 和 @AnthropicAI \n\n为什么难呢？因为它们两没有现货市场，也没有第三方指导价，全靠自己的盘口 - 假设这两个标的的流动性都能做得好，那剩下的估计就很厉害了～ \n\n也算是挑着软柿子来捏了 🤣 \n\n结果其实也不出意外，就是这两标的的流动性还是比较一般的（+/-20bps 20k美金），但是在binance上已经算是行业最好的流动性池了（至少大单还能成交）\n\n因为流动性比较薄 ，但市场叙事又很足 - 这看起来貌似比小盘股还好玩，但实际上，交易所上这类标的可能是亏钱？或者说是不赚钱的\n\n具体原因嘛？自己去看全文吧～ \n\n全文：https://agintender.substack.com/p/openai-anthropic-pre-ipo-stock-perps?r=8gs9xi&utm_campaign=post-expanded-share&utm_medium=web \n\nps：这篇文是各位substack群友贡献的经费，没拿交易所一分钱，所以还是比较客观独立的。 感谢各位啦～"
+  },
+  {
+    "id": "2117167002444075212",
+    "date": "2026-11-02 08:08",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "巨头股票上链不如冷门资产有意义",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 4620,
+    "local_images": [
+      "images/pbs_HWGsDlOa4AASTcL.png"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2117167002444075212",
+    "text": "看到好多人说 @okx  x  @ICE_Markets  的jv遭到了“重创”？ 因为好多大公司都拒绝代币化股票tsv的方案\n\n首先哈，这个事情太正常了 - 要干这个事情，也是请求原谅，不请求许可 It's easier to ask forgiveness than it is to get permission - 对于这个jv基本不可行。但xlayer 是不是能尝试一下呢？\n\n其次，就算上了这些巨头股也没什么用的。。 因为他们的流动性、基础设施都已经足够好，流动性也充足了，你抢不过来的 （你想一下，你要跟citadel抢流动性，这不是夏侯惇射箭，一眼望到头嘛～） \n\n说白了就是，这个选品是有问题的\n\n第三，真正对上链、tokenized这个事情感兴趣，或者有帮助的是那些“少人问津”的小盘股们\n\n他们有流动性，但不多；他们有基本面，但不大多数人知晓；他们需要找到第二流动池 - 比如欧洲的股票，美国人买不了等等 —— 上链在这个时候才有意义了\n\n你弄一下券商都有的标的，那意义是什么？\n不要学华尔街那套，找个excel 按照市值大小排序一遍，挨个上，我80岁的邻居阿嬷都能想到的事情，就不要干了。。。 \n\n第四，都来币圈了，就要配合 stock perps，这个可是咱们币圈的强项啊～ \n\n第五，财报季和内容不要只是看着有流量的大盘股 - 他们不会有什么财富和舆论效应的\n\n你们是要来破圈的，要来干翻华尔街，就不要做一些大家都在做的事情 - 做一些要嘛回撤50%，要嘛 5x 的事情\n\n六、别管外面的听风是雨，干就完了 @Haiteng_okx @Mercy_okx @star_okx \n\n这里有篇文，可能对你们有点帮助，拿走不谢\nhttps://t.co/8QbWsvrff5"
   },
   {
     "id": "2086812675695378626",
@@ -954,10 +1127,12 @@
     "favoriteCount": 51,
     "retweetCount": 5,
     "replyCount": 46,
-    "viewCount": 11904,
+    "viewCount": 11943,
     "local_images": [
       "images/2086812675695378626_0.jpg",
-      "images/2086812675695378626_1.jpg"
+      "images/2086812675695378626_1.jpg",
+      "images/pbs_HPXXjNLbsAEP-pG.jpg",
+      "images/pbs_HPXXlPQaAAAr2mO.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2086812675695378626",
     "text": "前几天给大家发了个思考题：为什么 $SNDK 在币圈合约的交易量长期都在top1/2 ？\n\n有小伙伴说：存储叙事、永续合约7*24的特性、交易所扶持（0maker fee）、流动性更好等等等原因\n\n那如果真是这样的话，那为什么跑出来的不是 $MU 呢？ 都是存储叙事，都是币圈喜欢的、而且 $MU 的市值、流动性各方面都比 $SNDK 好，那为啥是 $SNDK 长期霸榜呢？\n\n具体的原因，我放在 substack了，有兴趣看长文的自己去看吧 https://t.co/2NRUO8s75J\n\n我在这里就说一个有意思的点：\n\n币圈的朋友们都知道 @JaneStreetGroup 吧？就是SBF的老东家，你们知道在最近的披露中 Jane street占了 $SNDK 多少股份吗？ \n答：5%  （已知： $SNDK 正股的日turnover 大概在9.5%）\n\n这个还没完，Jane Street在Q1的SNDK call option大约 48亿美元，季度增幅高达156% \n\n问题来了，你觉得 Jane street 有没有可能也刚好会使用合约 perp？如果回的话，那你觉得它们会不会把它们的 $SNDK 的仓位挪一部分到币圈来？\n\n如果是这样的，那有没有可能Jane street不是一个机构，而是一个生态？ 如果... \n\n想知道更多细节的，自己去看全文吧： https://t.co/2NRUO8s75J"
@@ -992,6 +1167,56 @@
     "text": "嗯，关于各个交易所股票休市期间的mark price算法和传递路径的文章写的差不多了\n\n这里先给 @binance 和 @bitget 的官方文档提个建议吧（搞得AI跟我一直在左右互搏 🤣，我说AI是错的，AI告诉我官方文档是这么写的。。） \n\n1.  @binance 这里 https://t.co/FIMdivoedY\n\n同一篇官方Academy文章正文已经明确写：2026年5月16日起，equity TradFi perp从Fixed Mode改成Orderbook EWMA；但下面的FAQ是：休市时“fixes the Price Index at its last known value”。\n\n这两段是直接冲突的。\n我测过了，现在已经是EWMA了 - 建议一起改了吧\n\n2. @bitget 这里https://t.co/U7iPClhH7T 也是类似的问题，正文说休市Mark继续用standard model，FAQ又说休市Mark使用EWMA smoothing\n\n这两段是直接冲突的。\n我测过了，现在已经是EWMA了 - 建议一起改了吧\n\n我猜应该是换成EWMA 后忘了改FAQ的论述 🤣 \n\n《合约算法镰刀十五》stock perp的休市镰刀和dex的弯道超车之路——是什么让BINANCE一直被牵着鼻子走\n\n欢迎订阅：https://t.co/oWfm2IKoZs"
   },
   {
+    "id": "2125160723085189625",
+    "date": "2026-11-24 09:32",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 76,
+    "dryScore": 76,
+    "shortNote": "币安SpaceX永续合约深度解析",
+    "favoriteCount": 131,
+    "retweetCount": 12,
+    "replyCount": 61,
+    "viewCount": 281496,
+    "local_images": [
+      "images/pbs_HX4WY4rbkAAZLoh.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2125160723085189625",
+    "text": "你们知道币安 $SPCX 永续在 11 月 23 日成交了 19.57 亿 USDT，但是我估计你们不知道这已经占到 SpaceX 正股成交额的 14.9% 。。 \n\n对的没看你错。。币圈 或者说 Binance 已经成为这个万亿市值巨兽的主要交易场所之一 。。而且影响力越来越大\n\n本期的substack专门给大家说说这其中的奥秘：\nhttps://t.co/F8c1mxIvR8 \n\n也给大家说说，为什么 70%的 $SPCX 的合约交易量都发生在binance？"
+  },
+  {
+    "id": "2129818425321287945",
+    "date": "2026-12-07 06:00",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "美股5*23对加密交易所的影响",
+    "favoriteCount": 8,
+    "retweetCount": 1,
+    "replyCount": 1,
+    "viewCount": 2908,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2129818425321287945",
+    "text": "所以美股开启5*23之后，交易量有提升吗？！ \n\n我看了一下数据，截止新加坡时间下午1点  - 基本没有太大的变化\n\n196 只美股和 ETF 在 Robinhood 夜盘行情里的成交股数，比此前四个周一同时段均值少 43.6%。同一批标的在币安的永续成交额少 5.1%，但比上周一多 4.6% （算是在波动范围内）\n\n但是你说，5*23 之后是否会影响crypto交易所的交易量？ - 其实也还好 \n\n我们取cex比较热门的标的： $SOXL $KORU $SNDK  $MU $NVDA $SPCX $TSLA $AMD \n\n跨平台看，币安成交 8.03 亿 USDT（−12.4%），OKX 成交 2.18 亿 USDT（−8.1%），trade[XYZ] 市场约 0.71 亿 USDC（−20.8%）。三家合计约 10.92 亿美元，较四周均值少 12.2%，较上周一只少 2.5%，应该说都算是在正常的波动范围"
+  },
+  {
     "id": "2095160045747216806",
     "date": "2026-09-02 14:40",
     "volumeId": "vol-3",
@@ -1007,17 +1232,42 @@
     "qualityScore": 74,
     "dryScore": 74,
     "shortNote": "拆解Bitget休市算法",
-    "favoriteCount": 59,
-    "retweetCount": 11,
+    "favoriteCount": 60,
+    "retweetCount": 12,
     "replyCount": 12,
-    "viewCount": 11753,
+    "viewCount": 11864,
     "local_images": [
       "images/2095160045747216806_0.jpg",
       "images/2095160045747216806_1.jpg",
-      "images/2095160045747216806_2.jpg"
+      "images/2095160045747216806_2.jpg",
+      "images/pbs_HRN9d9sa4AATwHB.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2095160045747216806",
     "text": "我这篇文是把bitget关于休市期间的stock perp的index/oracle/mark price公式重新拆了一遍。。 \n\n你自己下去看过文档的都知道这是有非常费功夫的事，倒不是有多复杂，而是因为bitget的公式不是集中在一个wiki，而是tm散落在各个不同的地方，甚至还出现上下文/日期前后表述不统一的情况，我还要自己去验证。。。。\n\n这篇文算是对 @bitget stock perp休市算法的详解，不发在x，除了是因为要先给substack的朋友们过过瘾之外，就是太硬核了，不太适合x上的流量 🤣\n\n随便发几个片段/截图给大家瞅瞅，你就知道了有多难了。。一般人没有AI辅助，根本就是在看天书。。\n\n对于普通人来说，其实意义不是很大，但是对于业者/量化/mm/产品/运营，甚至交易所/协议的高管来说，这篇文就很有价值了，别的不说，你至少知道周末的stock perp价格是怎么来的？\n甚至进一步，你都能说出 @bitget 与 @binance 的算法的区别和影响。\n\n我敢说，甚至连 @bitget 内部的员工都未必看过这么详细的说明拆解文档，你们有些人甚至可能都不知道是怎么一回事，这篇文收你们50u，实在是太便宜了。。。\n\n传送门：https://t.co/WMAeeYWUh7 \n\nps：如果你刚好是写合规材料的小伙伴，自行修改文字和脚注，你stock perp的Trading & Market Operations Manual 就有了。。"
+  },
+  {
+    "id": "2133078221122068865",
+    "date": "2026-12-16 05:54",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 71,
+    "dryScore": 71,
+    "shortNote": "",
+    "favoriteCount": 63,
+    "retweetCount": 7,
+    "replyCount": 12,
+    "viewCount": 30540,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2133078221122068865",
+    "text": "说一个冷知识\n\n一个关于 $ANT  时间差的事情\n $ANT 纳入纳指100的时间是下周一 12月21日开盘前\n\n换句话说是：机器买盘就是在周五(18号）收盘前后才会进来\n\n这几天看到大家都在问： 为啥 $ANT 的天量解锁对价格不降反涨？\n\n你要是知道机器买盘是在周五到来？ 你会在今天就卖了？！\n\n在上涨趋势出货。。 \n\nps：根据nasdaq100的规则，有人进来，就要人出去 - 所以周五出去的会是谁呢？！"
   },
   {
     "id": "2100951047749632276",
@@ -1038,10 +1288,12 @@
     "favoriteCount": 40,
     "retweetCount": 7,
     "replyCount": 8,
-    "viewCount": 24945,
+    "viewCount": 25357,
     "local_images": [
       "images/2100951047749632276_0.jpg",
-      "images/2100951047749632276_1.jpg"
+      "images/2100951047749632276_1.jpg",
+      "images/pbs_HSgRuO2bsAE31_X.jpg",
+      "images/pbs_HSgR7ipaYAAbJfA.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2100951047749632276",
     "text": "这几天给大家带来一个比较炸裂的分析  - order book的深度\n\n大家都知道不管是 @OpenAI 还是 @AnthropicAI 都还没上市。。都没有现货对冲\n\n那么到底是谁给 openai 和 anthrophic 的pre ipo stock perps 提供流动性？ \n\n这次说的事情除了有点硬核，还可能是交易所不愿提及的，为了怕被公关，所以就只会放在都在 substack 付费订阅里 ： https://substack.com/@agintender\n\n大家都在说自家的流动性好？！是真的吗？好在哪儿？\n\n那这次说一点binance不敢明着跟大家说的“流动性问题”\n\n友情提示，跟binance research给出的信息，差的有点远 🤣🤣"
@@ -1068,10 +1320,36 @@
     "viewCount": 16371,
     "local_images": [
       "images/2095096881223491857_0.jpg",
-      "images/2095096881223491857_1.jpg"
+      "images/2095096881223491857_1.jpg",
+      "images/pbs_HRNHdL2boAAyKiV.jpg",
+      "images/pbs_HRNHfAbawAA8yf0.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2095096881223491857",
     "text": "合约算法镰刀系列（拾陆） 华尔街没有价格的48小时：@Bitget Stock Perp如何接管周末定价 \n\n为什么 @GracyBitget @bitget 敢喊出UEX的愿景？难道是梁静茹给的勇气？！  ))不是啦～ \n\n《给镰刀一个周末》，给大家讲讲bitget是怎么利用算法和机制实现stock perp的弯道超车\n\nsubstack上新啦～\nhttps://agintender.substack.com/p/48bitget-stock-perp?r=8gs9xi&utm_campaign=post-expanded-share&utm_medium=web"
+  },
+  {
+    "id": "2125432166519877936",
+    "date": "2026-11-25 03:31",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "SPCX衍生品交易量背后的逻辑",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 3193,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2125432166519877936",
+    "text": "哈哈哈 评论区好热闹啊\n那我再补一个让这个事情更热闹\n\n11月23日 $SPCX 的衍生品交易量（期权）大概在130-150亿，binance当天的合约交易量在19.57亿，差不多是13-15%… （而且合约是新品类）\n\n确实资金量肯定不能同日而语，参与人数也不能相当，但你想过没有，凭啥这个标的，这个产品能吸引这么多博弈（而且大多是机构的单子）\n\n你说是fomo，那fomo能撑这么长时间的fomo也是值得学习的\n\n你可以看不起binance，看不起币圈，看不起合约 - 但就是这个机制把这块骨头啃下来了，或者说创造了新需求\n\n让大家去看这篇文：\n\nhttps://t.co/F8c1mxIvR8\n\n即为什么能有这么大的交易量？ bn到底做对了什么？做错了什么？\n\n作为竞争对手，你们难道不想知道吗？\n原来是免费给大家看的，现在设置成付费\n\n反正我的认知不行，你们就别看好了 🤣\n\nps：别骂了，封面图肯定是我用AI恶搞的… 老粉们，应该都知道 🤣"
   },
   {
     "id": "2080305198153839055",
@@ -1096,7 +1374,8 @@
     "local_images": [
       "images/2080305198153839055_0.jpg",
       "images/2080305198153839055_1.jpg",
-      "images/2080305198153839055_2.jpg"
+      "images/2080305198153839055_2.jpg",
+      "images/pbs_HN65Co4bUAAYllH.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2080305198153839055",
     "text": "不是，说到流动性怎么可以不上数据呢。。。\n\nkim：盘中的时候就用stock，盘前/盘后就用bstock，那是不是说盘中bstock就不需要流动性了呢？\n\n那我们一起来看看盘中的 $NVDA bstock是咋样的吧\n我取的是7.23 新加坡时间10.13pm-10.23pm (10分钟）fresh from the oven 🤣 \n\n自己看图吧：按理说，盘中是不太需要的，但是bstock 在100bps还是有350k美金左右\n\nps：别问我其他所的，别为难我"
@@ -1120,7 +1399,7 @@
     "favoriteCount": 55,
     "retweetCount": 7,
     "replyCount": 21,
-    "viewCount": 105794,
+    "viewCount": 106513,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2093353710072320178",
     "text": "哈哈 有小伙伴问我，怎么哪篇说binance的stock perp的oracle算法的文章貌似找不到了？ \n\n是的，我把它隐藏起来了哈 -\n1.  因为没什么流量和关注（内容可能不太适合传播吧 😂😂） \n\n2.这篇文确实是好东西，看懂了的话，你可以每天只交易30秒-1分钟就能稳定盈利，即便是简版还是留给有缘人好了\n\n3. 连官方都不太care这个事情，想想还是算了吧\n\n所以过了24h后，就觉得应该隐藏起来\n\n想要看的朋友，要付费去看substack咯～ \n\nhttps://t.co/PBd6c5CrbS"
@@ -1195,7 +1474,9 @@
     "viewCount": 7826,
     "local_images": [
       "images/2069014872147493214_0.jpg",
-      "images/2069014872147493214_1.jpg"
+      "images/2069014872147493214_1.jpg",
+      "images/pbs_HLaeDscbwAESOrm.jpg",
+      "images/pbs_HLaeDsgasAAE2N2.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2069014872147493214",
     "text": "如果你好奇为什么 这几天 skhynix 海力士涨的这么好？ 今天还超过 $samsung \n\n原因就是今天晚上sec会公布 skhynix ADR上市申请\n\n按照AI的这个势头，我觉得大概率会通过的\n\n预计公司可能通过出售约 2-3% 的股份，募资高达 400-600亿美元\n\n问题来了，你是sell the news呢？ 还是sell the news 呢？ 🤣 https://t.co/nGICeTUM16"
@@ -1219,7 +1500,7 @@
     "favoriteCount": 41,
     "retweetCount": 5,
     "replyCount": 57,
-    "viewCount": 26242,
+    "viewCount": 26346,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2096608193204158785",
     "text": "就这个数据 $牛来 不上现货的概率太小了。。 \n\n”1.42M worth of QQQB to 牛来 holders.“ \n\nbn上的不只是bsc上的meme，而是套着meme外衣的bstocks应用。。。 \n\n跟着bstocks的脚步寻找方向，而不是meme"
@@ -1247,7 +1528,8 @@
     "local_images": [
       "images/2092977975453221044_0.jpg",
       "images/2092977975453221044_1.jpg",
-      "images/2092977975453221044_2.jpg"
+      "images/2092977975453221044_2.jpg",
+      "images/pbs_HQu9Z4sa4AA_bKf.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2092977975453221044",
     "text": "有小伙伴看到我昨天发的substack(https://t.co/mSgHgx94iM) 里面有个小章节说了 @PythNetwork 和 @chainlink 在stock perp的“统治地位”，以及为什么cex主要用 solana:HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 而不是 ethereum:0x514910771af9ca656af840dff83e8264ecf986ca \n\n然后就给我发了一个CME的文件，看完后对pyth 的后续发展感觉一阵发凉啊。。\n\nCME是谁呢？你可以粗暴地理解成它是“全球期货市场的一台发动机“  - 它是全球最大的期货和衍生品交易品台，基本上大家知道的期货数据都是它供给大家的，什么原油，大豆，英伟达，QQQ 、期权 等等都是它家的data\n\n然后这次它这个market data的规定主要就是针对：不能把数据商业化，aka 不能包装完之后转卖给其他人\n\n这次比较要命的是还把范围扩大到synthetic feeds（合成数据），就是说你不要以为自己拿到cme的数据之后自己混点其他的数据就能再转卖出去了。。这条路已经此路不通了，只要你获得的数据来源的其中一环有CME的数据都不行。。。\n\n比如什么CME->Jane street —>Pyth，这个就别想了\n\n你可以想象如果我要是那些价格预言机公司，我能咋办。。。总不能我自己编一个？现在就有点那时候twitter把kaito的api封禁的感觉。。 听到的时候感觉都要爆炸了\n\n更要命的是什么？生效期是9月17日，不到20天的时间。。\n\n你说有没有其他的方案，那肯定是有的，就是这么短时间，估计pyth 和chainlink 这段时间会忙到飞起，见人见到喉咙冒烟\n\n这个事情其实也从侧面看出， @okx 在战略布局上确实有一手啊。。 @star_okx 你这个可以啊。。。 \n\n原文链接：\nhttps://t.co/qX9V89FA8Y"
@@ -1301,6 +1583,58 @@
     "text": "@Michael_Liu93 我猜会涌现一批专业机构mm入场\n\n非蓝筹美股流动性不好，那在链上流动性就更差了；如果流动性不足，上永续合约估计就不容易，所以第一波应该还是那些好一点的标的\n\n至于那些好的美股都有mm，等这些机构进来提供流动性，才会更刺激\n\n盲猜这也是之前Jump强势回归的原因吧\n\n赞同炒山寨的会炒链上美股"
   },
   {
+    "id": "2104799871941455984",
+    "date": "2026-09-29 05:06",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "",
+    "favoriteCount": 7,
+    "retweetCount": 1,
+    "replyCount": 1,
+    "viewCount": 4108,
+    "local_images": [
+      "images/pbs_HTXAQwobgAAdWDh.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2104799871941455984",
+    "text": "继这篇stocks perps是小盘股的未来战场的文，今天又给大家带来另一篇醍醐灌顶的“爽文“：\n\n《小盘股的指数ETF Perps 将是本轮小所和Perp DEX 的突围之术》\n\n上一篇文发出去之后，很多人问我：小盘股一般都没什么流动性，深度差，我们要怎么做啊？\n\n我就举了个掰筷子的寓言故事 - 1双筷子容易折断？那10双呢？100双呢？\n\n各个小所和perpdex，你们难道不生气吗？自己先发现好的标的，有热度后，@binance 上了之后，流动性和交易量就被抽干了。。 \n不要再给 @binance @okx 打工了 —— stock perps的指数/投资组合产品就是你们弯道超车的机会 \n\n正文：https://t.co/TPdWrZtkwJ"
+  },
+  {
+    "id": "2113506356015825179",
+    "date": "2026-10-23 05:42",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "韩国股灾后的杠杆ETF偏好",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 3734,
+    "local_images": [
+      "images/pbs_HVSufvpaQAAijeA.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2113506356015825179",
+    "text": "你们知道韩国这一个月的股灾之后，最受欢迎的股票/etf是什么吗？！\n\n我就不卖关子了～ 就是\n$KORU $SOXL\n这两个是3x的杠杆etf\n\n果然韩国人，被干了，就是要干回去 😂 \n\n另外一个问题，除了韩国人之外，还有哪个圈子也钟爱 koru和soxl呢？\n\n有～ \n就是币圈啦～ \n《为什么 SOXL 和 KORU 的 Perps 交易量在大幅领先其他 ETF 产品？？ \n\nsubstack也上新了： \nhttps://t.co/OxfBHjteab"
+  },
+  {
     "id": "1935599465643282878",
     "date": "2025-06-19 07:24",
     "volumeId": "vol-3",
@@ -1320,7 +1654,10 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 2540,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtygMoYbUAAc6TQ.png",
+      "images/pbs_GtygMpFXAAAgdHx.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1935599465643282878",
     "text": "3天过去了，circle的pe已经到了250倍\n感觉都已经不是visa杀手、稳定币法案东风的叙事了（叙事升级？！）\n\n而是多头锤爆空头的戏码了，满满的gamestop即视感\n\n除了稳定币之外，circle还把空军燃料的故事带给了美股，挺好的 \n\n越涨，越多空投爆仓、越多爆仓进一步推动上涨、进一步大儒辩经 etc \n\n很多时候，涨跌与业务/基本面无关 -就是这么纯粹"
   },
@@ -1368,7 +1705,10 @@
     "retweetCount": 2,
     "replyCount": 32,
     "viewCount": 10480,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HP6Kj7ZawAA45s7.jpg",
+      "images/pbs_HP6K73SbwAAX4jr.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2089260320280002999",
     "text": "今天小伙伴截图问我：各位大佬是认真的吗？ 今天韩股休市啊，这样都能被你们走出3%的涨幅来。。\n\n然后你仔细一看，原来是隔壁的 $sndk $mu 价格异动进而驱动 $skhynix\n\n然后你说难道有人提前知道了什么？我要提前埋伏进去，等股市开盘？\n\n如果你看过这篇文，你可能就会说，要不我再多等一会儿看看～ https://t.co/oK4m0t4waB"
   },
@@ -1421,6 +1761,32 @@
     "text": "hohoho 这下有好戏看了\n看网络的文案宣传和坐标地点，应该是本周日晚间和下周的computex，跟microsoft $MSFT 会发布一个pc新品\n\n难怪lenovo联想、dell、hp 涨了这么多。。 🤣 \n\n盲猜应该是把ai/ai agent装到pc里\n\n你说美股休市了不能交易？ 哈哈哈\n这不，币圈交易所7/24的优势就出来了吗？！"
   },
   {
+    "id": "2113874147281678402",
+    "date": "2026-10-24 06:04",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "SOXL与KORU永续交易量分析",
+    "favoriteCount": 8,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 2859,
+    "local_images": [
+      "images/pbs_HVX9VDCa8AAnWL8.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2113874147281678402",
+    "text": "如果你好奇为什么 $SOXL 和 $KORU 的 Perps 交易量在大幅领先其他指数etf产品，而不是其他耳熟能详的 $QQQ \n\n抛开其他的波动率，半导体，流动性等定性的分析\n\n这篇文或许能从交易数据的角度给你一个新的视角\n\nhttps://t.co/uogjOcDqIt https://t.co/5AMoeFgjig"
+  },
+  {
     "id": "2094627670827098369",
     "date": "2026-09-01 03:25",
     "volumeId": "vol-3",
@@ -1439,7 +1805,7 @@
     "favoriteCount": 45,
     "retweetCount": 10,
     "replyCount": 24,
-    "viewCount": 16880,
+    "viewCount": 17092,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2094627670827098369",
     "text": "如果你吃透了binance和https://t.co/hnWBQ12p9P 的stock perp在休市的算法，并且开始了解其他所的机制\n\n你会发现，外边的雨云是这里飘过去的\n\n恭喜你，除了可以每天吃到开盘前的“理财收益”，你还可以在 @okx @MEXC @Gate @Bybit_Official 吃到开市和闭市的收敛收益…\n\n一篇关于 @Bybit_Official @MEXC @tradexyz @Gate @okx 的stock perp算法解析：\n\nhttps://t.co/pKaxcbcM0z"
@@ -1536,9 +1902,35 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 8057,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HOdTDE8akAAMaEV.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2082726985525276965",
     "text": "怎么说呢？\n先仰卧 - 后起坐 -然后仰卧，就一直卧卧卧卧卧卧到收盘了\n\n今天是外资接盘的一天（注意期货的成交量不高，意味着是裸多），散户大量抛售的局面。。 属于是外资低吸散户的带血筹码\n\n期待明天的大复苏 https://t.co/DGkzC8hPkc"
+  },
+  {
+    "id": "2103381770540552647",
+    "date": "2026-09-25 07:11",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "KORU交易量领先的认知差",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 13,
+    "viewCount": 4744,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2103381770540552647",
+    "text": "前段时间在帮几个交易所的朋友做咨询，我才知道居然好多人不知道为什么 $KORU 的交易量长期在stock perps的前五？\n\n甚至这个etf的正股交易量（30m）长期是不如perps的\n\n我看好多人甚至连 $KORU 是个啥都不知道？ 🤣哈哈哈"
   },
   {
     "id": "2029950506362359996",
@@ -1563,6 +1955,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2029950506362359996",
     "text": "Binance意识到与其上什么meme、alts，还不如上TradFi 😂\n\n这些TradFi跌了总不能怪我头上了吧。。。。\n总不能说定价权在我手里了吧。。。"
+  },
+  {
+    "id": "2114659522388353224",
+    "date": "2026-10-26 10:04",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "交易所股票全仓产品的潜在清算风险",
+    "favoriteCount": 42,
+    "retweetCount": 1,
+    "replyCount": 9,
+    "viewCount": 8460,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2114659522388353224",
+    "text": "看到各家交易所都在强推自家股票的”一鱼多吃”产品设计\n\n也不是啥新鲜事，就是类似统一账户的东东\n\n比较麻烦的是，大家只说好处和效率，对潜在的风险却只字不提\n\n现阶段其中一个麻烦的点是周末的清算\n\n稍微小一点的所在周末只能去binance/hl/okx的盘口成交\n\n你这里一清算，一成交，就会影响合约价格\n\n合约价格被影响，那么基础抵押品（假设是用股票当保证金）就会被影响\n那抵押品被影响，就会涉及抵押品（股票）现货的清算\n\n为什么这个事情重要 - 因为好歹之前是合约清算，现在也影响了现货 什么a stocks，bstocks\n\n可以预见那时候大家就要说是bn砸盘了 - \n\n但其实最麻烦的问题是，周末的mark price本质是一个“虚拟”ewma价格不是真实的开盘股票价格，是不是真的“依据”这个价格进行清算呢？\n\n这点如果给有心人士的话，应该是有argue的空间的\n\n如果不可以，那周末的现货价格难道受保护？ defi不是蹦了么？ 如果可以，那其他地方的资产为啥又没被清算？（指的是现货）\n\n我问了AI，给的都是有点一言难尽的回复… 交易所们赶紧出点钱做个法务咨询吧\n\n《一些关于stock perps的思考》"
   },
   {
     "id": "1967595923258703944",
@@ -1756,10 +2172,12 @@
     "favoriteCount": 6,
     "retweetCount": 1,
     "replyCount": 1,
-    "viewCount": 3555,
+    "viewCount": 3827,
     "local_images": [
       "images/2102392057998536931_0.jpg",
-      "images/2102392057998536931_1.jpg"
+      "images/2102392057998536931_1.jpg",
+      "images/pbs_HS0yJI6agAAawuH.jpg",
+      "images/pbs_HS0yJJyacAA0z3m.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2102392057998536931",
     "text": "如果你想当成pvp来玩的话，这个pre ipo #stockperps 就是适合你的\n\n但如果你是想长期持有的，现阶段还是建议观望就好\n\n为什么呢？ \n因为目前 pre ipo这里还没有mm介入，流动性比较松散，进退都不太容易；\n而且几个大单下去之后，半小时都不一定能补上来单子\n\nhttps://agintender.substack.com/p/openai-anthropic-pre-ipo-stock-perps?r=8gs9xi&utm_campaign=post-expanded-share&utm_medium=web https://x.com/BinanceFutures/status/2102330718126838098"
@@ -1883,6 +2301,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1961701812953915481",
     "text": "这几天在香港的rwa浓度太高了 \n\n给大家泼点冷水吧\n\n其实比起rwa的流动性，现阶段更重要的是法律的“强制力”（执行）\n\n说白了，rwa上链就是wrap，有人托管这个资产后发个token给你，然后说这个token =rwa\n\n冷知识，对于一般的经济犯罪来说，一般从判决结束到执行，至少需要半年才能拿回资产（慢的按年算）\n\n对于一些法规不健全/执行效率低的国家的rwa 项目 哈哈哈😂  首先你不知道wral的是不是这个资产？假设出事了，你能不能拿回还不知道呢…\n\n就先当寓言故事看看吧"
+  },
+  {
+    "id": "2111031960059674886",
+    "date": "2026-10-16 09:50",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "预测市场与永续合约的联动",
+    "favoriteCount": 7,
+    "retweetCount": 0,
+    "replyCount": 20,
+    "viewCount": 2255,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2111031960059674886",
+    "text": "看起来还满有意思的～ 建议可以跟相关的stock perps联动\n再做个活动啥的\n\n这个时候可能就有小伙伴说道，那我能不能在预测市场压股价会上升，但在perps开空 —— 对冲参与一下\n\n猜对了拿钱，错了拿积分 - 怎么样都有得玩儿\n\n其实最重要的是，通过系统性浏览内容 —— 形成自己的投资框架  ——下注 —— 复盘\n\n@Haiteng_okx 不知道你们能不能做到吧stock perps在这期间的部分手续费拿出来回馈给同时参与perp+预测市场的小伙伴们？\n\n不过大家要注意：业绩超过/低于市场预期，与股价的涨跌并没有直接的关系，大家参与的时候要注意哈 dyor"
   },
   {
     "id": "1923605887714983997",
@@ -2025,7 +2467,8 @@
     "replyCount": 30,
     "viewCount": 24968,
     "local_images": [
-      "images/2079170509477208390_0.png"
+      "images/2079170509477208390_0.png",
+      "images/pbs_HNqwcrHbkAAiPvA.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2079170509477208390",
     "text": "基本上各个加密交易所都接入了股票 - 甚至还把这个当成是主力产品来推，我就想着整理一个关于各个cex的股票流动性测试，可组合性和算法机制的调查\n\n熟悉我的老粉都知道，我一般不写那些纸面上的东西（什么可以质押-借贷-开合约这些就浅了）- 就想看一下各个交易所的情况，为了做这个测试，还花了大力气去交易\n\n有些真的是一言难尽。。满眼的spoofing；有些的滑点真的感人，有些周末时段还能触发限价等等。。\n\n为了回回血，我这里看下有没有交易所愿意赞助的～ 机会难得哦\n\nps：要是我没理你，就是我被你们交易所坑怕了。。"
@@ -2051,7 +2494,8 @@
     "replyCount": 31,
     "viewCount": 17644,
     "local_images": [
-      "images/2094276253541106024_0.png"
+      "images/2094276253541106024_0.png",
+      "images/pbs_HRBXB-mbkAAg3Qr.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2094276253541106024",
     "text": "请各位原谅啦，我忍不住要“晒单”一下啦～～～～\n\n我的substack的arr超过10k usd了 （🎉）\n虽然这在币圈就是毛毛雨（而且还是arr）\n\n但认真的，这个可比我自己做交易赚1m还开心啊\n感谢各位的抬爱、认可和支持\n\n当交易所、协议都不愿意花预算来支持的时候，没想到还真的是有人愿意付费看独立调研内容 - 看我在哪里神神叨叨 🤣🤣🤣\n\n好了，我稍微从bstocks那篇文回血了一点，现在有更多的弹药去“摧残”和“挑战”各家交易所的算法和orderbook了，各位准备面对疾风吧～ 哇哈哈哈哈哈🤣\n\n争取给大家带来更多好文\n\n对stock perp，合约交易，交易所数据感兴趣的，欢迎订阅：\nhttps://t.co/oWfm2IKoZs"
@@ -2103,6 +2547,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2090990400924438993",
     "text": "说一个冷知识：各家交易所 stock perp的oracle命门就是 @PythNetwork 和 @KaikoData \n\n基本上每家交易所都接入了他们的oracle\n\n是不是很惊讶，stock perp的赛道居然是 pythnetwork 而不是 chainlink\n\nstock perp的隐形冠军 solana:HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"
+  },
+  {
+    "id": "2104757343317856695",
+    "date": "2026-09-29 02:17",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "Token2049：美股永续玩家聚会",
+    "favoriteCount": 42,
+    "retweetCount": 2,
+    "replyCount": 19,
+    "viewCount": 16667,
+    "local_images": [
+      "images/pbs_HTWYDkCaUAAL7gL.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2104757343317856695",
+    "text": "又到了一年一度币圈人的年度聚会 新加坡 #token2049 啦～ \n \n今年很荣幸找到了 @BlockBeatsAsia @TradingBeats_ @trasiaxyz @helco_cn 几个”冤大头“一起办了这个 #stockperps + 酒 + 榴莲的聚会，毕竟在这个讲求资源互换、mm拉盘的年代 - 只聊八卦、吃瓜的局可太少了 🤣\n\n其他的活动概况 @mablejiang 和 @ @otzgary 老师都说了，我就说几个这个活动“全场独一份”的细节：\n\n1.  2pm 开始供应酒水，就问整个token 2049 还有谁比我们更早的。。\n新加坡四季如夏，到了下午更是闷热得不行 - 所以我们贴心地从下午2点开始提供酒水，畅饮 -务必让大家走着进来，躺着出去\n\n2.  聚焦 #stockperps \n基本聚集了stockperps的玩家、交易员、运营、产品、风控。。。\n\n3. 交易所居然合体在一个活动上？！ \n细心的你估计发现了活动居然有 @BNBCHAIN @okx @MEXC 的logo，对的，这几家交易所居然在我们的活动上同时出现了！ 除了token的主会场之外，试问还有那一个边会有这个待遇？！ \n\n如果各位想知道 这三家交易所能在火上“擦”出什么火花？ 那你还不快来\n\n报名： https://t.co/sfuyiu1OCr"
   },
   {
     "id": "2093902933645742208",
@@ -2171,10 +2641,34 @@
     "favoriteCount": 59,
     "retweetCount": 5,
     "replyCount": 42,
-    "viewCount": 16429,
+    "viewCount": 16456,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2089536027300069527",
     "text": "多年以后，大家才懂得7*24 才是crypto向tradfi和华尔街送出的特洛伊木马"
+  },
+  {
+    "id": "2110327554930561043",
+    "date": "2026-10-14 11:11",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 48,
+    "dryScore": 48,
+    "shortNote": "",
+    "favoriteCount": 7,
+    "retweetCount": 0,
+    "replyCount": 19,
+    "viewCount": 2755,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2110327554930561043",
+    "text": "什么是真粉呢？ \n看完 - 思考- 还能感同身受\n\n之前不是在2049期间弄了个聚会嘛，期间好几个小伙伴找我聊stock perps的趋势/看法，有什么值得做得？ 现阶段机制有什么问题？（下次可能改成问答环节吧，一遍遍说太累了🤣）\n\n在我有点精疲力尽的时候，有一个小伙伴来跟我说：能感受到你在写bstocks这篇文的时候正在经历一些事，希望你现在一切都好….\n\n哇靠 你能想象嘛… 我当时整个人被stun着的感觉…. nani 还真的有人能从长文里共鸣？\n\n文字的力量和情绪是能被传递的 - 在这一刻具像化了\n\n你读懂我的逻辑\n我分享你的情绪"
   },
   {
     "id": "2054995060135961087",
@@ -2199,6 +2693,78 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2054995060135961087",
     "text": "嗯 看样子美股涨的差不多了，分歧也开始出现了，掐指一算，时间也差不多了\n\n@youcanshortit 下周会上一批美股供大家做空\n\n大家有想做空的标的吗？ \n\n你说做空为啥不去合约？开玩笑，你为啥要怼着这么高的费率去做？ 反正我是怕了…."
+  },
+  {
+    "id": "2112024104488562846",
+    "date": "2026-10-19 03:32",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-08",
+    "topicCode": "3.1",
+    "topicTitle": "美股 Stock Perp、周末定价权与 RWA",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 39,
+    "dryScore": 39,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 778,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2112024104488562846",
+    "text": "@qinbafrank 是的，单从交易来看 crwv的债券价格就是小马拉大车。。\n做债券，操股价"
+  },
+  {
+    "id": "1930483789689696527",
+    "date": "2025-06-05 04:36",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 91,
+    "dryScore": 91,
+    "shortNote": "深度解析新加坡加密监管逻辑",
+    "favoriteCount": 80,
+    "retweetCount": 13,
+    "replyCount": 19,
+    "viewCount": 64108,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/1930483789689696527",
+    "text": "我说几个点或者背景吧，让大家能直观的了解新加坡的处境和金融管理的逻辑\n\n1. 新加坡是一个极度仔细的”法制“社会 - 执照是常态\n我举个例子，新加坡的流动商贩/小贩是需要定期去培训和考试的 —— 对，新加坡凡是都要“执照”/“证“，连咖啡店要公放音乐都要执照。\n\n新加坡的“加密友好”不是不管不顾，任由你胡来，而是需要“考证”的（更像是“注册制”）你要做加密货币，没问题，来我这里注册-考试-上岗—定期检查\n\n在新加坡不管你做什么，都需要被监管\n\n2. 对于公民资金往来/交易的保护是国策\n新加坡政府是大家长式的政府，对于公民的福利，尤其是资金管理都非常讲究，举个例子，新加坡政府为了防止退休人士在晚年没有钱养老，居然会限制退休人士在x年后才能从公积金取出养老金\n\nMAS对于投资者的权益保护达到了一个”令人发指“的地步，所以你看这次颁布的政策全部都是从aml出发，出事之后能够找到责任人，并且还有对应的抵押金和保险\n\n3. 本次in or from Singapore的扩大管辖的转折点不是FTX或者fomo ，而是2024年6月的福建帮事件（Fujianese organized crime）\n\n有兴趣的小伙伴可以自行google/perplexity一下，这个事件的恶劣性质甚至影响了这次新加坡大选的一些舆情\n\n不是怕欺诈平台对新加坡商誉的破坏，新加坡政府对这个事情超级有经验的，你有空去看新加坡的IAL list （https://t.co/LOeim9OVSR） ，他怕的是不法资金的流入/流出引起的外交危机及其在亚洲区位的资金蓄水池的地位\n\n4. 为什么对后续的牌照发放会更加严格？屎里淘金久了，任谁都祛魅了....\n当MAS在21年开放申请的时候，你知道有多少家公司/项目来申请吗？ 高峰时接近500+\n\n在这些年的审核当中，不夸张的说，好多都是“垃圾”，MAS都祛魅了，而且有能力且有资质的公司行业就那么几家，想申请的都已经在名单了\n\n其次就是MAS的人员流通频率很快，人手非常紧缺。\n\n5. web3为新加坡带动的只是消费，而不是资金沉淀，也米有收入\n一群人浩浩荡荡的来新加坡，注册了n个公司，就当落户了，注册资本就10000新币，然后租了个面朝大海的大office，天天空空如也\n\n随便雇了几个本地员工，就是为了凑齐quota拿ep，好让自己的同事从中国大陆过来新加坡；也不把资金放到新加坡的银行账户里，天天消费ktv就是不向新加坡政府纳税，还推高本地的房价、拥车证价格，甚至为了快速召集本地员工，推高了本地的薪资水平—— 让本地人大吐苦水\n\n要是你是新加坡政府，你还会惯着这群人吗？没有收益不说，还要被本地人骂，吃力不讨好\n\n我就吐槽到这里吧\n以上"
+  },
+  {
+    "id": "2122962014767403276",
+    "date": "2026-11-18 07:56",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 89,
+    "dryScore": 89,
+    "shortNote": "三万字代币经济学进化史",
+    "favoriteCount": 144,
+    "retweetCount": 17,
+    "replyCount": 5,
+    "viewCount": 18371,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2122962014767403276",
+    "text": "呕心沥血的《代币经济学进化论》 （上）终于发出来啦\n\n全文共计3.5万字。。 （你没看错，长得有点夸张了） - 包含了石器时代））不是啦。。 从远古的peer 开始，一直说道今天的rwa ，分了两篇 \n\n上集主要是从btc，peer开始，一步步的讲解最早的代币经济学是怎么开始萌芽、壮大、发酵，一直到2022年GMX时代的real yield 真实收益的讨论\n\n可以说是一篇科普+考古文，虽然篇幅很长（还加注了我个人的看法），但是真的很值得大家花点时间当故事来看\n\n看完8章之后，你或许就开始理解，crypto是怎么一步步从乌托邦下虚无主义的自由经济体，走向大众常识的实用主义\n\ncrypto是怎么从一群人的狂欢，走向大众的普惠\n\n有多少人曾经想过：从极客的语言，走进千家万户的代价是什么？\n\n是沧海桑田？\n失去话语权？\n\n不。。。\n\n全文： \nhttps://t.co/stNI0wcScE\n\n给我半小时，还你半部crypto史"
   },
   {
     "id": "1964923918826770482",
@@ -2246,7 +2812,9 @@
     "viewCount": 7265,
     "local_images": [
       "images/2077758640585634049_0.jpg",
-      "images/2077758640585634049_1.jpg"
+      "images/2077758640585634049_1.jpg",
+      "images/pbs_HNWpJqDasAE6uEI.jpg",
+      "images/pbs_HNWpl9TaMAAN_-l.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2077758640585634049",
     "text": "什么叫做：监管的罚单，是看碟下菜的清单\n\n当大机构/传统银行违反了规定，犯事之后，被处以什么样的处罚？\n\n举几个例子给大家直观的感受：\n\n汇丰罚款19.2亿，当年税前利润200亿以上，无人入狱；\nWachovia 罚款1.6亿，约当年利润的2%，无人入狱；\n渣打罚款3.4亿+11亿，无人入狱；\n\nok，你说这个毕竟不是刑事犯罪，没有可比性\n\n那就说2022年Credit Suisse 瑞信 ，替保加利亚可卡因集团洗钱，被刑事定罪，你们猜猜罚金是多少？\n\n——200万瑞郎 （约等于200万美金）+ RM缓刑\n\n但如果放到加密行业呢？（当然这不是同一个罪名，不能这么简单对比，大家看个大概感受一下）\n\nBINANCE的代价，@cz_binance 入狱4个月，罚款43亿；\nOKX被罚了5亿；\nbitmex罚款1.3亿，Hayes居家服刑\n\n我不敢说加密行业被区别对待，但我实在找不出更好的词来描述这个场景。\n\n手握天平和长剑，朱斯提提亚的脉搏，到底为谁跳动\n\n难道罚款不是惩罚，是费率？！\n\n完整长文：https://t.co/DFAk8X2kYu"
@@ -2318,7 +2886,7 @@
     "favoriteCount": 33,
     "retweetCount": 6,
     "replyCount": 47,
-    "viewCount": 8202,
+    "viewCount": 8430,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2097606003126935617",
     "text": "有一说一，虽然 $BNC 是个很适合stock perp反馈现货市场的标的，但是美股市场对这个标的真的很不感冒\n\n根据10-K （4月30日）的披露，CEA （ binancecoin:native  的DAT） 持有515,544个 binancecoin:native ，按照750u算，今天的价值差不多在386m \n\n按照9月8日的收盘价5.25（涨了50%），41,263,850 股普通股流通， CEA这家公司的mc是 216.6 m \n\n有意思的地方来了：如果你把 Market Cap / BNB Value ，你会发现只有216.6/386 =0.56x\n就是这个公司的资产价值 > 市值\n\n你只要花大约 2.166 亿美元，就可以买下一家账上持有约 3.88 亿美元 BNB 的上市公司哦～ 也就是大约 42% NAV discount。 \n\n问题就是，这么明显的“套利机会” - 难道华尔街们不知道？p小将们不知道？为什么还是差了这么远？ \n\n这中间难道有什么猫腻？有什么暗箱条款？难道是投资者在跑路抛售？还是解锁期限到了？成本价很低？还是说市场对现在的公司领导班子不信任？\n\n是人性的崩坏？还是道德的沦丧？\n\n欲知后事如何，还请听下回分解～"
@@ -2415,7 +2983,10 @@
     "retweetCount": 2,
     "replyCount": 4,
     "viewCount": 6557,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GtkzjLkbsAASfqD.png",
+      "images/pbs_GtkzjKRboAAFbxR.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1934637040316113330",
     "text": "如果你觉得币圈魔幻，那美股才是真·魔幻\n\npump40倍的pe被骂死，反观circle今天的市盈率PE都快200了...；srm 一个帮theme park/影视做周边/玩具的公司一个tron的公告直接新高.... \n\n鲁迅说过：要去人多的地方赚钱。\n\n毕竟圈外人还没领略圈内的风景，所以看到的都是一片朦胧 —— 朦胧产生美；而我们离得太近了\n\n不是项目错了，而是我们走得太近\n\n人，更愿意为朦胧和未知买单\n\n对于pre tge的项目：\n别发什么u卡，稳定币，公链了\n也别上什么binance alpha/ok/bybit etc\n\n直接拿着预算去反向收购一个上市公司好了，做下个xxx微策略，币股结合，才是这个版本的信息差套利生意（让圈外人（美股）fomo crypto 概念，才是正途）\n\n不需要盘子、不需要叙事，只需要套利\n\n上个版本的etf，这个版本的xx微策略，下个版本的xx伯克希尔 —— 如此直观明了"
   },
@@ -2510,8 +3081,10 @@
     "favoriteCount": 73,
     "retweetCount": 14,
     "replyCount": 7,
-    "viewCount": 42232,
-    "local_images": [],
+    "viewCount": 42432,
+    "local_images": [
+      "images/pbs_HI6VITAakAAMHys.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2057748342323732583",
     "text": "加密世界的合规进化论 （2016-2026） 终于发出来了\n\n全文文长25k，内容包含 50+case ，40+条例/法规，非常之硬核，基本上包含了加密合规的演进之路，法规变化的趋势、各个标志性事件对于行业的影响分析等等\n\n本文仅适合给从业人员，交易所/稳定币协议的高管，适合反复阅读\n\n我听了小伙伴的建议，尝试发在substack上，有兴趣的可以去订阅（72h后涨价），因为非常硬核、晦涩，之后看反响，看下要不要订阅的小伙伴做个presentation给大家梳理 🤣 \n\nhttps://t.co/oDMLBYKeDP"
   },
@@ -2536,7 +3109,8 @@
     "replyCount": 33,
     "viewCount": 25797,
     "local_images": [
-      "images/2062490423617261630_0.jpg"
+      "images/2062490423617261630_0.jpg",
+      "images/pbs_HJ9wGvmb0AArxNU.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2062490423617261630",
     "text": "关于中国国务院发的837号令《关于对外投资的规定》\n\n有鉴于太多pm了，我在这里统一说下吧\n\n这个837号行政令应该是这几年最严格的对外投资行政令\n\n首先它把主体扩展到居民个人的层面（不再是组织/企业） - 对，就是在屏幕前的你\n\n2. 资产类别基本包括了你知道的一切，什么股票（美股，未上市），基金，加密货币，银行账户的外汇等等\n\n3. 要你干啥呢？要披露和备案… （涉及国家安全的还要批准…）\n\n4. 处罚是啥：没收违法所得 + 投资额的0.1-0.5%\n\n5. 里面还加了个涉及国家安全的条款，至于啥是国家安全？ \n\n基本的我就不多说了- 什么在之前在futu老虎开过户买美股的，这类信息一定会同步到的… \n\n而那些在新加坡拿着EP开户（或者香港身份）买美股的… 新加坡是CRS参与国…同步就是时间问题\n\n除非你很专业，要不然从资产端很难做账的，从税务身份可能还有点戏\n\n7月1号开跑"
@@ -3094,6 +3668,30 @@
     "text": "黄金在本周的波动应该会很有意思\n\n实体黄金急着出手\n场内的玩家又觉得可以抄底\n\n对于资产转移来说稳定币才是避险工具\n\n比特币只是满足日常生活需求后的储值工具\n\nsadlly 大家的幻想"
   },
   {
+    "id": "2130526439229559063",
+    "date": "2026-12-09 04:54",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "BTC与稳定币借贷利率差异",
+    "favoriteCount": 7,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 8570,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2130526439229559063",
+    "text": "问大家一个事情： 你觉得那个跟银行/交易所借那个资产的借贷利率会高一些？\n\nA. btc\nB. usd / usdc\n\n大家可以想一下，为什么会这样？原因是啥\n\n晚点跟大家分享"
+  },
+  {
     "id": "1941137982792384571",
     "date": "2025-07-04 14:12",
     "volumeId": "vol-3",
@@ -3186,7 +3784,8 @@
     "replyCount": 5,
     "viewCount": 2178,
     "local_images": [
-      "images/1947944218447823290_0.jpg"
+      "images/1947944218447823290_0.jpg",
+      "images/pbs_Gwh8vmqbgAAQRDk.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1947944218447823290",
     "text": "这几天貌似写了太多交易相关的内容，大家估计都快忘了这个账号其实是一个“段子手号” 🤣😂\n\n今天要跟大家分享的是上周刚通过的天才法案 Genius Bill\n\n抛开监管、合规、储备、政治、美债等等大家“耳熟能详”的因素，Genius对稳定币的“确权”意味着什么呢？\n\n在我看来，Genius在做的事情就是“水”化美元\n\n看之前潮汕钱庄的老朋友可能都知道：“钱庄之道，不在结算，在于流通。”意思是说，掌握资金的流动性权力，远比掌握一笔单次结算更有价值。\n\n把“钱”当成“水”。水往低处流，流动的水会自己往下流动、往每一个缝隙流动、往生活的方方面面流动、往每一个价值洼地流动。\n\n但是这次咱们换个视角，这次从西班牙无敌舰队的角度出发\n\n感兴趣的朋友，今晚新加坡时间8点半，敬请期待\n\n《西班牙无敌舰队的\"银元“殖民之道：Genius法案如何“水”化稳定币重构美元殖民体系》"
@@ -3378,10 +3977,58 @@
     "favoriteCount": 61,
     "retweetCount": 6,
     "replyCount": 9,
-    "viewCount": 15290,
+    "viewCount": 15707,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2098644830184505521",
     "text": "well 为什么说，我现在不是很建议大家看到 $BNC 的折价就冲进去，主要是因为\n\n1. 从架构上，10X 创始合伙人 Hans Thomas在 2026 年 3 月 20 日正式辞任董事了，但是BNC 与 10X Capital Partners 签了那份 20 年 Asset Management Agreement（AMA)的纠纷还没完结  - 那是一份按照现价价值18m美金的管理费合同。。。  （是cea市值的1/10 ） \n\n2.  10x capital关联的实体（10X LLC、10X Capital Partners LLC 和 10X BNB Cayman Sponsor）应该持有不少的 $bnc 股票（至于为什么名字不在5%的披露名单上，因为10x已经把股票和warrant都分散在不同的实体了）\n\n至少，0X LLC 最后公开确认持有 831,683 股 BNC （warrant暂时不重要，因为行权价在10美金左右）\n\n3. BNC的飞轮在defi/meme侧 目前还没办法转起来 -懂得都懂 \n\n4. BNC 在 Nasdaq GEMX 的指定做市 allocation 给了 Jane Street；在 Nasdaq ISE 则给了 Susquehanna Securities，他们二位的仓位在近7日还没有增长 ， 说明华尔街/散户还不是很认可\n\n5. DAT的飞轮在于nav - 你已知·到了10美金，就有人拿老股砸你，现在的价格是5美金左右，流动性还一般，还有内部打架，nav还折价成这个样子。。 \n\n给你的话，你会咋办？ \n\n题外话，4stock 和 bnt4 的操盘我也是醉了。。是怎么做到这样的，都不是脱节，而是连节都没有装好就上的。。。\n \n好好的DAT nav飞轮，只剩下DAT"
+  },
+  {
+    "id": "2106594490081566890",
+    "date": "2026-10-04 03:57",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "S",
+    "qualityScore": 87,
+    "dryScore": 87,
+    "shortNote": "韩国加密政策与合规交易所格局",
+    "favoriteCount": 12,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 4745,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2106594490081566890",
+    "text": "再说几个好玩的韩国加密政策进展\n\n1. 现在基本上处于群雄割据的状态： gopax是binance控股拿下（67%）； coinone是okx 出资占20%； upbit是naver（换股），坊间传闻是会以naver finance的主体上市；bithumb据说是27年申请，28年wanchengipo； korbit的话（据传也有离岸所在接触洽谈）\n\n2. 韩国的加密立法情况：《虚拟资产用户保护法》从2024年7月19日起实施，覆盖客户资产保护、不公平交易及监管执法。现在卡住的是第二阶段的《数字资产基本法》，要进一步处理发行、流通、经营准入和稳定币等问题。第一阶段主要回答“出了事怎么办”，第二阶段开始决定“以后谁能做什么生意”\n\n现在最难谈的一块，是韩元稳定币的发行资格。韩国央行主张先从银行主导的联合体开始，再逐步扩大范围。但是是个人都知道，稳定币最大的分发渠道就是交易所，而银行对交易所没什么关系。。。\n\n这可怎么办呢？\n\n3.  所以才会有“单个股东最多20%”的政策的讨论（正在讨论ing，不是正式的）\n按照金融委员长在国会说明的逻辑：目前交易所采用有效期三年的申报制度；如果新法转向许可制度，交易所的地位、权力与责任会扩大，也会带有更强的公共基础设施属性，因此需要考虑分散所有权。\n\n沿着这个逻辑看，交易所决定上什么资产、采用什么交易规则，同时管理客户资产并赚取手续费。监管者担心，少数股东的商业利益可能与平台应承担的市场责任发生冲突。分散股权，是试图减少单一控制人的影响。\n\n4. 原本讨论在9月30日举行的公听会未能按预期推进；政府案迟未提交，国会内部对是否先用议员提案召开听证会也有分歧。10月是国政监察和年末预算审议，讨论可能进一步推到11月。\n\n5. 那你说有什么可以加快这个进程？ 还真有，要是10月btc的价格突破120k \n\n不管也得管了 😂"
+  },
+  {
+    "id": "1948339833845506342",
+    "date": "2025-07-24 11:09",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "揭秘泰达币冻结追回的巨额成本",
+    "favoriteCount": 131,
+    "retweetCount": 17,
+    "replyCount": 19,
+    "viewCount": 61762,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/1948339833845506342",
+    "text": "我敢打赌99%的人不知道 tether对于冻结款的释放模式\n\n注意：具体的数字和时间不一定准确，毕竟年代久远了，大家看个大概就好\n\n举个地址投毒的例子\n假设有人不小心把钱转给错误的钱包地址（地址投毒），你如何向tether要求冻结该钱包地址的的usdt，并且让他们销毁后，再把这些usdt还给你\n\n首先作为权利人，你要先在走完所有程序后，包括但不限于报警/证明资金流向/司法鉴定/kyc/司法文书… 在拿到这些（报案证明，最好由当地的cyber crime部门）写邮件给tether申请冻结\n\n然后tether会先冻结，然后就是一个2-3个月的调查过程\n\n顺利的话，调查结果没问题后，tether的法务会让你签一个很长的terms，大意是tether要收取20%的fee，然后另外的80%，将按照每3个月“解锁”25%（分一年还给你剩下的80%的意思）\n\n原来你被黑了100，tether收取服务费20，省下的80分4期给你（每3个月20）\n\n你知道tether很能赚钱，但是我估计你不知道tether这么能赚吧 😄\n\n注意：时间久远，数字和时间可能不准确了，大家看个大概就行"
   },
   {
     "id": "1928457472639197589",
@@ -3403,7 +4050,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 1372,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GsM83HRawAAiinQ.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1928457472639197589",
     "text": "刚看到 @Bruce1_1 Sec关于PoS的论证帖子，作为一个曾经的法律文书工作者，我讲两句吧。\n\n文字很长，我先上结论：我觉得这届sec完全就是胡来，说是赶鸭子上架都不过分。哪里有行政令可以overide法院判决的.... \n\n我科普一个事情，就是美国的法院是很有意思的（尤其是最高法院），判决结果虽然是以投票的方式决定，除非是一直通过（历史上非常少看到）但是你在判决书上会看到赞成该判决的理由和反对的理由 （dissenting opinon）\n\n这次sec发布的这个“意见书”其实也有反对和赞成的观点（是的，sec也是投票制），作为讨论，我们不能只能看赞成意见\n\n当然对于一般的散户来说，只要知道一个事情就可以 （截图给大家），就是这届sec认为It is the Division’s view that “Protocol Staking Activities” ..... do NOT involve the offer and sale of securities within ......the meaning of the Securities Act (原文） \n\n至于赞成理由，sec也很贴心的针对不同的质押方式做了解释，我summarize了以下几点（因为时间关系我就不翻译了）\n1. Self (Solo) Staking\nThe rewards come solely from their own administrative actions, not from the entrepreneurial or managerial efforts of others.\n\n2. Self-Custodial Staking via Third Party\nAsset owners grant validation rights to Node Operators, but not custody.The Node Operator performs ministerial duties (e.g., running a validator), not entrepreneurial ones. No expectation of profits from others’ efforts, so this also falls outside Howey.\n\n3. Custodial Staking\nServices are administrative (e.g., choosing validators, transferring tokens) and do not involve investment risk based on managerial efforts.\n\n4. Ancillary Services\nServices offered by third-party providers to facilitate staking are also not entrepreneurial in nature. These include:\nSlashing Coverage; Early Unbonding; Flexible Rewards Payment;Asset Aggregation\nEach of these services is administrative or ministerial, not reflective of managerial efforts.\n\nps：作为一个参与过pos质押的人，你不觉得这个理由很扯么。。。\n\n比较有意思的是反对的理由（就是说符合howey test），我也放出来给大家看下：\n反对的主要观点在于，这次的statement“私自‘推翻了之前的法院判决，而sec只是执行者，发出来的“行政令“是可以被法院challenge的，而且这次是明摆着跟之前的法院判决对着干.\n\n另外一个主要观点就是赞成派在论证过程中缺乏了“ the entrepreneurial effort ”这个要素（证明不是Howey），并且又好多关键因素是没有被提及，甚至是模糊处理比如managerial decision-making in staking, or how auto-restaking affects legal classification.\n\n最后，我感觉反对派也是气炸了... 我放原文： \n\"I continue to believe that these staff statements do more harm than good by purporting to carve out broad categories of crypto products without analyzing the realities of how they really work.\" \n\n原文：\n赞成意见：https://t.co/B0xzwVcTvd\n\n反对意见：https://t.co/fUgsS3gGBV\n\n以上"
   },
@@ -3426,7 +4075,7 @@
     "favoriteCount": 97,
     "retweetCount": 13,
     "replyCount": 11,
-    "viewCount": 36489,
+    "viewCount": 36528,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2024494540611375327",
     "text": "给各位cex的老板在2027年一条价值一个亿的建议\n\n2027肯定有一场税劫\n\ntier 2以上，然后不吃客损，这次的CARF可能是你弯道超车的机会（越大的交易所压力越大）\n\n我最近陆续收到近10+大咖咨询，都不知道咋弄，我就问各种大客户/机构/vip经理难道没跟你说吗？\n\n他们说：这些经理也是一脸懵逼，别说方案，连系统长啥样，记录啥都不知道（注：税是回溯的，要27年申报的是26年的记录，所以26年就要开始准备了）你说他们该怎么准备？\n\n我就说你假设找多几个人愿意付费的，我在新加坡开个班吧 🤣🤣\n\n冷知识：\n1.黑手党的老大可以洗脱犯罪嫌疑，但无一例外都干不过税务局的…\n\n2.税是一个弹性极高的业务，一个亿可以降到大几千万到大几百万- 非常吃服务质量，假设在流动性/交易品类都差不多的情况下，税务筹划作为增值服务绝对独一份\n\n3. 你以为引入trafi来炒链上黄金/股票/rwa是为了流动性吗？ 哎哟……"
@@ -3476,7 +4125,8 @@
     "replyCount": 5,
     "viewCount": 8405,
     "local_images": [
-      "images/2075765156773286223_0.jpg"
+      "images/2075765156773286223_0.jpg",
+      "images/pbs_HM6ZZ_1bcAEUcPG.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2075765156773286223",
     "text": "上集说道\n\n6月中下旬闹得沸沸扬扬的Binance没拿到MiCA，退出欧洲市场，然后在twitter上引发口水仗，然后有说好多 $usdc 从bn外流的，你们猜都流去哪家交易所了？\n\nA.  OKX\nB.  Gate\nC.  Bybit\nD.  Kucoin\n\n截止到6月30日的数据：\n从Binance流出的18亿美金 $usdc 到底去了哪里？\n\ncex的话主要是流去Bybit和Kucoin，但是数量也就2.2亿左右（coinbase，bitavo和kraken没统计到）\n\n大头主要是\n1. 官方赎回/销毁了43亿\n2. 流向用户自己的web3钱包\n\n印证那句：\n能接下至真园的，不好说是不是下一个至真园，但肯定不是还在那里的红鹭和金美林。"
@@ -3501,7 +4151,9 @@
     "retweetCount": 3,
     "replyCount": 4,
     "viewCount": 3802,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HEOTtTAbQAA4CkG.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2036641985554170194",
     "text": "每次 BTC 大跌，媒体标题都是\"资金出逃\" 但链上数据讲了一个完全不同的故事： @glassnode 发布了一个报告说 $btc $eth 分别从市场撤出了 9.6b美金 和 3.2b美金，但媒体们忘了说稳定币增加了 6.2b美金的稳定币\n\n就如果我们把btc和eth从高点的回撤算在里面，其实撤出的资金在2-3b之间\n\n这意味着大部分的\"出逃资金\"其实没有离开 Crypto 生态，只是从风险资产轮动到了链上现金等价物。\n\n这和传统金融中 equity → treasury 的 risk-off rotation 是完全一样的行为模式。\n\n有意思的是，CLARITY Act 居然要禁止稳定币收益 — 恰恰是在机构最需要稳定币作为避风港的时刻来这一出。。（well，比起什么tether合规审计，这个可能才是Circle 股价暴跌的原因）\n\n有时候想一想，看媒体的报道，还不如看我的推文更好 哎。。那些只看表面的媒体迟早没被AI干掉。。"
   },
@@ -3524,9 +4176,10 @@
     "favoriteCount": 55,
     "retweetCount": 8,
     "replyCount": 66,
-    "viewCount": 12473,
+    "viewCount": 12806,
     "local_images": [
-      "images/2097958312809779382_0.jpg"
+      "images/2097958312809779382_0.jpg",
+      "images/pbs_HR1wsHjbMAAn_nR.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2097958312809779382",
     "text": "昨天留了个坑说 $BNC 的资产账面是372m左右，但是 $BNC 的mc只有182m？！ \n\n这个折价就算是拼多多上也不常见吧？！为什么会这样呢？\n\n难道是华尔街都是傻子？看到折扣还不上？还是说，这里面有什么隐情？\n\n欢迎大家来围观这场关于 @yzilabs v @10XCapitalUSA 之间的控制权角力，以及隐藏在公司治理架构背后的“秘密协议”\n\nsubstack：https://t.co/8Xsacpl9ka"
@@ -3549,8 +4202,8 @@
     "shortNote": "币股联动与DAT螺旋",
     "favoriteCount": 136,
     "retweetCount": 22,
-    "replyCount": 28,
-    "viewCount": 55985,
+    "replyCount": 29,
+    "viewCount": 56191,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2094612859049353279",
     "text": "Robinhood chain已经进入LP捡钱模式了 🤣\n\n以meme为引，加上各种penny stock作为meme的base，开启了新一轮币股联动 哈哈哈\n\n昨天差点把 $HIMS 打short squeeze - 一个meme，居然反向给股票市场带量，放在一年前你敢想？\n\n应该很快就有DAT上架，然后你会看到Bitmine/ETH， xx/BNB， xx/Hype - 螺旋🌀"
@@ -3886,13 +4539,87 @@
     "favoriteCount": 88,
     "retweetCount": 13,
     "replyCount": 7,
-    "viewCount": 47765,
+    "viewCount": 47838,
     "local_images": [
       "images/1930295802062352709_0.png",
-      "images/1930295802062352709_1.jpg"
+      "images/1930295802062352709_1.jpg",
+      "images/pbs_GsnJl2dasAwj87j.png",
+      "images/pbs_GsnJx3WasAAiHTN.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1930295802062352709",
     "text": "我看了一下人心惶惶的各位，我还是说一嘴新加坡的《Guidelines on Licensing for Digital Token Service Providers》 (DTSP) ，其实这个法案早在2022年的时候就出台了，也是一直拖到2025年6月30日才“正式实施”\n\n进入正题前，免责声明：我这个只是概览而已，不为以下的言论负法律责任，请麻烦咨询专业的律师\n\n大家主要关心的几个点：\n\n1. In or From Singapore\n不论你是否服务新家坡用户，也不论是否在新加坡设立实体，也可能被认定为“在新加坡或从新加坡提供服务”，因而纳入监管：\na.核心开发/运营团队位于新加坡；\nb.服务器或托管系统设在新加坡；\nc.营销活动明确面向新加坡客户；\nd. 接收来自新加坡用户的资金或资金\n\n换句话说只要在新加坡或向新加坡用户提供DTSP范围的服务都需要申请牌照\n\n2. 适用服务范围（Covered Digital Token Services）\n简单来说只要是跟“交易”相关的都不行\na. 发行或安排发行数字代币（Issuance or Arranging Issuance） - 为他人创建或发行数字代币，包括 IDO、Launchpad、代币生成事件（TGE）等。\n\nb. 数字代币托管服务（Custody Services）\n持有或控制客户的数字代币，包括冷钱包和热钱包服务。\n向客户提供安全存取其资产的接口或系统。\n\nc. 经纪、撮合与交易安排服务（Brokerage / Matching / Exchange Services）\n运营中心化或去中心化的订单簿、交易撮合服务（包括 OTC、DEX Aggregator）。\n表现形式：提供交易平台界面（UI/UX）协助买卖双方达成交易。\n\nd. 转移或支付服务（Transfer Services）\n协助客户转移代币（即作为中介参与交易或跨链桥转账）。\n\n包括支付网关、桥接协议、钱包提供的“代客转账”功能。\n\ne. 验证和治理服务（Validation / Governance Participation）\n代表客户参与节点验证（例如以客户名义 staking）、运行 validator 节点、或者参与链上治理投票。\n涉及从 staking 或治理中收取收益或报酬的行为。\n\nd. 支持托管的技术服务（Technology Enabling Custody）\n提供托管服务所需的基础设施或技术支持（如 MPC 钱包服务商、密钥托管、托管 API 开发商）。\n尽管不直接控制资产，但技术在资产控制过程中发挥关键作用也算在内。\n\n3.不需要牌照的服务\n\na. 纯技术咨询（Pure Advisory / Consultancy）\n例如：项目设计、代币经济模型咨询、法律结构建议、产品设计指导等；\n\n只要你不参与实际托管资产、代为发行或执行交易，就不会被视为 DTSP；\n\nMAS 指出，仅提供“建议、顾问服务”不构成受监管活动。\n\nb. 营销推广（Marketing / Publicity Services）\n包括社群管理、广告投放、品牌设计等；\n\n即使你帮助一个 Web3 项目在新加坡做市场推广，只要你不涉及资产流通、交易撮合或代币管理，一般情况下是不涉及监管的；\n\n但如果你直接代客户安排代币销售/分发或转移，则可能触发监管义务。\n\n免责声明：我不为以上的言论负法律责任，请麻烦咨询律师\n\n最后，港府也先别半场开香槟，我猜大概率会有反转，至少技术支持的服务商这里应该会放宽一些"
+  },
+  {
+    "id": "2117554768700940778",
+    "date": "2026-11-03 09:49",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "S",
+    "qualityScore": 87,
+    "dryScore": 87,
+    "shortNote": "大陆居民最全加密税务指南",
+    "favoriteCount": 26,
+    "retweetCount": 3,
+    "replyCount": 3,
+    "viewCount": 6834,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2117554768700940778",
+    "text": "如果你在x上晒单的、做返佣的、发广告的，在交易所/协议上班的、做交易的、撸毛的、做社区的 bla bla—— 那这篇文你一定要花15分钟读\n\n前段时间去大陆旅行，见了好几个朋友，都在说收到税务局的信息，要求说明/补缴的事情；又或者是最近有大额出入金的小伙伴在问，会不会收到有关部门的关照等等\n\n我知道大家都有点慌，问AI又不准，就索性把这些事情写成一篇故事 （故事的阿杰是虚构的，如有雷同，那就是巧合🤣） \n\n最常问到：\n1. 是不是出金多少？就代表按照出金金额来算应税额？ \n这个显然不是的，要看你能提供的证明材料\n\n2. 是不是用境外银行收取境外收入，大陆当地税务局就不知道？\n不是的，即使你在香港开户，只要资金进入到你香港的账户，大陆的税务局就有可能知道\n\n3. 我长期不在中国大陆，是不是就不用对境外的收入缴税？\n不是的，只要你还没有注销户籍，就需对境外收入纳税\n\n这应该是x上目前给大陆税务居民的最全的加密税务指南了 - 大家拿走不谢～ \n\n假设感兴趣的人多的话，我再多写点\n\n最后，本文仅作学术研究之用，有问题还请大家咨询专业人士。DYOR\n\nps：这里感谢 @FinTax_lab 的专业解答和咨询"
+  },
+  {
+    "id": "2117997522585256325",
+    "date": "2026-11-04 15:08",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "收到税务局询问时如何正确看待出金",
+    "favoriteCount": 30,
+    "retweetCount": 4,
+    "replyCount": 1,
+    "viewCount": 7955,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2117997522585256325",
+    "text": "各位在收到税务局的询问的时候，不要太慌张\n\n你就记着：“信息报告”、“出金动作”与“纳税义务”这三件事是不同的\n\n1. 纳入信息报告，不等于每项交易都产生同一种纳税义务： 无论是CRS报送的赎回总额，还是未来CARF按资产种类及交易类别汇总报告的币币兑换，都只是信息采集和报告范围，并不决定税种、税率、所得实现时点或亏损抵扣。\n\n2. 未出金不等于无纳税义务： 对承担全球所得纳税义务的中国税收居民而言，只要税法意义上已产生应税所得，哪怕资金留在境外账户或链上未提现，仍可能存在申报义务。\n\n3. 出金这个动作本身，也不等于全部构成应税所得： 出金同时面对银行反洗钱审查（核验资金来源）与税务数据比对（核验境外所得与申报差异），但自有资金划转与投资收益实现具有不同的经济实质。所以各位也不用太紧张，出金金额不会自动视为应税所得。\n\n最后，税是必须缴的，别想着混过去 - 真·不好混的\n尤其是返佣/晒单的kol们。。假设你们真·盈利的话，务必提前做好税务筹划，能省下不少钱"
+  },
+  {
+    "id": "2117828365940113850",
+    "date": "2026-11-04 03:56",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "A",
+    "qualityScore": 79,
+    "dryScore": 79,
+    "shortNote": "别傻了，税务局盯着你的海外卡",
+    "favoriteCount": 33,
+    "retweetCount": 2,
+    "replyCount": 2,
+    "viewCount": 9575,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2117828365940113850",
+    "text": "“阿杰在圈子里向来谨慎。前两年身边做OTC的朋友陆续遭遇境内银行卡冻结，他便断了用内地银行卡走C2C的念头。每次在交易平台把USDT换成港币或美元，他都走同名账户划转，转入自己在香港开的银行卡里。钱到了香港后，他一分都没往内地汇过，留一部分在储蓄账户应付港澳出差开销，大头转进同一家银行的投资托管账户，滚动申购美元货币基金和短期债券基金。\n\n“我想不通问题出在哪儿。”阿杰把笔记本电脑转向我，调出2024年10月的一笔八十万港币入账记录，“我既没碰内地卡，也没把钱汇回国内。是不是当年这笔八十万港币提现金额太大，触发了香港银行和内地税务局之间的实时警报？早知道这样，我还不如听我在新加坡工作的朋友建议，先把钱提到新加坡银行，再转来香港。”\n\n你是不是也有类似的操作？\n你是不是也觉得这种操作万无一失？\n\n别傻了，孩子\n税务部门精得很呢\n\n面对现实吧\n\n我们能做的就是尽早准备好，做好税务筹划 - 做得好的话，能把税点降到10%，甚至更少\n\n别信交易所大客户经理的话，他们自己都没搞明白呢"
   },
   {
     "id": "1905815325083615432",
@@ -3943,6 +4670,30 @@
     "text": "DAT 这个强大的引擎有一个致命的弱点：它完全依赖于持续的牛市情绪和高企的股票溢价。一旦市场转向，飞轮会迅速反向旋转，变成“死亡螺旋”：\n\n溢价消失，燃料耗尽： 当底层币价下跌时，“币股”的股价会跌得更猛，导致其mNAV溢价迅速收缩，甚至变为折价。\n\n融资能力被冻结： 一旦溢价消失，任何通过增发股票的融资行为都将是“减值性”的（Dilutive）。此时，公司无法再进行增值性融资，其核心的增长故事就此破产。融资能力——这条唯一的护城河——瞬间干涸。\n\n负反馈循环： 融资渠道的枯竭和增长叙事的破灭，会引发投资者的恐慌性抛售，进一步打压股价，形成恶性循环，最终可能导致股价的崩溃。"
   },
   {
+    "id": "2123363086812037132",
+    "date": "2026-11-19 10:29",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 71,
+    "dryScore": 71,
+    "shortNote": "税务部门是怎么找到你的",
+    "favoriteCount": 18,
+    "retweetCount": 0,
+    "replyCount": 5,
+    "viewCount": 3513,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2123363086812037132",
+    "text": "这可能是bbw期间对一般人来说，最重要的边会话题了\n\n如果你对如何计算税有疑惑？CRS和CARF到底对我有什么影响？接到税务部门的电话该怎么回答？缴纳滞纳金该怎么办？能不能谈？怎么谈？\n\n你们别笑- 这类问题把我的私信都要炸了… 只是还没轮到你而已？\n\n如果你对以上的问题有疑问？想未雨绸缪准备一下？\n\n那这个边会：你必须要来了，含金量超高\n\nhttps://t.co/p98ShRwgVM\n\n我这里收集了大家的诉求之后找来了 @FinTax_lab 的老板兼税务专家 @Calixbit 给大家讲讲实务中是怎么操作的？\n\n税务部门是怎么找到你的？第一通电话该怎么说？该准备什么材料？该怎么出入金？该怎么申报？等等等实务问题\n\n税跟正义一样，只会迟到，不会缺席\n早做准备 未雨绸缪\n\n报名链接 https://t.co/p98ShRwgVM"
+  },
+  {
     "id": "2058095287156265089",
     "date": "2026-05-23 07:58",
     "volumeId": "vol-3",
@@ -3965,6 +4716,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2058095287156265089",
     "text": "现在在想着怎么买kyc去开户转移美股、那些买号去开api中转站的、允许买kyc开交易所账户的交易所的…. 建议你一定要读下这篇文，太重要了\n\n都不是省钱，而是让你怎么不进去\n\n这篇合规之路的长文（https://t.co/4j69ng2UZb）里有一个很重要的教训：正义也许不会到，但惩罚一定会来的，不外乎是你是否够肥了….\n\n你们难道不知道吗？租借别人的账号都是违法的，更何况是买kyc开账户（或者平台允许用他人kyc来开账户的）来交易/过桥/链接API\n\n你要嘛实在无路可走，或者肯定能赚去暴利，要不然到头来你赚的都不够你赔的\n\n假设还不起这43亿，就没有后来的xx人生了"
+  },
+  {
+    "id": "2118341080060219652",
+    "date": "2026-11-05 13:54",
+    "volumeId": "vol-3",
+    "volumeName": "美股 Perp、币股 DAT 与金融合规",
+    "domainId": "03_stock_perps_dat_compliance",
+    "domainName": "美股 Perp、币股 DAT 与金融合规",
+    "topicId": "t-09",
+    "topicCode": "3.2",
+    "topicTitle": "币股 DAT 炼金术、稳定币与全球合规",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 64,
+    "dryScore": 64,
+    "shortNote": "加密行业税务合规的迫切性",
+    "favoriteCount": 13,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 6593,
+    "local_images": [
+      "images/pbs_HWXb-zNa8AArf6B.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2118341080060219652",
+    "text": "针对加密货币/加密行业征税的事情真的不是危言耸听哈…\n\n税，这个事情真不是什么坏事… 该交就交吧\n\n但问题在于怎么准备\n你现在悠闲地开始准备是一个价\n你到时候火烧眉毛的时候准备就是另一个价格了 https://t.co/KO2lRj1Gz3"
   },
   {
     "id": "1881234412635099155",
@@ -4184,7 +4961,8 @@
     "replyCount": 10,
     "viewCount": 4885,
     "local_images": [
-      "images/2071446731464851927_0.jpg"
+      "images/2071446731464851927_0.jpg",
+      "images/pbs_HL9B0cabgAAiFRX.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2071446731464851927",
     "text": "牌照就是一方水土养一方人的最佳写照\n\n申请牌照这个事情最忌讳的就是路径依赖\nMAS有自己的考虑\nVARA有自己的偏好\nADGM有自己的好恶\nMiCA有自己的规则\nSEC有自己的脾气….\n\n很多人可能不知道的是，拿牌照这个事情跟罚款一样，在很多管辖权里都是看碟下菜的\n\n你的规模更大，所以要求就更高；你赚得多，所以你就该给的多；有些管辖权发牌照是为了保护消费者，有些则是为了创收…. \n\n想知道更多？ \n请留意这两天的重磅文《加密合规十年进化论（上）》\n\n难得可以有一篇文“得罪”所有交易所"
@@ -4234,7 +5012,8 @@
     "replyCount": 1,
     "viewCount": 4091,
     "local_images": [
-      "images/2065966054409425246_0.jpg"
+      "images/2065966054409425246_0.jpg",
+      "images/pbs_HKvJKqWXkAAUX_U.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2065966054409425246",
     "text": "作为一个4年一次的伪球迷，必须也要稍微消费一下这个主题，毕竟看球的时候，除了啤酒🍻+tequila，就是你真金白银参与了“预测”能放大看球的体验\n\n比起以前的预测，现在的预测市场支持时时退出/入场，这点就更好玩了，而且还有多个预测市场还没发币，要是薅上这个积分羊毛也不错- 为了怕你们说我打广告我就不说是哪家了…\n\n然后有意思的地方来了… 要是用 $u 来交易还能额外获得稳定币的奖励，真一鱼多吃了 😄\n\n之前写了busd到u的binance战略版图，放到现在，更看到那份隐忍\n\n在动辄几千万美金的预算和活动，bn这次选择了自然生长，支付不是激励养成的，而是那个渗入生态环境的自然\n\n就像小溪，不知不觉，流入你脚下的水\n\n应了那句 slowly but surely"
@@ -4308,7 +5087,8 @@
     "replyCount": 45,
     "viewCount": 23009,
     "local_images": [
-      "images/2072174969187160329_0.jpg"
+      "images/2072174969187160329_0.jpg",
+      "images/pbs_HMHYJaTacAAhmyw.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2072174969187160329",
     "text": "哈哈哈 整个ct不会只有我不看好这个 $ousd 吧？\n\n不是业务模型的问题，也不是场景的问题\n\n我主要是对于欧美做稳定币，尤其还是欧美老牌联合起来做稳定币这个事情不太感冒…\n\ncrypto里欧美大佬们的强强联合从来都没好事发生.. 不信，你看看当年如日中天的 @Bakkt \n\n三个和尚没水吃，更何况还是三个方丈级别的住持在一个庙里 😂"

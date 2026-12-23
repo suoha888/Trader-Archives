@@ -18,9 +18,10 @@
     "favoriteCount": 1612,
     "retweetCount": 497,
     "replyCount": 231,
-    "viewCount": 386504,
+    "viewCount": 388555,
     "local_images": [
-      "images/1863902813241426237_0.png"
+      "images/1863902813241426237_0.png",
+      "images/pbs_Gd3pND5agAANscC.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1863902813241426237",
     "text": "麦总长篇Meme教学第一篇：你在决定冲一个meme币之前，你最最最最最先需要问自己的问题是：这个盘子是什么盘？是pvp盘还是庄盘？这件事是你冲任何meme之前一定要回答的问题，如果这都不了解就瞎冲，那你就不可能长期在这场游戏里获胜，所以我把这个当作Meme教学长篇连载的第一篇，我来告诉你这两种盘子 https://t.co/EOgnWdG9RF"
@@ -116,7 +117,7 @@
     "favoriteCount": 572,
     "retweetCount": 192,
     "replyCount": 102,
-    "viewCount": 217313,
+    "viewCount": 221621,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1866800767719575737",
     "text": "麦总长篇Meme教学第三篇（叙事篇）：玩meme的小伙伴们天天都在聊叙事，所以到底什么是一个好的叙事？今天跟大家聊聊从“庄家的视角“是如何思考和选择叙事的，一个“好叙事”应该具备哪些属性？不同的叙事庄会如何操盘？我该怎么去交易不同类型的叙事？这篇文章既教你们也教项目方。"
@@ -146,6 +147,32 @@
     "text": "“认清山寨币都是空气，那不如炒更纯粹、倍数更高的空气”，这个趋势在未来一两年一定会加速且不可逆的发展，这是东西方社区都有极强共识的事情，也是最近西方最火的Murad对meme会爆发这个判断的核心论点。"
   },
   {
+    "id": "1842200469076390223",
+    "date": "2024-10-04 13:49",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 92,
+    "dryScore": 92,
+    "shortNote": "突发热点冲大小写的思考逻辑",
+    "favoriteCount": 262,
+    "retweetCount": 52,
+    "replyCount": 63,
+    "viewCount": 78075,
+    "local_images": [
+      "images/pbs_GZDLVHWakAAt0js.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/1842200469076390223",
+    "text": "回答一个大家都有疑惑的问题：“一个热点出来，出了大小写、多链的情况下，我到底该冲哪个？” 这件事虽没有标准答案，但可以分享我一般是怎么思考和怎么做的，希望能帮到你。\n\n1. 突发热点盘出来的时候一定要抱团冲，绝大部分时候大家抱团冲的就是第一个，所以如果你在早期就看到了热点，在盘子是安全的前提下，别多考虑别的，抱团冲第一个就得了。但是第一个很多时候也会有一个问题，就是它通常是流水盘的dev做的，因为流水盘的dev才会反应这么快，也就意味着这个盘子通常是没有协调好的caller和资金方的配合的，就是它不是一个“庄盘”（没有贬义的意思），通常这些流水盘dev们也都不会太格局，所以像第一个POCHITA触达高点之后砸盘砸掉了95%，所以第一个盘子冲完第一波以后一定要撤，不要去想着马上抄底，这类流水盘dev通常会毫不犹豫的砸完。\n\n2. 所以第一个盘子什么时候可以开始抄底呢？你去tg频道里观察一下第一个盘子的社区是什么时候开始慢慢形成的（通常是由被套牢的人），然后开始自发的去建立CTO，而且这个CTO的形成也是需要时间的。我今天在pochita的群里目睹了从一开始都在骂dev，然后大家开始说要CTO了，然后开始组织冲推的过程，后期如果真正CTO成功了，社群建立起来了，也可能会引来进一步的“资金回流”，因为毕竟占着“第一个\"的优势。这就是为什么你会经常看到大小写互相“跷跷板的行情”，就是第一个的初始dev砸完跑了，经过两三天时间社区CTO起来了，到处去发first is first并吸引来了很多资金，在其他盘子里的资金看到“第一个”又起来了，都说卧槽，我买的要被打上“庄盘”的标志了，然后纷纷又逃回了第一个。所以下次你在考虑抄底第一个的时候，先进去看看到底这个CTO社群建设有没有成功，还是大家已经不说话了，如果都不说话了你在抄底什么呢？\n\n3. “庄盘”（无贬义）的各种操作通常会在早期就看起来特别的“丝滑、协调”，又有caller、又有明显的拉盘护盘钱包，还会搞各种叙事（比如发钱给billy啊、捐款给基金会啊）。如果还赶上概念特别好，资方想憋个大的，那这种很容易跑出来不错的大金狗。所以如果你想去抓“庄盘”，多去观察下那些caller都在支持谁？去tg社区里观察一下哪些盘子从day 1就看起来特别会“搞事”。大家要理解，一个天然社区的形成一定是一个“随机碰撞”的过程，而这个“随机碰撞”出对的结果通常是需要时间的，但如果一开始所有的动作就很“协调”，那毋庸置疑，它一定就是提前就协调好的。这种你就按照“庄盘”的思路去交易它，比如跟着第一波caller去吃肉、比如去盯盯拉盘、囤货钱包的动向等等（这种前面写过很多篇帖子，不展开了，可以往前翻）。\n\n4. 上述的逻辑对你想埋伏和抄底的一些标的同样使用，永远不要看价格跌多少了觉得可以抄底了，你要去找到背后“为什么会底部反弹”的原因？如果你见到一个币只是觉得名字不错，点进tg里发现还是假频道或者没人说话，那你在抄啥呢？想想一个盘子它能反弹的原因是什么呢，是dev跑了然后社群重建起来了？是发现“庄”还没走，然后还一直在整理筹码？\n\n所以你在交易前，一定要想明白一件事，“这个标的，你到底是在跟着庄喝汤，还是在跟别的散户拼谁能更及时的捕捉市场的情绪去抄底然后高卖”。这些想明白了，你下次再碰到大小写困境的时候，思考的问题就不再是：“这次我该选大写还是小写？” 而是我该在“什么时间”去“怎么交易”大小写了，希望这篇内容有启发到你的地方。"
+  },
+  {
     "id": "1882153377901289792",
     "date": "2025-01-22 19:48",
     "volumeId": "vol-1",
@@ -164,7 +191,7 @@
     "favoriteCount": 194,
     "retweetCount": 27,
     "replyCount": 109,
-    "viewCount": 65310,
+    "viewCount": 65328,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1882153377901289792",
     "text": "给所有想往大做的AI项目方的建议，这轮的版本答案是：\n\n公平发射（最好stealth launch）+ 90%控筹 + 底层框架 or大模型 or 应用层能落地且有价值创造的产品（且最好能切到流动性侧）\n\n按这套公式你做出来了，100m+ so easy😉"
@@ -214,9 +241,10 @@
     "favoriteCount": 881,
     "retweetCount": 235,
     "replyCount": 144,
-    "viewCount": 115294,
+    "viewCount": 116832,
     "local_images": [
-      "images/1844979134264639655_0.png"
+      "images/1844979134264639655_0.png",
+      "images/pbs_GZquAbvaAAE3u4s.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1844979134264639655",
     "text": "今天有小伙伴私信我，问我为什么说“车重难拉，散户多不应该是说共识强，好拉才对吗？”，虽然这是个比较基础的问题，但是我觉得可以展开并延展到你跟庄喝汤的交易策略里最基础的思路和方法应该是什么。我这里拿一个一级典型的庄币做解释，就不贴是哪个了，避免大家乱冲又亏钱，请大家看出来的也先别在下 https://t.co/dMUIHODrJI"
@@ -264,9 +292,10 @@
     "favoriteCount": 294,
     "retweetCount": 70,
     "replyCount": 51,
-    "viewCount": 43256,
+    "viewCount": 44280,
     "local_images": [
-      "images/1848308967145132347_0.png"
+      "images/1848308967145132347_0.png",
+      "images/pbs_GaaC8H-bQAAMW3w.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1848308967145132347",
     "text": "之前提到过你在交易前需要想清楚：“你的这笔交易是想去跟着庄喝汤？还是去跟散户pk速度和对市场情绪的判断“这个概念，这个也是我觉得大部分人最容易陷入误区的地方，今天尝试把这个事儿跟大家聊的更透彻一些吧（sol可能不太一样，以下主要以eth为例）\n\nmeme土狗盘我大致的分类是：\n1. https://t.co/conojEqatV"
@@ -340,9 +369,10 @@
     "favoriteCount": 605,
     "retweetCount": 216,
     "replyCount": 106,
-    "viewCount": 115243,
+    "viewCount": 117900,
     "local_images": [
-      "images/1862765029457895882_0.png"
+      "images/1862765029457895882_0.png",
+      "images/pbs_GdneZ8XWoAA9pKH.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1862765029457895882",
     "text": "很久没写这种长文了，这是一篇“投资人味儿很浓”的文章，因为逻辑要环环相扣，不一定很易读，但认真看完一定会让你对加密市场和Meme赛道有新的认知。今天我从一个“机构投资人的视角“，尝试去回答三个问题：\n\n1. 加密行业是否已经迎来了大规模普及（Mass Adoption）？\n2. https://t.co/0VhYTLpYjr"
@@ -366,7 +396,7 @@
     "favoriteCount": 585,
     "retweetCount": 157,
     "replyCount": 91,
-    "viewCount": 441931,
+    "viewCount": 446760,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1872191038351397311",
     "text": "麦总长篇Meme教学第四篇（项目方篇）：最近有不少项目方找来咨询该怎么发Meme币，大部分是原来做VC项目的，在技术领域有些积累，有的资金实力也很强，但meme上的确没什么经验，如果你对meme什么也不懂就下场瞎干，最后结局一定是自己没赚到钱，还要被散户骂。所以今天的教学帖主要写给项目方，做一个成"
@@ -390,9 +420,10 @@
     "favoriteCount": 330,
     "retweetCount": 70,
     "replyCount": 59,
-    "viewCount": 141557,
+    "viewCount": 141696,
     "local_images": [
-      "images/1884886869206524244_0.jpg"
+      "images/1884886869206524244_0.jpg",
+      "images/pbs_GihwW2WasAAqO0t.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1884886869206524244",
     "text": "币圈的本质就是“卖币的生意”，大家可以理解跟“卖包”或者“卖车”没啥本质的区别，而“VC币” vs “链上币”，本质上是商业模式的不同，我就拿卖车作为例子。 https://t.co/cvBh9SUqpe"
@@ -440,7 +471,7 @@
     "favoriteCount": 240,
     "retweetCount": 28,
     "replyCount": 28,
-    "viewCount": 44059,
+    "viewCount": 44451,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2094826533903106189",
     "text": "今天除了牛来浇了，robinhood链上也能明显感觉比前两天p多了，流水和诈骗盘也多了，rabbit当天怎么上去怎么下来，boner也开始回调，目前只有龙头的AI和Pons还坚挺。\n\n再重温下：\n炒作时传播路径：龙头 → 龙二 → 龙三 → 杂毛补涨 \n见顶时：杂毛先死 → 龙三崩 → 龙二崩 → 龙头调整"
@@ -464,9 +495,10 @@
     "favoriteCount": 191,
     "retweetCount": 19,
     "replyCount": 71,
-    "viewCount": 86824,
+    "viewCount": 86860,
     "local_images": [
-      "images/1858035045065437446_0.jpg"
+      "images/1858035045065437446_0.jpg",
+      "images/pbs_GckRBaraMAIWBJU.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1858035045065437446",
     "text": "我觉得ai16z是个特别好的强庄操盘的例子，前期各种fud洗筹码，等一旦庄收够了筹码，是不可能给你回调机会的，人家好不容易收到的筹码为什么要低位给你？现在玩meme，要么你足够敏锐敢在强庄洗筹的时候偷摸拿点，要么就足够勇敢等庄开拉直接跟着猛干。 https://t.co/dZZ7dOXCVG"
@@ -514,7 +546,7 @@
     "favoriteCount": 139,
     "retweetCount": 13,
     "replyCount": 61,
-    "viewCount": 43605,
+    "viewCount": 43891,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2096179862260314217",
     "text": "在币安上币，有些币是拿来打开天花板去跟竞对掰手腕的，有些币是去满足“链上社区”的，有些币是给项目方和自己人开的。二级接盘meme真的得想清楚自己买到的是啥。"
@@ -708,7 +740,7 @@
     "favoriteCount": 596,
     "retweetCount": 114,
     "replyCount": 70,
-    "viewCount": 158345,
+    "viewCount": 158475,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1893165422469619966",
     "text": "教大家一个特别实用去判断一个盘子是pvp盘还是pve盘的小技巧。（我一般看到别人发ca会做的第一件事）"
@@ -732,7 +764,7 @@
     "favoriteCount": 466,
     "retweetCount": 86,
     "replyCount": 101,
-    "viewCount": 133598,
+    "viewCount": 133945,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1872574975850541411",
     "text": "之前说过炒meme币最考验的是看人的能力，很多人不明白，我解释一下为什么这么说。\n\n一个meme币能否成功，重要的只有两件事， 1. 叙事，2."
@@ -780,7 +812,7 @@
     "favoriteCount": 138,
     "retweetCount": 3,
     "replyCount": 66,
-    "viewCount": 23564,
+    "viewCount": 23809,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2094783028782572028",
     "text": "AI确实改变了链上，也就一年多前，dev稍微写点代码搓点垃圾产品，哥们看到就说“这产品牛逼”，现在哥们自己也能搓产品了，看到再精美的网站和产品也只会说“Codex搓的没用玩意”\n\nPons能成为robinhood上的市值第一名，说明链上群体不再只是追情绪，开始认收入，认市场份额，认估值，认逻辑了，这样也才能良币驱除劣币，这难道不比谁接痰速度快好多了吗。"
@@ -852,7 +884,7 @@
     "favoriteCount": 276,
     "retweetCount": 51,
     "replyCount": 93,
-    "viewCount": 98698,
+    "viewCount": 98808,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1890610053482443162",
     "text": "经常看到大家说：某某币web2曝光量多大，或者某某币社区多强大，不应该只值这个钱。我来讲讲为什么很多时候流量巨大就是起不来。\n\n这跟每个阶段市场的Meta有关（当前市场共识的买盘逻辑），且是个自我实现，自我强化的链条。\n\n比如popcat那会儿，市场的共识是：“IP越强，买盘就该越大”"
@@ -1214,7 +1246,7 @@
     "favoriteCount": 413,
     "retweetCount": 79,
     "replyCount": 66,
-    "viewCount": 67381,
+    "viewCount": 67468,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1902007606849454335",
     "text": "大学刚毕业那会儿，跟一位A股大游资前辈交流学习，他有句话让我到今天交易中都受益匪浅：“分歧”才是上涨动力，“共识”不是。\n\nA股和币圈真的挺像的，都是炒热点和情绪，在A股叫“新题材”，到了币圈叫“新叙事”。\n\n所有“新叙事”都可以被归类成，1. 新瓶装新酒、2. 新瓶装老酒、3. 老瓶装老酒。"
@@ -1434,10 +1466,12 @@
     "favoriteCount": 439,
     "retweetCount": 131,
     "replyCount": 53,
-    "viewCount": 165874,
+    "viewCount": 167542,
     "local_images": [
       "images/1864233096348094856_0.png",
-      "images/1864233096348094856_1.png"
+      "images/1864233096348094856_1.png",
+      "images/pbs_Gd8T9LwaQAAsaw5.png",
+      "images/pbs_Gd8UCE0a0AAmzcz.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1864233096348094856",
     "text": "麦总长篇Meme教学第二篇：今天不讲太干的了，教大家一个损招😂😂😂，有没有发现有时候BubbleMap卷成以下这种样子？有没有好奇过背后的逻辑是什么？为啥会卷成这傻样，哈哈哈哈 https://t.co/59fJnxfRKw"
@@ -1485,7 +1519,7 @@
     "favoriteCount": 172,
     "retweetCount": 41,
     "replyCount": 76,
-    "viewCount": 86613,
+    "viewCount": 86630,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1887904739830153546",
     "text": "怎么打破高开盘vc币的不断恶性循环？\n\n等到彻底没散户去玩vc币了，项目方发vc项目赚不到钱也融不到资了，上所能掏出来的流动性也不够交上币费和服务费了，投资人投vc币也赚不到钱了，做市商再怎么高开也cover不住做市费用了，恶性循环自然也就打破了。"
@@ -1752,7 +1786,7 @@
     "favoriteCount": 154,
     "retweetCount": 3,
     "replyCount": 94,
-    "viewCount": 75032,
+    "viewCount": 75209,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2076576790190109085",
     "text": "说实话，我其实挺能理解为什么cz和一姐现在不想搞meme了，币安钱包那点收入跟cex比就是九牛一毛，为这点钱要一直吆喝造热点，上币也要不到筹码给bnb holder，还一定会被骂。"
@@ -2354,7 +2388,7 @@
     "favoriteCount": 426,
     "retweetCount": 100,
     "replyCount": 97,
-    "viewCount": 210244,
+    "viewCount": 210331,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1872627073585668161",
     "text": "有没有发现一个很有趣的现象，AI从一开始GOAT这样的纯meme，发展到了能聊天的AI Agent的，又发展到ai16z这样的链上基金，然后到Virtual、Spore这样的新型资产发型平台，每一步都在离应用越来越近，而这一切发生在两个月时间内。"
@@ -2549,7 +2583,7 @@
     "favoriteCount": 409,
     "retweetCount": 89,
     "replyCount": 146,
-    "viewCount": 159191,
+    "viewCount": 159373,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1881211248815280275",
     "text": "给在考虑抄底ai标的的小伙伴们我的抄底参考。\n\n1. 找相对新的，还没充分发酵或传播，利好没释放的标的，比如产品还没上线，但有阶段性的东西出来被市场验证过挺不错的。\n2."
@@ -2573,9 +2607,10 @@
     "favoriteCount": 366,
     "retweetCount": 55,
     "replyCount": 51,
-    "viewCount": 82366,
+    "viewCount": 82410,
     "local_images": [
-      "images/1876577225337926107_0.png"
+      "images/1876577225337926107_0.png",
+      "images/pbs_GgrwVaXaQAAgXGu.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1876577225337926107",
     "text": "教个小技巧，有时候你会逮到刚收筹结束的盘子开始塞假地址，比如前一天看holder数还100，第二天突然变成5000了，这种时候你就知道庄大概率是想往相对长期做的（或者至少在搓盘子前期，还在做“修饰工作”），那你如果研究完叙事和现在价格觉得不错，就买入吧，你大概率是在相对早期进的。 https://t.co/sYaB9B5GZv"
@@ -2623,7 +2658,7 @@
     "favoriteCount": 384,
     "retweetCount": 41,
     "replyCount": 93,
-    "viewCount": 116720,
+    "viewCount": 116806,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1982461377035092137",
     "text": "最近直觉特别特别像去年9-11月份那会儿，先是几个龙头Meme出来，Moodeng、Neiro、Ban在9月份点火链上，先后上BN，那会儿散户错过的情绪饥渴到不行。"
@@ -2741,9 +2776,9 @@
     "dryScore": 81,
     "shortNote": "市场对Meme套路的群体祛魅",
     "favoriteCount": 352,
-    "retweetCount": 23,
+    "retweetCount": 24,
     "replyCount": 117,
-    "viewCount": 137875,
+    "viewCount": 137930,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1904424522620739925",
     "text": "这轮bsc上的meme浇给这么快，本质是因为大家对meme已经出现“群体性祛魅”了，市场对以下已经达成共识：\n1. 建设 = 涨上去浇给傻逼\n2. 钻石手 = 傻逼\n3. 社区 = 已经买进，想忽悠新人进来浇给\n4. 喊单浇完就下一个"
@@ -2891,6 +2926,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1874418268951441805",
     "text": "所以第三点延申到交易策略，在币安二级炒meme的话的确该多关注点币安明显重点扶持的项目，大概率不会割的很难看，一级链上就无所谓了。"
+  },
+  {
+    "id": "2102608306389098938",
+    "date": "2026-09-23 03:57",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "Paid模式是最好的Web2引流",
+    "favoriteCount": 75,
+    "retweetCount": 5,
+    "replyCount": 63,
+    "viewCount": 107019,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2102608306389098938",
+    "text": "我觉得paid模式是个自带病毒传播属性的launch模式，任何人可以给任何人发个币，然后对方X账户里会直接收到钱。\n\n想象一下，你银行账户里收到了不知道哪里来的钱，一定会去想这笔钱哪来的，然后就会去讨论提及，提及就会带来更多的注意力>交易量>更多的钱，你都不需要去说这币是你发的，就能收到更多的钱，也会让更多人知道这个paid的launch模式。这比bags那种骚扰式求认领的方式对用户友好太多了，用户一旦认领就相当于承认“自己发币”了，而承认发币会带着巨大的心理负担。\n\nAnsem和Nikita就是这么被动的被“用户获取”并参与讨论的。我觉得这就是onboarding web2用户到“发射台”最好的方式。\n\n视频很有趣的描述了这个“被动参与”的过程。"
   },
   {
     "id": "1874569861567054099",
@@ -3079,10 +3138,34 @@
     "favoriteCount": 224,
     "retweetCount": 21,
     "replyCount": 54,
-    "viewCount": 86018,
+    "viewCount": 86072,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1875765864022339601",
     "text": "最近聊了十几个AI团队，发现一件特别有意思的事情：这群技术极客大部分其实不怎么懂如何发meme这件事，尤其是“纯老外的技术团队”，结果就是，从“控筹”的角度做的是真的非常非常差。"
+  },
+  {
+    "id": "2103680065699811492",
+    "date": "2026-09-26 02:56",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "发币新模式带来的心理变化",
+    "favoriteCount": 80,
+    "retweetCount": 3,
+    "replyCount": 33,
+    "viewCount": 34886,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2103680065699811492",
+    "text": "这条帖子链挺有意思的，很精准的描述了人在收到钱后的完整心理变化。\n\n先是：“这是不是假的？诈骗？”\n而知道了不是诈骗后\n“我其实也有个梦想….”\n再是\n“给我使劲交易！！！”\n\n当发币不再需要“认领”，不再需要自己创建，人心里就不再有“负罪感”，记者问trump他都说trump币不是自己发的。\n\n估计下面一周会看到各种web2的人来X许愿了\n\n毕竟，谁还没个需要钱来实现的梦想呢？"
   },
   {
     "id": "1837368032005607471",
@@ -3713,7 +3796,7 @@
     "favoriteCount": 296,
     "retweetCount": 36,
     "replyCount": 29,
-    "viewCount": 46332,
+    "viewCount": 46389,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1973216059001028651",
     "text": "说一个做新币的小tip，新币开盘先等半个小时到一个小时再入场博弈，没这么着急，用这一个小时去仔细观察。\n\n观察什么呢？\n\n比如项目方有没有在把alpha空投的筹码收回来？还是池子都快砸穿了？\n\n还在alpha暂时没上现货的时候项目方在干嘛？有加区间池子收筹吗？"
@@ -3888,9 +3971,10 @@
     "favoriteCount": 221,
     "retweetCount": 38,
     "replyCount": 67,
-    "viewCount": 311250,
+    "viewCount": 315044,
     "local_images": [
-      "images/1837823145556037660_0.png"
+      "images/1837823145556037660_0.png",
+      "images/pbs_GYFApUbb0AEOGm0.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1837823145556037660",
     "text": "拿$Doggo作为我第一个“标的+逻辑“的帖子，这种实战帖我以后也会时不时开一个，可能对也可能错，但一定会避开PVP的小币种和当天的盘子，也只会发一次，不会持续shill，因为重点不是喊单，而是讲针对这个币我的思考逻辑和过程，希望可以帮到你。（NFA，如果你仍然介意我的利益相关，请你忽略这个帖子） https://t.co/qIc7qt5E2U"
@@ -3972,6 +4056,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2098334121944891643",
     "text": "也topblast了一些stonk\n1. Pumpfun收入每天1m出头，50%的回购，28亿的市值\n2. Stonk目前收入每天1m出头，60%的回购，2.9亿的市值（实际扣掉已经烧完的2亿出头）\n3."
+  },
+  {
+    "id": "1861421778247262587",
+    "date": "2024-11-26 14:48",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 86,
+    "dryScore": 86,
+    "shortNote": "为什么我看好Evan的公益叙事",
+    "favoriteCount": 212,
+    "retweetCount": 47,
+    "replyCount": 56,
+    "viewCount": 98935,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/1861421778247262587",
+    "text": "跟还看不懂$Evan的小伙伴们聊聊。最近有不少朋友都来问我：你这个从不参与建设的人，为什么突然会对Evan这个紫色妖怪这么上头。我的回答是：因为这是我最近一年在meme里见到的最让我兴奋的叙事，这个币我坚定的看到$10亿美金以上。\n\n其实我一直特别认可Vitalik提出的Meme币需要有公益意义这个观点（public good），看看最近https://t.co/z7bz8PkvkK上各种妖魔鬼怪我相信大家也都打心底的厌恶。从结果上来看市场也是买账有公益意义的meme的，不管是为科学家、艺术家、动物园还是慈善机构打币，其实大家心底还是认同这些空气创造的财富如果可以落地在公益上会是好的，所以你可以看到这些币几乎都沉淀下了社区，而纯粹博眼球的热点则都是一波流。\n\n但Vitalik卖币做慈善这种套路玩多了就无效了，而对于艺术家、AI创业者、科学家也是一样。所以我一直在想，除了从web3卖币抽价值去扶持web2以外，还有什么其他赋予Meme币“公益意义”的方式吗？是否有在crypto原生的创造公益意义的方式？\n\n这就是为什么我会格外看好Evan的原因，因为Evan的公益意义是crypto原生的，他的目标是清理链上的所有bad actor脏玩家（包括镰刀kol、dev、机构等)，Evan的社区就是crypto的罗宾汉们。我相信大家都被镰刀KOL割过，也都被诈骗Dev Rug过，对于crypto圈子的小伙伴们来说，这种反镰刀的公益意义和情绪共鸣要远比帮助了某个科学家、艺术家完成了他的理想要大的多。\n\n想象一下，每一周，每个持有Evan的社区成员都可以投票去钉某个KOL或者Dev和点名那个割他的币，只要足够多的人去钉某个KOL，那这个KOL以及他的所有黑历史都会被钉在Evan的耻辱墙上。下次你看到一个KOL Call了某个币，你的第一反应不再是去搜这个币的CA，而是先去Evan的耻辱墙上查这个KOL是否call过很多归零币？被社区钉了多少次？（这个机制当然会需要去筛掉spam和恶意投票）。或者某个KOL call了一个明显的割人盘，所有Evan的社区就会去拿着Evan的配图去狂冲那个KOL的评论区，这种病毒式的传播会把每个被割的社区都吸纳到Evan社区里变成狂热的信徒，而这种社区冲推“复仇”的参与度和“乐趣”是你在别的meme枯燥的复制粘贴广告文冲推cx中不可能找到的。\n\n币圈的KOL是有公共责任的，因为KOL们某种程度上决定了炒meme的散户们看到什么币、会炒什么币。虽然最终决策权在大家自己手里，但如果某人关注的100个KOL里99个都是大割，那这个散户是一定不可能在meme上赚到钱的。Evan会大幅增加KOL和Dev的作恶成本，人人都可能Call错，这没什么，但如果某个KOL在call币之前从来不做调研、或者某个KOL天天在山顶猛喊pvp盘让别人接盘，或者经常跟Rug Dev配合收割他的粉丝，那毋庸置疑，他一定会被Evan的社区钉在耻辱墙上，而他的信用破产会让他以后的Call一文不值，再也收割不了粉丝，删推也没用。Evan的社区每壮大一点，这个圈子就会干净一点。\n\n这件事的公益意义不让你兴奋吗？"
   },
   {
     "id": "1851102616752963715",
@@ -4088,7 +4196,7 @@
     "favoriteCount": 157,
     "retweetCount": 6,
     "replyCount": 44,
-    "viewCount": 91949,
+    "viewCount": 92510,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2094486982890312066",
     "text": "大部分是对链上情绪的直觉，再加上两个信号，Robinhood的Launchpad Pons收入超过Pump，dex交易量创了次新高，然后币安上了牛来，昨天和今天两波没冲上去，开始浇给阶段了。"
@@ -4138,9 +4246,10 @@
     "favoriteCount": 100,
     "retweetCount": 6,
     "replyCount": 68,
-    "viewCount": 29093,
+    "viewCount": 29794,
     "local_images": [
-      "images/2097642086292148461_0.png"
+      "images/2097642086292148461_0.png",
+      "images/pbs_HRxRGtRawAAnhWu.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2097642086292148461",
     "text": "4stock带来的飞轮已经很明显了，给4stock上了一个alpha，BNB的财库公司上涨10%，等美股资金的注意力过来，意识到币安在推动dat的上涨，bnc对bnb有很大的折扣，开始bid bnc，bnc继续拉盘带动4stock。 https://t.co/mymm3gPrwY"
@@ -4215,9 +4324,10 @@
     "favoriteCount": 88,
     "retweetCount": 6,
     "replyCount": 30,
-    "viewCount": 85894,
+    "viewCount": 89241,
     "local_images": [
-      "images/2097731826072838606_0.jpg"
+      "images/2097731826072838606_0.jpg",
+      "images/pbs_HRyjDKobgAAKVz_.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2097731826072838606",
     "text": "有好几个朋友来问bnc为什么砸的这么厉害了，我觉得其实就是美股流动性太差了，稍微有个人出点货就砸下去了。这个BNB的DAT在4stock出来之前每天只有20-30wu的成交量，你可以理解就没美股资金在冲，4stock出来的那天带动美股成交量一下到了7000万，然后这两天又回落到小百万了。主要战场都是在链上和合约里，币圈哥们们pvp。\n\n所以如果你是很在乎这个短期涨跌的，我劝你别交易这个标的，如果你是想“折价”买bnb现货的，又相信cz和hy能把这个bnb dat搞起来，那你就当现货买了拿着。\n\n可能看了这个交易量数据你也就理解为什么我觉得4stock对币安做成BNC多么重要了吧。"
@@ -4725,12 +4835,65 @@
     "favoriteCount": 175,
     "retweetCount": 30,
     "replyCount": 38,
-    "viewCount": 57033,
+    "viewCount": 57150,
     "local_images": [
-      "images/2054493983947268596_0.jpg"
+      "images/2054493983947268596_0.jpg",
+      "images/pbs_HIMHYt-bEAAGYin.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2054493983947268596",
     "text": "太空狗又新高了，7倍了，也不见小黑子们骂我了\n\n我无法理解一件事，女儿是人家女儿，ip是人家的，叙事也是人家跟musk互动之后才跑出来的。合着就因为eth的庄拉的更快，人家妈妈指认的bag币就成分流的了？不觉得从一个正常人的角度，你那才是分流原主的吗 https://t.co/vgTInO7mjT"
+  },
+  {
+    "id": "2100830126762307833",
+    "date": "2026-09-18 06:11",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "Meme概念被分流后车重难拉",
+    "favoriteCount": 140,
+    "retweetCount": 3,
+    "replyCount": 62,
+    "viewCount": 71130,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2100830126762307833",
+    "text": "在经历过4stock，又经历了build，又经历了7stock，又经历了conviction，又经历了bwheel之后，我已经心力交瘁，gstock再好我也不上了。\n\n之前的逻辑没错，bnc stock meme这个概念太好了，所有dev都想进来掏一笔，都想进来分流一下，也都散户车很重，所以最后哪个都起不来，我还是拿着4stock没有割，因为这是已知币安上了alpha支持的，如果最后归零了就归零了，bnc赚了就行。"
+  },
+  {
+    "id": "1865008792418816462",
+    "date": "2024-12-06 12:22",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "AI与Meme结合的实盘案例",
+    "favoriteCount": 108,
+    "retweetCount": 24,
+    "replyCount": 48,
+    "viewCount": 217947,
+    "local_images": [
+      "images/pbs_GeHWhKIaYAAB3C1.jpg",
+      "images/pbs_GeHWiwhakAEhPW0.jpg",
+      "images/pbs_GeHWjF8akAEDMwk.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/1865008792418816462",
+    "text": "Evan社群里可以直接输入指令去一键生成Evan的AI Meme图了，这才是懂如何将AI与Meme传播结合的好团队，而不是拿着别人的模型换个皮无限发rug币的伪ai agent。\n\n大家进来玩玩试一下：\nhttps://t.co/wNGG5huuRZ https://t.co/MHNisszeId"
   },
   {
     "id": "1955550606132908502",
@@ -5169,6 +5332,30 @@
     "text": "wlfi这个launchpad估计会是bonk和block一起搞，等wlfi价格稳住然后block上launchpad之前会补仓。听说他们准备的前几个项目都是融了不少钱的，到时候子币估计会高控拉盘带着市场fomo平台币。"
   },
   {
+    "id": "2103652553254957196",
+    "date": "2026-09-26 01:07",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "Crypto圈吊打Web2发币案例",
+    "favoriteCount": 65,
+    "retweetCount": 3,
+    "replyCount": 19,
+    "viewCount": 30148,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2103652553254957196",
+    "text": "一条调侃e/acc没资助的推>\n某个dev看到这条推给他发了个币 > \np小将买起来了 > \npvp的手续费直接打给他的x账户 > \n他决定认领并把手续费拿来做个e/acc non profit组织\n\n这一切就发生在三四个小时里\n\ncrypto的人吊web2的人发币是永恒玩法，web2的人获得了钱，crypto的人获得了叙事和赚钱机会，而因为paid和xpay把支付和社交直接打通了，这个过程的摩擦成本几乎完全省掉了。"
+  },
+  {
     "id": "1928510415480254626",
     "date": "2025-05-30 17:54",
     "volumeId": "vol-1",
@@ -5239,6 +5426,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2018215140811038764",
     "text": "@Kristian_cy 没任何必要拉盘了，筹码都烧完了，已经结束了"
+  },
+  {
+    "id": "2101960952828870952",
+    "date": "2026-09-21 09:05",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 37,
+    "retweetCount": 1,
+    "replyCount": 43,
+    "viewCount": 30826,
+    "local_images": [
+      "images/pbs_HSuqVLubEAA_UxM.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2101960952828870952",
+    "text": "买了几万u这个paid，产品可以理解类似bags，发币赚的手续费可以直接打给指定的推特账户，最近7天手续费快2m了，手续费里80%给指定的推特账号，20%回购销毁paid。\n\n买这个的逻辑是我觉得web3的人吊web2的人发币是长期会存在的玩法。之前没xpay还得去评论区轰炸对方去开钱包到bags领，现在直接x pay账户就能收到钱了，这对web2的人减少的摩擦成本不是一点半点，所以我觉得bags大概率会被这种模式替代。\n\n这个价格也还算合适吧，风险就是平台最后没做起来，赌性不小。"
   },
   {
     "id": "1876592060461191359",
@@ -5667,9 +5880,9 @@
     "dryScore": 91,
     "shortNote": "警惕cx语录当接盘侠",
     "favoriteCount": 205,
-    "retweetCount": 8,
+    "retweetCount": 9,
     "replyCount": 67,
-    "viewCount": 45982,
+    "viewCount": 46126,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2009277880157503878",
     "text": "想fomo的，建议复习一下giggle当时的cx语录：\n\n“这是cz后半生的事业”\n“他这辈子会一直不断提及，每次提及都会拉盘”\n“他不可能让giggle太难看，丢不起这人”\n“giggle有捐款有燃烧，是价值币”\n\n现在该想的是：\n“下个更大的预期是什么？”\n“你现在买入要浇给的人是谁？”\n\n想不明白还接盘你就是韭菜🤡"
@@ -5911,10 +6124,12 @@
     "favoriteCount": 184,
     "retweetCount": 41,
     "replyCount": 116,
-    "viewCount": 58251,
+    "viewCount": 58282,
     "local_images": [
       "images/1865670868086772157_0.png",
-      "images/1865670868086772157_1.png"
+      "images/1865670868086772157_1.png",
+      "images/pbs_GeQuGPQaMAAfwqV.png",
+      "images/pbs_GeQucLtaQAEk43Q.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1865670868086772157",
     "text": "经常看到有人CX meme的话术是：“马斯克相关概念，xxx币原来价值50m，现在只要500k，上车好机会，回到50m就是100倍”，每次看到这种就很无语。\n\n新人玩meme最大的一个误区是：只买便宜的，不买贵的。如果之前很贵后面跌下来了现在很便宜，那更愿意买了，觉得这样才有“性价比”，万一庄再拉回前高呢？ https://t.co/TS9M5a72Qk"
@@ -6364,6 +6579,30 @@
     "text": "@0xmiladymm 不一定是上币效应差了，也许是因为狗庄们知道moonshot有上币效应，提前拉了，上完之后冲的人多，正好可以做一个高点然后收割一批流动性充盈treasury。"
   },
   {
+    "id": "2101580641578164671",
+    "date": "2026-09-20 07:54",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "别迷信币安支持，BSC土狗避坑",
+    "favoriteCount": 229,
+    "retweetCount": 9,
+    "replyCount": 184,
+    "viewCount": 130862,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2101580641578164671",
+    "text": "你很难想象一个第一个出来、且bnc ceo互动过、且已经上了alpha定了盘的4stock，会被一个名字雷同几天后出来的gstock给翘翘板，原因是什么我到现在也没想清楚。\n\nfourmeme太烂不再支持了？那为什么给上alpha？\n标的不行？那为什么bnc ceo互动上币，出来的当天cz接着转发bnc内容？\n上了alpha跌的太多了？哪个那几天60m市值上了alpha不跌？\n\n回想起来了，之前palu那波加起来亏了快50wu，也是犯了一样的错，过于相信某个币是币安支持的就会怎么样，这次真记住了，以后bsc meme一律高位不会接盘了，赔率实在太差了。"
+  },
+  {
     "id": "1873308388337308047",
     "date": "2024-12-29 10:01",
     "volumeId": "vol-1",
@@ -6797,9 +7036,10 @@
     "favoriteCount": 91,
     "retweetCount": 4,
     "replyCount": 88,
-    "viewCount": 21636,
+    "viewCount": 21967,
     "local_images": [
-      "images/2097276141434454305_0.png"
+      "images/2097276141434454305_0.png",
+      "images/pbs_HRsFaAubkAA_-QD.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2097276141434454305",
     "text": "fourmeme是真傻逼，搞个阴毛盘自己分流自己的结果只会是两个都做不起来，不过以我对bsc的经验，一个币一定会出各种fud洗盘，包括之前cz烧错marscoin。\n\n刚cz也刚转发了bnc的内容"
@@ -7311,6 +7551,30 @@
     "text": "@DumbMoneyIQ50 害 这种都不好说，memecore已经教育一波了，看庄心情了"
   },
   {
+    "id": "2101954817581334839",
+    "date": "2026-09-21 08:40",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "Meme 第一课：先辨 PVP 盘还是庄盘",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 134,
+    "retweetCount": 1,
+    "replyCount": 62,
+    "viewCount": 57288,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2101954817581334839",
+    "text": "虽然还拿着4stock的仓位没卖（这价格当归零也没啥可卖的了），但我也不想屁股决定脑袋，我打心底希望fourmeme失败。这平台实在太垃圾了，二级form割了多少人，没回购一分钱都不想反哺回去，4stock有先发优势，又有币安支持，结果bnc meme这么好的叙事跑出来接着就塞个阴谋盘进去，而且也不是一次两次了，只要社区跑出来一个好概念一定会塞个阴谋进去割，这个平台垮了对大家都好。"
+  },
+  {
     "id": "1849871175205388710",
     "date": "2024-10-25 17:50",
     "volumeId": "vol-1",
@@ -7499,7 +7763,7 @@
     "favoriteCount": 98,
     "retweetCount": 16,
     "replyCount": 46,
-    "viewCount": 53908,
+    "viewCount": 55125,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2097598882813505845",
     "text": "4stock x bnc仍然是我认为这轮币安独有的最完美的stock"
@@ -7523,7 +7787,7 @@
     "favoriteCount": 362,
     "retweetCount": 60,
     "replyCount": 88,
-    "viewCount": 120820,
+    "viewCount": 120888,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1856757749398532191",
     "text": "继续攥住sol上的核心meme资产，ban act ai16z pnut都在新高，没抓到也别着急，pnut我也没抓到，一定还会有新机会。这轮meme行情可能会出现阶段性回调，但远还没有结束。两个客观、一个主观原因：\n\n1."
@@ -7547,7 +7811,7 @@
     "favoriteCount": 312,
     "retweetCount": 24,
     "replyCount": 91,
-    "viewCount": 120799,
+    "viewCount": 120840,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1882893104518476248",
     "text": "最近越发强烈的感受到，整个链上市场来到了一个十字路口，身边的人抱有巨大的分歧。Trump之后，市场情绪特别浮躁，一部分资金离开了AI，去寻找下一个一夜暴富的机会，结果在各种rug和一日盘中横冲直撞，拼的满脸是血，又不甘心放弃。"
@@ -7571,7 +7835,7 @@
     "favoriteCount": 181,
     "retweetCount": 11,
     "replyCount": 68,
-    "viewCount": 48500,
+    "viewCount": 49749,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2098118974777225475",
     "text": "牛来是真牛逼，我的判断是错的\n\n原生meme的生命力是真的强大\n\n希望牛来可以给bsc打开空间"
@@ -7667,9 +7931,10 @@
     "favoriteCount": 200,
     "retweetCount": 28,
     "replyCount": 43,
-    "viewCount": 127474,
+    "viewCount": 127549,
     "local_images": [
-      "images/1874497916506919238_0.png"
+      "images/1874497916506919238_0.png",
+      "images/pbs_GgON3spagAISveE.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1874497916506919238",
     "text": "刚看到阿奶哥吐槽Luce和Lester的帖子有感，想看看到底这轮AI meme是怎么吸血其他meme的，快速算了一笔账给大家。\n\n今天（2025年1月1日）的总Meme市值$967亿，如果咱们去掉doge、shib、pepe这三个标的，仅看其他所有meme是$289亿。\n\n其中Ai Meme占了$94亿，非AI的Meme占了$195亿，目前非AI的meme是AI https://t.co/uOBxd2xOGv"
@@ -7885,7 +8150,7 @@
     "favoriteCount": 147,
     "retweetCount": 24,
     "replyCount": 65,
-    "viewCount": 170594,
+    "viewCount": 170794,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2010987644994691132",
     "text": "真心觉得Siyuan这个操作是不想被meme蹭的项目方的模版操作\n\n捐献应是双方共识的，并不是你打给谁钱，谁就有义务把这个钱为所谓的社区“妥善管理”"
@@ -8421,6 +8686,59 @@
     "text": "如何参与一级半市场：超干货指南，最近不少朋友问我怎么去参与一级半市场（打土狗），我发现全网并没有一个很全面的帖子来教新人如何找土狗、用什么工具、怎么打以及如何避坑。作为一个踩过几乎所有坑，从零开始摸索出方法，并在上半年单在链上用1wu赚到20wu的玩家，我觉得我对这个话题还是比较有发言"
   },
   {
+    "id": "1843970085322682634",
+    "date": "2024-10-09 11:01",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "一级半市场从 0 到 1 入门与 1WU→20WU 复盘",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 94,
+    "dryScore": 94,
+    "shortNote": "手把手教你多想一层挖金狗",
+    "favoriteCount": 216,
+    "retweetCount": 32,
+    "replyCount": 66,
+    "viewCount": 64295,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/1843970085322682634",
+    "text": "刚发完这个帖子有朋友私信问我枯坐盯链到底该干嘛？感觉很没用，也不知道自己该看什么东西。这里多补充一句，推荐大家去养成一个习惯，看每天的市场和推上的信息都习惯性的去多想一层，不要光看到信息看完了就看完了，然后意识到：唉，又错过了一个机会。你会发现只要你养成了这个习惯，很多机会你都会挖掘出来，包括早期的ordi跑出来了，你去找eths和sols，包括pepe跑出来了，你去找其他的boysclub的标的，包括moodeng跑出来了，你去找下一个媒体都在各种发的符号都是什么，你看spx跑出来了，你去看看还有什么股票ticker又是cult的项目。少关注没有逻辑无脑喊单和cx你的博主，这种流量越大的上去越pvp，自己枯坐时候去看信息然后多想一层，你就比别人快一步，炒币就完全够了。如果自己硬想想不出来，我给大家布置个功课，愿意做的自己学着做一下，然后发到评论区里来大家互相学习一下，功课是：把当天eth和sol跑出来的金狗在一个表上列出来，然后去想想这里面有什么衍生机会，想不出来就写想不出来，想出来但是没那么确定的就在后面打个问号，你这个事做一周就能把多想一层的习惯养成了。\n\n我可真是手把手的教........"
+  },
+  {
+    "id": "1844251712590315796",
+    "date": "2024-10-10 05:40",
+    "volumeId": "vol-1",
+    "volumeName": "Meme 教学连载与盘子定性",
+    "domainId": "01_meme_teaching_series",
+    "domainName": "Meme 教学连载与盘子定性",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "一级半市场从 0 到 1 入门与 1WU→20WU 复盘",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 93,
+    "dryScore": 93,
+    "shortNote": "用AI工具挖掘热点衍生机会",
+    "favoriteCount": 341,
+    "retweetCount": 85,
+    "replyCount": 72,
+    "viewCount": 103993,
+    "local_images": [
+      "images/pbs_GZgOJyXaYAAcvxl.png",
+      "images/pbs_GZgPCMWaAAE9tPC.png",
+      "images/pbs_GZgRI5LaEAANGJP.png",
+      "images/pbs_GZgTpliaAAAWbuI.png"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/1844251712590315796",
+    "text": "沿着昨天说的怎么去挖掘衍生机会，今天我用实例来跟大家捋一遍，并分享一个我做信息检索和挖掘机会的大杀器，又是手把手教.....举个例子，比如今天有小伙伴评论看到了$Dan代币没上，说看到了没感觉，但是已经拉飞了，我来直接告诉你，如果我看到dan拉飞了会怎么做。\n\n我简单搜索推特了解到$Dan是一个名人币，dan是最近美国受台风Milton影响，坚持守在他自己船上不走，后来被挖出来经历过很多苦难的一个当地居民，他的坚韧和乐观某种程度上让很多人产生了共鸣（这是背景）。所以你如果错过了$Dan，你又知道大家的注意力都聚焦在这场台风上，某种程度上是“新闻交易”，你该做的是赶紧去挖掘围绕dan或者这场台风的衍生机会，而不是感叹“操，又错过了”。怎么找呢？分享一下https://t.co/GGMlRj8CRz，它是一个免费且有实时新闻的AI Agent，并会在反馈你的信息里标明它的信息来源，它也是基于gpt大模型的（我身边做AI的朋友们日常用gpt做信息搜集的几乎没有了，只在某些强逻辑场景用gpt 4o1，比如帮你看合约代码，大家做日常信息搜集基本都用perplexity）。我来简单演示一下，希望大家可以自己也去动手试试看：\n\n1. 我先问它：tell me about lieutenant dan tampa(告诉我关于在Tampa（地名）的Dan中尉\nAI的回答：几乎包含了所有我需要去快速了解的信息，包括背景、人物、和他的现状，以及为什么他不叫自己的真名，而叫Dan中尉（因为阿甘正传的典故）\n\n2. 我第二步要问：how did he go viral?（他是怎么出名的？），因为我要了解最初的爆火信息源来源于哪里和这个符号背后的意义是什么，而不仅是搜搜他是谁。\nAI的回答：直接告诉了我，他的第一个爆点的来源于“Terrence Concannon”，一个tiktok博主，拍了很多条他在风中的视频（有挖掘机会），然后告诉了我为什么大家叫他dan中尉，还说了最先引发讨论的社区主要在tiktok上（找到信息源头了），然后大家还为他设置了一个捐款项目（也许又是一个机会？）\n\n我再问：Give me a list of all the viral topics regarding hurricane milton, especially those viral on social media (给我一个围绕Milton台风当下最火的话题，尤其是那些在社交媒体上发酵的）\nAi的回答：第一条就是Dan，足以看出流量有多大（你也可以直接要求AI用曝光量排序）、其他的都是描述台风的，感觉意义不大，但最后有总结说这场台风让关于保护环境、政府在天灾下响应速度的讨论急剧上升（也许后面musk和elon又会拿这个攻击biden政府？关注他们到时候会发出的相关讨论和meme符号？比如之前攻击biden政府的移民政策就是说他们吃猫，那会儿猫相关的主题都爆拉，早期抓一个都是十几倍。如果你没这个意识去理解热点可能会带动的政治讨论，那你下次看到musk或者trump发推只会觉得，哦，看到了，也拉飞了，但是刚看到没感觉）\n\n我最后再问：is there any person similar to dan that went viral in hurricane milton?（milton台风里还有其他像dan中尉一样爆火的人物吗？）\nAi的回答：没有其他具体的人，但是Terrence Concannon的tiktok账号也因此爆火，他就是那个第一个把Dan中尉发出来的人的账号（赶紧去关注一下，他是否也发过猫狗视频之类的，是不是又能挖掘埋伏的机会？）\n\n因为每条推只能发四张图，我就不继续演示了，但按这个思路下去你可以挖掘非常多的机会，然后找你觉得靠谱的埋伏住。最后想说，我知道就算我发出来这么干这么详细的思路，最后点开看的有10%，实际动手做的1%，然后真正实践到每天炒币上的，可能有1-2个人就不错了，大部分人又只是当个故事看完了，但如果你懒的去学习用更先进的工具，懒得去用翻译软件或者学英文，懒得去多想一层找机会，那你炒币到底在炒的是什么呢？你跟市场里比你更有经验更敏锐的人比你的胜率在哪里呢？"
+  },
+  {
     "id": "1840400680269578351",
     "date": "2024-09-29 14:38",
     "volumeId": "vol-1",
@@ -8439,9 +8757,10 @@
     "favoriteCount": 476,
     "retweetCount": 125,
     "replyCount": 70,
-    "viewCount": 129109,
+    "viewCount": 129380,
     "local_images": [
-      "images/1840400680269578351_0.jpg"
+      "images/1840400680269578351_0.jpg",
+      "images/pbs_GYpqqWjb0AAIm8K.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1840400680269578351",
     "text": "有小白问我为什么自己金狗总是错过，涨起来了又不敢追，感觉总是慢人一步，怎么才能第一时间抓住金狗？来，听我今天给你保姆级的讲讲非科学家的普通玩家枯坐的正确姿势是什么。 https://t.co/CZeeCmCkEf"
@@ -8911,7 +9230,7 @@
     "favoriteCount": 252,
     "retweetCount": 121,
     "replyCount": 208,
-    "viewCount": 55476,
+    "viewCount": 55692,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1846377646370042168",
     "text": "群里的Dev兄弟Lucas人真的特别好，一直在帮我们群免费提供工具，也都非常好用，看兄弟这么慷慨我就又薅了他些羊毛回馈下粉丝😂....之前有群友问我怎么才能第一时间冲到马斯克、特朗普、V神他们的置顶或者换照片和改签名的热点，比如Pac、Bull这类盘子，这种你只要盯的紧，稍微会判断点叙事大小，几乎都"
@@ -8959,7 +9278,7 @@
     "favoriteCount": 271,
     "retweetCount": 34,
     "replyCount": 27,
-    "viewCount": 190310,
+    "viewCount": 190341,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1874527323707547862",
     "text": "Sol黑客松一人团队，每天直播写代码手搓ai版gmgn，边写代码边拉盘的男人。产品和代码搞得咋样全部直播能看到，对自己coding技术没点自信都不敢干这事儿，有点巴基斯坦版A神的感觉了。产品mvp应该这周末就出来了，叙事慢慢步入下一阶段。对于我这种爱风险投资的人，我太享受这种链上疯狂寻找牛逼的人和"
@@ -9129,7 +9448,7 @@
     "favoriteCount": 467,
     "retweetCount": 138,
     "replyCount": 43,
-    "viewCount": 114324,
+    "viewCount": 114642,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1886140052897669373",
     "text": "完整的看完了这本“链上圣经”，真的为这轮新入场的小伙伴们感到庆幸，有这么多优秀的交易者/投资人愿意分享这些自己一步一跟头的经验和教训，这在上轮周期里是看不到的。感谢GMGN，能把大家聚在一起为行业做点事情。\n\n基于这个新人链上指南，我还想给新人说几点我最真挚的建议：\n\n1."
@@ -9371,7 +9690,7 @@
     "favoriteCount": 910,
     "retweetCount": 274,
     "replyCount": 109,
-    "viewCount": 237495,
+    "viewCount": 239487,
     "local_images": [
       "images/1883405142449598946_0.png",
       "images/1883405142449598946_1.png",
@@ -9424,9 +9743,10 @@
     "favoriteCount": 465,
     "retweetCount": 107,
     "replyCount": 79,
-    "viewCount": 111688,
+    "viewCount": 111841,
     "local_images": [
-      "images/1863445808710070478_0.jpg"
+      "images/1863445808710070478_0.jpg",
+      "images/pbs_GdxKFZDbgAAci-n.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1863445808710070478",
     "text": "meme界有句名言“一个神盘必然经历多次70%的洗盘”，就连Murad也一直在强调这件事，但大部分人只会告诉你现象，我来告诉你本质。\n\n本质是在做市商和市场合力的推动下：\n1. https://t.co/gbNDoCDhIb"
@@ -9594,7 +9914,7 @@
     "favoriteCount": 344,
     "retweetCount": 38,
     "replyCount": 37,
-    "viewCount": 59064,
+    "viewCount": 59212,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1973173653035716776",
     "text": "你只要还能看到时间线上还有人喊抄底某山寨，那大概率就不是底，因为当真的到了底，项目方要操盘二段收回筹码时，是不会打广子，也不会传播到你这里的。\n\n同理，后面一段行情，你想抄底，不该抄底前几天的大热门的币，这些币一旦开始派发会派发彻底。"
@@ -10148,7 +10468,7 @@
     "favoriteCount": 339,
     "retweetCount": 54,
     "replyCount": 61,
-    "viewCount": 108042,
+    "viewCount": 108159,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1905843843406405882",
     "text": "可以从“交易者”的视角换成“收割者”的视角，复盘一下前两天mubarak、banana、tut和broccoli上线bn，如果你是“庄”的交易员，要盈利最大化，你在那一刻会如何操作呢？\n\n消息出来，如果我是庄，我会有几个基础判断：\n1. 通知上bn现货的那一刻就是流动性最充足的时候，要出货一定这个时候出，后续没机会了。"
@@ -10170,12 +10490,14 @@
     "dryScore": 93,
     "shortNote": "ETH Moodeng的三大明确买点",
     "favoriteCount": 618,
-    "retweetCount": 156,
+    "retweetCount": 157,
     "replyCount": 141,
-    "viewCount": 143345,
+    "viewCount": 144009,
     "local_images": [
       "images/1843467957541974523_0.jpg",
-      "images/1843467957541974523_1.png"
+      "images/1843467957541974523_1.png",
+      "images/pbs_GZVJCm1asAA6VbY.jpg",
+      "images/pbs_GZVMIUYaMAAHZKs.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1843467957541974523",
     "text": "昨天把晒的如何给群友按头冲moodeng的帖子删了，不想刻意给大家制造焦虑。今天把答应大家的帖子给补了，讲一讲为什么在昨天vitalik卖币的时候，我会如此笃定eth的moodeng一定会起飞，本文不短，请大家耐心阅读。Eth Moodeng有“明确逻辑”的买点其实一共有三个：\n\n1. 第一买点：Sol的moodeng https://t.co/AOa4ywZIap"

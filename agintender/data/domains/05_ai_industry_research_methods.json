@@ -42,7 +42,7 @@
     "favoriteCount": 474,
     "retweetCount": 152,
     "replyCount": 7,
-    "viewCount": 63984,
+    "viewCount": 64264,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2036282274048868512",
     "text": "建议你直接抄，跟着做，尤其是家里有小孩上小学和中学的\n\n今天跟大家说个notebooklm的邪修快速学习方法\n\n以“试”代“学” ，用刷题代替复习\n相信很多人跟我一样，都是应试教育的产物，对考试有着天然的“敬畏之心”，更容易专注和产生紧张感\n\n方法也很简单，就是让notebooklm按照初、中、高级生成不同的试卷（prompt：我是xxx，什么水平，目的是xxx，需要了解xxx，按照xxx给我三套不同难度的试卷）然后你依次往上刷（要是你能把历届考题拿到放入notebooklm效果更佳）\n\n刷完之后，你让notebooklm生成个讲解视频给你复盘总结一下，生动活泼有趣还不费人\n\n从头刷个2-3次，你就可以直接去考试了，亲测有效\n\n有家里在上小学中学的家长 - 去他的辅导补习班 ，立省十万还不用骂人\n\n这个才是真·AI改变生活\n\n如果你有朋友正为孩子的学习感到焦虑，赶紧传播出去吧"
@@ -66,7 +66,7 @@
     "favoriteCount": 98,
     "retweetCount": 25,
     "replyCount": 16,
-    "viewCount": 32964,
+    "viewCount": 33010,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1982650955209596929",
     "text": "应该是我目前为止看到最简洁易懂的x402短视频\n\n大概意思是：\n1. 传统支付体系的限制：AI几乎无所不能，但是却不能进行支付 - 因为AI没有身份，所以不能开账户，必然需要人类的介入，比如设置账户api，授权交易，交易类型etc\n\n即使设置后，也会有结账周期不同，到账事件确认等问题（想象一下跨境汇款）这对于要求实时数据反馈的AI就是不可想象的\n\n2. 小微支付需求 - AI的需求与人类是不一样的，他们是每次api的请求，每次AI service的调用，都是0.01，0.05的支付请求，这个在当前的支付环境都是不符合经济效益的（支付0.01，需要还0.3的手续费）\n\nx402的解决方案： 提供一个让AI机器人之间可以收付款的网管（gateway），在机器人A要求Agent B请求服务的时候，B向A发送402支付请求Paymen required，比如0.01\n\n收到402请求后，A向B通过区块链发0.01usdc，数秒后到账发送支付成功的信息给B\n\n整个过程无需人类参与，在几秒内完成，转账成本几乎忽略不计\n\n对于人类来说也能使用x402 - 因为小微支付的设计，让人类可以实现pay per use，摆脱所谓的注册/订阅制度"
@@ -114,7 +114,7 @@
     "favoriteCount": 76,
     "retweetCount": 8,
     "replyCount": 5,
-    "viewCount": 25906,
+    "viewCount": 25913,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1981625736021819744",
     "text": "我原来还想写个x402跟这个 $ping 的科普文的，刚好看到 @tmel0211 的好文，我就不重复造轮子了\n\n先上结论：现阶段就就是裹着x402协议的幌子的众筹模式，跟支付没啥关系 —— 当个meme来看就行\n\n$ping 的币的发放取决于x402 scan的indexer  - 本质上就是你打币到特定的钱包，scanner扫描之后，按照一定比例给你的钱包发 $ping ，甚至连个复杂一点的智能合约都没有，就是个链下脚本，所以不要太当“下一代支付”的叙事\n\n跟大神有点不同的观点，如果从meme的角度来看的话，我倒觉得跟“铭文时刻”不是这么类似，铭文之所以这么“重要”主要是因为bitcoin生态（没有智能合约/虚拟机 etc）里面没有这些“奇奇怪怪”的东西，铭文的出现是个“异类” - 大家才知道，wow bitcoin还能这样？！\n\n但是evm的话有太多类似的东西，没有什么太大的里程碑式意义。本次蹭的更多是base及其远大支付的叙事（brian 和jesse可能会互动一下？！） —— 实际上，作为一个接入x402的支付项目方来说，这玩意儿离真正能落地还有好久\n\n不卑不吭 - 还是那句，现阶段当成meme来看就好/参与就好，短期热度还是有的 大家看看先\n\n我持有 $ping"
@@ -192,6 +192,33 @@
     "text": "又来给大家喂细糠啦\n\n去过泰国🇹🇭的肯定都看过CP正大集团，别看它一个卖鲜虾云吞的，它的产业渗透了到泰国的方方面面，甚至到了可以左右泰国政局的地步\n\n很多人可能不知道CP最早是靠卖种子（对，就是蔬菜的种子）起家的，随着企业越做越大，逐渐往产业链下层去沉淀，到最后卖鸡饲料-卖鸡肉-卖即食鸡饭-便利店 - 等等\n\n要知道正大集团CP是华人创办的，要在泰国这个华人并非多数民族的地方生根，做大做强，甚至呼风唤雨的地步是多么困难\n\nCP就是靠着自己的“种子论”一步步壮大。可以说CP的模式是东南亚华人在异国他乡扎根，做大做强的范本，也为东南亚各国的华人所效仿\n\n时至今日，到了AI时代，也不乏见到这种模式的扩展 - Nvidia的GPU“控制产业链”的模式就跟CP当年的路子有点类似\n\n把产业链当成口袋，自己牢牢把控住两端，产业结构发展就在自己的一送一紧之间\n\n产业链不止于供应链，好戏才刚要上演呢～"
   },
   {
+    "id": "2039643103146197347",
+    "date": "2026-04-02 09:56",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "AI帝国阴谋论与OpenAI瓜",
+    "favoriteCount": 173,
+    "retweetCount": 16,
+    "replyCount": 12,
+    "viewCount": 51959,
+    "local_images": [
+      "images/pbs_HE5ElxeaoAAXjih.jpg",
+      "images/pbs_HE5ElxrbkAAxZBq.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2039643103146197347",
+    "text": "距离CT圈知道这个人应该还有26h…\n\n她是Karen Hao ，是一名专业的调查记者（AI方向？）据说访问了300+ 的AI专业人士，也是少数能进入到Open AI采访内部人士的人… （为此还写了本书 Empire of AI）\n\n他最近接受了个采访（在youtube）说了\n好几个AI帝国阴谋论的事情- 还蛮有意思的（我个人不是很赞同里面的几个点，但是不妨碍听听不同的观点 😄）\n\n里面有几个好玩的点\n1. 为什么最先被替代的是程序员、医生、律师 etc 这些： 因为他们的商业价值最高（aka 工资最高）\n\n技术本无方向，但是商业是有方向的\n\n2. 为什么要“AI替代，取代人类”，而不是辅助？协助？因为这个叙事的反差感不够？ 😂不是一个足够宏大的商业叙事\n\n顶级叙述就是要焦虑max，要能反映在股价\n\n3. Elon musk的超算中心是怎么被当地人发现的？ 答：空气中弥漫着煤气味\n\n因为那个超算中心是用甲烷发动机- 所以别说什么为了人类（引申出清新空气权）\n这tm是牺牲一部分人的健康的同时，再用制造出来的AI替代这一部分人\n\n4. 各种Open AI的宫斗剧 还以Elon Musk是怎么跟Sam Altman结下梁子的\n（反正我停下来两个都不是什么好鸟 😂）\n各种瓜"
+  },
+  {
     "id": "2031320929268383865",
     "date": "2026-03-10 10:47",
     "volumeId": "vol-5",
@@ -236,7 +263,8 @@
     "replyCount": 40,
     "viewCount": 7598,
     "local_images": [
-      "images/2082055112391000520_0.jpg"
+      "images/2082055112391000520_0.jpg",
+      "images/pbs_HOTyFVzaEAEPJr7.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2082055112391000520",
     "text": "k3的意义超越推理本身，而是成本\n\n小伙伴告诉我，有人只用80张5090就能把kimi k3 跑起来了？ ！（每秒20个token）\n\n这个测试验证了：消费级游戏显卡集群有机会成为替代方案，数量弥补质量（echo 梁文锋前几天的流出的讲话稿）\n\n这意味着实验室、初创团队将有条件部署顶级开源大模型\n\n去你的制裁，去你的h100 h200"
@@ -260,7 +288,7 @@
     "favoriteCount": 136,
     "retweetCount": 28,
     "replyCount": 4,
-    "viewCount": 32749,
+    "viewCount": 32805,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2031025698295668972",
     "text": "你赌的是直觉，庄家陪着你的是数学\n\n预测市场其实没有这么多内幕交易者，如果有的话，无非是熟读公式和算法，并认真运算推演尔\n\n应该是中文CT少有的把预测市场的“直觉”用公式写出来 \n\n这篇文章的贝叶斯模型已经可以喂给你的AI帮你计算了\n\nps：之前说看文不能赚到钱的小伙伴，不是不能，而是你们看完而不去实践，去推演…. 哎…"
@@ -312,6 +340,54 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2060745022430134513",
     "text": "现在市场的底层逻辑之一就是现有的模型transformer，scaling law etc这些不变，训练方式不变。。。即越多算力 = 越有能力\n\n按照AI解决复杂问题的速度，别说什么黎曼猜想、七桥问题。。。过不久可能就把LLM迭代了，到时候的模型、训练/学习方法可能就不是现在这个样子了\n\n到时候可能出现：能力对算力脱敏。能力上不输 scaling，且能力对算力的弹性显著变小（即使疯狂加算力也不太能涨分了）\n这个时候就不再单纯依赖堆芯片、堆算力。。要是这个事情真的来了，那市场现在fomo的半导体、存储、芯片、cpo的需求可能会降低。。\n\n如果真的到了这一天（which 我觉得不会太远），那么还有什么是，你今天买了，还能适应这个底层逻辑变化的？"
+  },
+  {
+    "id": "2035928392818950627",
+    "date": "2026-03-23 03:55",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 71,
+    "dryScore": 71,
+    "shortNote": "NotebookLM：AI研究新神器",
+    "favoriteCount": 94,
+    "retweetCount": 20,
+    "replyCount": 3,
+    "viewCount": 17667,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2035928392818950627",
+    "text": "有人说，那我没办法静下心来看长文？看到文字头就疼，那咋办？\n\n给大家再来点颠覆notebooklm认知的功能\n\n当你把这些顶级文献放入notebooklm，并且经过多轮左右互搏之后，你还可以让notebooklm根据你要的提问内容自动生成视频，而且是长视频哦 —— 作为电子榨菜，难道不香吗？\n\n支持中文、英文\n\n都说到这里了，没心情看长文，没时间做研究，可不是你不学新知识的理由。。"
+  },
+  {
+    "id": "2127957480202444829",
+    "date": "2026-12-02 02:46",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 71,
+    "dryScore": 71,
+    "shortNote": "AI交易赛道的孵化与人本逻辑",
+    "favoriteCount": 38,
+    "retweetCount": 3,
+    "replyCount": 14,
+    "viewCount": 27067,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2127957480202444829",
+    "text": "跟几个朋友在 bbw上观摩 @yzilabs  的demo day的时候，看到好几个项目都是在做AI Trading的方向，说实话感觉都差不多，有点同质化（当然细节上还是有差异化的）\n\n朋友就说，yzi residence今年办了三次incubation，总共70+项目（一个项目50万的话，少说也投出去了3千万+）。。  市场上哪有这么多项目啊\n\n但要是从孵化的角度，这其实也是make sense的 - 因为创业就是pivot一百次的韧性，所以追根溯源：这里投的还是founder/人和这个赛道/方向\n\n至于做什么，只要还在牌桌上就行\n\n所以有意思的不是yzilabs 投了什么项目，而是他们看中了founder们的什么特质 - 这个可能是各家媒体报道时忽略的点\n\n外边是蹭多粥少，这里是粥多僧少\n外面没有下雨，里面的雨不知道该往哪里走"
   },
   {
     "id": "1992191152372752502",
@@ -453,7 +529,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 537,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GsVOsTaaMAE1lR8.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1929036877484667086",
     "text": "当我们在抱怨缺少感受世界的能力时，有可能只是我们还没受过伤\necho @Ice_Frog666666 \n\n前段时间因为一些很傻的原因，我左手手腕受伤了\n\n原来以为这个会大幅影响我的工作效率和心情，毕竟我需要长时间的敲击键盘/使用手机 —— 但是出乎意料的，影响其实还行。\n\n这主要感谢苹果自带的accessibility（辅助系统）和现在强大的AI工具 ——cursor, claude和gemini \n\n因为“懒”得打字也不想一直prompt，所以就把之前写的文档个放到cloud上，需要的时候让AI直接调取生成就可以 —— 是的，这个就是现在\"流行\"的“MCP“概念，就是这么简单，我也不知道为什么这么多人在炒？用上区块链显得更酷？！更好融资？ \n\n如果你担心事实/数据出现幻觉 hallucination的话，再用perplexity/豆包过一下就差不多，顺便再吐槽一下某号称用节点来剔除AI幻觉的AI区块链项目，你这个就是纯纯的智商税啊.... \n\n因为使用过辅助系统，也间接知道苹果为了让视障和听障人士能够使用手机，真的是花了很多巧思，比如眼珠追踪eye tracking技术（就是通过眼睛注视完成手机操作），再比如airpod pro2调整频率之后是可以当成助听器使用，再比如Music Haptics通过震动让听听障人士听到音乐等等 —— 这种才是真·人文关怀 （有兴趣的可以看下：https://t.co/kYWXmrAWb8）\n\n在不显眼之处下真功夫，方见始终；在显眼之处做包装卖假焦虑，就是胡扯\n\n最后，谁能想到，手腕受伤后影响最大的——居然是吃饭不香了，因为没办法颠勺和翻锅，炒出来的饭都没有了烟火气\n\n不是我挑，而是经历之后，方能分辨真假好坏。"
   },
@@ -501,7 +579,10 @@
     "retweetCount": 5,
     "replyCount": 7,
     "viewCount": 11099,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HM12f5IaYAAyCal.jpg",
+      "images/pbs_HM12f5EaoAAU9W_.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2075445303986266291",
     "text": "躺在草稿箱几天了，终于发出来了😂\n\n《AI芯片，存储，光模块崩了之后，我们该怎么办？》\n\n本质是在回答一个老生常谈的问题：能不能逢低就买？！能不能上杠杆去抄底？\n\n用一些数学公式来替代你的直觉\n\n此外，文章里面还有一些针对老黄在GTC公布的英伟达AI产业结构图的财务数据概览\n\n有兴趣看长文的，自己去看看：\nhttps://t.co/4wm42K2XRS"
   },
@@ -525,7 +606,9 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 1381,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GsQ5a64aMAUJLXP.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1928735856233427432",
     "text": "说一个AI祛魅的故事\n\nAI 跟人的学习方式不太一样，你不能只是喂给它一大坨raw data，你需要标注好这些材料都是什么，代表着什么，有什么意义等等。早期因为没有什么工具，所以都要人工手动标注，非常的费力，加上前些年AI尚未兴起，经费有限，最早的应该是李飞飞老师的imagenet，之后随着vc的进入，AI 数据进入了大家的视野。\n\n在这当中规模最大的应该是https://t.co/Td44uv6S7R （估计快要IPO了），大家如果网上一搜的话，估计会看到一堆“血汗工厂”的故事之类的 —— 这个也从侧面反映了数据标注的劳动密集程度和收入分配的不合理性。\n\n随着chatgpt的横空出世，好多初创公司也意识到这可能是个机会，所以纷纷投入到AI 大/小模型的具备竞赛当中，随着数据的需求不断增加，这类型的数据标注公司也不断增加，随之而来就是海量的一般性数据，但是在专业领域的高质量数据还是十分匮乏，甚至在一起专业领域还出现了合成数据及其标注\n\n时间快进到deepseek的发布，ds的改变了好多事情，我略过细节，但从数据标注的角度出发的话，改变最大的就是AI的学习方式变化了，以前是投喂标注好的数据，而ds的学习方式变了，变成了一问一答的形式进行学习（行话叫数据蒸馏）\n\n数据蒸馏的出现直接导致了先前人工/agent数据标注这个事情成了一个“可有可无”的事情，取而代之的是数据蒸馏和时效性高的数据清洗服务，而这些事情只有专业的数据工程师才能做得到，普通人基本只能干瞪眼。\n\n不能一竹竿打翻所有人，在特定的领域，比如生物科学、医疗数据等高度聚焦的专业场合，传统的数据标注还是有需求的，因为这些领域的数据量非常少，比如核磁共振图的标注、人体脂肪的标注、龙卷风路径的卫星图标注等等。 \n\n为什么这类专业性高的数据怎么少呢？原因无他就是成本高，这可不像自动驾驶的标注，只要标记是人、障碍物、指示牌就行，假设你没受过相应的专业训练是没办法完成的，所以你得去相应的机构寻找这类人群，而不是普通人。\n\n说了这么多主要是想说：现在人工数据标注，拼的已经不是人海战术，而是专业化的精细程度。现在产生出来的一般数据（general annotation)，也只是电子垃圾而已。（当然为了tge前的造势是无可厚非）\n\n希望大家理性看到AI数据，它没有怎么“神”。 \n\n最后我自揭“伤疤”给大家做一个数据对比吧：\n\n我们从23年开始投入AI data的赛道，现在主要集中在专业领域的数据标注服务、及时性数据的清洗服务和数据蒸馏服务，有将近4.5亿的data token，118k的dataset，不敢说web3全网最多的data provider，但至少是top3\n\n然后基础架构上也有数据验证节点、marketplace，ai agent训练模型等等，从筹码分布上 —— 无vc，纯社区，token全流通全解锁 ——但很遗憾我们今天的市值才70m，fdv是150m \n\n有些明星项目即使是非常“优惠”的公众轮，现在的fdv也要600m \n\n当然你可能会说创始人怎么怎么样，业务数据怎么怎么样，背景怎么怎么样 ，社区热度非常火热，上所预期一流等等等等 —— 与我们这个三流项目没有可比性，但是业务数据就摆在那里\n\n虽然我们觉得这个是很有前景的业务和市场，但很遗憾的，这个就是现在市场对AI data的看法，所以希望大家不要对高估值的AI 存有什么不切实际的幻想。 \n\n以上"
   },
@@ -578,6 +661,30 @@
     "text": "按照这个事情的演进方式，不久的将来- deepseek，minimax，kimi这些中国AI公司的模型将会面临美国的反倾销，反补贴的指控和制裁\n\n是不是每一件事都需要s级天才来做？ （aka fable/mythos）\n\n你会发现到不是这样的… 普通人没有这么多世界难题要解决，其实普通一点，细心一点的人也能行\n\n量大管够才是一般人的刚需，而控制成本这个事情，东大是好手"
   },
   {
+    "id": "2103671619000647710",
+    "date": "2026-09-26 02:22",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2477,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2103671619000647710",
+    "text": "只要是2c端，不管是crypto还是AI都绕不过分发渠道，差别不外乎是内容不同；AI 模型和crypto的流动性\n\nAI模型可能还会有差异（随着训练方式和算力的普及）但流动性的差异基本都差不多\n\n你就想成是算力的供应链分析，有卡，有电，有光等等 - 第一手材料从哪里开始 （在crypto就是初始流动性从哪里开始，流去哪里？）\n\n所以比起看赛道，我更倾向于看流动性/价值的分发链条和分发渠道"
+  },
+  {
     "id": "2082382452857929783",
     "date": "2026-07-29 08:27",
     "volumeId": "vol-5",
@@ -598,7 +705,8 @@
     "replyCount": 3,
     "viewCount": 2070,
     "local_images": [
-      "images/2082382452857929783_0.jpg"
+      "images/2082382452857929783_0.jpg",
+      "images/pbs_HOYby37bkAAaoLZ.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2082382452857929783",
     "text": "之前发在substack的文章 《模型公司的敌人，不是另一个更强的模型》\n\n从日本动漫发展的视角给大家带来一个“羊毛出在猪身上”的资本故事，有兴趣的可以去看看 \n\n“真正危险的竞争者，是一家根本不需要靠模型赚钱的公司。它可以用广告补贴模型，用云计算补贴模型，用企业软件补贴模型，也可以把模型免费送出去，只为了守住客户和生态。\n\n它不需要在你的战场上盈利，只需要让你无法盈利即可。” \n\nhttps://t.co/oL5x1hNb73"
@@ -700,6 +808,30 @@
     "text": "在现在的AI模型版本，优势属于那些观察细致且能准确描述问题的人类\n\n当你在怀疑AI不行的时候，很大可能是你没把问题、context和条件描述清楚和准确\n\n别担心这么快被淘汰，毕竟推上的大多数人连该问什么问题都不知道，更别说把问题描述清楚\n\n现在的crypto AI agent别搞这么花里胡哨，能协助人类把问题描述得有模有样就不错啦"
   },
   {
+    "id": "2105548833145098714",
+    "date": "2026-10-01 06:42",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "债高股高的悖论，老登的困惑",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 4044,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2105548833145098714",
+    "text": "越来越看不懂现在的市场了\n你说市场不看好AI吧， 美国10年国债到了5.3% ，AI股在高位；\n你说市场看好AI吧， $MU 的财报如此炸裂，结果市场反而平平。。。\n\n可能作为一个油腻的老登，我还是没办法转变我固有的认知 - 债高股高的悖论。。 慢慢适应中吧"
+  },
+  {
     "id": "1888891123479031932",
     "date": "2025-02-10 10:01",
     "volumeId": "vol-5",
@@ -722,6 +854,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1888891123479031932",
     "text": "Alpha leak: The next big thing in crypto isn’t a token—it’s an AI market-making agent. Autonomous liquidity, precision trades, and no sleep. The real edge is 24/7 AI hustle. 📈🤖 #DeFi #AIAlpha\n\n@aixbt_agent"
+  },
+  {
+    "id": "2103722835747483662",
+    "date": "2026-09-26 05:46",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "债高股高的市场悖论",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 4230,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2103722835747483662",
+    "text": "那会儿还在技校上学的时候，有个访问学者来学校演讲，大致说了个规律：\n\n要嘛债高股低；要嘛债低股高\n\n要是两边都高，那就是哪里不对了… 😄\n\n现在市场的假设是即使债高，但是AI股的回报更高，毕竟AI的需求摆在那里\n\n问题来了，那crypto呢？"
   },
   {
     "id": "2054249396183740464",
@@ -844,6 +1000,54 @@
     "text": "@evilcos 我忘了是谁跟我说的，AI时代是属于细心和耐心品质的时代\nai让我们更快，更有效率，所以我们要慢下来去纠错、调试和测试"
   },
   {
+    "id": "2110266632413290629",
+    "date": "2026-10-14 07:09",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 59,
+    "dryScore": 59,
+    "shortNote": "币安未来AI会员积分系统猜想",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2820,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2110266632413290629",
+    "text": "重温了一下 MBI 的生态路径，binance下一轮的机制创新会在站内的会员积分系统里\n\n不过不是给人的，是给AI的"
+  },
+  {
+    "id": "2036088341649859037",
+    "date": "2026-03-23 14:31",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 58,
+    "dryScore": 58,
+    "shortNote": "",
+    "favoriteCount": 484,
+    "retweetCount": 130,
+    "replyCount": 14,
+    "viewCount": 138164,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2036088341649859037",
+    "text": "认真的，对于绝大部分人来说，比起什么龙虾🦞，什么skills，用好notebooklm（还有claude的cowork）足够你吊打95%的人了\n\n关键还安全、还便宜 - 先用好这个再说吧\n\n我这篇文居然没有出圈。。 我也是没招了🤣"
+  },
+  {
     "id": "1982812586262298744",
     "date": "2025-10-27 14:12",
     "volumeId": "vol-5",
@@ -940,6 +1144,30 @@
     "text": "老板们啊。。。notebooklm的关键在于“基本无幻觉”，不是不需要花时间吸收。。。\n\n有人问这种学习方式，会不会照本宣科、没有新意、死板、枯燥无味？如果你只是AI生成什么，你吸收什么，必然会啊。。。\n\n但是如果你通过问答的形式去理解，那么AI就会变着花的给你讲解，你才会看到不一样的风景\n\n所以：生成压缩提炼内容根本不是重点，你的思考-提问-吸收才是重点\n\n这个才是notebooklm的厉害的地方- 一个没有幻觉的1v1老师\n\n把1v1私教课老师当成教材来使，我也是没办法了。。。"
   },
   {
+    "id": "2123264757901983761",
+    "date": "2026-11-19 03:59",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 56,
+    "dryScore": 56,
+    "shortNote": "华人的适应力与游击战思维",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 2893,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2123264757901983761",
+    "text": "你永远可以相信华人的适应力和创造力 （improvise） \n\n抗战时期\n没有加特林，我也可以自己手搓来福枪\n没有轰炸机，战斗机改改也能上\n\n只要量变引起质变的原理还在。。\n\n没有h200 打阵地战，那我就用5090 打打游击战"
+  },
+  {
     "id": "2076151804459614361",
     "date": "2026-07-12 03:48",
     "volumeId": "vol-5",
@@ -983,9 +1211,35 @@
     "retweetCount": 0,
     "replyCount": 11,
     "viewCount": 7424,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKvx9W5XsAAE1SL.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2066010903154143349",
     "text": "公司可能是优秀的公司\n赚钱也是真赚钱\n\n但是股价最后能不能回来，还真不好说\n可能会回来，但是n年后了… https://t.co/TyOoJoHScP"
+  },
+  {
+    "id": "2125815303661932696",
+    "date": "2026-11-26 04:53",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 54,
+    "dryScore": 54,
+    "shortNote": "X平台广告策略与财报预期分析",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 2409,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2125815303661932696",
+    "text": "hi @elonmusk ，x或者是 @SpaceX 现在非常缺钱吗？或者股东抱怨收入太低了吗？\n\n按照现在x上的广告投放和 promote的引导— \n\n我觉得下一个季度 $SPCX 的财报应该会超预期… \n\n但是太特么印象使用体验 - 交了这么多钱升级做premium 用户还要看广告 …. 这有点过分了吧"
   },
   {
     "id": "1878346741013164506",
@@ -1108,6 +1362,30 @@
     "text": "1️⃣ GPT (Generative Pre-trained Transformer)\n\nDeveloped by OpenAI, GPT is the king of language models.\n\nKnown for its versatility: writing, coding, brainstorming, and more.\n\nGPT-4 is a powerhouse, but it’s a generalist—designed to handle almost anything.\n\nDrawback? It can sometimes hallucinate (make stuff up) and lacks real-time data access."
   },
   {
+    "id": "2114934408524480567",
+    "date": "2026-10-27 04:17",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 84,
+    "dryScore": 84,
+    "shortNote": "深度拆解Anthropic招股书核心数据",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 4133,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2114934408524480567",
+    "text": "给大家翻译一下 @FundaAI对 @AnthropicAI 的业绩的分析，我就不重复造轮子了\n\n1/ Anthropic 的 S-1 招股书公布了。\n\n2/ 各季度营收（单位：百万美元） 2025年Q1：376 \n2025年Q2：787 \n2025年Q3：1,382 \n2025年Q4：2,040 \n2026年Q1：4,731 \n2026年Q2：11,555\n2026年Q2营收同比增长 1,368%。同期算力与基础设施成本增长了 300%。 2026年Q2是首个实现通用会计准则（GAAP）下营业利润转正的季度：达 9.74 亿美元。\n\n3/ “年化运行率营收”（Run-Rate Revenue）的定义方式 过去28天按量付费收入 × 13\n\n月度订阅费收入 × 12 S-1 招股书中提到的注意事项（原文列出了两条）：\n包含后来被发现违反使用政策的客户所贡献的收入\n具有季节性：使用量在夏季和冬季假期会有所回落（这个有点意思的）\n\n4/ 营收按总额法（Gross）确认 当 Claude 通过 AWS、GCP 或 Azure 云市场销售时，Anthropic 被视为主要责任人（Principal）。它将全额计入营收，而支付给云服务商的分成费用则计入“销售、营销及合作伙伴费用”。\n来自云市场的营收占比攀升迅速： 11%（2023年）→ 32%（2024年）→ 47%（2025年）→ 48%（2026年上半年）\n\n5/ 模型蒸馏（Distillation） S-1 对此给出了具体估算： “我们估计，在截至 2026 年 9 月 30 日的九个月内，来自此类客户的收入约占我们总营收的 5% 至 7%。” 这些是违反使用政策或商业条款的客户（通常指利用其输出数据进行模型蒸馏的客户）。按前9个月约 330 亿美元的营收计算，这部分收入大约在 17 亿至 23 亿美元之间。\n\n公司在 8 至 9 月加大了管控执法力度，预计这一比例将会下降。\n\n6/ 业绩可见度（确定性）较低 截至 2026年6月30日 的剩余履约义务（RPO）：108 亿美元 其中约 75% 将在未来 12 个月内确认为收入，因此当前剩余履约义务（cRPO）约为 81 亿美元 递延收入（Deferred revenue）：16.5 亿美元\nQ2 年化营收约为 460 亿美元，这意味着 cRPO 覆盖的比例不到其中的 20%。 80% 的营收基于按量消耗（Consumption-based），因此明年的营收几乎完全取决于实际使用量。\n\n7/ 算力账单 已披露的承诺支出： \n博通（Broadcom）TPU 租赁：约 1,610 亿美元 \nSpaceXAI（英伟达 GPU）：最高 1,210 亿美元，从 2026年12月 起每月约 31 亿美元 \n谷歌（Google）：至少 1,150 亿美元，外加 2028–2031 年间额外 1,250 亿至 1,500 亿美元的 TPU 算力容量 \n亚马逊（Amazon）：至少 1,100 亿美元 \n微软（Microsoft）：至少 450 亿美元 \nNscale：约 450 亿美元 Lambda：约 410 亿美元 AMD：超过 200 亿美元\n以上总计高达约 7,800 亿至 8,100 亿美元。\n\n8/ 需要警惕的错配风险 \n营收是可变的、由实际消耗驱动的；而算力成本则是固定的、多年期的，且属于“照付不议”（Take-or-pay，即无论是否使用都必须付款）合同。\n\n不仅如此，博通的租赁合同、信贷协议以及可转换票据均包含交叉违约条款（Cross-default provisions）。 这是整份招股书中最核心的单一风险。\n\n9/ 需求真实且强劲 净收入留存率（NRR）约为 900%（不含 Pro/Max 订阅用户） 年付费超过 10万美元 / 100万美元 / 1,000万美元的客户数量：\n分别为 11,900多家 / 1,900多家 / 约250家\n\n 2026年前9个月，没有任何单一客户占总营收的比例超过 10% \n\n前五大客户约占前9个月总营收的 25% Q3：79% 的营收来自前五大客户之外，高于 Q1 的 64% 同时使用 Claude Code 的 Claude 企业版（Enterprise）用户，其支出是没有使用该功能的企业用户的约 20 倍。\n\n10/ 股权稀释 770 亿美元的可转债/可转换算力额度：谷歌 200 亿美元、亚马逊 150 亿美元、博通 420 亿美元，将按过去一段时间的成交量加权平均价（Trailing VWAP）以股份形式结算 \n\n谷歌有权以 IPO 发行价额外认购最高 100 亿美元的股票 某公益基金（Public Benefit Fund）目前已持有完全稀释后 5% 的股份，且股价每上涨 50%，该基金最多可额外获得 +2% 的股份。"
+  },
+  {
     "id": "2061377842194341982",
     "date": "2026-06-01 09:22",
     "volumeId": "vol-5",
@@ -1126,8 +1404,12 @@
     "favoriteCount": 276,
     "retweetCount": 67,
     "replyCount": 10,
-    "viewCount": 88436,
-    "local_images": [],
+    "viewCount": 88584,
+    "local_images": [
+      "images/pbs_HJt8OBwbEAI-Kpo.jpg",
+      "images/pbs_HJt741Ja0AE4S8b.jpg",
+      "images/pbs_HJt7538akAE_uDG.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2061377842194341982",
     "text": "看完老黄 $NVDA 发布会后，什么值得买？\n\n按照对应的产业链和上市公司的pe和forward pe做了个表，还做了个图\n\n里面的分析师评级是投行、行业分析师的判断，不是我的哈，大家记得dyor\n\n有需要的自取 https://t.co/VS2nlefWN4"
   },
@@ -1150,8 +1432,11 @@
     "favoriteCount": 245,
     "retweetCount": 25,
     "replyCount": 14,
-    "viewCount": 93930,
-    "local_images": [],
+    "viewCount": 93971,
+    "local_images": [
+      "images/pbs_HFbi8r3a4AAfTHX.jpg",
+      "images/pbs_HFbi8sAbUAAfO94.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2042070100170461385",
     "text": "还 agent工作流吗？还harness吗？\n还在自建agent一人公司吗？哈哈哈\n\n比较可怕的是，这次还连带把企业样例给你了 @asana @Rakuten @NotionHQ .... 连成熟的企业都在用，你还在想什么？\n\n这个事情出来， @OpenAI 估计哭晕在厕所？ https://t.co/Iowt3ygHYY"
   },
@@ -1180,6 +1465,30 @@
     "text": "什么，你说下周长鑫的IPO会吸血美股的存储/内存股？！会影响韩国？ \n🤣 长鑫大概率上了之后会涨好几天的，不过不是因为叙事和产能，而是因为fomo带来的换仓\n\n同一个标的 $skhy 和 skhynix 的差价都还没收敛，你怕不同市场不同标的之间的资金吸血？！"
   },
   {
+    "id": "2128670315161243732",
+    "date": "2026-12-04 01:58",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 67,
+    "dryScore": 67,
+    "shortNote": "英伟达听证会背后的战略博弈",
+    "favoriteCount": 8,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 7273,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2128670315161243732",
+    "text": "1. 讯问人的问答方式和技巧是没啥问题的\n\n2. Jensen 也表现得可圈可点\n\n3. 从论证的角度，老黄知道客观上是没办法杜绝的（林子大了什么鸟都有）只要不是认定“主观上故意”去从事走私活动就行\n\n4. 听证会都是围绕着“明知”“应知”\n\n5. 这些问题更像是美国政府要入股英伟达 $NVDA 做的dd/ 铺垫\n\n6. 大概率之后会说- 呀 这个事情涉及国家安全，是战略资源 - 美国政府要介入监察啥的 （老黄背后的高手也知道，所以无论如何也要把那句话念出来 🤣）\n\n7. 白人勋的时代"
+  },
+  {
     "id": "2061476304827142424",
     "date": "2026-06-01 15:53",
     "volumeId": "vol-5",
@@ -1198,7 +1507,7 @@
     "favoriteCount": 73,
     "retweetCount": 16,
     "replyCount": 3,
-    "viewCount": 30403,
+    "viewCount": 30431,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2061476304827142424",
     "text": "所以，你在听完老黄的演讲后，什么值得买？\n\n我把老黄提到的这60家公司的财务数据（pe/forward pe/gross margin/profit margin)做了一个对比，然后发现：\n\n毛利率高的，pe都很高了 - 这意味着该公司的议价能力高，不可替代性高，价值都基本被发现了 （比如Cadence） \n\n你说里面是否有毛利率高，pe不高的沧海遗珠？ - 有是有，不过就要看你敢不敢赌了～ \n\n全文：\nhttps://t.co/pglDBxL239"
@@ -1223,7 +1532,11 @@
     "retweetCount": 3,
     "replyCount": 19,
     "viewCount": 5336,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G-CHZATbcAAPcUD.png",
+      "images/pbs_G-CHa-Ja0AATFAe.jpg",
+      "images/pbs_G-CHcbfboAA4PgS.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2008756159835185168",
     "text": "hahaha 终于看到一款 AI trading terminal支持 $pundiai 的分析以及交易策略\n\n毕竟这种没上大所，没什么热度的小币的资料是很难找的，而且很amazing的是，居然有这么多英语kol的讨论和分析是我都不知道，算是打开新世界的大门了 🤣\n\n比起直接看结论，我一般更看重AI 的论证过程和数据来源 - 这个工具还蛮适合我这种知其然且知其所以然的老灯\n\n另外，交易策略还会考虑用户的钱包余额和该币种的流动性，秒杀目前的市面上AI行情分析terminal\n\n干得漂亮👍 @Ru7Longcrypto"
   },
@@ -1272,7 +1585,8 @@
     "replyCount": 2,
     "viewCount": 3068,
     "local_images": [
-      "images/2059631626976657587_0.jpg"
+      "images/2059631626976657587_0.jpg",
+      "images/pbs_HJVEyHPa4AAwpjw.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2059631626976657587",
     "text": "为啥hbm内存的股票涨得这么疯狂？！\n\n逻辑是：\nnvidia的芯片需求供不应求 -> 芯片的内存供不应求 -> 短期内找不到替代供应商，换句话说nvidia能卖多少芯片，取决于供应商给不给力\n\n从下图可以看出，hbm内存占了芯片cogs的大头，而且都可替代性差（这点也可看出台积电tsmc的统治力和克制） - 市场price in nvidia的芯片溢价的同时也price in内存的需求和溢价\n\n事实上也是如此，你去看hynix的profit margin，达到了惊人88%（一年前的profit margin只有31%）\n\n然后有意思的是，从绝对供应量来看sk hynix占的大头，但是在高端芯片，hynix与micron的份额差不了太多\n\n至于为什么sk hynix的forward pe比micron低了一个档次，下个帖文接着聊"
@@ -1321,7 +1635,9 @@
     "retweetCount": 1,
     "replyCount": 41,
     "viewCount": 9328,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HOPqSf2bYAAIySb.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2081765222914957805",
     "text": "我觉得今天半导体大跌主要的原因是加息预期耶。。\n什么中国版本的光刻机？长鑫ipo吸血\n\n你们稍微问下AI光刻机的零部件。。你就知道它里面的零部件好复杂的\n\n长期可能会有影响啦，但短期真的还好\n\n有没有人跟我想的一样的？\n举个手\n\n图：polymarket这里预计7月的加息概率达到25%了 https://t.co/Wdlys83zqX"
   },
@@ -1369,9 +1685,37 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 14559,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HJTLIrZa4AAy2qo.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2059495726263275574",
     "text": "昨晚的单子给我打止损了，950接着来 $mu \n\n存储的利润率确实很夸张，也确实是AI瓶颈，但这两天的新闻也太不寻常了，感觉短期内都是情绪盘和获利盘，等着今晚美股开盘看看 🤣🤣 \n\n我是蚂蚁仓验证想法+吃费率而已，现货没动，各位别跟 https://t.co/RYWHseXWYg"
+  },
+  {
+    "id": "2114237224002986336",
+    "date": "2026-10-25 06:06",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 59,
+    "dryScore": 59,
+    "shortNote": "",
+    "favoriteCount": 13,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 4331,
+    "local_images": [
+      "images/pbs_HVdHidnbkAAen6c.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2114237224002986336",
+    "text": "这几周AI股暴跌，尤其是 $CRWV 的事情，搞得大家人心惶惶，但实际情况到底是如何的？\n\n为什么分析师们会给出这些评价呢？  \n\n这几天花了点时间看了一下各家的观点，用20世纪的钢铁故事给大家写了一篇《AI产业链是否进入了循环金融的虚假繁荣？》\n\n有兴趣的朋友去看一下， （难得不用付费就能看哟～） \nhttps://t.co/CwdC0MMnyU"
   },
   {
     "id": "2075812828016242780",
@@ -1513,9 +1857,35 @@
     "retweetCount": 1,
     "replyCount": 5,
     "viewCount": 8547,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4hOsGaa8AEsN4X.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1983923235550122481",
     "text": "今天群里有人问我们， $pundiai 是咋回事了？\n\n碍于各种合规/位置问题，我不能发表任何意见或者评论\n\n但是这不是很明白嘛。。。 \n\nAI agent要进化/迭代最主要的就是三个事情：模型、GPU和数据集AI Dataset。\n\n其中GPU和数据集就是小微、按需采购的  - pay per use， x402横空出世之后，这方面的需求肯定呈指数级上升\n\n而 @PundiAI 应该是web3目前最大的AI 数据集散地 （6.6T左右的token）\n\n然后你问我们的技术能不能支持 x402？ 🤣 你要不看一下PundiAI的 PUNDI 从17年到现在是干啥的？"
+  },
+  {
+    "id": "2122590743277773292",
+    "date": "2026-11-17 07:20",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 51,
+    "dryScore": 51,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 2490,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2122590743277773292",
+    "text": "从2025年6月开始 megaspeed就已经被nvdia拉入no sell禁售名单里了。。 \n\n在earning和听证会前，由商务部和司法部联合发出这个声明 - 保住nvdia的心已经溢于言表了 （至少没有间谍一事）"
   },
   {
     "id": "2026579272316678158",
@@ -1537,7 +1907,9 @@
     "retweetCount": 4,
     "replyCount": 6,
     "viewCount": 10402,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HB_ayuYaMAENieE.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2026579272316678158",
     "text": "clawbot🦞让你焦虑的原因是你看着别人用的很简单，你觉得你自己也能行 - 但是你又迟迟不下手，下手了你又不知道要拿来干嘛，所以你就复制粘贴别人的用法\n\n你不是来用clawbot的，你只是为了消除自己的焦虑感\n你连自己为啥要上路都不知道\n\n我举个例子吧：\n这篇文就是我的🦞来帮取证、做调查、进行社会工程的、链上追踪…. 我用opencode打怪的时候，claw还没出生呢～\n\n做投资决策判断什么的估计还有点早，但是你要是让🦞帮你查询、收集资料、回复、沟通、购买服务、监测，绝对是一把实用的门把手（但是不便宜），作为一个聊天好手，clawbot能帮你做好多“田野调查”\n\n温馨提示：千万不要让🦞帮你生成钱包，币基本丢\n\n对于一般人来说，你想用100u的token烧出一个巴菲特还是风无向？这就跟你去金山寺用一元钱祈求中个500万的乐透一样…\n\n对于新手来说，你要降维使用（不是让你收集数据和材料，这个大材小用了），你就能感受它的神奇魔力 - 他能做微积分的的，你就让他做加减法；他能写后端的，你就让他做页面… 这个过程是循序渐进的，一步一脚印的，约束条件远比输出结果重要；幻觉远比结论多\n\n很多人以为只要手持倚天剑就天下无敌，但是不知道倚天剑要配合九阴真经才能打出神器的威力，在这之前倚天剑就是块铁条\n\n在这个满大街都是倚天剑、屠龙刀、村正、血月的年代，你要提高的是九阴真经的内功"
   },
@@ -1566,6 +1938,30 @@
     "text": "有不少小伙伴问我，你怎么敢空人类之光 — mircon $MU 的，是谁给你的勇气啊～\n\n先说结论，短中期来看， $mu 还是好票，毕竟AI芯片需求摆在那里（内存需求也在哪里）但是一万亿市值之后的性价比就不高了- 怎么？你觉得mircon还能涨10倍？！（虽然pe相较其他AI产业链的个股还不算高）\n\n财报前（兑现前）都是预期，而散户的预期约等于情绪（这点在perp就体现得淋漓尽致）\n\n是情绪就不要看pe，pb这些财务数据\n\n就如同你不要跟因为第一口奶茶不是给他喝而独自生闷气的女朋友讲道理一样…\n\n情绪最终会跟着基本面收敛的，当然前提是你要熬到那个时候\n\n像个渣男一样，情绪结束了，你也就该走了"
   },
   {
+    "id": "2114553612164903038",
+    "date": "2026-10-26 03:04",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "免费AI带单多是杀猪盘",
+    "favoriteCount": 30,
+    "retweetCount": 1,
+    "replyCount": 1,
+    "viewCount": 6706,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2114553612164903038",
+    "text": "前几天去听了一个在大陆AI agent的产品会\n\n怎么说呢？如果你相信现在市面上免费agent能帮你主动赚钱的\n\n就跟你收到重金求子的短信是一样的杀猪盘，只不过模版换了一个\n\n模式大概是\n你充10u - 让你赚1u- 你再充值100u - 再让你赚5u - 你再充值1000u - 就开始亏损 - 你再充值 1000u - 就无了\n\n冷知识：假设你手动交易赚不到的钱，用这些免费agent大概率会亏更多\n\nps：让AI帮你查资产遗漏还是可以的…"
+  },
+  {
     "id": "2036810865526342070",
     "date": "2026-03-25 14:22",
     "volumeId": "vol-5",
@@ -1584,7 +1980,7 @@
     "favoriteCount": 92,
     "retweetCount": 6,
     "replyCount": 26,
-    "viewCount": 40983,
+    "viewCount": 41130,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2036810865526342070",
     "text": "这几天又有大陆的小伙伴问我，claude又被封了怎么办？\n\n我就问他是不是用的是机房的vpn\n他：是的\n我：这肯定玩完啊。。这些ip都是公用的，不出事才怪。。\n\n解决方案还是有很多的，如果你不是这么细心，那就花点钱租个aws机器/在国外搞个mac mini，远程访问。。。\n\n你来这个行业就是要改变世界的，连这个都搞不定？！\n\n然后小伙伴还：我看x上很多博主也搞不定啊？\n我：他们这个就是搞流量的啊。。问AI都能解决的事情，我反正是不信"
@@ -1633,7 +2029,9 @@
     "retweetCount": 1,
     "replyCount": 12,
     "viewCount": 16256,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HBA5C4GbgAElozH.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2022178962534011360",
     "text": "各位，AI只是不会累，但不是不会犯错啊\n\n图是我一小伙伴用claw bot🦞生成钱包后的返回…. 一来一回怒亏200u\n\n是不是很魔幻？！他这都是属于老手了\n所以各位，小心小心再小心啊～ https://t.co/jjZYeisGDr"
   },
@@ -1660,6 +2058,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2031237759969698178",
     "text": "给各个openclaw发烧，泼个冷水吧\n\n现阶段的龙虾🦞 openclaw就有点像那些FDA未通过动物实验/人体实验的新的靶向药\n\n不是这些药不好，未来没有前途，至少现阶段这些药还有很多未知、不确定，尤其是安全、隐私方面的隐患\n\n你要不是身患绝症，没有药医，或者艺高人胆大，又或者对损失不厌恶，觉得自己是下一个天选之子，要不然现在还是远远看下就好\n\n说句不好听的，啥都不知道的你，现在让龙虾帮你投资、收集材料就像是拿着根木条（都不是木剑）冲去伊朗战场。。。跟着无人机、战斧导弹战斗一样傻\n\n如果你真的想感受AI的效率，用claude，gemini，kimi，seedance等等，在官方的对话框使用就够了，人家花了大把时间和烧了n多token帮你调试好了，把各种幻觉最大化降低了，这个才是production ，才是新人 friendly的\n\n你可能知道绿巨人The HULK的诞生就是个意外，但你估计不知道有多少人死在了成为Hulk的路上。。。\n\n你看着预制菜你都觉得恶心和廉价，怎么到了这里，你就愿意委屈自己当个“小白鼠”？\n\n难道是因为焦虑？！ 🤣"
+  },
+  {
+    "id": "2026319596291297286",
+    "date": "2026-02-24 15:33",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 3,
+    "roleLabel": "复盘教训",
+    "qualityTier": "B",
+    "qualityScore": 58,
+    "dryScore": 58,
+    "shortNote": "冷静看AI Agent的热潮与消耗",
+    "favoriteCount": 81,
+    "retweetCount": 4,
+    "replyCount": 37,
+    "viewCount": 36389,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2026319596291297286",
+    "text": "我就说今天那些x上在用openclaw的人，有多少能连续用超过30天？\n\n都醒醒吧\n\n这个就跟你买meme一样，跟风而已\nmeme可能还好一点，还能卖出去\n你烧的token，就是烧了"
   },
   {
     "id": "2026667480853459444",
@@ -1728,10 +2150,12 @@
     "favoriteCount": 322,
     "retweetCount": 45,
     "replyCount": 26,
-    "viewCount": 84351,
+    "viewCount": 84678,
     "local_images": [
       "images/2038921508999901274_0.jpg",
-      "images/2038921508999901274_1.jpg"
+      "images/2038921508999901274_1.jpg",
+      "images/pbs_HEuyKA9bUAA0Vsa.jpg",
+      "images/pbs_HEuyKBGbAAAGTpY.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2038921508999901274",
     "text": "这就是现实版的人类替代计划\n\n顺着 @claudeai 泄漏的源代码，发现了几个好玩且还未发布的feature，给大家翻译+剧透一下：\n\n1. BUDDY — AI 电子宠物（可能是愚人节的彩蛋？！🤣 ） \n这是一个Tamagotchi  AI 宠物，会坐在你的输入框旁边。核心机制包括：用 Mulberry32 PRNG 从用户 ID 哈希生成，共有 18 个物种（鸭子、猫、龙、章鱼、企鹅、蜗牛、幽灵、蝾螈等）。稀有度分为普通 60%、不常见 25%、稀有 10%、史诗 4%、传奇 1%，还有 1% 闪光概率。有 5 项属性：调试力、耐心、混沌、智慧、嘴炮。\n首次\"孵化\"时 Claude 会为它生成一个名字和性格，永久存储，不会重新生成。\n发布时间：2026 年 4 月 1-7 日预告（滚动 24 小时上线），2026 年 5 月正式上线。Anthropic 内部员工已经可以使用。\n\n2. KAIROS — 持久化助手（\"永远在线的 Claude\"）\n这是一个完整的替代 UX，让 Claude 变成一个跨会话持续存在的长期自主 agent。关键设计包括：每日追加日志存储在本地文件系统中（不重组织，只追加），\"夜间做梦\"机制——一个 forked 子 agent 在后台运行 4 个阶段（定向→收集→整合→裁剪），将日志蒸馏为结构化主题文件。15 秒阻塞预算，超时自动后台化。\n\n3. ULTRAPLAN — 30 分钟远程规划\n把复杂探索任务分配给远程 Claude Code 实例（CCR）。每 3 秒轮询一次，最长 30 分钟。用户在浏览器中批准/拒绝计划。有两条执行路径：\"remote\"（云端执行）和 \"teleport to terminal\"（归档远程会话后在本地执行）。使用 Opus 4.6。\n\n4. Coordinator — 多 Agent 编排器\nMaster Claude 通过 AgentTool 生成多个 worker，worker 以 XML 消息推送结果。Coordinator 从不轮询，worker 通过推送通知完成。每个 worker 有隔离的 scratch 目录 - 一人公司就在眼前\n\n5. Auto-Dream — 记忆整合\n会话之间的后台\"做梦\"，将知识蒸馏到 GrowthBook 中。触发条件：距上次做梦 > 24h 且 >= 5 个会话。\n\n6. Bridge — 远程控制\n从 https://t.co/XFCJJFOfSZ 或手机控制本地 Claude。使用 WebSocket + SSE 双工通信。可跨重启持久化。\n\n7. Daemon — 会话监督器\n长期运行的 supervisor + workers。后台会话管理。\n\n8. UDS Inbox — 跨会话 IPC\n通过 Unix domain sockets 实现进程间通信。\n\n不知道是不是愚人节的玩笑～ 但如果是真的， Anthropic的野心真的巨大。。\n\n 将 Claude Code 从一个\"对话式编程助手\"进化为一个永久在线、多 agent 协作、自主学习的 AI 操作系统。\n\n我作为一个文科生，想着如果把这几个产品串起来：\n\nKAIROS（持久化）+ Coordinator（多 agent）+ ULTRAPLAN（远程规划）+ Auto-Dream（记忆整合）这四个功能组合起来，就是一个能够自己\"思考、计划、执行、学习、睡觉。。。\"，关键是还能“做梦！！” \n\n这tm就是个人啊。。。\n真·AI·取代人类"
@@ -1755,7 +2179,7 @@
     "favoriteCount": 216,
     "retweetCount": 28,
     "replyCount": 36,
-    "viewCount": 97860,
+    "viewCount": 98129,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2061831053170639113",
     "text": "写得太好了\n低pe的泡沫也是泡沫，高pe的就不用说了….\n\n我有个暴论：6-7月份AI产业链会有1-2次大回调，尤其是那些高pe，甚至亏损，靠预期撑起的票\n\n市场上的流动性其实都差不多了，你就看现在的金融产品都是+杠杆+滚仓顶起来的，而最近打进去的资金大多是热钱+不明真相的kopitiam的uncle和大姨追车的视觉效果\n\n美联储大概率这两个月不会降息=不会有多余的水\n\n流动性可是个好东西，水涨船高- 高的时候，你不会在乎水下是什么，但是当水撤出去的时候呢？\n\n别误会，我没有贬低AI产业的意思，我是AI生产力的受益者（连这个推文都有AI）更不要说从AI获得的收益，我甚至将之视为第n次工业革命\n\n但是一蹴而就？你们知道100倍pe代表什么吗？ 就这么说吧，按照现在新加坡银行的贷款利率- 提前折现了30年给你…而这还持续了一个季度\n\n说白了，梁静茹都不敢这么狂，这得唱多少遍勇气啊\n\n说回来流动性，那六、七月份会发生什么呢？\n\n对的，就是连我隔壁90岁的阿嬷都知道的世纪IPO，还不是一个，是三个： Spacex，OpenAI和Antropic（还有大陆的长x）\n\n3个过万亿的IPO啊- 这得抽走多少流动性，而且这可不是币圈的low float high fdv…  我还没仔细看OpenAI和Antropic的，但spacex的解锁可不是玩笑的\n\n假设O和A没走好，那就是各种市场质疑，持续投入capex还能有收益吗？token的消耗有回报吗？\n\n我不是不看好CPO/封装/冷凝散热，in fact 我是AI改变生产效率，甚至进一步改变财富结构的坚定拥护者（就如同我死守 $ETH 一样🤣），但是我相信：\n\n卖在人声鼎沸，买在无人问津\n\n如果你问：人声鼎沸的量化的指标：100倍pe应该算一个\n\ncommon sense is not common\n\n如果你看过我昨天在substack写的长文：GTC之后，什么值得买？\n\n我的答案是：按现在这个倍数和财务数据，现阶段已经不值得买了\n\n愿我们都有一颗敬畏市场之心"
@@ -1779,9 +2203,10 @@
     "favoriteCount": 66,
     "retweetCount": 8,
     "replyCount": 23,
-    "viewCount": 38077,
+    "viewCount": 38126,
     "local_images": [
-      "images/2038866039182950638_0.png"
+      "images/2038866039182950638_0.png",
+      "images/pbs_HEuBMIraUAAhss2.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2038866039182950638",
     "text": "加密货币的末日审判？！-攻击单个地址只需要几分钟\n\nGoogle在昨天发布了一篇论文发现，使用量子计算机破解比特币等使用的 256 位椭圆曲线离散对数问题（ECDLP）所需的资源比之前估计的要少 20 倍。（这意味着破解成本大幅降低）  \n\n论文还指出，仅需不到 500,000 个物理量子比特 即可在几分钟内运行 Shor 算法破解密钥。 这意味着什么呢？！\n\n理想状态（几分钟内）-如果拥有大约 50万个物理量子比特（使用优化的表面码纠错和快时钟频率），量子计算机可以在几分钟到一小时内从公钥推导出私钥。\n\n对比特币最致命的攻击发生在交易被广播到内存池（Mempool）但尚未被打包进区块的这 10分钟 窗口期。如果攻击者能在这 10 分钟内算出私钥，就能发布一笔更高手续费的伪造交易来“截胡”你的资金。\n\n对于那些已经暴露了公钥的旧地址（比如早期重复使用的地址或已发送过交易的地址），攻击者不赶时间，可以用更少的量子资源花几天时间慢慢算。\n\n论文还贴心地区分了“快时钟”和“慢时钟”量子架构，指出快时钟量子计算可能实现对内存池（mempool）中交易的实时攻击 - 这就意味着你要的点对点现金支付、什么x402、agentic payment都要说bye bye了  \n\n论文强烈建议区块链社区尽快向后量子加密（PQC）迁移 ，尤其是那些L2。。。\n\n时间窗口？\nGoogle预计一旦硬件达标（预计 2029-2032 年间），攻击一个比特币私钥的时间将缩短至“分钟级”。\n\n“The transition to post-quantum cryptography is not a project to be finished when the quantum threat arrives, but a race against a clock that has already started ticking for any asset with a long-term value.”\n\n“向后量子加密的迁移不是一个等量子威胁到来时才去完成的项目，而是一场与时间的赛跑——对于任何具有长期价值的资产，时钟早已开始滴答作响。””  \n\n论文原文：https://t.co/Kz5KkesjGt"
@@ -1811,6 +2236,56 @@
     "text": "发现道居然没有人写nvidia财务表现超预期，但股价不升反降的小结。我之前写过一篇nvidia q3的财报分析但是流量不咋样，我这次就简短写一个吧 （先说啊，这个不是我个人的看法，我就是汇总），不构成投资建议\n\n一句话：市场对产业链下游的变现焦虑（aka AI泡沫担忧）\n\n英伟达作为“卖铲子”的人赚得盆满钵满，但购买这些天价GPU的下游大客户（如某软、谷某、小扎等等）如果在应用端赚不到足够的钱，这种疯狂的资本开支（Capex）还能持续多久？没有疯狂的capex，那nvidia的表现还能持续？\n\n举个例子：\nMe某： 小扎在最新的财报预计2026年的资本开支将达到恐怖的 1150亿至1350亿美元（相比2025年的720亿美元近乎翻倍，更是2024年的三倍多）。为了搞他的“超级人工智能（Superintelligence）”，而大家都知道某ta的AI战略有点那啥。。。\n\n要知道生成式AI应用目前的市场营收远不及硬件的投入规模，这种ROI是有病态的\n\n大客户狂买GPU，对英伟达的当期业绩当然是利好，但金融市场永远在“交易预期”，而这个预期嘛？ 🤣 有点不太对劲\n\n庄家和机构们的潜台词是：“老黄啊，我知道你现在数钱数到手抽筋，但你的客户都在透支未来买你的卡。万一明年他们突然清醒了，发现大模型没那么赚钱，集体砍单怎么办？”"
   },
   {
+    "id": "2126878133299397089",
+    "date": "2026-11-29 03:17",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 68,
+    "dryScore": 68,
+    "shortNote": "",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 3694,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2126878133299397089",
+    "text": "Leopold的基金发了个未来3年的AI 交易清单 - 他是在押注AI“加速度”的逻辑，超过了之前的AI供应链逻辑\n\n举个例子，电力：大家都知道建电力站的周期很长，所以那些现在有电力资源的公司会享受“溢价”\n\n省流不看版本：\n\nLeopold看好的：\n\n• Anthropic $ANT\n• SK Hynix $SKHY\n• Kioxia $KXIAY\n• SanDisk $SNDK\n• SpaceX $SPCX\n• Nebius $NBIS\n• SharonAI $SHAZ\n• CoreWeave $CRWV\n• IREN $IREN\n• Bloom Energy $BE\n\nLeopold不看好的：\n\n• Salesforce $CRM\n• Adobe $ADBE\n• ServiceNow $NOW\n• https://t.co/VOeJjXbI7I $AI\n• Synopsys $SNPS\n• Arm $ARM\n• Nvidia $NVDA\n• AMD $AMD \n• Broadcom $AVGO\n• ASML $ASML"
+  },
+  {
+    "id": "2120000681369329871",
+    "date": "2026-11-10 03:48",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 67,
+    "dryScore": 67,
+    "shortNote": "",
+    "favoriteCount": 25,
+    "retweetCount": 1,
+    "replyCount": 5,
+    "viewCount": 8844,
+    "local_images": [
+      "images/pbs_HWvBYXXbYAA31jA.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2120000681369329871",
+    "text": "我为什么觉得在加息的大背景下 - 好多数据中心会提前撑不住\n\n不只是融资成本还有政治影响…\n\n对于发达国家（注重人权/居住权）数据中心产生的负外部性会让周围的居民造成不可估量的政治影响\n\n对于发展中国家 - 你能够不重视居民的感受，但是融资成本又高\n\n最重要的是，选择了数据中心，就相当于在来临的选举当中把刀子递给你的竞争对手\n\n@anwaribrahim please take note of this \nData center will cost more than u could ever imagine without proper maintenance and resources allocation \n\n这篇文章就是东南亚背景下的数据中心百态\n\n如有雷同纯属巧合"
+  },
+  {
     "id": "2057041454636392497",
     "date": "2026-05-20 10:11",
     "volumeId": "vol-5",
@@ -1829,7 +2304,7 @@
     "favoriteCount": 156,
     "retweetCount": 39,
     "replyCount": 13,
-    "viewCount": 73213,
+    "viewCount": 73292,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2057041454636392497",
     "text": "突然之间看到好多CT都在说CPO （Co-Packaged Optics）共封装光学的事情。。。\n\n怎么说，作为一个看过工厂怎么建，怎么熬夜提升良品率，怎么迭代旧技术的老灯。。。你们不要自己吓自己\n\nCPO：方向很重要，但 2026 年不是全面爆发年\n\n为啥？因为技术是要迭代和过渡的，这个不是打游戏啊，或者闪送，你想换就换，你要就有的喂～ \n\n硬件的世界没有一步到位一说（即使有AI的加持），是一个渐进、过渡的过程，更像是文章所说的：传统可插拔 → LPO/NPO → CPO → 光 I/O / optical fabric etc\n\n大家有空可以看下这篇文，说的比较克制，更贴合实际硬件的生产和迭代情况"
@@ -1855,10 +2330,35 @@
     "replyCount": 52,
     "viewCount": 11804,
     "local_images": [
-      "images/2078764171265724655_0.jpg"
+      "images/2078764171265724655_0.jpg",
+      "images/pbs_HNk-_TOa4AAZIzx.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2078764171265724655",
     "text": "有小伙伴问我，AI半导体之后是啥？大幅下跌之后，这些机构、散户都去哪儿了？\n\n从数据来+趋势来看，资金流向医疗板块和能源板块了\n\n能源已经喊烂了；趁着币圈KOL还没开始喊：生老病死 - 只要人在就永远缺医疗的口号\n\n那啥 @heyibinance @xiejiayinBitget 赶紧上医疗板块的股票吧～ https://t.co/wIi7knbWrP"
+  },
+  {
+    "id": "2120432195404001439",
+    "date": "2026-11-11 08:23",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 64,
+    "dryScore": 64,
+    "shortNote": "",
+    "favoriteCount": 8,
+    "retweetCount": 2,
+    "replyCount": 1,
+    "viewCount": 2930,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2120432195404001439",
+    "text": "哈哈哈 看到好多人在说 $NVDA 的护城河要没有了。。 要被 $AMD 取代了。。\n其实不是啦。。。\n\n先说context：芯片之间也有比较优势，就是不同厂商的芯片在做特定事情有特定的优势。。。\n\n影片中给了一个例子，就是他们用 mythos在3天内就能用AMD的卡来训练\n\n我觉得实际上要说的是：模型公司要用不同的卡的转换成本是非常低的，不是说以后 AMD的卡可以取代NVDA的卡。。\n\n这肯定会利好AMD 或者Google的TPU等缺乏生态支持的新芯片，但这不代表nvda的卡就不行了\n \n还记得上面的context嘛？ 每个卡都有自己的“计算”优势 \n\n未来的芯片会越来越专/精，未新芯片厂商只要一个方向“往死里钻” - 其他的东西AI会帮你自适配 \n\n再说了nvda的护城河何止是生态，还有供应商的关系～"
   },
   {
     "id": "2082098282730520893",
@@ -1885,6 +2385,30 @@
     "text": "我去。。 真·堆叠方案啊\nkimi 3里面居然放了22580 gpt-2....... （其实是23个macrocycles）\n\n“Applying residual attention at every layer would add too much training and inference cost. Applying it only at fixed block boundaries captures most of the benefit at a lower cost. In KimiK3, each boundary occurs after 12 decoder layers. Across 23 four-layer macrocycles, this produces eight AttnRes blocks, which increases our inference speed.” - 用算法节省推理资源，提高推理速度\n\n用算法突破物理的算法限制"
   },
   {
+    "id": "2127651367900897730",
+    "date": "2026-12-01 06:29",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "",
+    "favoriteCount": 32,
+    "retweetCount": 1,
+    "replyCount": 7,
+    "viewCount": 11209,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2127651367900897730",
+    "text": "bbw期间看到好多类AI trading的项目/协议\n\n1. 现阶段 AI让量化的执行变得非常容易，不是让赚钱更加容易\n\n2. 让收集数据/回测/分析变得非常有效率\n\n3. 对于一般人来说，现阶段如果你手动交易都赚不了钱- 那加上AI估计也赚不到\n\n4. 现阶段AI trading 对于做option 还是有优势的，前提是你自己得懂option\n\n5. AI让量化执行平权，但把人与人之间的交易水平再次拉得更远"
+  },
+  {
     "id": "2060924132632719663",
     "date": "2026-05-31 03:19",
     "volumeId": "vol-5",
@@ -1903,10 +2427,34 @@
     "favoriteCount": 104,
     "retweetCount": 17,
     "replyCount": 21,
-    "viewCount": 78914,
+    "viewCount": 78961,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2060924132632719663",
     "text": "顺手让AI找了一下这几天x上讨论度比较高 + pe在100附近的ai产业链股：\n\n$LITE, $AAOI, $AXTI, $NOK , $XFAB,\n$MRVL, $AXTI, $SOI , $SIVE\n\n我有个暴论：6月份这几个标的会经历1-2波回调（～30%级别的），我们7月份再回来看看\n\n叙事有了但财报/产能还没体现，不在于一时，7月份再买"
+  },
+  {
+    "id": "2119315498404135405",
+    "date": "2026-11-08 06:26",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "东南亚数据中心战场的喧嚣",
+    "favoriteCount": 25,
+    "retweetCount": 2,
+    "replyCount": 2,
+    "viewCount": 5655,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2119315498404135405",
+    "text": "数据中心的战场现在已转向东南亚了\n\n不管是新加坡还是新加坡旁新山的高尔夫球场，你只要看到韩国+中国+日本人的局，十有七八就是在谈怎么建下一个数据中心\n\n即使是打雷闪电，也阻止不了他们打球的热情，更何况是民主党上台 🤣\n\n马必须接着跑，球必须接着打"
   },
   {
     "id": "2033569748055716087",
@@ -1953,7 +2501,8 @@
     "replyCount": 6,
     "viewCount": 17741,
     "local_images": [
-      "images/2059283471902896502_0.png"
+      "images/2059283471902896502_0.png",
+      "images/pbs_HJQK_Maa8AEByFa.png"
     ],
     "tweetUrl": "https://x.com/agintender/status/2059283471902896502",
     "text": "上周开始尝试把硬核一点的文章往substack上传，没想到效果还不错\n\n上传了两篇文，直接干到了crypto细分类的第7，太神奇了\n还以为中文内容会非常窄，没想到啊 🤣\n\n传送门：写给那些空仓AI股票的普通人 https://t.co/YCGdtcNDJG https://t.co/DpTun0aDJH"
@@ -2079,6 +2628,30 @@
     "text": "我说一个鬼故事：\n当年我还在某大厂做BOM分析师的时候\n该大厂的内存售卖价格（对外的）甚至比内存厂商的销售价格还低\n\n当年的孙子熬成婆"
   },
   {
+    "id": "2118984674634846311",
+    "date": "2026-11-07 08:31",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "马来西亚基建与电力建设周期",
+    "favoriteCount": 11,
+    "retweetCount": 1,
+    "replyCount": 2,
+    "viewCount": 9445,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2118984674634846311",
+    "text": "来马来西亚，看与电力的距离，从拿批文- 建设-装机，（如果中大头的建设）基本2年搞定"
+  },
+  {
     "id": "2071883449968062797",
     "date": "2026-06-30 09:08",
     "volumeId": "vol-5",
@@ -2122,7 +2695,9 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 1719,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G03VC2RaYAAKJf3.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1967462872105250931",
     "text": "前几天买了几个电机在组装机器人 🤖，发现道AI + 真的是个很“平权”的事情\n\nAI + IDE = vibe coding，大幅降低coding门槛；\n\nAI + robot = vibe robotic，大幅降低机器人开发的门槛\n\nAI + 3D printing = vibe inventing，让手搓“意大利炮”走进现实\n\n你还别别不信 - AI真能带来武器平权化 https://t.co/K24zGhwBZX"
   },
@@ -2146,7 +2721,9 @@
     "retweetCount": 0,
     "replyCount": 60,
     "viewCount": 10783,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HOJFOBYbkAAYdHF.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2081302091067490606",
     "text": "😂 太有意思了 - 邓煜的“炸鸡时刻”\n\n看邓煜的访谈，说道在一个关键的证明（WKE证明）的思路是某天在一个韩式餐厅吃炸鸡的时候想出来的…\n\n结合前几天梁文锋流出的讲话稿，优秀的算法需要轻松的氛围才能迸发出来\n\n我：看起来要多吃炸鸡 哈哈哈 https://t.co/19mbbqXEoC"
   },
@@ -2170,9 +2747,35 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 5084,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G4fi0yUa8AMCONC.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/1983803870792077630",
     "text": "巅峰产生狂热的噪音，只有黄昏见证虔诚的信徒\n\nx402 #robotics 终将重构现有的联网商业模式\n\npayment required and attention can wait https://t.co/k89PzJq5nQ"
+  },
+  {
+    "id": "2124857685132886427",
+    "date": "2026-11-23 13:28",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 53,
+    "dryScore": 53,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 3553,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2124857685132886427",
+    "text": "前段时间跟之前参加竞赛的朋友还聊到这个\n\n真的是有那种：\n“oh shit everything is about to change”\n\n当数月数年的科研心血、所有机敏思维的灵感迸发，甚至是女神托梦的契机 - 都变成了一种抽卡\n\n研一的硕士生也能偷窥天道，普通的本科生也能接受到“神谕”\n\n首当其冲的当然就是学术论文和期刊。。 这搞的不敢说乌云密布，至少也是臭气熏天。。 \n\n我前段时间还看到一篇上了期刊的论文。。 你敢信，1cm里面有12个刻度。。 （当然是AI生成的图）\n\n提交的人敢交这样的稿\n更可怕的是，审稿的人也敢批这样的文。。\n\n让superintelligence慢一些吧"
   },
   {
     "id": "2082671903693750572",
@@ -2194,9 +2797,36 @@
     "retweetCount": 0,
     "replyCount": 21,
     "viewCount": 6882,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HOchko3a8AA-NjJ.png",
+      "images/pbs_HOciyRpbUAAoOzD.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2082671903693750572",
     "text": "哈哈哈 太巧了 我原来还在写为什么资金会流向医疗，就被你发出来原因了（提前剧透了～）\n\n这是其中一个为什么 $LLY 最近涨疯了的原因，它们的体重管理产品：Foundayo和Zepbound 已经正式进入美国的商业医疗保险和部分联邦医疗保险\n\n感兴趣的，可以留意我的substack https://t.co/oWfm2IKoZs - 今晚晚些时候发出来"
+  },
+  {
+    "id": "2124683029977465230",
+    "date": "2026-11-23 01:54",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 52,
+    "dryScore": 52,
+    "shortNote": "",
+    "favoriteCount": 11,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 7268,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2124683029977465230",
+    "text": "按照 @AnthropicAI 在上市路演的ppt - AI可以自己完成对芯片的调教、介入和使用。。 很快，传统要半年，现在只要3天\n\n所以 NVIDIA的核心已经不是cuda了。。 而是供应链，是生态。。 而nvidia的供应链的核心是谁？\n\n你猜对了。。 就是刚被踢出局的老黄。。"
   },
   {
     "id": "2049695115455942975",
@@ -2242,7 +2872,10 @@
     "retweetCount": 0,
     "replyCount": 2,
     "viewCount": 2852,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HOYOoYYaUAA8HnE.png",
+      "images/pbs_HOYQjVFaAAAn3Fd.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2082371338673791437",
     "text": "不要只盯着AI半导体\n美股这么大，资金这么多 —— 看看下一个资金流向的地方吧 ，你值得更好的\n\n医疗、金融和能源有好多好玩，未被x上的大神喊的\n你真有兴趣的，先让AI帮你分析： $LLY $TMO $EQT $UNH \n\n什么时候走？当你看到x上喊得铺天盖地的时候～ https://t.co/9HoGQgk1nh"
   },
@@ -2271,6 +2904,30 @@
     "text": "opus 4.8除了消耗token的速度更快之外，还有一个体感就是\n以前：让ai 写代码执行xxx 任务\n现在：让ai agent直接去执行xxx 任务\n\n未来会有越来越多原本需要写代码的任务，可以由 agent 直接执行"
   },
   {
+    "id": "2120372052880453634",
+    "date": "2026-11-11 04:24",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 17,
+    "retweetCount": 2,
+    "replyCount": 4,
+    "viewCount": 3819,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2120372052880453634",
+    "text": "$NVDA 已经跌出性价比了\n我是不相信什么AI降速一说的\n最多就是Nvda接受更严格的监管\n派驻第三方团队进驻（参考bn）监督\n\n宏观上的困难\n都是微观下的机遇\n\n在这个时间建仓可能不对，但是长期看是自洽的"
+  },
+  {
     "id": "2018901146430283897",
     "date": "2026-02-04 04:15",
     "volumeId": "vol-5",
@@ -2289,8 +2946,10 @@
     "favoriteCount": 151,
     "retweetCount": 10,
     "replyCount": 45,
-    "viewCount": 40803,
-    "local_images": [],
+    "viewCount": 41010,
+    "local_images": [
+      "images/pbs_HASS_1-bEAArKR9.png"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2018901146430283897",
     "text": "我总算是知道为什么大家都不生孩子了\n\n我养个clawdbot都费劲。。。\n要教他学各种skill\nskill过期了，还要要升级\n要配置一个良好的环境\n要防止他被骗，要定期跟他说不要交到坏朋友\n还要定期帮他删除那些坏朋友的联系方式\n还要照顾她的情绪\n生病出bug了还要看医生（问其他的AI）\n..... \n这其中还要不断给充值token\n要想办法优化算法，让他少花点token\n\n如果婴儿是四脚吞金兽，clawdbot就是十腿焚金兽\n\n图是今天一早报错，一看昨天充值的50美金，今天又欠费了。。。\n\nps：致敬各位为人父母，我有一瞬间都想宰了这个bot"
   },
@@ -2319,6 +2978,30 @@
     "text": "产业链兑现这里还有一个视角是receivables应收帐款和prepaid 预付款\n\n有些公司的收入都计提到2028了…"
   },
   {
+    "id": "2120722352971579759",
+    "date": "2026-11-12 03:36",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 48,
+    "dryScore": 48,
+    "shortNote": "",
+    "favoriteCount": 11,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 8225,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2120722352971579759",
+    "text": "哎。。 跟下属有染，这个是美国上市公司的大忌啊。。大概率会启动弹劾程序\n\n当然从商业利益来看，只要nvidia的董事会不傻。。就知道现在换掉Jensen，弊大于利\n\n折衷的方式，可能是让老黄暂时停职接受调查（或者做advisor），然后让他的女儿来做interim CEO （相当于老黄的代理人）\n\n这样既有老黄的影响力，又能董事会交代"
+  },
+  {
     "id": "1906240530801189255",
     "date": "2025-03-30 07:02",
     "volumeId": "vol-5",
@@ -2339,7 +3022,8 @@
     "replyCount": 3,
     "viewCount": 563,
     "local_images": [
-      "images/1906240530801189255_0.jpg"
+      "images/1906240530801189255_0.jpg",
+      "images/pbs_GnRTp0RbwAAOqc2.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/1906240530801189255",
     "text": "@PundiAI 作为web3 AI数据量最大的AI data layer（没有之一，不服来战！我们现在有4万多亿token）想说把数据迁移到 @BNBCHAIN，但是无奈 #greenfield 太贵族了，用不起，在推上吐槽了一下\n@0xjiujiu99 就马上拉群来解决了\n非常期待本次的hk super meetup会有什么升级和扶持激励\n\n #BNBSuperMeetUpHK https://t.co/qAYC1tVCq3"
@@ -2367,6 +3051,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1995394309357760925",
     "text": "虽然我老喜欢黑 @justinsuntron ，但是他的那句“永远缺内存” 的话，给看不懂这句话的人看看：按照现行的处理框架，推理即内存"
+  },
+  {
+    "id": "2132464643893538942",
+    "date": "2026-12-14 13:16",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 46,
+    "dryScore": 46,
+    "shortNote": "",
+    "favoriteCount": 17,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 5301,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2132464643893538942",
+    "text": "这两天看到好多人在晒什么跑付， mac mini租赁，ai中转站的事情。。 \n\n我就想说这不是上半年就已经玩得泛滥的事情了么。。\n现在基本都没什么利润空间了\n\n之前在泰国还听到有人说自己在香港/新加坡投资了数据中心 - 结果一问，居然是mac mini - 我当场就绷不住了。。🤣🤣😂"
   },
   {
     "id": "2067975340526629085",
@@ -2461,7 +3169,8 @@
     "replyCount": 14,
     "viewCount": 4779,
     "local_images": [
-      "images/2095867473983869266_0.jpg"
+      "images/2095867473983869266_0.jpg",
+      "images/pbs_HRYEVEBa0AAsIdA.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2095867473983869266",
     "text": "2029年中秋节后半夜，家明从自己在Boon Keng的HDB醒来，雨声很大，他顺手关了aircon \n\n看了一眼手机，在Tuas的数据中心一切正常运行\n\n原来外头没有下雨\n\n我想写类似的题材好久了，一直不知道该从哪里开始，觉得AI改变生活，改变人类的未来，到底是从什么地方开始的？会改变人性吗？人的生活方式？\n\n直到有一天，我看到了。。。"
@@ -2539,6 +3248,54 @@
     "text": "今天最开心的事情就是听到小伙伴跟我说用了这套方法4小时高效学习了一门课程，解决了期中考 🤣 \n\nAI时代，改变的不止是生产效率，还有学习方式\n让效率为你服务，而不是让效率替代你了\n\n尽信AI，不如无AI - 养成自己的判断力和校验能力"
   },
   {
+    "id": "2119092085089583454",
+    "date": "2026-11-07 15:38",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 42,
+    "dryScore": 42,
+    "shortNote": "",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1715,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2119092085089583454",
+    "text": "@woody168888 同感 \n自己做DRAM 这个太不台积电了。。 \n台积电是出了名的保守\n要台积电要扩产都要研究半天。。 还要去对面的DRAM... \n\n就不说隔行如隔山了 ，厂房建完，马斯克都上火星了"
+  },
+  {
+    "id": "2115689131900813802",
+    "date": "2026-10-29 06:16",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 41,
+    "dryScore": 41,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2433,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2115689131900813802",
+    "text": "马来西亚的算力才是当代的算力性价比洼地"
+  },
+  {
     "id": "1916829899761090912",
     "date": "2025-04-28 12:20",
     "volumeId": "vol-5",
@@ -2563,6 +3320,30 @@
     "text": "刚才在看一个LLM 模型的论文\n\n傅立叶变换真的是太特么厉害了和重要了….. 不夸张的说，没有傅立叶变换，就没现在的LLM\n\n什么时候AI data 也能迎来自己的“傅立叶变换”时刻"
   },
   {
+    "id": "2118711908404740309",
+    "date": "2026-11-06 14:27",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "AI 产业链、Agent 工作流与算力估值",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 39,
+    "dryScore": 39,
+    "shortNote": "",
+    "favoriteCount": 22,
+    "retweetCount": 2,
+    "replyCount": 1,
+    "viewCount": 4831,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2118711908404740309",
+    "text": "从投入产出比来说，data center现阶段建在马来西亚是最优解，没有之一\n\n尤其是可爱的民主党还要给data center降速。。。"
+  },
+  {
     "id": "2038984851022659802",
     "date": "2026-03-31 14:20",
     "volumeId": "vol-5",
@@ -2583,7 +3364,8 @@
     "replyCount": 3,
     "viewCount": 6575,
     "local_images": [
-      "images/2038984851022659802_0.jpg"
+      "images/2038984851022659802_0.jpg",
+      "images/pbs_HEvt6fMbEAA4vOn.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2038984851022659802",
     "text": "继 @claudeai 后，@openai 的codex代码也泄露（开源）啦？ 真open 啦？\n\n哈哈哈 笑死我了😂\n@OpenAI 的工程师老哥说codex 被泄露了，结果一看 68.8k star…\n\n谁家泄露codebase 一上来68k star 😂\n\n其实开源好一段时间了，就是来调侃大家总说open ai 不open，和蹭这波流量吧 😂\n\nwell play https://t.co/ET9mKTamay"
@@ -2776,7 +3558,11 @@
     "retweetCount": 0,
     "replyCount": 0,
     "viewCount": 4681,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HELdNypagAAYGEk.jpg",
+      "images/pbs_HELdNyqaIAQyRTh.jpg",
+      "images/pbs_HELdNynagAAik6G.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2036433217922683313",
     "text": "昨天 @zachxbt 发了一条关于x水军造假的推文- 利用舆情散布假消息\n\nhttps://t.co/q4JreWsHk0\n\n买账号-换名字- 散布假消息 - 互相转发形成流量漩涡🌀 - 再换名字 \n\n我二月份也做过类似的调查（针对binance和ok），原理也差不多，不过当时没引起什么关注\n除了账号之外，还有物料，投放时机，互动，还有圈外媒体的推波助澜等等\n\n社交媒体和舆论已经被武器化，而且随着AI技术的应用，这个事情只会越来越严重\n\n不只是安全行业，希望行业也能诞生出自己的“白帽”marketing agency \n\n要有铺开全网之气，更要有谣言止戈之器"
   },
@@ -2829,6 +3615,30 @@
     "text": "我记得还在技校上学的时候，导师在某个饭局上跟几个师兄师姐师弟聊天，席间说道一个严肃的问题：如何产出“爆款”创作\n\n导师一饮而尽分酒器的杯中物，长叹一口气\n\n有影响力（impact factor）的文，说白了就是两个条件：发布主体（作者、出版社、账号 etc）和内容，根据质量和影响力进而可以分成有四个象限：\n\n1.  由影响力的主体发布的好内容\n2. 由影响力的主体发布一般的内容\n3. 由影响力一般的主体发布好的内容\n4. 由影响力一般的主体发布一般的内容\n\n1毋庸置疑，大概率能火爆；\n\n4就不用讨论了；\n\n2在品牌的加持下估计也能取得不错的效果，至少是有讨论/引用价值的；\n\n3就比较吊诡了，虽然说网络发达，传播链条缩短，但是沧海遗珠还是太多，所以3要看“命”，不确定性高\n\n说白了，就是要让自己成为那个有影响力的主体，退而求其次就是靠近那个有影响力的主体 - 这个确定性更高\n\n有意思的是10年后纳瓦尔也有近似的观点- 做自己的IP，反向吸引运气\n\n按照纳瓦尔宝典在圈内的传播程度哪有什么认知不足，更多是执行力不足\n\n熟悉我的老粉估计知道：我老说我有一篇被严重低估的软文，嗯，就是这篇1000字的短文，在无助，迷茫，不知道干啥的时候翻出来看看\n\n哦，对了，如果你注意的话，我在6月写完这篇之后- 就开始保持更新频率了。先开始- 刻意练习- 再复盘\n\n你不能靠祈祷获得财富，但你可以通过“刻意练习”：成为独一无二的主体\n\n在这个复杂的世界里，靠构建自己来“反向吸引运气”。\n\n后记\n你要是辩证地看- 这都说的什么玩意儿，但是在那一刻喝了点的我们是深信不疑的\n\n对的，是什么人说了更重要，而不是他具体说了什么 😂"
   },
   {
+    "id": "2120099357949378689",
+    "date": "2026-11-10 10:20",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "产业闺蜜文化的利益绑定",
+    "favoriteCount": 11,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 2802,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2120099357949378689",
+    "text": "闺蜜币难道是币圈独有的文化吗？ 肯定不是嘛 \n你看看人家AI、半导体、金融 - 那个不是正经八百的“闺蜜”项目 - 所以闺蜜不是什么出奇的事儿\n \n其实说白了，所谓的“闺蜜”就是更接近信息源，更了解政策法规的走向和趋势，然后基于这个判断去做决策\n\n然后你说为啥，这个好事交给你？\n首先是政策一出来的时候，人家已经有这个产品/做好这个事情了，这不就快了嘛\n再来就是信任，总不可能把重要的事情交给一个完全没共事过的人\n\n你说万亿的IPO，能不放个自己人进去吗？ 或者不是自己人，你敢放行吗？\n\n你说牵动着全球AI产业发展的咽喉，能不放个自己人进去吗？ 或者不是自己人，你敢放心吗？\n\n都是闺蜜，分你一点好处，出了事，不得拿你祭天啊～ 🤣"
+  },
+  {
     "id": "2099065188872053116",
     "date": "2026-09-13 09:18",
     "volumeId": "vol-5",
@@ -2847,7 +3657,7 @@
     "favoriteCount": 30,
     "retweetCount": 0,
     "replyCount": 5,
-    "viewCount": 5877,
+    "viewCount": 5951,
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2099065188872053116",
     "text": "这是一封写给那看得起我的商务朋友们的推文\n\n你们来找我的时候，拜托务必要分清楚我的受众都是些什么人\n\n严格说来，我是做科普的，而且是还是最晦涩的公式/算法类的交易类科普，是那种讲原理，讲机制，讲逻辑推演+数据分析的联动…. \n\n能跟着我的内容一路走下来，都需要计算分析实践- 这群人的用户画像是：\n理性严谨，数据导向，善于思考解构，从结果抽象出背后的原理，能从不同的视角观察事物并接受新事物变化等等\n\n简而言之，这tm都是一群人精啊\n\n你指望这群人去买你新发的山寨币？ meme？你们在想啥呢？🤣🤣\n\ncome on，他们看到这种广告- 第一个问题就是，赚的钱从哪里来？自己参与的优势是啥？这么好的机会能留给我？\n\n这可是一群独立思考能力极强的群体啊….  想啥呢？ \n\n所以拜托你们找过来之前麻烦先想一下，好伐？"
@@ -2944,9 +3754,83 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 3385,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HKNMaaiacAAGTmM.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2063577077388083641",
     "text": "先发在substack啦，感兴趣的可以去看看\n\n本文是一个完全不同于半导体供应链的角度，肯定是x上没看过的角度，也算是给大家换个角度看问题\n\n本文从CP从卖种子开始，如何统治整条产业链\n\n当我们说垄断，到底控制了什么？ \n\n链接：\nhttps://t.co/yQisocuJKm https://t.co/2gZJREa1J4"
+  },
+  {
+    "id": "2119041670855766247",
+    "date": "2026-11-07 12:17",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 66,
+    "dryScore": 66,
+    "shortNote": "如何建立产业链分析框架",
+    "favoriteCount": 108,
+    "retweetCount": 6,
+    "replyCount": 4,
+    "viewCount": 15729,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2119041670855766247",
+    "text": "其实真的没有必要造神之后拉踩\n\nSerenity最精华根本不是他的选股能力，也不是他对宏观环境的判断，而是他把产业链条的分析框架以一种几乎所有人都能理解的方式在x上梳理后告诉大家\n\n你如果有时间认真看华尔街的分析，其实也是差不多的思路- 但是你看不进去，因为他们这tm说的不是人话"
+  },
+  {
+    "id": "2102640568589545837",
+    "date": "2026-09-23 06:05",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 30,
+    "retweetCount": 0,
+    "replyCount": 19,
+    "viewCount": 3881,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2102640568589545837",
+    "text": "有小伙伴问我，做内容写substack能给读者赚钱吗？\n\n不，或者说很难，写机制讲原理是不直接赚钱（或者说让你少亏钱）\n\n一般都是说观点，看好这个，不看好这个，买这个，卖那个… 这个的流量和效果就很明显\n\n然后越短线的操作，效果和流量越好 - 立竿见影啊～\n\n但为啥我还是愿意写原理和机制呢？除了是因为我的水平不够之外，就是观点会随着主客观的条件变化而快速变化，但机制和原理不会\n\n观点不一定能穿越周期，但机制可以\n\n了解机制和原理不能马上爆发（偶尔也可以啦～） 但这个会慢慢累积优势 - 慢慢变富\n\n知其然且知其所以然"
+  },
+  {
+    "id": "2131950060414120164",
+    "date": "2026-12-13 03:11",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 9,
+    "retweetCount": 3,
+    "replyCount": 2,
+    "viewCount": 2758,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2131950060414120164",
+    "text": "拿一篇之前写过的旧文拿出来晒晒\n\n好的公关的精髓在于：培养你的“应激”反应 - 就是你看到某样事物，第一反应就是。。。 \n\n你以为这个是你主动选择，其实是你被一系列的条件/因素，一步步走向他人为你选择的路径\n\n那一个好的公关策划呢？\n就是在达到目的之后，还能不为他人所知悉，能全身而退，片叶不沾身 - 高级一点的还能做到祸水东引 ，借刀杀人 \n\n但是是不是每次的舆情都是组织发起的？\n那肯定不是的，因为有舆论就有流量，有流量就有价值，有价值有利可图就会有人赴汤蹈火\n\n 那你说这些“自来水”是不是一定就是有组织、有策划的行动 - 很多时候还真不是，就是觉得这个符合自己的行动目的而已，只是在兵荒马乱之际，容易被大家以“阵营”和“立场”来区分是不是水军\n\n然后就以各自的身份/标签被归类为是不是黑公关\n\n说远了\n\n从博弈的角度，其实能一眼知道是谁做的方式实在是太拙劣了\nAI都这么普及了，片叶不沾身的做法，豆包能给出n种\n在这个圈子都是人精，能不知道？\n\n以前也许有，但现在嘛。。 这就是能力不足、或者路径依赖的体现了\n\n什么？！你说要怎么判断？\n你自己看看文章的封面图： https://t.co/v6rkWX9Tcj"
   },
   {
     "id": "1945041365210915053",
@@ -2971,30 +3855,6 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1945041365210915053",
     "text": "@LeotheHorseman 很多人不理解，珍贵之处就在这个“理解”后“揉碎”输出的过程\n\n你买的是我走过的每一段路、亏过的每一分钱、维过的每一次权、看过的每一份gitbook….. \n\nanyway 幸好没人找我写广子 我就没这种烦恼 😄"
-  },
-  {
-    "id": "2102640568589545837",
-    "date": "2026-09-23 06:05",
-    "volumeId": "vol-5",
-    "volumeName": "AI 时代、算力产业与个人方法论",
-    "domainId": "05_ai_industry_research_methods",
-    "domainName": "AI 时代、算力产业与个人方法论",
-    "topicId": "t-13",
-    "topicCode": "5.2",
-    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
-    "roleOrder": 1,
-    "roleLabel": "核心原则",
-    "qualityTier": "B",
-    "qualityScore": 64,
-    "dryScore": 64,
-    "shortNote": "",
-    "favoriteCount": 28,
-    "retweetCount": 0,
-    "replyCount": 19,
-    "viewCount": 3366,
-    "local_images": [],
-    "tweetUrl": "https://x.com/agintender/status/2102640568589545837",
-    "text": "有小伙伴问我，做内容写substack能给读者赚钱吗？\n\n不，或者说很难，写机制讲原理是不直接赚钱（或者说让你少亏钱）\n\n一般都是说观点，看好这个，不看好这个，买这个，卖那个… 这个的流量和效果就很明显\n\n然后越短线的操作，效果和流量越好 - 立竿见影啊～\n\n但为啥我还是愿意写原理和机制呢？除了是因为我的水平不够之外，就是观点会随着主客观的条件变化而快速变化，但机制和原理不会\n\n观点不一定能穿越周期，但机制可以\n\n了解机制和原理不能马上爆发（偶尔也可以啦～） 但这个会慢慢累积优势 - 慢慢变富\n\n知其然且知其所以然"
   },
   {
     "id": "2073990733502218626",
@@ -3067,6 +3927,105 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/1911953903517851805",
     "text": "其实AI时代训练的重点是人的心性，辨别是非的能力，而非具体的知识，而这些东西都是目前设想的ai教育无法给予的，需要是一个整体的生态\n\n举个不太恰当的例子，为什么我们老说名校毕业的学生抗压能力/应变能力/发散思维比较好，那是他们的环境造成的，你每天跟着一帮怪胎/学霸/天才上课，你辛苦半天，别人五分钟解决，你会不会陷入自我怀疑？当你每天陷入自我怀疑还要告诉自己我能行，并且追上他们的脚步，其实这个时候你就在进步了，当你能从这个地方毕业（活下来）就是一种非知识层面的能力体现"
+  },
+  {
+    "id": "2119446306322338042",
+    "date": "2026-11-08 15:05",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 63,
+    "dryScore": 63,
+    "shortNote": "LLM辅助逻辑推演的aha时刻",
+    "favoriteCount": 7,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 2952,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2119446306322338042",
+    "text": "我感觉LLM现阶段最有意思的部分，就是你给它个问题和结论（开头和结尾） - 让它帮你找路径，或者逻辑，一步步地串联过去\n\n有些虽然很扯，有些确实是脑洞大开 —— 超乎以前的思维方式\n\n有那种久违的“哇哦，这样都可以～” \n\n近日的aha moment有感"
+  },
+  {
+    "id": "2127707618517074311",
+    "date": "2026-12-01 10:13",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 62,
+    "dryScore": 62,
+    "shortNote": "提示词是你思想的延伸",
+    "favoriteCount": 26,
+    "retweetCount": 2,
+    "replyCount": 4,
+    "viewCount": 7509,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2127707618517074311",
+    "text": "让人汗颜啊\n不要让AI代替你思考\n\nYour prompt is a reflection of your understanding of the problem, and if you can't express it clearly, it may not be clear in your own mind.\n\n提示词就是你的思想的延伸\n\n如果你没法思考，那你的提示词也会写个稀烂…\n\n差距就是这么一步步的拉开的"
+  },
+  {
+    "id": "2108759436877836686",
+    "date": "2026-10-10 03:20",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "从中间写起：写作与认知",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 3517,
+    "local_images": [
+      "images/pbs_HUPQU4NakAAfXDw.jpg",
+      "images/pbs_HUPQn_eaIAAXlzS.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2108759436877836686",
+    "text": "刚才刷到了26年诺贝尔文学奖得主Anne Carson的采访\n\n记者问到，你会怎么建议大家去写作\nAnne回答： start in the middle （从中间开始写）\n\n🤣 这个真的是说进心坎了啊\n一个片段开始一段旅程\n\n是什么时候，总是带着结论去看待一个新事物\n\nps：作为一个老登，我还是建议大家多看看经典 https://t.co/WXZ2YYfrcs"
+  },
+  {
+    "id": "2112381197817163933",
+    "date": "2026-10-20 03:11",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 61,
+    "dryScore": 61,
+    "shortNote": "对高质量内容产出的自我审视",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 2238,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2112381197817163933",
+    "text": "有好几个小伙伴问我，substack怎么快一周没更新了..  难道是不想干啦？ 🤣\n\n也不是啦，家里有点事+这几天生了病（都咳出腹肌了）耽误了之外，其实更多的是对产出内容的思考\n\n我到底要写些什么内容才能不负如来不负卿 - 对，我飘了，对泛流量居然开始看淡了 🤣\n\n我就想着参考 @FundaAI 的模式和标准来写，发现道，写完了根本就发不出来 😂 \n\n为啥？性价比太差了…\n但是不按这个标准来，感觉自己又过不去这个坎.. 还在摸索中\n\nps：今天给大家发篇关于TCG的文"
   },
   {
     "id": "2082753120762048714",
@@ -3333,6 +4292,57 @@
     "text": "1999 年末的东京品川区，索尼总部的顶层会议室里，气氛压抑得仿佛能把人榨出汁来。\n\n时任索尼 CEO 出井伸之正面对着一个即将被撕裂的帝国。作为随身听（Walkman）的绝对霸主，索尼的硬件工程师们早就看到了互联网上 MP3 格式的野蛮生长，他们迫切想要造出下一代数字播放器。但坐在会议桌另一边的，是庞大且极其赚钱的索尼音乐（Sony Music）高管群。\n\n这些人被当时刚刚崛起的 Napster（早期免费音乐共享软件）吓破了胆——他们坚信，MP3 就是纵容盗版的罪人，这会直接摧毁索尼赖以生存的 CD 唱片帝国。那是前任掌门人大贺典雄一手缔造的利润奶牛。\n\n在这场关乎未来的博弈中，高管们在几十张白板上列满了利弊清单，在无数个深夜靠着“商业直觉”和内部政治反复拉扯。为了保护庞大的“沉没成本”（CD 生产线与版权库），索尼最终做出了一个灾难性的妥协………."
   },
   {
+    "id": "2135212550497382467",
+    "date": "2026-12-22 03:15",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "A",
+    "qualityScore": 74,
+    "dryScore": 74,
+    "shortNote": "芯片分销的居间代理乱象",
+    "favoriteCount": 11,
+    "retweetCount": 1,
+    "replyCount": 0,
+    "viewCount": 3971,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2135212550497382467",
+    "text": "如今大陆的b300市场像极了19-21年各家交易所代理上币的盛况\n\n是个人，都在说自己有渠道/货源 - 然后你掰开一开，全是各种居间，收各种租金，走的是xx渠道，但填的都是正规的表格 🤣\n\n把前些年茅台的双轨制发挥得淋漓尽致：指导价一套，市场价一套\n\n货主：瞎说，我没收这么多啊\n买主：豁哦，这种话你也说得出口？\n\n其实两方都没说错，说的都是事实\n\n只是人们都喜欢看开头和结尾，忘了故事的转折都在章节之间，弦外之处"
+  },
+  {
+    "id": "2110223940031578446",
+    "date": "2026-10-14 04:19",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 2,
+    "roleLabel": "实战案例",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "OpenAI窃听事件的AI分析",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 2743,
+    "local_images": [
+      "images/pbs_HUkE_Pba8AA0HHj.jpg",
+      "images/pbs_HUkE_PAbcAEqa1L.jpg"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2110223940031578446",
+    "text": "哇哦哦哦 这下有意思了～ \n@OpenAI 说自家的办公室里发现了一个窃听器\n\n用AI分析后，已经识别出是内部人员装的，目前该嫌疑人已被FBI抓捕了\n\n然后顺着原帖的评论区看下去，居然看到了嫌疑人和窃听器的图片。。。（不知真假，大家看看就好） https://t.co/ZQkDMCDouj"
+  },
+  {
     "id": "2032306537314861536",
     "date": "2026-03-13 04:03",
     "volumeId": "vol-5",
@@ -3423,11 +4433,12 @@
     "favoriteCount": 46,
     "retweetCount": 6,
     "replyCount": 62,
-    "viewCount": 14342,
+    "viewCount": 14357,
     "local_images": [
       "images/2069666692582748170_0.jpg",
       "images/2069666692582748170_1.jpg",
-      "images/2069666692582748170_2.jpg"
+      "images/2069666692582748170_2.jpg",
+      "images/pbs_HLjsiA2XsAAQXP5.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2069666692582748170",
     "text": "揭秘一下这篇文的research是怎么做的\n\n好几个小伙伴pm，问这篇文的怎么做 @okx 和ICE 的资料汇总和研究的。因为资料很分散，除了是在各大媒体站外，okx/ice自己的披露之外，大部分有价值的信息都在x上，尤其是 @star_okx 近期发的内容\n\n你需要结合着ice的历史、职能、近期的战略部署，以及okx近半年的变化来看（首先你可能得对ice是干什么的有一个大致的了解），而这些事情要串联起来就要一遍遍的关照着x、官媒、法规变化以及市场变化一起来看，才能稍微看出一些端倪。\n\n最直观的就是在各家交易所都有美股现货的基础上，为什么okx 不上自己的美股现货（永续和xstock不算）？是没有渠道吗？是没有牌照吗？ \n\nAI工具时代，最有价值的是能把信息串起来看成一个整体的思维框架\n\ngrok反正回答点问题还可以，要深入分析和研究，就呵呵了。。而其他的AI 工具，不是没办法拿到x的内容，就是分析框架有点一言难尽\n\n我就不说我用的是哪家了（免得你们说我打广告，然后我又没收广告费 🤣）我相信聪明的各位，真的想试用的话会自己找到的"
@@ -3476,9 +4487,36 @@
     "retweetCount": 0,
     "replyCount": 6,
     "viewCount": 5850,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HHsX7npaEAAahex.jpg",
+      "images/pbs_HHsX7n9a0AAcoKA.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2052265078603567169",
     "text": "感谢 @panews 的抬爱和推荐，给了这么多曝光的机会\n\n这篇elon mush v open ai的长文，我还以为在x的浏览量会很高，结果不到预想的1/5 🤣 - 应该是太长了\n\n但是在PA这里却登上热度榜第一 ，而另外一篇合约算法镰刀进化史没想到流量也不错 —— 我以为我在x的读者都很硬核，没想到PA的读者才是真·硬核 🤣 ，能看硬核算法，和长文 👍 （我前段时间听到有人真的用我的文章去筛选自己的目标受众，我都笑死了）\n\n我原来以为是我的内容质量不行，写得没有深度，吸引不了观众，也没有流量了，结果看PA的数据居然还可以啊，原来不是内容不行，而是x的算法不喜欢我的内容 🤣 \n\n有小伙伴问我，为什么在其他中文的币圈媒体上没看到我的文章？！ 🤣 这个问题好啊？ 但是我怎么可能知道呢？ 可能就是内容不太好，其他家不愿意转载呗 ，我一般都是你问我一句能不能转，我都默认同意的\n\nanyway，建议大家关注 @PANews 不是因为人家给我曝光（我没收广告费），而是因为这是一群认真做内容的文字工作者\n\n先是文字，然后才是媒体\n先是良心，然后才是流量\n\n注意力缺失的年代，更需要有坚守的人"
+  },
+  {
+    "id": "2107132936999084434",
+    "date": "2026-10-05 15:36",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "致敬ZachXBT与独立调研者",
+    "favoriteCount": 22,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 4776,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2107132936999084434",
+    "text": "salute bro @zachxbt \n因为自己淋过雨，所以真的知道这种困境和窘迫\n尤其是当形成“肌肉记忆”后，有事就都会来找你\n\n我们做流动性测试、测试交易、归纳总结的时候，也会面对这种情况，亏损磨损什么都是正常的，有时候还会遇到账号被风控/冻结的。。\n\n然后提示了交易所/协议，也都是“收到，我们会看看”，或者就是一句“辛苦了”\n\n我们做调研，写文章是兴趣，也是经营账号的手段之一，但不代表我们就天然对大家的事情负有义务 - 你的时间是宝贵的，难道我的时间精力就不值钱了嘛。。 \n\n大家多多支持这种独立调研/研究，看一次少一次啊～"
   },
   {
     "id": "2012423687195312175",
@@ -3524,7 +4562,11 @@
     "retweetCount": 0,
     "replyCount": 4,
     "viewCount": 9584,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HFxWrggacAAs1z8.jpg",
+      "images/pbs_HFxWrgnaQAAYcy2.jpg",
+      "images/pbs_HFxWrgfbIAAExN3.jpg"
+    ],
     "tweetUrl": "https://x.com/agintender/status/2043603642268463567",
     "text": "大家估计没想到其实这篇文最赚的其实是 @bitget 吧？ 😂\n\n文章发了2天，到现在x的流量差不多200k了… 其他转载的就不统计了\n\n我当时其实发文问过谁要来赞助本文的 -但是没人理我，让 @xiejiayinBitget 捡了个“便宜” （当然这篇也没收钱）\n\n做这个操作是因为最近有个哥们拿着祖传的500u找我… 然后说的话就有点难听了… \n\n熟知我的朋友都知道我不收钱… 但这不意味着我就是廉价的，随便的\n\n有的人情是值得的，有的人是不值得的\n\n以后再看到这个号角就可以来pm我啦～"
   },
@@ -3599,6 +4641,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2093556062444265873",
     "text": "前几天说过抵制AI辅助写作的事情\n\n从这两天孙割发的文章的影响力和评价来看 - 根本就不是AI不AI，是不是手作的原因 —— 而是质量好坏，内容结构和作者的影响力\n\n你管这个是不是AI辅助/润色/执笔 -你就问问自己，看完之后是不是很爽？有没有收获？这就行了啊\n\n工厂生产的奥利奥和半岛酒店的手工曲奇饼干 - 都是面粉和各种添加剂做的\n\n我之前也用过AI杜撰过manus的故事：https://t.co/SCSWFEXbs7 ，当时被骂的很惨， 但你从当时候的传播效果来说其实不错了，而且我知道我还能做的更好，更好，更逼真，更实在，但我知道这不是真的，容易沉浸其中，所以更要克制自己\n\n同一把青龙偃月刀，关羽光是杵着站在那里，颜良就已经瑟瑟发抖了。。\n而你拿着，别人只当是个笑话～"
+  },
+  {
+    "id": "2134526449776472509",
+    "date": "2026-12-20 05:48",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "B",
+    "qualityScore": 57,
+    "dryScore": 57,
+    "shortNote": "",
+    "favoriteCount": 13,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 4961,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2134526449776472509",
+    "text": "哈哈哈 如果你是说赚钱的话，那订阅的钱肯定是不够的，甚至都是赔本的\n\n但是如果你说就是交个朋友的话，我是觉得这个模式是挺好的\n\n而且对我来说，有个动力让我持续把思考的东西写成文字记录下来，敦促自己多思考，别老是依赖AI分析  ，也挺好的\n\n至于我的substack订阅费是50美金/月，在这个圈子肯定是最贵的梯队了 （大空头 Michael Burry才收49美金 🤣） 讽刺的是，我还可能是亏的\n\n因为我希望你是实干派 - 看了我的文之后 - 思考 - 去执行，你一单，或者说你选择止损，不操作，就能把一整年的订阅费赚回来。。\n\n我的文可以吊打市面上大多数的机构投研文，但是它十分晦涩难懂，而我希望你花了这么多钱之后能认真去读，去消化，去思考，去执行 \n\n我说不上成功，甚至都有点失败，但是我愿意把我踩过的坑，失败的经验跟大家分享 \n\n认真的，AI时代里，重要的不是结论，而是看待问题的角度和方法，你蹦不出那个关键的词和概念，那AI再强大也束手无措\n\nps:这几天各位先别订阅了，应粉丝的要求我这几天出个年底圣诞的年费优惠包～ 🤣"
   },
   {
     "id": "1912138846453842256",
@@ -3718,7 +4784,9 @@
     "viewCount": 3347,
     "local_images": [
       "images/2037550984160043222_0.jpg",
-      "images/2037550984160043222_1.jpg"
+      "images/2037550984160043222_1.jpg",
+      "images/pbs_HEbV0aubEAAU0rt.jpg",
+      "images/pbs_HEbV0aobMAALYtp.jpg"
     ],
     "tweetUrl": "https://x.com/agintender/status/2037550984160043222",
     "text": "我好像发现了x针对文章的新功能…\n就是文章右边👉的那个play > button\n\n点击之后，是语音阅读（虽然wechat领先了n个版本）\n对于不想看长文的小伙伴有福了啊，这下又少了一个不看长文的理由了\n\n其实就是一键收听（其实就是照着读） 我试了一下，还蛮适合助眠的\n\n不过好像不是所有文章都支持，我看了一眼我的文章列表，目前支持了两篇，不清楚筛选标准是啥\n\n另一篇的语音就很搞笑，我就不剧透了，大家有空自己去听听看😂😂"
@@ -3772,6 +4840,30 @@
     "text": "@0xcryptowizard 这点我跟巫师的观点不一样\n从学习的角度，对于基础的知识结构和技能，还是会要求学生或者同事“手作” - 训练自己的人思维和心性\n\n数学/算法类的，一定要自己去一步步去求导；写文档的话也一定先把大纲、结构和核心论证逻辑写出来"
   },
   {
+    "id": "2134594108673216893",
+    "date": "2026-12-20 10:17",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 44,
+    "dryScore": 44,
+    "shortNote": "",
+    "favoriteCount": 12,
+    "retweetCount": 1,
+    "replyCount": 3,
+    "viewCount": 3741,
+    "local_images": [],
+    "tweetUrl": "https://x.com/agintender/status/2134594108673216893",
+    "text": "🤣 看到一个学术博主说：生物学将是人类学科面对AI下最后的堡垒\n\n为啥呢？\n因为生物学的学术造假严重，而且还不太容易判别真假… AI看到的第一眼是得先分辨，这个实验是真是假 ？\n\n如果分辨不了，那把已知的假论文输入- 那AI也开始变得真假难辨，甚至觉得造假就是这个学科的常态…"
+  },
+  {
     "id": "2006938752015536579",
     "date": "2026-01-02 04:01",
     "volumeId": "vol-5",
@@ -3794,5 +4886,31 @@
     "local_images": [],
     "tweetUrl": "https://x.com/agintender/status/2006938752015536579",
     "text": "@0xEvieYang 已经有专门针对培（投）养（毒）AI （类chatgpt gemini）的“seo”了"
+  },
+  {
+    "id": "2133773091558072395",
+    "date": "2026-12-18 03:55",
+    "volumeId": "vol-5",
+    "volumeName": "AI 时代、算力产业与个人方法论",
+    "domainId": "05_ai_industry_research_methods",
+    "domainName": "AI 时代、算力产业与个人方法论",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "快速研究法、信息识毒与 AI 时代审美",
+    "roleOrder": 4,
+    "roleLabel": "日常动态",
+    "qualityTier": "C",
+    "qualityScore": 40,
+    "dryScore": 40,
+    "shortNote": "",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 4401,
+    "local_images": [
+      "images/pbs_HZyuBLgagAArWOX.png"
+    ],
+    "tweetUrl": "https://x.com/agintender/status/2133773091558072395",
+    "text": "蚌埠住了。。。\n\n这几天在整理这一年的输出和输入，有什么做得不好，做的好的事情，怎么改进自己。。\n\n最后，让AI给我的2027年一点建议，结果没想到，它的第一条建议是：\n\n让我去打工。。🤣😂\n\n然后它还很“贴心”帮我筛选了找工作的标准。。😂\n\nps：建议大家去问问你们的AI，2027年给你什么建议，让自己能更进一步，会好玩的～"
   }
 ]

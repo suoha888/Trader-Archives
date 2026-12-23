@@ -18,9 +18,10 @@
     "favoriteCount": 912,
     "retweetCount": 210,
     "replyCount": 149,
-    "viewCount": 348293,
+    "viewCount": 349471,
     "local_images": [
-      "images/1835544771588456469_0.jpg"
+      "images/1835544771588456469_0.jpg",
+      "images/pbs_GXko3hYbsAEDo5i.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1835544771588456469",
     "text": "如果你的仓位里有ETH或者在考虑抄底ETH，我非常建议你把这篇帖子看完，这是我对于以太坊和比特币大周期里仓位配置的思考框架。我发现最近市场上已经没有几个博主在唱多ETH了，大部分已经放弃甚至转黑粉了，而我则认为这个时候反而就是本轮周期抄底ETH的黄金点位，以下是我的逻辑框架和事实数据： https://t.co/mlklndQPP6"
@@ -43,11 +44,13 @@
     "shortNote": "珍惜9月加息回调期布局现货仓位",
     "favoriteCount": 327,
     "retweetCount": 49,
-    "replyCount": 91,
-    "viewCount": 154560,
+    "replyCount": 92,
+    "viewCount": 295350,
     "local_images": [
       "images/2094867597053575655_0.png",
-      "images/2094867597053575655_1.png"
+      "images/2094867597053575655_1.png",
+      "images/pbs_HRJ2McabMAAQ8YI.png",
+      "images/pbs_HRJ21BVa8AMeSLa.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2094867597053575655",
     "text": "Crypto现货仓位没上够的，珍惜9月这波博弈加息的回调，75000和73000两个点位，10月和11月是BTC历史上最强的两个月。 https://t.co/pzQP0s9qNr"
@@ -70,11 +73,13 @@
     "shortNote": "通过龙头汇率观察贵金属周期",
     "favoriteCount": 750,
     "retweetCount": 152,
-    "replyCount": 347,
-    "viewCount": 442721,
+    "replyCount": 348,
+    "viewCount": 444509,
     "local_images": [
       "images/2032346031581774308_0.jpg",
-      "images/2032346031581774308_1.jpg"
+      "images/2032346031581774308_1.jpg",
+      "images/pbs_HDRU4ZIbUAAxZih.jpg",
+      "images/pbs_HDRU8gwbQAIXTSd.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2032346031581774308",
     "text": "说个观点，贵金属这轮的上涨周期结束了，白银已经结束，黄金再延续个半年也结束了\n\n逻辑：有个在任何市场里去观察周期的好方法，就是去找到那个赛道里的龙头和龙二，然后去看他们的汇率对的变化，龙二/龙一的汇率对是周期的量尺\n\n牛初到牛中：龙头涨\n牛中：龙二开始补涨 https://t.co/OTbPLOZLwZ"
@@ -98,9 +103,10 @@
     "favoriteCount": 327,
     "retweetCount": 55,
     "replyCount": 114,
-    "viewCount": 266794,
+    "viewCount": 266931,
     "local_images": [
-      "images/1899404992982995115_0.jpg"
+      "images/1899404992982995115_0.jpg",
+      "images/pbs_GlwGKQKaQAAmSDv.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1899404992982995115",
     "text": "简单说一下我现阶段对后市仍然偏看空的逻辑链吧。\n1. 首先咱们得有个共识：“币圈资产是跟着美股走的，所有币圈资产能涨的前提一定是：美股能重新站稳脚跟，并开启上攻”\n\n2. 美股在现阶段”能站稳将跟，并开启上攻”的前提有且只有一个：“开启放水”（别提AI革命和Trump利好了，早都博弈完了）\n\n3. https://t.co/4Ck0QzbXgC"
@@ -124,12 +130,39 @@
     "favoriteCount": 519,
     "retweetCount": 75,
     "replyCount": 114,
-    "viewCount": 323747,
+    "viewCount": 323992,
     "local_images": [
-      "images/1959177540649844976_0.png"
+      "images/1959177540649844976_0.png",
+      "images/pbs_GzBktDIbUAAi7Yu.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1959177540649844976",
     "text": "直觉告诉我，这轮普涨的狂暴山寨季快要来了。普涨的山寨季一定是大规模的圈外资金入场。拿我身边的朋友来说，不少先知先觉冲了ETH币股的二级机构的朋友已经开始入金埋伏山寨币了，后面等ETH真正拉FOMO了也一定会有更多的传统二级增量资金入场，流动性溢出在我看来几乎是必然的。 https://t.co/UxtstZABrg"
+  },
+  {
+    "id": "2112461956691230787",
+    "date": "2026-10-20 08:32",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 91,
+    "dryScore": 91,
+    "shortNote": "用周线50MA判断牛熊大周期",
+    "favoriteCount": 402,
+    "retweetCount": 59,
+    "replyCount": 37,
+    "viewCount": 50809,
+    "local_images": [
+      "images/pbs_HVD2QhMaYAAN9m7.png"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2112461956691230787",
+    "text": "一个做btc大周期现货交易特别简单的技术信号，去看周线的50ma，每轮周期只要破了50ma线，就是熊市，只要涨过并稳定站住了50ma，就是一路上涨的牛市。（历史上只在牛市中稳定破过一次，就是新冠黑天鹅的那两根周线，但也很快就拉回去了，后面的事情大家也都知道了），去年call熊市的时候也是用的这个方法。\n\n目前周线50ma在76000，已经站住了5周时间，这个位置盘整的越久支撑就越强。\n\n趋势是你的朋友，只要你让它做你的朋友。"
   },
   {
     "id": "1990348370804703659",
@@ -147,12 +180,13 @@
     "qualityScore": 91,
     "dryScore": 91,
     "shortNote": "这轮牛市已经结束的判断",
-    "favoriteCount": 397,
-    "retweetCount": 50,
+    "favoriteCount": 398,
+    "retweetCount": 51,
     "replyCount": 96,
-    "viewCount": 496980,
+    "viewCount": 539774,
     "local_images": [
-      "images/1990348370804703659_0.jpg"
+      "images/1990348370804703659_0.jpg",
+      "images/pbs_G58jSkEbkAAERTE.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1990348370804703659",
     "text": "虽然如果错了挺打脸的，但看今天很多人抄底了，还是想给相信我的朋友们提醒下，我对“这轮牛市已经结束了”的判断有挺强的信心的。如果你从我开始做号就关注我，你应该知道这轮eth的两次绝对底部我都精确到当天抓到的，两轮高点提醒跑的时候eth就离最高差100-200u，可以翻回去看我的帖子，大周期上真的信 https://t.co/KA4R1E046g"
@@ -185,6 +219,32 @@
     "text": "这周没好友来访，得了个清净的周六晚上盯盯盘整理下思路，趁着最近大家讨论降息后的仓位管理，也聊聊我对降息后市的看法是什么，以及我的操作。\n\n先聊聊事实：\n咱们刻舟求个剑，整理了一下过去50年共11轮美元降息周期里，降息后标普500的1个月、3个月、12个月表现（加密货币会跟着美股走）： https://t.co/32XTQ5I0wX"
   },
   {
+    "id": "1980146254438154501",
+    "date": "2025-10-20 05:37",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "价格领先消息：复盘Luna崩盘",
+    "favoriteCount": 580,
+    "retweetCount": 85,
+    "replyCount": 68,
+    "viewCount": 624923,
+    "local_images": [
+      "images/pbs_G3re7v7XgAAGG-d.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/1980146254438154501",
+    "text": "非常认同巫师这个观点，这个位置极大概率就是牛熊边界线了。\n\n可以参考一下上轮周期ETH的崩盘，Luna在5月7号开始脱锚，届时eth的价格还在2700，Luna在5月12号彻底归零，eth的价格跌到了1700，而在Luna爆雷之后的2-3周里，市场流动性逐渐变好，大家也在预期反弹，但到了6月初，eth又开始了新一轮的崩盘。\n直到6月14号，也就是Luna暴雷后的一个月，ETH都跌到1100了，大家才开始讨论三箭资本有可能也爆雷了，之后引出了gemini blockfi ftx等一系列连锁反应，后面的事情大家也都知道了。\n\n所以我们能从Luna/3AC事件学到什么？就是价格永远领先于消息面。\n\n10月11号爆了200亿往上，是Luna事件的4-5倍，没听说哪家机构爆了这件事就很离谱，我也不知道是否还会有更大的雷，但如果有，一旦流动性稍微变好一点，或者市场给点反弹，已经暴雷或在暴雷边缘的机构们就会去清掉大量的多头仓位保本金，如果你等消息出来再跑，黄花菜都凉了。\n\n所以这个位置我不会去建主流币仓位，怎么说都要等一个月或者市场反弹后能站稳，上轮我自己教过的学费希望你们不用交了。"
+  },
+  {
     "id": "2093215147406102872",
     "date": "2026-08-28 05:52",
     "volumeId": "vol-4",
@@ -200,14 +260,15 @@
     "qualityScore": 90,
     "dryScore": 90,
     "shortNote": "BTC熊底特征与耐心洗筹",
-    "favoriteCount": 557,
+    "favoriteCount": 567,
     "retweetCount": 83,
-    "replyCount": 111,
-    "viewCount": 203308,
+    "replyCount": 112,
+    "viewCount": 282579,
     "local_images": [
       "images/2093215147406102872_0.png",
       "images/2093215147406102872_1.png",
-      "images/2093215147406102872_2.png"
+      "images/2093215147406102872_2.png",
+      "images/pbs_HQyViQ7bkAAO-RF.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2093215147406102872",
     "text": "其实每轮周期的btc底都挺像的，底部旱地拔葱拉根20-30%的针，然后横盘1-3个月洗筹，就算抄到绝对底部的，如果没点耐心，也基本就在第一根20%涨幅之后横盘的那几个月就把仓位出掉了，之后就是一路向上。 https://t.co/qwCehvDccn"
@@ -231,10 +292,37 @@
     "favoriteCount": 246,
     "retweetCount": 24,
     "replyCount": 106,
-    "viewCount": 75229,
+    "viewCount": 75746,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2077384251188924584",
     "text": "crypto七八月继续看反弹，然后九十月可能再来个最后一跌，不过不确定有没有，更不确定驱动的事件会是什么。\n\n最近的策略都是短线做做存储的反弹，观望下贵金属，然后逢低抄底crypto的蓝筹资产的现货，现在就是四年一次的建仓期，有三个月左右的时间窗口，记得把握好\n\n这轮的蓝筹资产并不多，不至于挑花眼\n币：btc eth hype\n股：mstr crcl coin hood\n\n每个对应的风险和盈亏比也不一样，自己判断更喜欢哪个，哪个的波动更适合自己的交易风格吧。"
+  },
+  {
+    "id": "2130686355508527204",
+    "date": "2026-12-09 15:29",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "熊底三大信号已全部达成",
+    "favoriteCount": 217,
+    "retweetCount": 22,
+    "replyCount": 37,
+    "viewCount": 53912,
+    "local_images": [
+      "images/pbs_HZG3BnTaIAAND38.jpg",
+      "images/pbs_HZG3J1PakAAEDpx.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2130686355508527204",
+    "text": "之前熊初说的熊底的三个信号目前都已达成（见下图）：\n1. 投降式换手量\n2. 投降事件\n3. mvrv跌到0以下\n\n在跌幅和时间纬度上也都已经达成，这轮如果上周不是底，不知道底为何物了。\n\n这轮周期本以为58000就是底，因为etf出了破新高的投降式换手量，mstr脱锚投降事件也出了，没想到后来还能来更大的雷，币安被盗60亿美金+密码学危机，mvrv在58000的时候一直没见底，本以为会是etf的出现让链上指标失真，这下mvrv也跌到-0.3。未来一两个月应该还会有反复筑底的过程，美联储还在加息的流动性紧缩下直接v反不太可能，但最坏的时间已经过去了。"
   },
   {
     "id": "2077390522587759039",
@@ -379,7 +467,7 @@
     "favoriteCount": 526,
     "retweetCount": 25,
     "replyCount": 162,
-    "viewCount": 100387,
+    "viewCount": 101567,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2098074355884503338",
     "text": "说个观点，Warsh不会加息，原因很简单，trump不是选他上来加息的。\n\n但他可以一直pua市场控预期，这也是为什么他不给阵点图提前释放预期，所以每次市场被加息的预期控下来了，就是你买入的机会。\n\n应该就是9月中旬这几天吧。"
@@ -480,9 +568,10 @@
     "favoriteCount": 237,
     "retweetCount": 45,
     "replyCount": 42,
-    "viewCount": 120671,
+    "viewCount": 120746,
     "local_images": [
-      "images/2030794133833650360_0.png"
+      "images/2030794133833650360_0.png",
+      "images/pbs_HC7QIjCbkAAPcsl.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2030794133833650360",
     "text": "唉，石油今天开盘直接刺了21%，历史上石油到最后冲刺阶段都是美股大暴跌的开始\n\n油价高>通胀高>无法降息甚至要加息控通胀>企业利润受挤压>裁员>经济更差>但又因为高通胀无法降息救经济\n\n美联储有两个使命\n1. ‌保证最大可持续就业（控失业率）\n2. 保证价格稳定（控通胀） https://t.co/rUvyiwXj3t"
@@ -610,6 +699,30 @@
     "text": "不过如果你买的是btc，我建议可以调仓或者卖掉，这个位置btc上不去多少了，盈亏比很一般，牛尾btc就是跑不过山寨"
   },
   {
+    "id": "2116005346707984772",
+    "date": "2026-10-30 03:12",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 87,
+    "dryScore": 87,
+    "shortNote": "利多不涨与利空不跌的信号",
+    "favoriteCount": 526,
+    "retweetCount": 57,
+    "replyCount": 56,
+    "viewCount": 66141,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2116005346707984772",
+    "text": "“利多涨不动了，利空跌不动了”，都是告诉你周期走到哪个阶段最好的信号。\n\n利多涨不动了：\n-Trump在sol发币，结果放量了也没怎么涨，接着就画了门\n-存储最顶峰的时候，美光给了将近90%毛利的财报，涨完就画了门\n\n利空跌不动了：\n-ftx 11月暴雷，eth还没跌破6月的低点\n-mstr 6月份卖币，结果最低只比2月份60000的低点少了2000u就跌不动了。\n-goog amzn一天-10%，intc -25%，美股科技全线崩盘，史上最大交易所黑客事件，btc跌了5个点。\n\n看价格反应做判断，别让恐惧帮你做了判断。"
+  },
+  {
     "id": "1877282235948433833",
     "date": "2025-01-09 09:12",
     "volumeId": "vol-4",
@@ -628,11 +741,12 @@
     "favoriteCount": 421,
     "retweetCount": 95,
     "replyCount": 89,
-    "viewCount": 582371,
+    "viewCount": 582985,
     "local_images": [
       "images/1877282235948433833_0.png",
       "images/1877282235948433833_1.png",
-      "images/1877282235948433833_2.jpg"
+      "images/1877282235948433833_2.jpg",
+      "images/pbs_Gg1j8LrasAAyrph.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1877282235948433833",
     "text": "之前看@wolfyxbt分享过“狼仔山寨周期理论”，狼仔认为我们正处在狂暴山寨季的开始，我虽也同样看好后期山寨币的走势，但个人观点是山寨季的到来可能会需要更久的时间，献个丑，我也分享一下“麦总山寨周期理论”： https://t.co/M767MiJt75"
@@ -656,12 +770,40 @@
     "favoriteCount": 270,
     "retweetCount": 41,
     "replyCount": 52,
-    "viewCount": 82322,
+    "viewCount": 82390,
     "local_images": [
-      "images/1972958122315759657_0.jpg"
+      "images/1972958122315759657_0.jpg",
+      "images/pbs_G2FakYaaUAAy24W.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1972958122315759657",
     "text": "依旧保持昨天的判断，近期我不会持有任何山寨币，只会找机会做空，我能想到这两个月可能要发的大项目就有：Monad、Meteora、Opensea、Metamask、Nansen、Sentient、Rainbow Wallet、Polymarket、Farcaster全都是几十亿FDV的大卡车，还有无数的小项目，场内流动性会非常非常干。 https://t.co/Obb0yWkXWi"
+  },
+  {
+    "id": "2106182284647026864",
+    "date": "2026-10-03 00:39",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 87,
+    "dryScore": 87,
+    "shortNote": "筹码正从币圈流向ETF机构",
+    "favoriteCount": 188,
+    "retweetCount": 13,
+    "replyCount": 46,
+    "viewCount": 45894,
+    "local_images": [
+      "images/pbs_HTqmPNxa4AAG2zM.jpg",
+      "images/pbs_HTqnVZhasAAg7s3.png"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2106182284647026864",
+    "text": "有一个很直观证明btc的低价筹码和定价权在快速从币圈流失给etf和机构的数据：\n\n下图是btc etf从2024年1月11号开始的累计净流入/流出数据：\n目前历史累计净流入是+577亿美金，价格是84,500\n上一次累计净流入到+577亿美金的时候是2025年9月30日，当时btc的价格是115,000\n\nETF的累计净流入一样，价格却差了-27%，说明币圈的现货筹码很多都被ETF买走了。\n\nETF的累计净流入量自从mstr卖币风波后也开启了新一轮的增长，还差不到10%累计资金量就新高了，\n\n另外一个有趣的事件是，btc etf累计净流入量最高点是2025年10月10号，价格122,500，累计净流入量+627亿，1011事件发生后资金就开始逃离etf，流入直接转成流出。\n\n不禁让人联想，如果在平行宇宙没有出现1011的黑天鹅，也许上轮btc会去15w？18w？20w？\n\n不过我们也就不得而知了"
   },
   {
     "id": "2021907857055314398",
@@ -682,7 +824,7 @@
     "favoriteCount": 383,
     "retweetCount": 38,
     "replyCount": 106,
-    "viewCount": 220521,
+    "viewCount": 221016,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2021907857055314398",
     "text": "前两天其实写了不少字，后来都删了，因为实在不想在大家最难的时候继续唱空行业了。\n\n简单说下观点，我认为这轮熊市会比大部分人想的要更久、跌幅也会普遍比上轮更深。\n\n这轮山寨里牛市高点超过21年高点的只有bnb、xrp、zec、okb(烧币)，sol和eth算持平。"
@@ -706,7 +848,7 @@
     "favoriteCount": 196,
     "retweetCount": 16,
     "replyCount": 34,
-    "viewCount": 106990,
+    "viewCount": 107166,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2063507235607842819",
     "text": "还是这个观点，短期差不多了，熊底可能再往下一根去个高4w或者5w出头，时间上可能要等九月或者十月。"
@@ -738,6 +880,30 @@
     "text": "这是个好问题，我觉得这轮btc市占率已经没什么意义看了，这轮把btc拉起来的增量资金全部是机构资金，而这些机构是不太可能去冲小山寨币的，所以看btc.d没什么意义。但看btc/eth是个更直观的指标。山寨季已经来过了朋友们。 https://t.co/Jj14i1AMp5"
   },
   {
+    "id": "2103411436924113147",
+    "date": "2026-09-25 09:09",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "熊底听坏消息牛顶听好消息",
+    "favoriteCount": 530,
+    "retweetCount": 62,
+    "replyCount": 127,
+    "viewCount": 109822,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2103411436924113147",
+    "text": "熊底把最大的坏消息当好消息听\n牛顶把最大的好消息当坏消息听\n\n25年9月-12月连续降息三次，trump发币，所有人都预期大放水时代到了，就是顶\n\n这轮的mstr差点爆雷，上轮的ftx爆雷，3ac爆雷，就是底\n\n反而是行情中间的那些没那么大利好或利空的事件，只对短期波动有限的影响。什么大选了，日本加息导致carry trade rewind，欧洲加息了，德国卖btc了，mtgox被盗的btc发回给用户了，都是无关紧要的噪音。\n\n类似言论是这轮中期选举了先避避险，都提前避险了，价格早就price in了。"
+  },
+  {
     "id": "1876925202904616985",
     "date": "2025-01-08 09:33",
     "volumeId": "vol-4",
@@ -756,9 +922,10 @@
     "favoriteCount": 207,
     "retweetCount": 35,
     "replyCount": 45,
-    "viewCount": 67236,
+    "viewCount": 67486,
     "local_images": [
-      "images/1876925202904616985_0.jpg"
+      "images/1876925202904616985_0.jpg",
+      "images/pbs_Ggwr1DhbIAAQPCE.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1876925202904616985",
     "text": "前几天惠子说玩链上好像个大型的鱿鱼游戏，真的非常认同。其实整个金融市场就是一场场掠夺流动性的大型游戏，不管是美股、BTC、还是链上土狗，你以为美股常年新高不是在掠夺流动性？实际上美股通过美元的通胀掠夺了我们每个人的流动性。 https://t.co/368JDZ2IrP"
@@ -782,7 +949,7 @@
     "favoriteCount": 187,
     "retweetCount": 11,
     "replyCount": 29,
-    "viewCount": 132865,
+    "viewCount": 132919,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1979141764801077568",
     "text": "还是这个判断，主流谨慎抄，情绪上刚开始，降息那会儿发过一篇帖子，降息前后为了避险我的主流长期仓位就清的差不多了，一直在等降息后能出现一颗可以把市场杠杆降下来的雷，再迎接大放水后的暴涨，看起来美股市场也开始了，再等等看。"
@@ -1010,6 +1177,32 @@
     "text": "@memetodamars 加息前期fed的第一目的是控制通胀，而控制通胀最核心的就是预期管理（所以powell每次都要说我们坚定要控制到2%才收手，因为如果他说3%也可以，那市场一定就会往3%去预期，而不是2%，这样通胀就控制不好了），所以他在这个阶段的发言通常是很鹰派的，他一说话市场就跌。但是到了降息周期，通胀控制的差"
   },
   {
+    "id": "2128916748850299360",
+    "date": "2026-12-04 18:18",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 84,
+    "dryScore": 84,
+    "shortNote": "每一轮熊底都有不买的理由",
+    "favoriteCount": 328,
+    "retweetCount": 33,
+    "replyCount": 55,
+    "viewCount": 64780,
+    "local_images": [
+      "images/pbs_HYsMOWnbUAEzFIu.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2128916748850299360",
+    "text": "去年家人想买点btc，我说现在不能买，刚跟他说可以开始买了，他发来一篇小红书博主说比特币要归零的帖子，我说恐慌才会出熊底，长线仓位可以买了，可他觉得这次不一样，也不愿意买。\n\n回头想想，每轮周期底部都有绝对不能买的理由：\n- 18年是比特币分叉，“中本聪”出现，ico泡沫破灭，etf也被否了好几次，btc哪个是真的都不知道，不会有机构进来的\n- 22年是美国最大交易所ftx跑路，这么大的交易所都能跑路，这样的行业不会有机构进来的\n- 26年成了密码学不存在了，这么不安全，不会有机构进来的\n\n可能回头看18年和22年熊底的理由觉得像笑话，但还是难掩现在的恐惧感，这个圈子就是这样，过几天拉一根20%的针出来，又都拍断大腿后悔为什么能被这种理由fud到。\n\n我看很多人说加密在走下坡路，我反倒觉得行业在往更健康的方向发展，原来那些空气山寨币除了让发币的项目方和交易所变富了，对行业百害无一利。这轮周期的主线是rwa+perp+稳定币，是金融平权，让金融更全球化，更低成本，更低门槛，也比任何一轮的叙事更加落地。\n\n至于BTC，它的属性一直没有变，就是数字黄金，只要全球还在印钞，当加息周期结束，多余的流动性还是会流入比特币，黄金几千年，十几万亿美金的资产了，该拉盘的时候照样4年拉了快4倍。\n\n观点还是这两个月就是最后一跌，四年周期最好的买点，另外我开始期盼过几年spacex能去外太空挖矿了，你们还能fud黄金也要毁灭了。"
+  },
+  {
     "id": "1836715862767849751",
     "date": "2024-09-19 10:36",
     "volumeId": "vol-4",
@@ -1032,6 +1225,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1836715862767849751",
     "text": "宣布降息一天后的以太主网，已经给你打过样流动性好起来之后会是什么样了。当然，你不需要相信以太坊，你也可以选择sol或ton，但你一定要相信流动性溢出阶段，公链作为蓄水池螺旋升天的威力。"
+  },
+  {
+    "id": "2108516331540902252",
+    "date": "2026-10-09 11:14",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "别被牛初的黑天鹅震下车",
+    "favoriteCount": 261,
+    "retweetCount": 27,
+    "replyCount": 38,
+    "viewCount": 124471,
+    "local_images": [
+      "images/pbs_HULz4gZbkAA3D20.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2108516331540902252",
+    "text": "感觉身边不少人都在刻2023年牛初的走势，但我觉得跌破75000那个支撑位置的概率不大，2023年会这么走的原因：\n- 3月3日，Silvergate Bank清算（这家很多crypto客户）Coinbas开始切割关系；\n- 3月7日，鲍威尔在国会作证时表示，通胀仍然顽固，利率可能需要升得更高、维持更久；\n- 3月8日，硅谷银行引发挤兑，然后监管机构接管，成为2008年以来美国最大银行倒闭事件之一；\n- 3月10日，Circle披露在SVB存有约33亿美元，USDC开始脱锚加剧，USDC一度跌至0.87美元左右；\n- 3月11日，另一家加密相关银行Signature Bank也被监管关闭；\n\n不是说这种黑天鹅完全不可能再发生，只能说概率非常小.....目前的看法是如果昨晚不是底的话，也就这两天去个78000-79000差不多了。\n\n我觉得更值得去回顾的是，上轮牛初又是加息恐慌又是暴雷的这么多黑天鹅下，BTC回调之后立马两周又拉了45%。\n\n牛初都是在fud中狂涨的，珍惜低位建仓的筹码，不要在牛初有点波动就被震下车"
   },
   {
     "id": "1990618771158085749",
@@ -1132,6 +1351,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1999752711726858292",
     "text": "@li87829 我说过了啊，大币长期仓位没到买点，短期不玩，全是画门怎么玩"
+  },
+  {
+    "id": "2103118274087247874",
+    "date": "2026-09-24 13:44",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "别因加息而踏空周期底部",
+    "favoriteCount": 255,
+    "retweetCount": 19,
+    "replyCount": 55,
+    "viewCount": 53238,
+    "local_images": [
+      "images/pbs_HS_FVJHbcAAPNUL.png"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2103118274087247874",
+    "text": "我无法理解现在还在因为加息唱空，觉得周期底部还没到的人：\n1. 趋势是个好东西，去回溯btc的完整周期，任何季度线涨幅包住了前一个跌幅线的，都是趋势反转的第一根。\n2. 大部分btc的涨幅都在加息周期里，况且rate已经比23年高点的时候低了，而那时候btc是2w5-2w8，你如果信了高息btc涨不起来，那你只会一直踏空。"
   },
   {
     "id": "2097811042479095828",
@@ -1586,11 +1831,12 @@
     "favoriteCount": 1089,
     "retweetCount": 264,
     "replyCount": 103,
-    "viewCount": 532537,
+    "viewCount": 536432,
     "local_images": [
       "images/2017990100748300674_0.png",
       "images/2017990100748300674_1.png",
-      "images/2017990100748300674_2.jpg"
+      "images/2017990100748300674_2.jpg",
+      "images/pbs_HAFMHigaIAAnxCp.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2017990100748300674",
     "text": "应该算是这轮比较坚定的明牌喊空的声音之一，9月降息前公开大币仓位清了一半，剩余仓位也在降息落地后都清了，中途也一直在发帖和劝身边的朋友不要抄底，今天聊聊我想什么时候抄底吧。 https://t.co/K7oXK7nB7r"
@@ -1614,7 +1860,7 @@
     "favoriteCount": 532,
     "retweetCount": 81,
     "replyCount": 106,
-    "viewCount": 108029,
+    "viewCount": 108598,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2082368174666977563",
     "text": "过去一年，存储的大顶，贵金属的大顶，BTC的大顶，ETH的大顶都call到了，不管什么资产，周期顶部都会给相似的顶部信号，逻辑都写在帖子里，希望这几波有救到人，下次喊顶信我一手，别在评论区骂我了。\n\n存储：\nhttps://t.co/5P3fWS34OM\n贵金属：https://t.co/ERIoOgdJu3\nBTC：\nhttps://t.co/WAEsLy3LPD"
@@ -1665,9 +1911,10 @@
     "favoriteCount": 616,
     "retweetCount": 116,
     "replyCount": 97,
-    "viewCount": 134292,
+    "viewCount": 134683,
     "local_images": [
-      "images/2019215003057045604_0.jpg"
+      "images/2019215003057045604_0.jpg",
+      "images/pbs_HAWxVqaaQAABSCp.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2019215003057045604",
     "text": "分享一个我在上轮抄底btc和eth的策略。比如我的心理价是65000要建btc的长期仓位，则我会用期权卖出btc65000的看跌期权，然后现价挂单65000的btc。\n\n如果跌到了65000我抄底成功+赚取了卖出看跌期权的费用，如果没跌到65000，则我只赚取了卖出期权的费用。 https://t.co/RKNZpRIZnc"
@@ -1794,7 +2041,7 @@
     "favoriteCount": 153,
     "retweetCount": 14,
     "replyCount": 53,
-    "viewCount": 59489,
+    "viewCount": 59690,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2047199262375895045",
     "text": "最近对MSTR越来越担心，大家有没有感觉现在全市场都在盯着微策略的新融资了？上轮周期还有各种利好预期吊着，ETF，加密总统，SEC法案等等。这轮btc全靠着MSTR融资撑着，MSTR的买盘又都是“债市”融来的资金。"
@@ -1843,12 +2090,14 @@
     "dryScore": 86,
     "shortNote": "参考前两轮启动针后的走势",
     "favoriteCount": 406,
-    "retweetCount": 39,
+    "retweetCount": 40,
     "replyCount": 145,
-    "viewCount": 307005,
+    "viewCount": 312966,
     "local_images": [
       "images/2090718493184561566_0.jpg",
-      "images/2090718493184561566_1.jpg"
+      "images/2090718493184561566_1.jpg",
+      "images/pbs_HQO5Yt9bkAETIWX.jpg",
+      "images/pbs_HQO5Yn0bkAE3NZd.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2090718493184561566",
     "text": "做空的和踏空的现在怎么办？\n\n可以参考一下前两轮的启动针后发生了什么。\n\n19年那轮底部没给任何回调跑路的机会，拉了平台横了一会儿，一路绝尘拉了4倍\n\n23年的上轮底部启动针后拉了一个多月，然后回调了20%给了空军跑路多军上车的机会，但是马上就拉回去新高了。 https://t.co/pUfPcWjLF7"
@@ -2197,7 +2446,7 @@
     "favoriteCount": 285,
     "retweetCount": 37,
     "replyCount": 123,
-    "viewCount": 71695,
+    "viewCount": 72141,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2087306430064025913",
     "text": "最近大家都在抱怨btc没波动，太难做了。\n\n信我，这其实是一个很好的底部信号，过去两轮周期底的时候比现在波动还要小，行情更干。现在是要慢慢埋伏长线现货单的时候，就别盯着这点波动去频繁交易了，如果你现在一直波，几乎一定会在周期反转启动的第一根针卖飞，浪费了宝贵的四年一次的底部建仓机会。"
@@ -2297,7 +2546,7 @@
     "favoriteCount": 282,
     "retweetCount": 29,
     "replyCount": 145,
-    "viewCount": 265276,
+    "viewCount": 265378,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1906580467492762022",
     "text": "预感这轮周期usdt可能会有场大劫，不管是usdt欧区下架，孙哥搞usdd，还是trump搞usd1，明面风平浪静，实则暗流涌动，注意下风控。"
@@ -2443,9 +2692,10 @@
     "favoriteCount": 213,
     "retweetCount": 24,
     "replyCount": 71,
-    "viewCount": 196589,
+    "viewCount": 196801,
     "local_images": [
-      "images/1990126782897656105_0.jpg"
+      "images/1990126782897656105_0.jpg",
+      "images/pbs_G55Zwd7bYAAklXL.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1990126782897656105",
     "text": "这老奶奶下楼梯行情，第二批抄底的人进场了。现在几个蓝筹大币的线已经彻底走坏了，比如sol，以年为单位的头肩顶，这再往下走是没底的，所以sol生态的项目我现在一概不碰了（可以看下上轮raydium跌成了什么样）。这个位置抄eth，也就博个往上10%到3400的反弹，那里也是个巨大的阻力位，但往下插根针就 https://t.co/KAPy7i26SC"
@@ -2469,7 +2719,7 @@
     "favoriteCount": 171,
     "retweetCount": 14,
     "replyCount": 60,
-    "viewCount": 68592,
+    "viewCount": 68906,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2045928701888696324",
     "text": "这波aave黑客事件最伤的其实不是aave，是eth，唯一的基本盘defi叙事崩塌了。\n\n这两天跟一位横跨AI和Crypto领域都做过项目的朋友聊天，他的建议是“最近一年都少碰defi，现在正是黑客靠AI去攻破各种defi协议的窗口时间，没人知道到底哪些协议会有漏洞”"
@@ -2493,7 +2743,7 @@
     "favoriteCount": 439,
     "retweetCount": 27,
     "replyCount": 162,
-    "viewCount": 286894,
+    "viewCount": 287395,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1891741145857986582",
     "text": "不想fud，不过这次来香港参会，见顶信号多的让我不舒服，3个月前在devcon还没这种感受：\n\n1. 会场挤满了人，一场场side event快2000人\n2. 美女格外多，尤其是新入圈的女kol\n3. 所有人，不管是vc还是原来meme团队，都在攒AI项目，希望等市场稍微回暖一点就能发"
@@ -2715,6 +2965,30 @@
     "text": "@xuanotw 这两个我都不认为是适合长期定投的蓝筹，我的个人观点"
   },
   {
+    "id": "2128405808673337822",
+    "date": "2026-12-03 08:27",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 76,
+    "dryScore": 76,
+    "shortNote": "如何看待量子威胁对BTC长期的影响",
+    "favoriteCount": 484,
+    "retweetCount": 39,
+    "replyCount": 73,
+    "viewCount": 102371,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2128405808673337822",
+    "text": "这波量子威胁的恐慌我在体感上很像是之前btc分叉的风波，一开始是bch分叉，后来是出来个认领自己是中本聪的分叉了bsv，18年11月打的hash war，btc 6000u的价格直接砸到3000u，那时候还没入圈，但也有关注，从外面看怎么都感觉是动摇btc根基的事件，因为你突然不知道哪个才是真btc了，怎么买。\n\n量子威胁这件事威胁的是全金融体系，最终大家都要升级到后量子方案上，而对于btc升级后最难搞的就是中本聪的地址仍然是暴露的，如果全网进行分叉，把中本聪地址的风险隔离掉也就隔离掉了，就算最差的，中本聪地址被黑掉了，目前他持有110w枚btc，占全网5%左右，比etf持有的120w枚稍少一些，这些币也不可能能被卖掉的，被盗了，也会像朝鲜黑客盗币一样，被全网和交易所打标成废币。\n\n所以这个事其实我一点也不担心对btc的长期后果，因为我觉得不会有什么后果，它最头疼的地方反倒是时间上会一直是fud，量子威胁一时半会儿也很难尘埃落定，在升级完成或者有解决方案前都会是悬在币圈头上的一把剑，不像分叉危机时别的btc的币价跌下去，miner跑了，自然btc的正统就被定义了。\n\n因为量子威胁去说行业要毁灭了真不至于，再等发酵发酵吧，感觉max fear时刻快来了。"
+  },
+  {
     "id": "1990559031073890599",
     "date": "2025-11-17 23:13",
     "volumeId": "vol-4",
@@ -2757,7 +3031,7 @@
     "favoriteCount": 176,
     "retweetCount": 3,
     "replyCount": 72,
-    "viewCount": 63990,
+    "viewCount": 64076,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2082534074544202135",
     "text": "不觉得没加息是好事，刚还在跟朋友说，希望这次加息，这次没加意味着8月就要博弈9月要不要加息了，市场预期今年至少一次的话，这个月不加，9月概率就会大很多，靴子没落地前风险资产都很难冲的动。"
@@ -2779,11 +3053,12 @@
     "dryScore": 75,
     "shortNote": "牛初吸血行情与山寨币阶段顶",
     "favoriteCount": 376,
-    "retweetCount": 43,
+    "retweetCount": 45,
     "replyCount": 72,
-    "viewCount": 93034,
+    "viewCount": 121564,
     "local_images": [
-      "images/2091417421684830284_0.png"
+      "images/2091417421684830284_0.png",
+      "images/pbs_HQYzuOobIAAVtXy.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2091417421684830284",
     "text": "给这轮新入圈的朋友们提个醒，每轮牛市初期，都会有一轮BTC和ETH的吸血行情，这轮的应该也快来了，我的观点是，除了个别几个格外强势的山寨，大部分山寨币的阶段顶前两天已经到了。 https://t.co/DnY649Lfqo"
@@ -2807,10 +3082,12 @@
     "favoriteCount": 366,
     "retweetCount": 60,
     "replyCount": 56,
-    "viewCount": 246564,
+    "viewCount": 246636,
     "local_images": [
       "images/1988934308208472499_0.png",
-      "images/1988934308208472499_1.png"
+      "images/1988934308208472499_1.png",
+      "images/pbs_G5ocHFcbcAAaQkm.png",
+      "images/pbs_G5ocpY_bIAAqeOM.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1988934308208472499",
     "text": "今天被这篇刷屏了\n其实，上轮牛顶的时候也是这样的，BTC从69000跌到45000了，美股那边都还很稳，然后美股撑不住开始下跌，送BTC去了16000\n背后的部分解释在引用的推文里 https://t.co/IFNpjrm6XD"
@@ -2834,7 +3111,7 @@
     "favoriteCount": 321,
     "retweetCount": 21,
     "replyCount": 82,
-    "viewCount": 64820,
+    "viewCount": 105609,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2097810153844486510",
     "text": "再提醒下，牛初踏空的，9月的回调要珍惜，10月和11月是历史上btc最强的两个月"
@@ -2906,9 +3183,10 @@
     "favoriteCount": 182,
     "retweetCount": 8,
     "replyCount": 97,
-    "viewCount": 76134,
+    "viewCount": 76286,
     "local_images": [
-      "images/2090099118391832632_0.jpg"
+      "images/2090099118391832632_0.jpg",
+      "images/pbs_HQGGERXagAAUlt4.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2090099118391832632",
     "text": "存储和btc的目标双双达成。\n\n只是没想到btc是以这样一根大绿棒的方式达成。\n\n等4万一直没抄底的，不知道看到这种启动针慌不慌😁 https://t.co/KFKERlZVuU"
@@ -3238,6 +3516,32 @@
     "text": "前几天跟@timotimo007 @allen_su1024 @Chrislulu816 滑雪聊到了一个有趣的话题，分享出来也跟大家讨论讨论。\n\n已知这轮btc已经有了我们能预期的所有利好：\n1. 美国全面拥抱btc\n2. 比特币etf\n3. 华尔街最主流的机构们进场\n4. 史上最拥抱crypto的美国总统 https://t.co/52B16jyLlF"
   },
   {
+    "id": "2103066907750596619",
+    "date": "2026-09-24 10:19",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 162,
+    "retweetCount": 8,
+    "replyCount": 46,
+    "viewCount": 36231,
+    "local_images": [
+      "images/pbs_HS-XyIsagAAA_5L.png"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2103066907750596619",
+    "text": "当你被加息、战争、油价这些事件带来的短期行情波动的恐惧支配时，拉远时间轴，一切就清晰很多了 https://t.co/Y6D3gtQnOo"
+  },
+  {
     "id": "1999869171992322244",
     "date": "2025-12-13 15:49",
     "volumeId": "vol-4",
@@ -3260,6 +3564,33 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1999869171992322244",
     "text": "eth 4250 btc 116000，过不去都是大周期趋势的lower high。\n\n“Trend is your friend until the end of trend”"
+  },
+  {
+    "id": "2128928438828544315",
+    "date": "2026-12-04 19:04",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 20,
+    "retweetCount": 1,
+    "replyCount": 1,
+    "viewCount": 6106,
+    "local_images": [
+      "images/pbs_HYt4f1ab0AAboid.png",
+      "images/pbs_HYt45V2bIAADLx1.png"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2128928438828544315",
+    "text": "BTC历史上同样的大级别假突破还有\n20年2月\n22年3月\n都是multi-day的fakeout https://t.co/YOVdS3fhja"
   },
   {
     "id": "2076589338910134555",
@@ -3989,6 +4320,30 @@
     "text": "@lucyc5046836051 嗯，不看btc大底"
   },
   {
+    "id": "2121595288867738070",
+    "date": "2026-11-14 13:25",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-09",
+    "topicCode": "4.1",
+    "topicTitle": "明牌逃顶与抄底时间表：BTC / ETH 大周期框架",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 41,
+    "retweetCount": 3,
+    "replyCount": 7,
+    "viewCount": 57999,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2121595288867738070",
+    "text": "破了这里的话，就应该会去52000了"
+  },
+  {
     "id": "1884549585743355967",
     "date": "2025-01-29 10:30",
     "volumeId": "vol-4",
@@ -4052,10 +4407,10 @@
     "qualityScore": 92,
     "dryScore": 92,
     "shortNote": "RWA perp与资产上链主线",
-    "favoriteCount": 512,
-    "retweetCount": 120,
-    "replyCount": 71,
-    "viewCount": 523569,
+    "favoriteCount": 552,
+    "retweetCount": 124,
+    "replyCount": 75,
+    "viewCount": 576808,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2044697902782800121",
     "text": "说个观点，rwa+rwa perp+把传统金融资产上链交易，会是币圈下个5-10年机会最大且最清晰的主线，最近在币圈交易了各种传统资产后这个感受愈发强烈。\n\n币圈rwa相较于传统券商的模式：\n1. 注册账户和出入金极度便捷\n2. 永续合约模式极度散户友好\n3. 24小时交易，只要有流动性，没任何交易限制\n4."
@@ -4076,10 +4431,10 @@
     "qualityScore": 91,
     "dryScore": 91,
     "shortNote": "代币化吸血美股的下轮主线",
-    "favoriteCount": 592,
-    "retweetCount": 59,
+    "favoriteCount": 598,
+    "retweetCount": 62,
     "replyCount": 39,
-    "viewCount": 202099,
+    "viewCount": 222370,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2062642780040823011",
     "text": "Crypto下轮周期的绝对主线和增量将是“通过代币化和稳定币吸血美股和美债资金，替代现有的金融基础设施，并建立一套更便捷、更自由流通、更小磨损、更全球化的价值流通体系”\n\n现在不同意没关系，mark一下，三年后咱们再回头看\n\nThe thesis will be inevitable"
@@ -4153,12 +4508,13 @@
     "shortNote": "Crypto基本面由流动性定义",
     "favoriteCount": 343,
     "retweetCount": 52,
-    "replyCount": 62,
-    "viewCount": 103933,
+    "replyCount": 63,
+    "viewCount": 108123,
     "local_images": [
       "images/2094628905634468091_0.jpg",
       "images/2094628905634468091_1.jpg",
-      "images/2094628905634468091_2.jpg"
+      "images/2094628905634468091_2.jpg",
+      "images/pbs_HRGd4rsboAE0NiU.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2094628905634468091",
     "text": "如果你是一个只看“基本面”的投资人，你大概率不太适合在crypto行业做投资，因为这个行业的基本面都是由“流动性”定义的，而流动性又是极具周期性且能很快变化的。\n\n回到2022年，coinbase和robinhood这两个上轮表现最好的币股标的，都不会是你会选择抄底的机会。 https://t.co/fZxfn1bJGq"
@@ -4214,6 +4570,30 @@
     "text": "最近两年在做跨市场交易，愈发理解投资得“从上到下”的做，就是你得先能够找到Beta，才能去试图找Alpha。说的更简单些，你得先在对的时间点，找到那个能起势的板块/赛道，再去找这个板块中能带来超额收益的公司/标的，择时和赛道的重要性远超单一标的的选择，而大部分社交媒体的讨论则都放在了后者。"
   },
   {
+    "id": "2112839830623404489",
+    "date": "2026-10-21 09:34",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "美债压力如何输送给全世界",
+    "favoriteCount": 144,
+    "retweetCount": 12,
+    "replyCount": 17,
+    "viewCount": 21561,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2112839830623404489",
+    "text": "最近经常在抖音上刷到关于美债超发、利率高、没有可能还清，所以美国经济要崩了的发言。其实这些数字的变化对美国的威胁本身没那么大。只要全世界还需要美元，这些债务本质上是输送给全世界去背的。\n\n怎么让全世界需要美元？如何将美债的压力输送给全世界？\n\n最早是黄金绑定美元，黄金有个大bug就是没法超印，脱钩后开始绑定石油美元。\n\n全世界石油交易绑定美元后，只要你需要用能源，你就需要买美元，也被迫背上了美债带来的通胀。\n\n现在又多了两条新通路\nai：cpu gpu绑定美元，只要你需要ai的计算资源，你就需要用美元去买美国的硬件。\n\ncrypto：美元稳定币输送美债给全球，只要三方国家的人想持有美元稳定币，或者买美元资产，比如购买美股，就会被动背上美债。\n\n最终这些通胀是全世界在一起背的，在利息如此高的环境下，你如果不持有美债，或持有美元资产享受增值（比如ai相关资产），你的财富只会被更快的通胀速度稀释，毕竟除了现在的ai，还有几个生意能规模性的跑赢将近6%的无风险年化收益呢？"
+  },
+  {
     "id": "2087142804694958429",
     "date": "2026-08-11 11:43",
     "volumeId": "vol-4",
@@ -4256,10 +4636,34 @@
     "favoriteCount": 621,
     "retweetCount": 108,
     "replyCount": 53,
-    "viewCount": 326155,
+    "viewCount": 326316,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1909913381936738503",
     "text": "刚跟传统二级的朋友聊到一个话题，我觉得挺有意思的，分享出来。\n\n1. 为什么每次到加税或加息的时候，美股反应最快，而crypto资产反倒是呈现滞后性的？\n2. 但流动性变差的时候，尤其是逃顶的时候，crypto资产又是通常抢跑美股的？\n\n这两件事其实是跟交易者行为相关的。"
+  },
+  {
+    "id": "2107683093368733867",
+    "date": "2026-10-07 04:03",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 89,
+    "dryScore": 89,
+    "shortNote": "牛初选标的四个核心逻辑",
+    "favoriteCount": 461,
+    "retweetCount": 63,
+    "replyCount": 69,
+    "viewCount": 56101,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2107683093368733867",
+    "text": "牛初多点耐心，珍惜筹码。同时牛初也是回调最多最磨人的时候，大家都还困在熊市思维里，btc稍微回调点，山寨的底部获利盘一定会砸。这轮的增量资金还没进来，去看历史上的cex交易量和稳定币的市值，基本都要等btc临近新高了才有增量的新钱进来，6-12个月后回头看，现在几个蓝筹山寨，币股，btc这个位置都很便宜。\n\n选标的的逻辑：\n1. 有基本面，有护城河，币价跟业务能挂上钩的龙头标\n2. 基本面是跟随币圈流动性周期增长的（想想到了牛市有增量资金了，哪些业务会起飞？dex的交易量，质押借贷池，稳定币的总量...）\n3. 全流通，没有机构解锁的，最好洗过至少一轮周期\n4. 牛市选山寨其实很简单，去看过去这三个月，哪个跑的最好，大概率也是这一整轮周期最强的标的，有回调的时候猛梭"
   },
   {
     "id": "1967294354915234222",
@@ -4304,7 +4708,7 @@
     "favoriteCount": 189,
     "retweetCount": 21,
     "replyCount": 55,
-    "viewCount": 103418,
+    "viewCount": 103711,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2072025693563830741",
     "text": "扫了一下时间线，发现都在担心circle，并没几个人意识到stripe，visa，mastercard，blackrock，coinbase一起下场做稳定币，对usdt和usdc和整个加密赛道都是个具大的利好。\n\n传统金融机构们做了个联盟币全面拥抱稳定币，你跟我说usdt和usdc要被取代了，纽交所做bakkt，blackrock做btc"
@@ -4332,6 +4736,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2095775711718175020",
     "text": "你会发现，不管你在中心化交易所炒，还是链上用perp炒，还是去预测市场赌，还是去买rwa资产，还是去做defi池子，还是去做套利，还是去用fomo冲meme，你都在用usdc。稳定币是能吃到所有币圈native场景和这轮向圈外扩场景的应用。"
+  },
+  {
+    "id": "2118002955580510673",
+    "date": "2026-11-04 15:30",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "坚信AI周期结束加密周期开启",
+    "favoriteCount": 582,
+    "retweetCount": 51,
+    "replyCount": 97,
+    "viewCount": 82370,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2118002955580510673",
+    "text": "跌的时候，btc抗的最硬，反弹时候，btc又是冲的最猛的，跌了一个月，中选后开盘俩小时又回到81000了。\n\n未来两年一定要坚信一件事，就是AI周期已经结束，crypto周期正在开启。金银已经进入至少5年的下跌周期，ai刚走出了月级别的回调，出了第一个lower high，上方全是拥挤的套牢盘，盘整至少是一年为单位起的，所以风险市场这么多的钱要去哪？不买btc eth，冲tokenization rwa stablecoin，难道去买麦当劳吗。"
   },
   {
     "id": "2060951789026082816",
@@ -4448,7 +4876,7 @@
     "favoriteCount": 352,
     "retweetCount": 58,
     "replyCount": 129,
-    "viewCount": 75039,
+    "viewCount": 76039,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2086722881900224627",
     "text": "在Crypto和美股之间做交易确实需要思维的切换，币圈可能要花90%的精力去思考博弈视角，10%去想合力视角（只有短期合力没有长期合力），而美股则是90%去思考合力视角，10%在博弈视角。这中间的差异主要在于Crypto几乎都是短线资金，因缺乏基本面或本身基本面极度依赖流动性，所以主要是新闻和博弈驱动，"
@@ -4526,6 +4954,30 @@
     "text": "DTCC在7月直接下场搞美股代币化，所以赌一波未来一两个月资金开始炒作RWA，这事在我看来就是crypto未来五年的绝对主线，且你看下hype最近一个季度tradifi合约的增长就知道这个事有没有实际需求了，之前也写过一篇帖子聊这个。\nhttps://t.co/UttGMhU84t\n\nondo"
   },
   {
+    "id": "2107712713757790608",
+    "date": "2026-10-07 06:00",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 86,
+    "dryScore": 86,
+    "shortNote": "深度解析加密业务的护城河",
+    "favoriteCount": 334,
+    "retweetCount": 42,
+    "replyCount": 40,
+    "viewCount": 55334,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2107712713757790608",
+    "text": "我觉得crypto业务的护城河其实远比大家想的要深，这么多年了，借贷第一时间还是想到aave，用dex的还是uni和ray，稳定币亚洲还是usdt，欧美和链上还是usdc，cex非欧美还是币安，欧美还是coinbase，perp dex还是hype，就连挑战者最多，护城河最浅的launchpad业务，这些年了玩meme的还是用pump。\n\n上述这些业务都受到过新入者的挑战，而且很多都是强有力的竞争者，要么昙花一现，要么只能切到很小的蛋糕或在新的链偏安一隅。\n\ncrypto中的绝大部分业务：产品力定义了用户习惯>用户习惯决定了流动性>流动性又决定了产品竞争力。"
+  },
+  {
     "id": "1967138444775510096",
     "date": "2025-09-14 08:08",
     "volumeId": "vol-4",
@@ -4573,7 +5025,7 @@
     "favoriteCount": 251,
     "retweetCount": 43,
     "replyCount": 63,
-    "viewCount": 109339,
+    "viewCount": 109567,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1988031857653674417",
     "text": "争吵了两轮周期的事情终于尘埃落定，uniswap打开fee switch，币价也终于和业务挂钩了，简单解释下这个回购，然后跟大家算几个数字吧。\n\n1. 烧了1亿枚币，占总量10%，大约9.5亿美元（为之前没有烧做弥补）\n\n2."
@@ -4675,6 +5127,32 @@
     "text": "@0xgenffy 所以足够早，robinhood做链就是为了这个\n\n如果只是换个地方买美股，一点意义没有"
   },
   {
+    "id": "2101280247476109512",
+    "date": "2026-09-19 12:00",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "币股增长主线：美股永续合约",
+    "favoriteCount": 304,
+    "retweetCount": 45,
+    "replyCount": 109,
+    "viewCount": 124613,
+    "local_images": [
+      "images/pbs_HSk86xvagAAfF1A.png"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2101280247476109512",
+    "text": "10月和11月想法差不多就是这样。之前说的75000支撑位还是很强，双利空下来碰到75000就反弹了，说明这轮熊底上车的人还是很少，太多资金都等着这波抄底。后续要么直接去93000，要么9月继续盘整甚至再去73000甩一波人下车，然后10月11月再去93000。\n\n牛初，现货仓位拿稳不要动，另外最近又加了一些coinbase的仓位，昨天他们官宣file了股票合约了，我觉得这轮美国开放永续合约，大概率会成为coinbase和robinhood这两家交易所这轮的增长主线，参考币安的现货和合约看的话，合约带来的收入差不多是现货的1-2倍左右，收入如果能翻1-2翻的话，coinbase牛市去个2000亿-2500亿，hood去个3500亿-4000亿。"
+  },
+  {
     "id": "2057747199052988680",
     "date": "2026-05-22 08:55",
     "volumeId": "vol-4",
@@ -4693,10 +5171,34 @@
     "favoriteCount": 244,
     "retweetCount": 17,
     "replyCount": 40,
-    "viewCount": 181836,
+    "viewCount": 181970,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2057747199052988680",
     "text": "富途和老虎被封了，国内这么多要冲美股的资金和用户会去哪里呢？\n\n如果你看不懂现在的RWA，就像你三年前也看不懂AI🙂‍↔️"
+  },
+  {
+    "id": "2118259795929219538",
+    "date": "2026-11-05 08:31",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "黄金什么时候才是避险资产",
+    "favoriteCount": 125,
+    "retweetCount": 11,
+    "replyCount": 11,
+    "viewCount": 22525,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2118259795929219538",
+    "text": "黄金在什么时候才是避险资产，这个问题之前跟不少朋友都讨论过，可以记住一句话：\n\n“恐惧未来黄金涨，恐慌现在黄金跌”\n\n恐惧未来黄金涨：对未来不确定性、通胀、货币贬值、地缘风险、债务危机产生担忧时，美元指数跌（dxy），黄金作为保值/避险资产被买入，这是黄金的避险逻辑。\n\n恐惧现在黄金跌：当资本市场大跌，出现急性流动性问题、杠杆爆仓、保证金追缴、急需现金时，黄金因为是流动性最好且价格“相对稳定”的资产，往往被优先卖掉变现。这种时候真正的“避险”永远只有现金和国债。现金就是“流动性”本身，是恐慌已经发生时最稀缺的。"
   },
   {
     "id": "2063869765576450461",
@@ -5059,6 +5561,30 @@
     "text": "现在的btc、美股、贵金属其实用去年的链上meme泡沫解释下就很容易明白了。\n\n黄金确实拉飞了，大宗资产拉飞的核心叙事是“全球的去美元化”，黄金的流动性也确实溢出了，溢出到了银、铂金、钯金、铝、铜。"
   },
   {
+    "id": "2102214364942172477",
+    "date": "2026-09-22 01:52",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 84,
+    "dryScore": 84,
+    "shortNote": "为什么币股表现滞后于BTC",
+    "favoriteCount": 216,
+    "retweetCount": 29,
+    "replyCount": 69,
+    "viewCount": 73517,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2102214364942172477",
+    "text": "前两天正好看到这条评论我觉得值得聊下。这几天有小伙伴问为什么crcl coin hood没有超涨btc，分享几个有意思的现象。\n1. 上轮btc启动了大半年后，coinbase和hood才开始真正开启大行情\n2. 稳定币发行量也是btc启动一年后才开始稳步上升的\n\n为什么有这种现象？\n1. 前半年到一年基本是场内资金开始进btc把价格炒起来了\n2. 增量资金是btc快新高或者新高之后才大规模涌入的\n3. 只有增量资金的涌入才会带动交易所交易量的上涨和稳定币发行量的上涨\n4. 币股这些票最终还是得看业绩，所以股价真正反映出来会有半年到一年的延迟，但这轮我觉得市场大概率会抢跑一些\n\n所以如果你没抄到币股的底，我觉得没必要太着急，等回调买，如果你已经在车上了，就拿住就好了，周期股是这样的。"
+  },
+  {
     "id": "2083922287343149442",
     "date": "2026-08-02 14:26",
     "volumeId": "vol-4",
@@ -5077,7 +5603,7 @@
     "favoriteCount": 171,
     "retweetCount": 22,
     "replyCount": 47,
-    "viewCount": 54339,
+    "viewCount": 54532,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2083922287343149442",
     "text": "半年时间，hyperliquid上75%的交易量已经是RWA资产了（美股、贵金属、原油），我估计这个趋势在其他cex上也差不多。\n\n我估计这个数字这轮周期应该会去90%以上，而增量全部来源于吸血传统券商的用户。\n\n很多人可能还没理解，光是能24/7小时交易这一件事对比还在用传统券商的交易者是多么大的相对优势。"
@@ -5131,6 +5657,30 @@
     "text": "@LumaoDoggie 举个例子，黄金，去美元化所以黄金涨。btc没有这个属性"
   },
   {
+    "id": "2100863004359487795",
+    "date": "2026-09-18 08:22",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 83,
+    "dryScore": 83,
+    "shortNote": "为什么这轮我只重仓币股",
+    "favoriteCount": 282,
+    "retweetCount": 25,
+    "replyCount": 57,
+    "viewCount": 57592,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2100863004359487795",
+    "text": "这轮我除了买了小仓位的hype，其他山寨币我都没再碰了。包括uni aave pendle这些，不是不看好这些defi币，而是现在山寨资金的总体量就那么大，山寨资金体量的最高点就是2020-2021年的牛顶。上轮的经验告诉我，牛初的时候存量的山寨资金会猛冲一波，之后会乏力，而只有有增量资金的地方，才能持续猛冲，上轮是btc etf和eth的dat吸美股资金，这轮大概率是币股靠tokenization、稳定币、perp的叙事吸美股资金，所以这轮大的仓位都在btc eth和各个币股上。"
+  },
+  {
     "id": "2099030817830031626",
     "date": "2026-09-13 07:01",
     "volumeId": "vol-4",
@@ -5149,7 +5699,7 @@
     "favoriteCount": 177,
     "retweetCount": 6,
     "replyCount": 25,
-    "viewCount": 46983,
+    "viewCount": 48850,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2099030817830031626",
     "text": "这期的币安上币明显比之前好太多了，熊市的时候还会上一些高控的阴谋盘，现在只选热度大的上，甚至robinhood链的也开始上，哈基米能上币安就是一个特别明显的信号。估计币安也想通了，牛市的时候选热门标让大家参与进来博弈远远好过选个高控盘，因为高控盘砸起来更狠（可以看一下牛来的交易量）。只要"
@@ -5203,6 +5753,32 @@
     "text": "@Jason23818126 有可能，但是美股那边有走独立行情，而且crypto股票普遍比crypto资产早见顶也早见底（美股资金对流动性敏感多了），可以参考看一下上轮的mstr。"
   },
   {
+    "id": "2103644457421905985",
+    "date": "2026-09-26 00:34",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "Paid：连接Web2流量的新模式",
+    "favoriteCount": 209,
+    "retweetCount": 13,
+    "replyCount": 85,
+    "viewCount": 90630,
+    "local_images": [
+      "images/pbs_HTGleumacAAOXSF.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2103644457421905985",
+    "text": "趋势反转了，发生什么了吗？也没什么，就是越来越多web2的人发现发个帖子就几千几万u打进他们的x pay账户，然后更多人开始互动了。\n\n比如今天e/acc创始人@beffjezos随便发了个调侃“科技加速主义”没什么资金扶持，别人给他这条推发了个币，一个多小时就三万多u的手续费入账到他的x账户，他惊叹到这是什么。\n\npaid是我认为这轮最创新的launchpad模式，不是换个链或者换个dex池子，paid是真正把crypto跟web2的人和流量连接到一起，能想象到的玩法太多太多了。"
+  },
+  {
     "id": "1967504092437319818",
     "date": "2025-09-15 08:21",
     "volumeId": "vol-4",
@@ -5225,6 +5801,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1967504092437319818",
     "text": "这轮项目方们都在抱怨“韭菜们太聪明”，都是纸手，共识太难建立了，拉盘也没用。\n\n但看看hype、pump、aave，不是共识难建立，只是这轮大家不再对空气建立共识了罢了。\n\n你的产品有用户价值创造、能产生现金流，现金流能挂钩币价，市场照样会很fomo你，hype都600亿快跟美股的robinhood差不多了。"
+  },
+  {
+    "id": "2111319946659864644",
+    "date": "2026-10-17 04:54",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "金融平权与全球资产交易",
+    "favoriteCount": 128,
+    "retweetCount": 4,
+    "replyCount": 24,
+    "viewCount": 28547,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2111319946659864644",
+    "text": "看了下Alan发的这条推的评论区，对于crypto的人对链上和rwa的优势已经司空见惯了，但对于圈外的人还是有很大的认知门槛。\n\n之前一直让我妈炒美股，她总嫌麻烦不愿意搞，直到前段时间帮我妈在anthropic盘前赚到钱后，给她搞了个链上钱包注册了hype和币安，现在她已经几乎不再看大A了。因为只要稍微横向对比一下标的的数据和市场，就对大A下不去手了。\n\n我能想到的未来是，全球的资金、自由的、低成本的、低门槛的、使用多元化的金融工具、去交易全球的资产。\n\n可预期的是优质和稀缺的资产会享受更高的溢价，强者恒强。\n\n本质就是金融平权，一切都还非常非常早。"
   },
   {
     "id": "2060226988087095381",
@@ -5317,10 +5917,37 @@
     "favoriteCount": 423,
     "retweetCount": 47,
     "replyCount": 169,
-    "viewCount": 395840,
+    "viewCount": 396892,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2034602213755257208",
     "text": "我认为MSTR一定会爆雷，也许不是这轮周期，也许不是下轮或是下下轮，但最终一定会爆雷，因为这是所有资金盘的逻辑必然。\n\n关键问题：“屯BTC这样的无息资产如何支付每年11.5%的利息？”"
+  },
+  {
+    "id": "2105400707075727776",
+    "date": "2026-09-30 20:53",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 81,
+    "dryScore": 81,
+    "shortNote": "USDC这轮牛市或将超越USDT",
+    "favoriteCount": 217,
+    "retweetCount": 21,
+    "replyCount": 51,
+    "viewCount": 71515,
+    "local_images": [
+      "images/pbs_HTfiyGmbwAANVit.jpg",
+      "images/pbs_HTfiyGxbMAA3lJF.jpg"
+    ],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2105400707075727776",
+    "text": "crcl是这轮周期增长最快的稳定币，过去一周增加了11亿，一周涨了ousd初始发行量的2.5倍。这还没到稳定币增长最快的牛中阶段（参考上轮周期，牛市了10个月后稳定币总量才触底，这轮市场明显受rwa增长影响触底的更快）\n\n目前usdc vs usdt发行量是746亿 vs 1837亿，我认为这轮牛市会看到usdc flip usdt。 https://t.co/jmjNz0g2dF"
   },
   {
     "id": "2079794717060124954",
@@ -5395,6 +6022,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2008376200763506903",
     "text": "Ray Dalio对2025年资本市场的总结，非常值得读一下，摘几个我觉得最有价值的信息点。\n\n - 美股虽在2025年上涨18%，但“相对表现”很差。跑输了黄金47%，跑输欧洲市场23%，跑输中国市场21%，跑输英国市场19%，跑输日本市场10%。\n\n-"
+  },
+  {
+    "id": "2124930408798462072",
+    "date": "2026-11-23 18:17",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "微策略MSTR的债务死循环",
+    "favoriteCount": 140,
+    "retweetCount": 14,
+    "replyCount": 40,
+    "viewCount": 40499,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2124930408798462072",
+    "text": "这轮微策略一直是让我对btc最头疼的地方，STRC付着高息，但还是市场有点波动就脱钩，只要脱钩就得增发MSTR去回购STRC，过去回购多少都没用，下次有波动还得脱钩。现在好了，STRC脱钩了，MSTR股价也低于BTC Nav失去募资能力了，BTC如果再跌又得被迫卖币了，如果MSTR能一下死了也就算了，关键是死也死不了，就一直流血被债活活拖着。真的不知道Saylor是怎么想的，为什么觉得用一个高波动的资产能去做一个高息稳定币出来。\n\n买MSTR的也都成了债权人的无限血袋了，有点像wlfi的usd1发的利息都是吸wlfi代币持有人的血似的。"
   },
   {
     "id": "2017972295122461064",
@@ -5799,9 +6450,10 @@
     "favoriteCount": 137,
     "retweetCount": 22,
     "replyCount": 72,
-    "viewCount": 21883,
+    "viewCount": 22943,
     "local_images": [
-      "images/2098084083943575841_0.jpg"
+      "images/2098084083943575841_0.jpg",
+      "images/pbs_HR3gWMWboAAZdr7.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2098084083943575841",
     "text": "“如何通过一个memecoin去激活一家美国上市公司的流动性”，BNC这家公司在4stock这个meme币出现之前，每日的成交量差不多有10-20万美金，好的时候有30-50万（作为币安财库公司，在自然流量上应该已经算是小盘股里不错的了），然而通过一个meme币，当天美股的成交量翻了300-500倍，破了7000万美金，而币安的perp成交量那两天也有3-4亿美金。\n\n我觉得这个案例对很多美股小盘股的公司会是一个启发，小盘股最头疼的问题就是没有流动性，做市值管理和股东退出都很难，而stock meme如果能做出热度，就是点燃流动性小马拉大车的答案。\n\n我想我们未来一定会看到更多类似的案例。\n@cz_binance @heyibinance"
@@ -5825,7 +6477,7 @@
     "favoriteCount": 313,
     "retweetCount": 23,
     "replyCount": 94,
-    "viewCount": 94062,
+    "viewCount": 94923,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2095413795955094010",
     "text": "之前对robinhood股票不怎么感冒，觉得实在太贵了，只上了很小的仓位，这波hood打链上让我看到了Vlad这个创始人有多强，说几个我的观察：\n\n- 基建铺的太快了，一两个月时间完全感受不到跟做了多年的bsc和sol比的差距。\n-"
@@ -5873,7 +6525,7 @@
     "favoriteCount": 107,
     "retweetCount": 9,
     "replyCount": 67,
-    "viewCount": 35389,
+    "viewCount": 36261,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2097983863293358127",
     "text": "又加仓了一些bnc，这家公司的初始股东成本价在10块，现在一半的价格都不到，还对比bnb的nav有50%的折扣，币安这轮想bnb新高一定需要推动dat去拉美股资金，cz hy最近又明显做了要推动的动作，买了就当现货拿bnb了。估计在等fourmeme那边把bnc4的mint和赎回给搞好就发力了，现在我看链上还比正股有溢价。"
@@ -5920,8 +6572,8 @@
     "shortNote": "美股资金引流与4stock逻辑",
     "favoriteCount": 101,
     "retweetCount": 9,
-    "replyCount": 51,
-    "viewCount": 44222,
+    "replyCount": 52,
+    "viewCount": 46180,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2097634799850819755",
     "text": "我认为4stock必会给合约+现货。这轮bnb上涨一定需要引入美股资金来拉动，这对于币安来说太重要了，BNC也会成为第一个被链上资金拉动的美股上市公司，昨天飞轮被分流停了，这下车更轻，飞轮也重启了。左手bnc当折扣的bnb现货拿了，右手拿4stock博meme拉动BNC。"
@@ -5945,9 +6597,10 @@
     "favoriteCount": 149,
     "retweetCount": 21,
     "replyCount": 62,
-    "viewCount": 92377,
+    "viewCount": 94759,
     "local_images": [
-      "images/2097304406316261653_0.png"
+      "images/2097304406316261653_0.png",
+      "images/pbs_HRsdjweaIAAmUhY.png"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2097304406316261653",
     "text": "多建了一些BNC的仓位，细说下逻辑：\n1. 目前BNC这家美股财库公司持有的bnb大概4个亿美金，但公司市值只有2亿，折扣有50%。\n2. 今天four meme发bnc池的meme，然后cz去转发bnc的内容，币安内部想推动BNB DAT的意图很明显了\n3. https://t.co/mKTRebHHPV"
@@ -5995,10 +6648,12 @@
     "favoriteCount": 55,
     "retweetCount": 1,
     "replyCount": 32,
-    "viewCount": 60355,
+    "viewCount": 63550,
     "local_images": [
       "images/2098411323843592487_0.jpg",
-      "images/2098411323843592487_1.jpg"
+      "images/2098411323843592487_1.jpg",
+      "images/pbs_HR8N-Z1asAE3ogi.jpg",
+      "images/pbs_HR8N-ZxbsAAHt23.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2098411323843592487",
     "text": "bnc今天拉了7%，美股成交了多少呢？大概两百多万美金。\n\n稍微来点美股资金这个小盘股就拉回锚了，只有拉回锚这个DAT对于币安才有用，才能去发行新股持续买bnb，离拉回锚目前差不多还有1倍。\n\nmstr牛市的时候市值比nav高了3倍多 https://t.co/a8H63XvptE"
@@ -6094,7 +6749,7 @@
     "favoriteCount": 250,
     "retweetCount": 116,
     "replyCount": 189,
-    "viewCount": 47807,
+    "viewCount": 47891,
     "local_images": [],
     "tweetUrl": "https://x.com/Michael_Liu93/status/1947876397978141182",
     "text": "前几天跟在中信负责并购的老哥们叙旧，最近两月币圈来找他咨询美股借壳业务的人越来越多。目前一个比较干净的美股壳资产大概七八百万美金，相比一些币圈大所的壳甚至更有性价比，并购和二级市场增发募资的节奏和流程也很快。"
@@ -6540,6 +7195,30 @@
     "text": "@0xEggg bnc4链上没货啊，拉出溢价就没人买了，都知道套利进来的话要砸"
   },
   {
+    "id": "2117922708017340546",
+    "date": "2026-11-04 10:11",
+    "volumeId": "vol-4",
+    "volumeName": "BTC / ETH 大周期与逃顶抄底计划",
+    "domainId": "04_macro_cycles_and_timing",
+    "domainName": "BTC / ETH 大周期与逃顶抄底计划",
+    "topicId": "t-10",
+    "topicCode": "4.2",
+    "topicTitle": "加密 Beta 选标、代币化股票与宏观资金流",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "从地缘政治与美国大选看宏观资金流",
+    "favoriteCount": 403,
+    "retweetCount": 15,
+    "replyCount": 79,
+    "viewCount": 85884,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Michael_Liu93/status/2117922708017340546",
+    "text": "我觉得特朗普输的这么惨，连德州都输了，最大的问题很明显就是伊朗战争，核问题没解决，油价翻了一倍，通胀回升导致加息又开始，老百姓手里没钱是最容易被感知到的，股票还在大选前猛砸了。要想下届大选共和党还有希望扳回来，早些结束战争是关键，不然到大选又是民主党手里最大的一张牌。（所以今天结果出来，油价直接砸了）\n\n换了民主党两院，别管选举前说什么不让数据中心抢民生，该搞AI还是会搞AI，硅谷才是民主党的大本营，该发展稳定币还是发展稳定币，强化美元体系也是两党的核心利益共识，反倒是现在trump丢了两院，命令出不了白宫，再也搞不了什么幺蛾子了，目光所及，中期再看不到还有什么利空了。"
+  },
+  {
     "id": "2080135011391729793",
     "date": "2026-07-23 03:36",
     "volumeId": "vol-4",
@@ -6558,9 +7237,10 @@
     "favoriteCount": 330,
     "retweetCount": 50,
     "replyCount": 118,
-    "viewCount": 110325,
+    "viewCount": 110895,
     "local_images": [
-      "images/2080135011391729793_0.jpg"
+      "images/2080135011391729793_0.jpg",
+      "images/pbs_HN4fxDNbkAAqL-u.jpg"
     ],
     "tweetUrl": "https://x.com/Michael_Liu93/status/2080135011391729793",
     "text": "完全想到一起去了，不压这条主线其实这轮周期也没必要投crypto了 https://t.co/NB5QtDdoK1"

@@ -1,5 +1,5 @@
 ﻿id,date,volumeName,topicCode,topicTitle,roleOrder,roleLabel,qualityTier,dryScore,shortNote,favoriteCount,retweetCount,replyCount,viewCount,tweetUrl,text
-1994738913148010645,2025-11-29 12:03,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,1,核心原则,S,90,Perp DEX赛道套利逻辑,109,9,25,20037,https://x.com/yourQuantGuy/status/1994738913148010645,"也许很多人错过了，但 Perp DEX 可能比 美国梦 更 “美国梦”
+1994738913148010645,2025-11-29 12:03,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,1,核心原则,S,90,Perp DEX赛道套利逻辑,109,9,25,20142,https://x.com/yourQuantGuy/status/1994738913148010645,"也许很多人错过了，但 Perp DEX 可能比 美国梦 更 “美国梦”
 
 过去半年我一直在深度参与 perp dex，主要是  @Lighter_xyz 和 @edgeX_exchange
 
@@ -76,14 +76,14 @@ edgeX的积分非常透明，完全按交易量来分配分数。不论你是秒
 目前脚本只支持 ETH 和 BTC，因为我懒，所以有一些地方直接 hardcoded 了，没有调用api来调整一些参数。
 
 🚨最后再提醒一次，请大家为自己的资金负责，确保理解了代码后再运行。如果有任何问题可以私信我，我会很乐意帮助你，但请不要来问我“能不能教我写代码”这种问题。"
-1988574934398816358,2025-11-12 11:49,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,1,核心原则,S,85,EdgeX 跨所套利架构预告,169,14,50,33326,https://x.com/yourQuantGuy/status/1988574934398816358,"如果你现在还觉得这是一篇没营养的广告，看完下一篇详细的技术分享，你就能理解，为什么这个又吃又拿的策略只能在 @edgeX_exchange 上做，而无法在其他绝大多数的 perp dex 上复刻，包括b、g、p、另一个e。 
+1988574934398816358,2025-11-12 11:49,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,1,核心原则,S,85,EdgeX 跨所套利架构预告,169,14,50,33474,https://x.com/yourQuantGuy/status/1988574934398816358,"如果你现在还觉得这是一篇没营养的广告，看完下一篇详细的技术分享，你就能理解，为什么这个又吃又拿的策略只能在 @edgeX_exchange 上做，而无法在其他绝大多数的 perp dex 上复刻，包括b、g、p、另一个e。 
 
 edgeX 比起其他的 perp dex 是有实质性的优势的。比如，星期一我在币安上套利的单日交易额达到了 $75M (见截图)，而这与币安的流动性和深度息息相关。
 
 这篇主要是铺垫，下一篇我会详细讲解所有技术细节，几乎是手把手教你如何从零搭建一个完整的价差套利架构：从云服务器的搭建，到核心代码、参数调优，再到网络与资金安全的处理。只要你是一个合格的程序员，你就能做到小资金至少20%的年化，小资金指的是50万u以下。
 
 评论区有人说我是广告狗，把我拉黑了，我只是替你惋惜，断了自己的财路。要是多年前的自己看到这么有营养的广告，能走不少弯路。"
-2074287361723150344,2026-07-07 00:20,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,1,核心原则,S,85,Perp DEX套利心路历程,102,4,12,10670,https://x.com/yourQuantGuy/status/2074287361723150344,"[ 去年疯狂的 Perp DEX summer | Lighter ]
+2074287361723150344,2026-07-07 00:20,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,1,核心原则,S,85,Perp DEX套利心路历程,102,4,12,10880,https://x.com/yourQuantGuy/status/2074287361723150344,"[ 去年疯狂的 Perp DEX summer | Lighter ]
 
 看到 LIT 涨得这么疯，实在没忍住，找出了去年在Lighter做套利顺便挖空投的 Google Sheets 来怀念一下。
 
@@ -132,11 +132,7 @@ https://t.co/AUEWRSNHcZ"
 80m的tvl按照10%的APR，只需要付 80m*10%/365*7 = $153,000 的利息。
 
 $153k 利息支出 / $975k 手续费收入 = 15.7%，也就是交易所其实只拿出了16%的手续费收入来补贴这10%的存款利息。"
-1988178533936468077,2025-11-11 09:34,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,90,edgeX 2个月赚20万刀复盘(上),563,69,77,217918,https://x.com/yourQuantGuy/status/1988178533936468077,"【深度长文】《2个月，我在 edgeX 撸了一辆帕拉梅拉(上) | How I Made $200k with edgeX in 60 Days (Part I)》
-Scroll down for the English version. 毫不避讳地说，是的，这是一篇“嘴撸”，但这也是我到目前为止分享过的最硬、技术细节最多的一篇 干货，文中所有的叙述以及技术分享都是 100% 的真实。这篇分享分为“上”和“下”两部分，今天这一部分主要介绍大致的背景，以及 @edgeX_exchange 在各方面所提供的优势；第二篇则会详细分享技术层面的细节。 一。开始 在聊 edgeX 之前，我想先简单聊聊“程序化交易”这件事。 我的启蒙来自一篇 Medium 上的水文。大约十年前，我在纽约早…"
-1989511712186278020,2025-11-15 01:52,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,90,edgeX 2个月赚20万刀复盘(下),308,42,58,40330,https://x.com/yourQuantGuy/status/1989511712186278020,"【深度长文】《2个月，我在 edgeX 撸了一辆帕拉梅拉(下) | How I Made $200k with edgeX in 60 Days (Part II)》
-Scroll down for the English version. 在上一篇，我已经提到，我的大部分利润来自于在 @edgeX_exchange 跨所价差套利。在这里我想再次强调：跨所价差套利不是交易所的 bug，而是只有在交易所做得足够好的情况下才会出现的 feature。只有当一个交易所具备： 足够的流动性 足够的订单簿深度 稳定快速的撮合系统 套利的机会才真正“可被捕捉”。 大家常说币安是宇宙第一所，但事实也是——即使我在多个中心化交易所都有负手续费的做市商账户，币安仍然是我套利交易量最高的交易所。所以…"
-2006008217013227675,2025-12-30 14:23,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,2025年度Perp DEX复盘总结,250,14,59,32732,https://x.com/yourQuantGuy/status/2006008217013227675,"[ 2025 总结(一) Perp DEX ]
+2006008217013227675,2025-12-30 14:23,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,2025年度Perp DEX复盘总结,250,14,59,33021,https://x.com/yourQuantGuy/status/2006008217013227675,"[ 2025 总结(一) Perp DEX ]
 
 Lighter 是我今年在币圈里收益最高的一个项目，包括10万个 LIT 的空投 (5000分)，以及高于空投价值的套利收益。
 趁着今天 Lighter 发币，我也开始写我的 2025 总结系列，从不同的角度对2025进行总结、复盘、分享。第一部分必须是 Perp DEX 了。
@@ -182,7 +178,7 @@ Lighter 和 edgeX 是过去几个月里流量最高的 Perp DEX。应该有很�
 Backpack 是唯一的一个例外，毕竟他是 CEX，有非常不一样的叙事。虽然目前我是在以 0.05u/分的成本刷分，但接下来一段时间其中的一个目标就是改进Backpack的脚本，实现无损。
 
 👉 配图是 Github 的活动记录，整个八月我只有4天没有往 Github 上传代码，而且很可能是我写了代码但保存在了本地而已。所以再说一次，每个努力的码农都能在 Perp DEX 拿到好结果，如果你错过 Perp DEX，还会有下个机会的，但记得要努力。"
-1938588008736862435,2025-06-27 13:19,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,Lighter 套利脚本实测进展,158,30,20,53015,https://x.com/yourQuantGuy/status/1938588008736862435,"最近还是不务正业地在捣鼓 Lighter 上的套利，来分享一下进展和实测收益数据。
+1938588008736862435,2025-06-27 13:19,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,Lighter 套利脚本实测进展,158,30,20,53332,https://x.com/yourQuantGuy/status/1938588008736862435,"最近还是不务正业地在捣鼓 Lighter 上的套利，来分享一下进展和实测收益数据。
 
 代码已经稳定运行了快一星期了，但套利交易的策略一直在调整，主要在找一个下单量和每单盈利率的一个平衡点，另外还增加一些方便的功能。
 
@@ -203,7 +199,7 @@ Backpack 是唯一的一个例外，毕竟他是 CEX，有非常不一样的叙�
 
 下一步：
 目前策略和代码都调整地差不多了，等稳定运行几天后就就开始加大杠杆，正式开跑。我目前的杠杆只开到了1.5x，所以加大杠杆后利润空间还很大。"
-2088164943342280885,2026-08-14 07:24,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,Lighter积分与做市策略,107,1,17,60632,https://x.com/yourQuantGuy/status/2088164943342280885,"[ Robinhood 链上 Lighter 2500万u 的 LIT 激励 ]
+2088164943342280885,2026-08-14 07:24,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,Lighter积分与做市策略,114,1,17,62588,https://x.com/yourQuantGuy/status/2088164943342280885,"[ Robinhood 链上 Lighter 2500万u 的 LIT 激励 ]
 
 @Lighter_xyz 终于又开积分了，但算不上是S3，因为主网没有积分，只有Robinhood链上的Lighter才有积分。
 
@@ -219,14 +215,14 @@ Robinhood链上的Lighter和主网是完全独立的，流动性极差，点差�
 
 直达链接：
 robinhoodchain.lighter.xyz/?referral=QUANT"
-1966139568647737646,2025-09-11 13:59,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,edgeX刷量与VIP策略,106,8,28,34148,https://x.com/yourQuantGuy/status/1966139568647737646,"在edgeX上刷了13天，2万u本金，4600万交易量，1000u浮亏，拿了550分，按场外的12u/分算，价值6600u。今天也终于刷到了VIP3，手续费低了不少。趁着市场涨了一些，我也把策略的参数改得更保守了，目标是降低风险，保持4500万/月的交易量来维持VIP3的费率。先试两周，再根据实际交易量调整参数。
+1966139568647737646,2025-09-11 13:59,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,edgeX刷量与VIP策略,106,8,28,34250,https://x.com/yourQuantGuy/status/1966139568647737646,"在edgeX上刷了13天，2万u本金，4600万交易量，1000u浮亏，拿了550分，按场外的12u/分算，价值6600u。今天也终于刷到了VIP3，手续费低了不少。趁着市场涨了一些，我也把策略的参数改得更保守了，目标是降低风险，保持4500万/月的交易量来维持VIP3的费率。先试两周，再根据实际交易量调整参数。
 
 接下来的计划是尽可能每周写一个Perp dex的脚本，然后每个dex都放 1万u 用脚本跑着。
 
 一是因为我相信整体的收益肯定还是很不错的。倒不是认为Perp dex能再有像hype一样的大毛，说实话除了其中一两个perp dex让我觉得很有特色，大多数的dex我都不能理解他的go-to-market，但这不妨碍拿到高收益。在项目前期参与，控制交易成本，只要能发币，收益都不会低。
 
 二是因为很多朋友有脚本的需求，我所有这方面的脚本也都会开源，很乐意能够给大家带来一点点的帮助。"
-2026261275529937282,2026-02-24 11:41,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,Perp DEX年度总结与估值预期,79,6,20,51560,https://x.com/yourQuantGuy/status/2026261275529937282,"[ Perp DEX 总结]
+2026261275529937282,2026-02-24 11:41,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,Perp DEX年度总结与估值预期,79,6,20,51921,https://x.com/yourQuantGuy/status/2026261275529937282,"[ Perp DEX 总结]
 
 2026一开年就增加难度，
 稳定币理财找个 8% 都难，
@@ -272,7 +268,7 @@ S4才开始参与，结果刚好碰上了积分成本几乎最低的一个赛季
 最后必须要再夸一下 Lighter，准时发币，散户赚到了钱，大户赚到了钱，工作室也赚到了钱，真的很良心了。
 
 谁能想到，去年大火的一个赛道，目前只 TGE 了 Lighter 一个项目，就已经给人一种凉凉反撸的感觉。"
-2029874603611328948,2026-03-06 10:59,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,Perp DEX实盘总结：Variational,51,1,17,15970,https://x.com/yourQuantGuy/status/2029874603611328948,"[ Perp DEX 两周后再总结，没想到还能更差 ]
+2029874603611328948,2026-03-06 10:59,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,Perp DEX实盘总结：Variational,51,1,17,16147,https://x.com/yourQuantGuy/status/2029874603611328948,"[ Perp DEX 两周后再总结，没想到还能更差 ]
 
 [Variational]
 先重点说一下 Variational，我太惨了。
@@ -310,7 +306,7 @@ Lighter 的S3看项目方的回复，感觉是遥遥无期，我预计就算追�
 edgeX则是按照计划，从最初的按照27u/分场外出了三千分，到盘前套保，再到TGE前的链上LP（手续费赚了2万u），最后一路涨一路卖，最后两万个币卖在了$1.4的最高点。
 
 长期来说，我还是非常看好Hyperliquid，目前币圈里最有价值的链上项目。但从我一个非交易员的交易角度来看，3个月赚到50%，且完全覆盖了Lighter空投没卖而失去的潜在收益 - 可以见好就收了。"
-1993319174827917472,2025-11-25 14:01,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,EdgeX空投撸法与积分解析,49,9,12,11075,https://x.com/yourQuantGuy/status/1993319174827917472,"[Perp DEX 赛道撸空投解析]
+1993319174827917472,2025-11-25 14:01,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,S,85,EdgeX空投撸法与积分解析,49,9,12,11194,https://x.com/yourQuantGuy/status/1993319174827917472,"[Perp DEX 赛道撸空投解析]
 
 主要介绍 TGE 时间预期、积分发放情况、拿分方式。
 
@@ -369,10 +365,20 @@ XP 叠加加成：
 我只在lighter和binance交易了大约$3B的btc和eth，所以又被茧房了。
 
 关于零手续费和包含滑点的交易成本，这位量化大佬一直在做分析，不管是 $10k / $100k / $1m的单子，btc和eth在lighter上的交易成本确实要比其他交易所断层的低。但就像你说的，这个交易btc和eth的优势和交易小币种的劣势放在一起，究竟对合约玩家的吸引力怎么样很难说。"
+2094458173469933662,2026-08-31 16:11,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,82,LIT暴涨背后的激励悬念,18,2,4,23760,https://x.com/yourQuantGuy/status/2094458173469933662,"LIT一路涨到了 $3.7
+
+原来1100万个LIT对应的2500万u激励现在已经涨到了4000万u
+
+甚至超越了大多其他 perp dex 的市值
+
+关于这个活动现在主要有三个悬念，或者说是影响积分价值的因素：
+1. 实时积分到底发了多少？
+2. 每周五的积分会一直浮动吗？（上上周发了65000分，上周发了70000分）
+3. 活动持续多久？"
 2006767439116476914,2026-01-01 16:40,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,80,Paradex积分赛季更新,7,0,0,4527,https://x.com/yourQuantGuy/status/2006767439116476914,"感谢 @CS_Don11 提供的信息，Paradex 分2个赛季第一赛季5%，第二赛季15%。
 绝大多数人都只参与了第二赛季，所以已更新表格，只反映 s2 的积分情况。 https://t.co/Bzx1bCqWAl"
 1991511594979979576,2025-11-20 14:18,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,80,edgeX与Hype的竞争优势,2,0,1,756,https://x.com/yourQuantGuy/status/1991511594979979576,@isb123456 @edgeX_exchange hype毋庸置疑是目前perp dex的老大，但edgeX有潜力做一个后来的搅局者。目前来说，edgeX最明显的优势是有原生的手机app，其次是edgeX的大币的订单簿深度甚至比hype还好。从长期来看，edgeX有一些基建上的创新，在极端市场情况下的表现可能会更稳定，具体可以看我前几天发的官方blog的中文译版和解读。
-2011372089031152093,2026-01-14 09:37,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,75,edgeX 积分季实战收益,59,7,13,11494,https://x.com/yourQuantGuy/status/2011372089031152093,"[ edgeX PRE-TGE 积分季 | 50u成本, 2700u收益]
+2011372089031152093,2026-01-14 09:37,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,75,edgeX 积分季实战收益,59,7,13,11562,https://x.com/yourQuantGuy/status/2011372089031152093,"[ edgeX PRE-TGE 积分季 | 50u成本, 2700u收益]
 
 这个推文不是为了 CX 大家去无脑刷 edgeX，而是想说，算清楚帐，靠技术领先别人，到处都是确定很高的高收益机会。
 
@@ -398,6 +404,13 @@ XP对应的代币奖励份额根据 TGE 时间决定：
 换句话说，如果你认为 edgeX 的 FDV 是 $1B，那么根据上周的数据，交易量磨损的保本线是2700/1500万 = 0.018%，也就是万1.8。
 
 我的磨损是 0.0024%，约350u。另外，交易量超过5万就可以参与MARU的抽奖（我感觉也是根据交易量有基本的参数，而不是完全随机的），我抽到了6000个，对应价值300u，所以实际成本只有50u，但拿到的XP价值2700u，50 倍的收益。"
+1989322450656514555,2025-11-14 13:20,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,75,EdgeX套利收益复盘,39,2,11,22114,https://x.com/yourQuantGuy/status/1989322450656514555,"新鲜出炉的这周的收益
+
+126.5% APR，每周复利，就是 250% APY
+
+当然，套利的收益不能这么算 APY，只是算出来做个参考。
+
+Thank you @edgeX_exchange https://t.co/9CRDtWeEWQ"
 1940131185457603000,2025-07-01 19:31,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,75,Lighter 积分与策略收益复盘,37,0,12,10602,https://x.com/yourQuantGuy/status/1940131185457603000,"Lighter 刚更新了这周的积分，我也来交成绩单了。
 
 过去一周因为还在调试策略，大概60%的时间在跑，一共710万的交易量，25% APR，Lighter的积分拿了65分。
@@ -412,7 +425,7 @@ XP对应的代币奖励份额根据 TGE 时间决定：
 这就像是你买车，跟你说0手续费，车价10万，买了之后想卖了，结果只能卖9万了。
 
 你亏的这1万和手续费没有关系，这是买价和卖价的差价，但lighter确实是0手续费。像paradex，即使在网页上交易，零手续费也是有限额的，超过了就要付费，api更是直接收费的。不像lighter，完全就是全免费。"
-2090275269059784846,2026-08-20 03:10,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,72,Entropy 交易所套利机会,55,3,8,31200,https://x.com/yourQuantGuy/status/2090275269059784846,"[ 新交易所: @entropyIO | 100%反佣 ]  
+2090275269059784846,2026-08-20 03:10,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,72,Entropy 交易所套利机会,56,3,8,32208,https://x.com/yourQuantGuy/status/2090275269059784846,"[ 新交易所: @entropyIO | 100%反佣 ]  
 
 entropy 是 Hyperliquid 上最新的一个HIP-3的交易所。 
 
@@ -435,7 +448,7 @@ entropy.io/?r=yourquantguy
 
 *手续费返佣仅适用于entropy自己的市场(因为其他的市场的手续费是直接给hype的，不是给entropy)，目前有ANTH和SNDK两个市场。"
 2016839150029135975,2026-01-29 11:41,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,2,实盘案例,A,72,EdgeX金库理财体验,1,0,0,1051,https://x.com/yourQuantGuy/status/2016839150029135975,@Dex_Jiufeite 嗯确实，把extended的金库当作理财随手开单，不用担心资金移动的问题，edgex的app也确实是perp dex里做的最好的了
-2090424827312054480,2026-08-20 13:04,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,3,踩坑避坑,A,75,Lighter 做市账户结构演变,31,0,6,5528,https://x.com/yourQuantGuy/status/2090424827312054480,"[ 从免费账户到高级账户， @Lighter_xyz  做市玩家的改变 ]
+2090424827312054480,2026-08-20 13:04,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,3,踩坑避坑,A,75,Lighter 做市账户结构演变,31,0,6,5733,https://x.com/yourQuantGuy/status/2090424827312054480,"[ 从免费账户到高级账户， @Lighter_xyz  做市玩家的改变 ]
 
 从8月17日到8月19日，Lighter Robinhood的BTC交易量变化不大，都在150M左右，然而订单的结构却发生了很大的变化。
 
@@ -504,9 +517,10 @@ I’m genuinely curious."
 2095145121213804661,2026-09-02 13:41,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,4,盘中记录,B,60,,3,0,1,389,https://x.com/yourQuantGuy/status/2095145121213804661,"@Maomaoyuoxo @variational_io 有没有区别，是不是创新都不重要，就像是说“hyperliquid就是链上永续合约”，它是或不是都不重要。
 
 有市场，有用户，能盈利就可以了"
+2105091014323298579,2026-09-30 00:23,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,4,盘中记录,B,60,,2,0,1,3678,https://x.com/yourQuantGuy/status/2105091014323298579,补充一下，robinhood同时也是lighter的投资人之一
 2081878579718066668,2026-07-27 23:05,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,4,盘中记录,B,55,,3,0,0,1272,https://x.com/yourQuantGuy/status/2081878579718066668,@vnovakovski Lighter tokenized Lighter before Lighter tokenize everything
 2088183081970589834,2026-08-14 08:36,Perp DEX 做市与开源脚本,2.1,edgeX 200K 帕拉梅拉与 Lighter 年度战役,4,盘中记录,B,50,,3,0,2,1219,https://x.com/yourQuantGuy/status/2088183081970589834,@xuanotw @Lighter_xyz 做市，给大家提供流动性
-1973549268452389372,2025-10-02 00:43,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,95,六大Perp DEX开源做市脚本,325,60,37,56217,https://x.com/yourQuantGuy/status/1973549268452389372,"[免费开源 perp dex 脚本]
+1973549268452389372,2025-10-02 00:43,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,95,六大Perp DEX开源做市脚本,325,60,37,56470,https://x.com/yourQuantGuy/status/1973549268452389372,"[免费开源 perp dex 脚本]
 Backpack | edgeX | Paradex | Aster | grvt | Lighter
 
 BTC 又冲上了最近一个月的高点，这也意味着用我的脚本开多了 BTC 的朋友们都又无损刷了所有的交易量。
@@ -520,7 +534,7 @@ BTC 又冲上了最近一个月的高点，这也意味着用我的脚本开多�
  - Lighter
 
 脚本链接：https://t.co/4A0l5ABsoC"
-1985283989754773759,2025-11-03 09:52,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,95,Perp DEX开源脚本与对冲模式,54,6,11,12414,https://x.com/yourQuantGuy/status/1985283989754773759,"[Perp DEX 开源脚本 | 社群专属活动]
+1985283989754773759,2025-11-03 09:52,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,95,Perp DEX开源脚本与对冲模式,54,6,11,12501,https://x.com/yourQuantGuy/status/1985283989754773759,"[Perp DEX 开源脚本 | 社群专属活动]
 
 1⃣先总结一下目前脚本的情况：
 有两种模式：
@@ -576,7 +590,7 @@ grvt 邀请码: https://t.co/L1jPEgtH7O
 
 Extended 邀请码: https://t.co/V0TEgVkcxY
 10%的即时手续费减免；5%积分加成"
-1971142704949051546,2025-09-25 09:20,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,90,DEX 开源脚本逻辑与刷量指南,143,15,21,20168,https://x.com/yourQuantGuy/status/1971142704949051546,"[DEX开源脚本现状更新]
+1971142704949051546,2025-09-25 09:20,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,90,DEX 开源脚本逻辑与刷量指南,143,15,21,20301,https://x.com/yourQuantGuy/status/1971142704949051546,"[DEX开源脚本现状更新]
 
 自从两周前开始开源后，目前脚本支持 4 个交易所，在接下来一周内会再增加 2-3 个其他交易所的支持。在这里也放上我的邀请链接，都是全网最高的返佣和福利：
  - edgeX | 永久享受 VIP 1 费率；10% 交易手续费返佣；10% 额外奖励积分:
@@ -604,7 +618,7 @@ https://t.co/4GszMkXWVO
 这个策略不是中性策略，本质上是一个以刷量为目的，从单向网格魔改的策略。因为是单向网格，你需要自己选择方向，如果你看多，那么在震荡或向上的市场中你都会有很高的交易量且可以有盈利，但在向下的市场中，仓位会被套住有浮亏。
 
 如果想要更详细的脚本信息或有任何问题，可以私信我加入我的 Telegram 群组。群组永久免费，没有设置公开只是为了防止诈骗和广告。"
-2092743173730628061,2026-08-26 22:37,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,85,Entropy价差套利框架开源,245,33,18,28289,https://x.com/yourQuantGuy/status/2092743173730628061,"entropy 的价差套利代码来了
+2092743173730628061,2026-08-26 22:37,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,85,Entropy价差套利框架开源,247,36,18,30151,https://x.com/yourQuantGuy/status/2092743173730628061,"entropy 的价差套利代码来了
 
 这是最基础的框架，不要指望跑起来就能盈利。
 
@@ -621,7 +635,7 @@ https://t.co/4GszMkXWVO
 总之你们会遇到很多问题，做很多尝试，且大部分的尝试并不能解决问题，最后也许开始了套利之路，也许一气之下再也不看套利的内容。祝好运。
 
 https://t.co/qdB0vz3RtU"
-1994075222815682798,2025-11-27 16:05,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,85,edgeX价差套利脚本开源预告,227,24,36,43287,https://x.com/yourQuantGuy/status/1994075222815682798,"[ 价差套利代码开源 ]
+1994075222815682798,2025-11-27 16:05,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,1,核心原则,S,85,edgeX价差套利脚本开源预告,227,24,36,43590,https://x.com/yourQuantGuy/status/1994075222815682798,"[ 价差套利代码开源 ]
 
 过去十多天都在 Cookie 的 @edgeX_exchange 月榜上排到了榜首，
 
@@ -637,7 +651,7 @@ https://t.co/qdB0vz3RtU"
 所以 读者、项目方、作者 三赢。
 
 这可能有点半路开香槟了，但还是要感谢大家的支持！"
-1978015870489096515,2025-10-14 08:31,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,95,Extended对冲脚本开源更新,70,9,17,15138,https://x.com/yourQuantGuy/status/1978015870489096515,"[开源脚本更新 | 新增 Extended <> Lighter 对冲模式 | 磨损 0.01%]    
+1978015870489096515,2025-10-14 08:31,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,95,Extended对冲脚本开源更新,70,9,17,15253,https://x.com/yourQuantGuy/status/1978015870489096515,"[开源脚本更新 | 新增 Extended <> Lighter 对冲模式 | 磨损 0.01%]    
 
 Extended 邀请链接 (10%手续费减免，积分加成):  https://t.co/V0TEgVkcxY
 
@@ -669,7 +683,7 @@ Extended 和 Lighter 的对冲模式已正式加入脚本。我自己也做了�
 私信我加入TG交流群（不发公开链接是为了防骗子和广告）。
 
 脚本以交流为目的，使用脚本交易有风险，请自行评估，为自己的资金负责。"
-1974392813010768308,2025-10-04 08:35,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,90,GRVT 刷量脚本与积分策略,176,23,29,24087,https://x.com/yourQuantGuy/status/1974392813010768308,"[免费开源脚本已支持 grvt | 搭配全网最高最高积分加成与返佣]
+1974392813010768308,2025-10-04 08:35,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,90,GRVT 刷量脚本与积分策略,176,23,29,24218,https://x.com/yourQuantGuy/status/1974392813010768308,"[免费开源脚本已支持 grvt | 搭配全网最高最高积分加成与返佣]
 
 我一直都只是分享脚本，从来都没有刻意推荐过哪个交易所，但我觉得 grvt 真的很适合我们的脚本。
 
@@ -692,7 +706,7 @@ https://t.co/L1jPEgtH7O
 个人意见，仅供参考，非投资建议，为你自己的资金负责。欢迎DM我加入永久免费的 Telegram 交流群。
 
 GitHub地址： https://t.co/4A0l5ABsoC"
-1967611807725433271,2025-09-15 15:29,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,90,Backpack与edgeX脚本更新,100,22,19,62672,https://x.com/yourQuantGuy/status/1967611807725433271,"[Backpack | edgeX 脚本]
+1967611807725433271,2025-09-15 15:29,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,90,Backpack与edgeX脚本更新,100,22,19,62845,https://x.com/yourQuantGuy/status/1967611807725433271,"[Backpack | edgeX 脚本]
 
 趁着写 Backpack 的脚本，我把整个代码框架重新写了一下，把 backpack 和 edgeX 的脚本放在了同一个Repo里，以后增加其他的交易所也会更加方便。新的脚本在文末的链接里，以后只会更新这个新的版本，原来的edgex脚本会停止更新。
 
@@ -713,7 +727,7 @@ GitHub地址： https://t.co/4A0l5ABsoC"
 本脚本仅供教育和交流目的。加密货币交易涉及重大风险，可能导致重大损失。使用风险自负，切勿用无法承受损失的资金进行交易。
 
 https://t.co/4A0l5ABsoC"
-1976448634456563961,2025-10-10 00:44,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,90,Backpack对冲脚本更新,94,13,20,15872,https://x.com/yourQuantGuy/status/1976448634456563961,"[开源 Perp DEX脚本更新 | 新增 Backpack <> Lighter 对冲模式]  
+1976448634456563961,2025-10-10 00:44,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,90,Backpack对冲脚本更新,94,13,20,15975,https://x.com/yourQuantGuy/status/1976448634456563961,"[开源 Perp DEX脚本更新 | 新增 Backpack <> Lighter 对冲模式]  
 
 Backpack 全网最高自动返佣邀请链接: https://t.co/hPsdi6sDW2 
 
@@ -750,7 +764,7 @@ Backpack 和 Lighter 的对冲模式已正式加入脚本。目前Backpack是第
 私信我加入TG交流群（不发公开链接是为了防骗子和广告）。我先去睡了，醒来回复私信。  
 
 脚本以交流为目的，使用脚本交易有风险，请自行评估，为自己的资金负责。"
-1983464936258060720,2025-10-29 09:24,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,90,edgeX与Lighter对冲脚本更新,64,7,19,11472,https://x.com/yourQuantGuy/status/1983464936258060720,"[ edgeX 专属活动 | edgeX <> Lighter 对冲模式脚本更新]
+1983464936258060720,2025-10-29 09:24,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,90,edgeX与Lighter对冲脚本更新,64,7,19,11539,https://x.com/yourQuantGuy/status/1983464936258060720,"[ edgeX 专属活动 | edgeX <> Lighter 对冲模式脚本更新]
 
 这段时间应该是 edgeX 和 Lighter 最后的窗口期了，原因看聊天记录截图（Alan是edgeX项目官方的）。
 
@@ -822,7 +836,7 @@ edgeX 大使邀请码： https://t.co/AUEWRSNHcZ
 开源脚本：https://t.co/4A0l5ABsoC 
 
 免责声明：使用脚本有风险，硬刷积分可能返撸，请自己做好研究和学习，DYOR。"
-1967889253611835437,2025-09-16 09:52,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,Backpack 脚本实测与扛单策略,146,20,32,73501,https://x.com/yourQuantGuy/status/1967889253611835437,"Backpack 的脚本跑了20小时了，没有问题。5000u本金目前刷了170万交易量，从截图里也可以看出，因为刚好是从相对低点开始刷的，我设置的每单止盈比手续费高，所以不仅没有磨损，还有盈利。
+1967889253611835437,2025-09-16 09:52,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,Backpack 脚本实测与扛单策略,146,20,32,73666,https://x.com/yourQuantGuy/status/1967889253611835437,"Backpack 的脚本跑了20小时了，没有问题。5000u本金目前刷了170万交易量，从截图里也可以看出，因为刚好是从相对低点开始刷的，我设置的每单止盈比手续费高，所以不仅没有磨损，还有盈利。
 
 如果还没有注册backpack，可以用我的邀请链接，有30%交易手续费反佣（给自己留了5%作为写代码咖啡钱）：
 https://t.co/hPsdi6sDW2
@@ -835,7 +849,7 @@ https://t.co/hPsdi6sDW2
 1. 这个策略虽然会被套，但能够稳定的有交易量 
 2. 我长期看多，即使被套了，就当做是我现货的仓位放着 
 3. 我有足够的资金来把合约的仓位转换成现货，能够保证不爆仓等着涨回来"
-1967519738147303460,2025-09-15 09:23,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,Backpack 脚本开源与扛单心得,142,10,22,28393,https://x.com/yourQuantGuy/status/1967519738147303460,"Backpack的脚本也写好了，但还需要稍微整理一下代码，今天就会开源。昨晚跑了一晚上作为测试，10000u的本金，设置的是 --quantity 0.4 --take-profit 1.2 --max-orders 40 --wait-time 450
+1967519738147303460,2025-09-15 09:23,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,Backpack 脚本开源与扛单心得,142,10,22,28470,https://x.com/yourQuantGuy/status/1967519738147303460,"Backpack的脚本也写好了，但还需要稍微整理一下代码，今天就会开源。昨晚跑了一晚上作为测试，10000u的本金，设置的是 --quantity 0.4 --take-profit 1.2 --max-orders 40 --wait-time 450
 
 8小时跑了80万交易量，因为碰到下跌，浮亏700u，目前20单被套着，还有20单的开单余量。没关系，只要不平仓，只要涨回来了，就不会亏🥺。因为参数比较保守，虽然现在被套了20单，其实只有大约2.2x的杠杆，所以完全不担心。
 
@@ -846,7 +860,7 @@ https://t.co/hPsdi6sDW2
 1. 这个策略虽然会被套，但能够稳定的有交易量
 2. 我长期看好ETH，即使被套了，就当做是我ETH现货的仓位放着
 3. 我有足够的资金来把合约的仓位转换成现货放着，能够保证不爆仓等着涨回来"
-1963922726810267963,2025-09-05 11:10,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,EdgeX 刷分脚本参数设置,136,22,19,89551,https://x.com/yourQuantGuy/status/1963922726810267963,"脚本分享 | edgeX 刷分
+1963922726810267963,2025-09-05 11:10,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,EdgeX 刷分脚本参数设置,136,22,19,89989,https://x.com/yourQuantGuy/status/1963922726810267963,"脚本分享 | edgeX 刷分
 
 先放上 edgeX 的邀请码：https://t.co/AUEWRSNHcZ
 使用我的邀请码可以享受以下福利：
@@ -873,7 +887,7 @@ python https://t.co/IEO5EFnInf --quantity 0.8 --take-profit 0.9 --direction buy 
 请谨慎使用，自己做好研究，如果有问题可以私信我。
 
 Github链接： https://t.co/tIPAywGg4O"
-1975118346422034888,2025-10-06 08:38,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,Lighter 低磨损刷量策略,134,7,25,27868,https://x.com/yourQuantGuy/status/1975118346422034888,"[Lighter 新策略 | 磨损 0.00085%]
+1975118346422034888,2025-10-06 08:38,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,Lighter 低磨损刷量策略,134,7,25,28010,https://x.com/yourQuantGuy/status/1975118346422034888,"[Lighter 新策略 | 磨损 0.00085%]
 
 从5月份接触了 Lighter 之后，我就一直在 Lighter 上跑策略，以盈利为目的，顺便拿积分，一直都没有刻意地去刷分。
 
@@ -956,7 +970,7 @@ python hedge_mode.py --exchange grvt --v2 --ticker BTC --size 0.02 --iter 10 --m
 
 grvt 邀请链接： https://t.co/L1jPEgtH7O
 加入 Telegram 社群请私信我"
-1965362391195033995,2025-09-09 10:31,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,edgeX 脚本更新与无损刷量策略,41,3,13,9150,https://x.com/yourQuantGuy/status/1965362391195033995,"[edgeX 脚本更新]
+1965362391195033995,2025-09-09 10:31,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,edgeX 脚本更新与无损刷量策略,41,3,13,9244,https://x.com/yourQuantGuy/status/1965362391195033995,"[edgeX 脚本更新]
 
 1. Fork 了edgeX 官方的 Python SDK，并且增加了两个功能：
  - 增加了对 post only 的订单的支持
@@ -977,7 +991,7 @@ grvt 邀请链接： https://t.co/L1jPEgtH7O
 3. 10%的积分加成"
 1966160303512748416,2025-09-11 15:22,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,S,85,刷量磨损与返佣计算,2,0,1,437,https://x.com/yourQuantGuy/status/1966160303512748416,"如果你用了我的邀请码，还有10%的返佣，所以vip2买卖一次的实际手续费是0.0198%。
 等你刷到3000万交易额了，还能再申请Messenger Program，返佣提升到25%，实际手续费就只有0.0165%了，这时候0.8左右的take_profit就有收益了。所以按照0.8的take_profit从0刷到4500万，确实没有盈利，但实际的磨损也是非常低的。"
-2099434227548799260,2026-09-14 09:45,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,A,80,Entropy 反佣规则与脚本实测,39,0,5,9039,https://x.com/yourQuantGuy/status/2099434227548799260,"[ entropy 反佣 | 惊喜赚手续费 ]
+2099434227548799260,2026-09-14 09:45,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,A,80,Entropy 反佣规则与脚本实测,39,0,6,10344,https://x.com/yourQuantGuy/status/2099434227548799260,"[ entropy 反佣 | 惊喜赚手续费 ]
 
 @entropyIO 的反佣可以领了，以HYPE的形式发放。
 
@@ -1049,7 +1063,7 @@ Extended 还相对比较早期，团队背景靠谱，也将是我接下来重�
 如果你碰到任何的报错，请随时私信我报错的日志，这样我不仅可以帮助你解决你的问题，也可以帮助改进这个脚本。谢谢大家！
 
 https://t.co/4A0l5ABsoC"
-1991436856186020207,2025-11-20 09:22,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,A,75,Backpack 脚本对冲模式,57,8,7,16682,https://x.com/yourQuantGuy/status/1991436856186020207,"[Backpack S4 | 免费对冲脚本更新]
+1991436856186020207,2025-11-20 09:22,Perp DEX 做市与开源脚本,2.2,六大 Perp DEX 开源做市脚本大全,2,实盘案例,A,75,Backpack 脚本对冲模式,57,8,7,16761,https://x.com/yourQuantGuy/status/1991436856186020207,"[Backpack S4 | 免费对冲脚本更新]
 
 @Backpack 的第四季开始了，创始人确认这是最后一季了。
 
@@ -1097,7 +1111,7 @@ backpack 全网最高反佣：https://t.co/hPsdi6sDW2
 具体的用法和示例解释可以看 github 里的 README md 文档。
 
 如果你不想用这个新功能，用你现有的command就可以，不用理这个新的参数。"
-2002395553389240696,2025-12-20 15:07,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,1,核心原则,S,85,Lighter价格微观结构分析,104,7,11,29419,https://x.com/yourQuantGuy/status/2002395553389240696,"最近套利的收益越来越低，所以开始扣细节了。
+2002395553389240696,2025-12-20 15:07,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,1,核心原则,S,85,Lighter价格微观结构分析,104,7,11,29568,https://x.com/yourQuantGuy/status/2002395553389240696,"最近套利的收益越来越低，所以开始扣细节了。
 
 首先就是花时间研究了一下我一直都注意到但没有时间去仔细分析的一件事：Lighter 虽然是用USDC，但 Lighter 上合约的价格似乎更多的是跟着USDT。
 
@@ -1143,12 +1157,19 @@ Institutional mode 不是只有机构才能用，任何人都可以直接选择�
 比如第一个单子在$1990下单，挂单$2000止盈。第二个单子直到标的跌到1888（$1990-$2）之前都不会下单，除非突破$2000，或跌破1888。
 
 这样的目的是防止价格一直保持在1900时，在同一价位下太多单，这时候如果一跌，就套住一把的单子。当然，这样也会让交易量减少，因为下的单变少了。就是风险和交易量之前权衡的问题。"
+2094441827612987860,2026-08-31 15:06,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,1,核心原则,A,84,Entropy的PreIPO预言机算法,27,0,1,8834,https://x.com/yourQuantGuy/status/2094441827612987860,"这是entropy的CEO的一篇文章，entropy 对 pre-ipo 的oracle 的算法挺有意思：根据订单簿深度动态调整所以价格和外部价格的权重，流动性越好，市场自身的定价权越高。
+
+当流动性足够好时，oracle 会更接近市场自身形成的价格，从而减少市场价格与 oracle 之间的偏离，降低资金费率。
+
+从套利角度来说，entropy的资金费率可能会更低一些，所以未来可能会有一些机会。
+
+从用户的角度来说，希望未来能加上一个UI，把oracle复杂的公式可视化，让用户看到实时的oracle组成比重。"
 2100881387293229464,2026-09-18 09:35,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,1,核心原则,A,75,订单簿深度对交易体验的影响,3,0,1,719,https://x.com/yourQuantGuy/status/2100881387293229464,"@nicolas4vx @paradex @tradeparadigm Thanks for sharing. I’d suggest building up the order book depth. RFQ is great, but it can still feel like a black box from the user’s perspective, while a solid order book is really the baseline.
 I'd never use a product with only 0.02BTC on the order book"
 2005416972859891932,2025-12-28 23:13,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,1,核心原则,A,72,交易系统部署规范,16,0,1,6529,https://x.com/yourQuantGuy/status/2005416972859891932,"@Lighter_xyz https://t.co/aQcz88fjq7
 
 熟悉产品部署的朋友肯定知道，一般是 dev -> staging -> production"
-2005662189709939074,2025-12-29 15:28,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,80,Lighter 交易所延迟优化周报,179,13,17,64544,https://x.com/yourQuantGuy/status/2005662189709939074,"[ Lighter Latency Report - Week Dec 22 ]
+2005662189709939074,2025-12-29 15:28,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,80,Lighter 交易所延迟优化周报,180,13,17,64717,https://x.com/yourQuantGuy/status/2005662189709939074,"[ Lighter Latency Report - Week Dec 22 ]
 
 Another week of significant improvement in execution latency on Lighter.
 
@@ -1177,12 +1198,12 @@ I’ll keep posting these weekly so we can track how the system behaves as volat
 It would be more accurate if I could get the actual FILLED server time from lighter, but the WebSocket updates only include second-resolution timestamps, meaning timestamp, created_at, and updated_at all fall within the same second.
 
 @Lighter_xyz"
-1988858851299348711,2025-11-13 06:37,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,80,币安做市商占全平台2%交易量,136,5,31,50432,https://x.com/yourQuantGuy/status/1988858851299348711,"这是币安每天发给做市商账户的交易数据总结邮件。
+1988858851299348711,2025-11-13 06:37,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,80,币安做市商占全平台2%交易量,137,5,31,50513,https://x.com/yourQuantGuy/status/1988858851299348711,"这是币安每天发给做市商账户的交易数据总结邮件。
 
 第一次做到我的 BTC、ETH 单币交易量占到币安整个平台本周单币挂单成交量的 2% 🎉
 
 （顺带抱怨一句：维持币安的做市商资格真的太难了 😭 https://t.co/YkWWnw16Z0"
-2003102240609911141,2025-12-22 13:56,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,80,Lighter 延迟优化周报（12月）,130,9,16,76932,https://x.com/yourQuantGuy/status/2003102240609911141,"[ Lighter Latency Report (week Dec 15) ]
+2003102240609911141,2025-12-22 13:56,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,80,Lighter 延迟优化周报（12月）,130,9,16,77107,https://x.com/yourQuantGuy/status/2003102240609911141,"[ Lighter Latency Report (week Dec 15) ]
 
 The overall execution latency this week is significantly better than last week, so I felt obligated to post an update. I think it’s helpful (and fair) to keep sharing these stats on a weekly basis.
 
@@ -1204,7 +1225,7 @@ In other words:
 Overall, this is a meaningful improvement week-over-week, especially in P90/P95. Still watching how the system behaves during high-stress market conditions, but credit where it’s due — progress is clearly visible.
 
 I’ll keep posting these weekly for transparency and tracking."
-2015802911519879313,2026-01-26 15:04,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,80,Lighter一月延迟数据报告,77,4,9,12237,https://x.com/yourQuantGuy/status/2015802911519879313,"[ Lighter Latency Report - January 2026 ]
+2015802911519879313,2026-01-26 15:04,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,80,Lighter一月延迟数据报告,77,4,9,12325,https://x.com/yourQuantGuy/status/2015802911519879313,"[ Lighter Latency Report - January 2026 ]
 
 Holiday season is over, volumes are back, and latency has normalized a bit - but the overall performance is still materially better than early December.
 
@@ -1228,7 +1249,7 @@ ECDF + distribution charts attached.
 It would be more accurate if I could get the actual FILLED server time from lighter, but the WebSocket updates only include second-resolution timestamps, meaning timestamp, created_at, and updated_at all fall within the same second.
 
 @Lighter_xyz"
-2062106413267066941,2026-06-03 09:37,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,75,量化工具开发与排障记录,21,0,7,5920,https://x.com/yourQuantGuy/status/2062106413267066941,"'- 修复了 Binance 经典账户和统一账户的问题
+2062106413267066941,2026-06-03 09:37,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,2,实盘案例,A,75,量化工具开发与排障记录,21,0,7,6014,https://x.com/yourQuantGuy/status/2062106413267066941,"'- 修复了 Binance 经典账户和统一账户的问题
 - 增加了对aptos链的支持
 - 增加了出入金的手动记录，这样就可以看真实的盈亏变化了，而不仅是总资产
 
@@ -1246,7 +1267,24 @@ It would be more accurate if I could get the actual FILLED server time from ligh
 3. 修复了csv交易记录，现在每笔交易都可以直接在本地的一个csv文件里看到
 
 非常好奇究竟有多少朋友用了我的这个脚本，本金、交易量以及浮亏/浮盈分别多少？方便的话可以评论区留言。"
-1994040462043124040,2025-11-27 13:47,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,S,90,API数据异常导致的亏损复盘,67,4,28,28283,https://x.com/yourQuantGuy/status/1994040462043124040,"今天的价差套利，我是那个利
+2134283779174797787,2026-12-19 13:44,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,S,92,剖析Hyperliquid高频撮合延迟,0,0,0,95,https://x.com/yourQuantGuy/status/2134283779174797787,"hyperliquid 官方websocket的BBO是每3个block推送一次，每个block 70ms，“消失”的那个价格最多存在140ms。
+
+然而hyperliquid吃单延迟 400ms，所以对于taker套利而言，吃掉中间“消失”的那次推送的价格的人并不是竞争对手，自己也不可能在收到推送后吃到那个“消失”的价格。
+
+对于你说的第二层，是把两个概念混淆了：
+96ms是官方推送的延迟，每个第三方服务商都能缩短这个延迟，与我们讨论的“两次推送之间会消失的价差”无关。
+
+我们讨论的不是推送的延迟，而是推送的频次。你想说的应该是官方没有推送的那次bbo与后一次推送的bbo之间的时间差。
+假设联系三次bbo是下面这四种情况：
+<有价差> <无价差>(官方没有推送) <有价差>
+<有价差> <无价差>(官方没有推送) <无价差>
+<有价差> <有价差>(官方没有推送) <有价差>
+<有价差> <有价差>(官方没有推送) <无价差>
+
+hyperliquid 每个block 70ms，taker延迟500ms，只要是在第一个有价差时发出了订单，后面的推送其实都没有影响了，只能听天由命。
+
+只是单纯讨论taker价差套利，对你们的产品没有意见，以后也可能会试用一下，但目前来说还是太贵了，和其他提供商的价格差距稍微有点大"
+1994040462043124040,2025-11-27 13:47,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,S,90,API数据异常导致的亏损复盘,67,4,28,28412,https://x.com/yourQuantGuy/status/1994040462043124040,"今天的价差套利，我是那个利
 
 被套了1650u
 
@@ -1272,7 +1310,17 @@ edgeX：
 Backpack：
 1. 网络不稳定导致脚本退出：不知道为什么edgex基本没有这样的问题，但backpack对网络稳定性特别敏感，很多用vpn的朋友都碰到了这个问题。最新版的脚本已经应用了 @Anti_Oracle 增加的重试机制，虽然不能百分百避免网络问题导致的退出，但已经是目前最好的办法了。有能力的朋友建议用云服务器，我的backpack脚本在云服务器上已经连续跑了快两天了都没有出问题。
 2. 仓位失衡导致程序退出：Backpack这边没有像edgeX那样代码有bug导致仓位失衡，主要还是网络问题导致下单失败，最终仓位失衡。增加了重试机制后应该会好一点，但最好的解决办法还是用云服务器。"
-2000933283312357876,2025-12-16 14:17,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,80,Lighter高波动下的执行排障,322,20,32,79239,https://x.com/yourQuantGuy/status/2000933283312357876,"Hey @vnovakovski , I’ve traded $3B+ on Lighter since June, and wanted to flag an execution issue that has significantly deteriorated over the past few weeks.
+2130640018612072464,2026-12-09 12:25,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,S,86,AI写代码查限额的搞笑延迟,73,0,14,18515,https://x.com/yourQuantGuy/status/2130640018612072464,"最近的AI用量不大，于是让fable 5.2自己去改进一个他自己写的策略，目标是减小延迟。
+
+干了两星期的活，结果延迟还是很高
+
+我自己查了一遍下单的时间线才发现，他写的代码在下单前会先给交易所发一个请求查一下rate limit还剩多少，然后再下单，这么一个请求就是十几ms。
+
+fable，你是最坚固的盾吗？"
+2133710922132881467,2026-12-17 23:48,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,83,探讨Taker套利与官方WS推送,7,0,3,1477,https://x.com/yourQuantGuy/status/2133710922132881467,"@kentlinyy ""很多价差在官方 WS 两次推送之间就消失了，能看见这部分空白，本身就是纯 Taker 套利最值钱的边际。""
+
+这个没想明白，如果是两次推送之间会消失的价差，对于taker套利来说本来也是噪音吧？请教一下这部分消失的价差数据对taker套利的价值在于？"
+2000933283312357876,2025-12-16 14:17,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,80,Lighter高波动下的执行排障,322,20,32,79612,https://x.com/yourQuantGuy/status/2000933283312357876,"Hey @vnovakovski , I’ve traded $3B+ on Lighter since June, and wanted to flag an execution issue that has significantly deteriorated over the past few weeks.
 
 First, credit where it’s due: Lighter is a genuinely great product with a strong long-term vision. Zero fees, clean UX, and a model that scales. Funny enough, I’ve never traded on Hyperliquid but I've traded $3B+ on Lighter.
 
@@ -1286,7 +1334,7 @@ However, using my 10,000+ ETH trades from the past week, the picture changes mat
 • P90 and P95 jump into seconds during high short-term volatility
 
 Data and insights in 🧵👇"
-1958080606836871240,2025-08-20 08:16,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,80,币安做市商等级体验与避坑,53,10,3,11808,https://x.com/yourQuantGuy/status/1958080606836871240,"给跑量化或者大资金交易(>$100m)的朋友分享一个小小的alpha：
+1958080606836871240,2025-08-20 08:16,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,80,币安做市商等级体验与避坑,53,10,3,11867,https://x.com/yourQuantGuy/status/1958080606836871240,"给跑量化或者大资金交易(>$100m)的朋友分享一个小小的alpha：
 
 如果你在任意主流 CEX 的合约交易量 30 天超过 $100m，就可以在币安申请为期一个月的做市商流动性等级体验。期间挂单的手续费是按照流动性计划的tier 2 返佣（具体费率可以看截图），以ETHUSDC为例，是-0.006%，假设你交易 10万u，不仅不需要付手续费，还给你返现 6u。我是在三个星期前申请的，下周就到期了，不确定现在条款是否还有变化。
 
@@ -1295,6 +1343,7 @@ Data and insights in 🧵👇"
 最后发现还是卷不过宇宙第一所里的专业玩家，于是前几周就乖乖逃去其他所了。
 
 活动链接： https://t.co/6IX58pCmRB"
+2120854426915393811,2026-11-12 12:21,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,80,RFQ买卖报价来自不同做市商,2,0,0,1735,https://x.com/yourQuantGuy/status/2120854426915393811,@0xpsyche1 报价是只有一个，但是买和卖的报价来自不同的做市商，导致了这个价差
 2002901074722672716,2025-12-22 00:36,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,75,Lighter API更新与序列坑,39,1,8,16814,https://x.com/yourQuantGuy/status/2002901074722672716,"已更新脚本代码以适配 Lighter API 的更新，只要用 git pull 获取最新的代码就能运行了。
 
 话说 Lighter 在这次更新后导致了 Order Book 的 offset 不连续真的 很不合理 且 不符合逻辑。
@@ -1302,7 +1351,7 @@ Data and insights in 🧵👇"
 Order Book 的 offset sequence 是检测本地维护的order book的连续性，确保没有错失任何order book的更新的唯一方法。但Lighter的这次更新后，只能通过 REST API 来比对 Order Book 的 best bid/ask，且由于延迟，并不能百分百确定。
 
 没有任何一个交易所的 Order Book Web Socket 会是这样的，希望 @Lighter_xyz 能尽快修复这个问题。"
-2002759870773121453,2025-12-21 15:15,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,75,Lighter推送延迟与代码排障,37,1,7,30690,https://x.com/yourQuantGuy/status/2002759870773121453,"Lighter 在今天的更新后将 Order Book 的推送改成了50ms，而不是每一次Order Book 的变化。
+2002759870773121453,2025-12-21 15:15,Perp DEX 做市与开源脚本,2.3,订单簿微观结构、API 排障与撮合细节,3,踩坑避坑,A,75,Lighter推送延迟与代码排障,37,1,7,30812,https://x.com/yourQuantGuy/status/2002759870773121453,"Lighter 在今天的更新后将 Order Book 的推送改成了50ms，而不是每一次Order Book 的变化。
 
 但这这次更新后，lighter并没有同步更改 order book sequence的推送方法，导致sequence 可能从 100 直接跳到115。因此，我代码中的sequence检查会报错。
 

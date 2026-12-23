@@ -18,7 +18,7 @@
     "favoriteCount": 286,
     "retweetCount": 53,
     "replyCount": 28,
-    "viewCount": 65113,
+    "viewCount": 67261,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2084965415122301322",
     "text": "之前提到过的 Gate CrossEx 已经开源了。\n\n - 什么是CrossEx？\n简单介绍一下，Gate 的 CrossEx 聚合多个交易所（币安、okx、hyperliquid、bybit、kranken、gate 等等），最大的特点是跨所统一保证金，是跨所资费套利的神器。\n\nCrossEx解决了传统的跨所资费套利的两大痛点：\n1. 避免单边爆仓的风险。\n2. 无需平衡保证金。\n\n以开5倍杠杆为例，普通的跨所资费套利只要波动20%就会单边爆仓。\n而CrossEx因为是跨所统一保证金，波动造成的两边的浮盈和浮亏刚好抵消，唯一爆仓的可能是两个交易所的价差往不利的方向拉大到20%。如果是做大币/rwa的资费套利，虽然理论可能一直存在，但可能性极低。\n\n又因为是跨所统一保证金，所以也不需要像传统跨所套利那样频繁平衡两边的保证金。\n\n - 我开源的究竟是什么？\n目前 Crossex 本身只支持 API，没有官方 UI，所以我做了一个开源前端，并加了一些我自己常用的功能，比如费率监控、一键开对冲仓位等等。所以这只是一个工具，可以当作是一个交易所的开源前端，而不是一个交易/量化策略。\n\n安装和使用方法在 Github repo 的文档里都有。如果已经有Gate的账户，只需要简单的几步：\n1. 开通Gate的CrossEx （链接在文档里有）\n2. 安装我的开源工具（只需要运行一行代码，在文档中有详细介绍）\n3. 运行开源工具并设置API key\n\n我自己已经做了不少测试，但这个项目本质上相当于一个交易所前端，复杂度还是挺高的，难免会有一些 bug。\n\n如果大家在使用过程中遇到任何问题，欢迎随时私信或者 @ 我，我会尽快修复。\n\n因为工具完全在本地运行，所以你的硬件和网络情况都会有所影响，建议先小额测试。\n\n开源代码（安装教程在打开链接后下滑的文档中）：\nhttps://t.co/dTs1jcXcJl"
@@ -42,9 +42,10 @@
     "favoriteCount": 159,
     "retweetCount": 24,
     "replyCount": 20,
-    "viewCount": 27445,
+    "viewCount": 27958,
     "local_images": [
-      "images/tw_2068835858619183343_1.jpg"
+      "images/tw_2068835858619183343_1.jpg",
+      "images/pbs_HLX2_nvWMAAwz02.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2068835858619183343",
     "text": "[ Boros 中性策略费率套利 ]\n\n最近 Pendle 的 @boros_fi 上的中性费率套利的可行性高了不少，比如Bybit和Hyperliquid上的HYPE套利，能在delta neutral的前提下，收取固定的21.8%的年化收益。\n\n截图里的是Boros自带的工具，可以在 快速开始 -> 捕捉价差 中找到，显示的是根据10倍杠杆计算的收益。\n\n而且不费脑子，只需要跟着网页上的策略说明，开空开多别搞错了，一步步执行就行。\n\n你大概想要开骂了，10倍杠杆，风险也太高了，插个针，一边就爆仓了。\n\n这就要顺带介绍一下 @Gate 的 CrossEx trading 这个产品了，统一保证金，可以跨所交易，包括币安、Gate、OKX、bybit、Hyperliquid。\n\n用我们刚才提到的Boros的机会作为例子，用Gate crossex可以直接在Bybit和Hyperliquid开仓，且用同一份保证金。\n\n以一万u为例：\n - 一般情况：我们需要在bybit和hyperliquid各放5000u保证金，如果开10倍杠杆，那么只要其中一边涨跌超过10%且没来得及调整保证金，那么就爆仓了。\n - 使用 Gate CrossEx：在Gate CrossEx中存入1万u保证金，可以统一保证金用于在hyperliquid和bybit开仓，只要两个交易所没有价差，就不会爆仓。那么如果有价差呢？单边10倍杠杆意味着交易所两边需要有20%的价差才会引起爆仓。这种情况可能发生吗？当然可能，但主流币（BTC，ETH，SOL，HYPE）在这几个交易所的价差达到20%的可能性有多少，大家可以自行判断。\n\n所以 Pendle 的 Boros 配合Gate 的 CrossEx 的可玩性其实已经很高了。"
@@ -65,15 +66,42 @@
     "qualityScore": 90,
     "dryScore": 90,
     "shortNote": "CrossEx跨所套利与Boros",
-    "favoriteCount": 107,
-    "retweetCount": 15,
+    "favoriteCount": 111,
+    "retweetCount": 16,
     "replyCount": 43,
-    "viewCount": 12108,
+    "viewCount": 13269,
     "local_images": [
-      "images/tw_2086963136507130353_1.jpg"
+      "images/tw_2086963136507130353_1.jpg",
+      "images/pbs_HPZgdDmXkAAIIrW.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2086963136507130353",
     "text": "[ CrossEx开源项目更新 | 增加Boros面板，捕捉10%-30% APR固定收益套利 ]\n\n我一直都有介绍Pendle的Boros的四腿套利：跨所开合约对冲仓位，再利用Boros锁定资金费率，以此完成锁定资金费率的固定收益套利。\n\n之前这个策略最大的问题是跨所的资金利用率以及高杠杆的单边爆仓风险，但有了CrossEx之后，这两个问题几乎不再是问题了。\n\n因为CrossEx是跨所统一保证金，且跨所盈亏互抵，所以只要持有像BTC或ETH这样的跨所对冲仓位，对保证金几乎不会有影响，因为交易所之间的价差非常小。\n\n即使是极高的杠杆，爆仓的风险也大大减小了（注意，风险依然存在）。\n\n以1万u本金，10倍杠杆为例在CrossEx里开仓BTC的对冲仓位，分别用5000u开每边5万u的仓位，价格的波动对保证金和爆仓没有影响，只有当两个交易所出现价差时才会对保证金有影响。\n\n那么什么时候会爆仓呢？\n当开空一边涨10%，亏损5000u保证金，且开多的一边跌10%，亏损5000u保证金，这时候CrossEx的仓位才会爆仓，也就是说当两个交易所BTC的价差达到20%时。作为参考，1011时BTC的最大价差大约是5%。\n\n因此，利用CrossEx，Boros的锁定资金费率套利的可行性及潜在利润大大提升，而风险则是减小了不少。\n\n因为目前CrossEx只支持API，没有交互界面。可以用我开源的CrossEx项目进行操作，里面还包括了一步步的指导以及自动的对冲仓位开仓，比手动开仓的滑点及对冲磨损更低。\n\n风险提示：只要有杠杆就有爆仓风险，即使策略能经受1011的考验也不能预测未来表现。面板中的收益率按照CrossEx的最高杠杆计算，以体现最高资金利用率下的收益率。"
+  },
+  {
+    "id": "2106222540968354037",
+    "date": "2026-10-03 03:19",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-01",
+    "topicCode": "1.1",
+    "topicTitle": "CrossEx 统一保证金与海力士溢价套利",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 92,
+    "dryScore": 92,
+    "shortNote": "CrossEx与四腿策略年化27%",
+    "favoriteCount": 79,
+    "retweetCount": 9,
+    "replyCount": 25,
+    "viewCount": 15346,
+    "local_images": [
+      "images/pbs_HTrMf0eW0AASE9R.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2106222540968354037",
+    "text": "最近 @boros_fi 的四腿套利策略挺香的，以截图里的策略为例，配合Gate的CrossEx能做到一个月固定 27% 年化收益。\n\n收益来源：通过Boros锁定Hyperliquid和Gate之间的BTC永续合约资金费率。\n收益杠杆：通过CrossEx跨交易所共享保证金的功能，大幅提升资金效率，减小单边爆仓的风险。\n\n主要风险：以25倍杠杆为例，当Hype和Gate的BTC价差达到4%时会导致CrossEx爆仓。注意，是价差达到4%，而不是价格波动。只要价差维持在4%以下，仓位不受价格波动的影响。\n\n如果你对Boros和CrossEx一无所知，没关系，可以读一下Boros的这篇介绍，如果有什么问题，直接复制粘贴文章给AI然后提问。\n\nDYOR，为自己的钱包负责。"
   },
   {
     "id": "2093268520729530492",
@@ -91,10 +119,10 @@
     "qualityScore": 90,
     "dryScore": 90,
     "shortNote": "海力士套利：资金费与价差策略",
-    "favoriteCount": 334,
-    "retweetCount": 33,
+    "favoriteCount": 341,
+    "retweetCount": 35,
     "replyCount": 28,
-    "viewCount": 37303,
+    "viewCount": 39728,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2093268520729530492",
     "text": "[ 又一个神矿的落幕：海力士套利 ]\n\n今年最省心，最舒服，风险收益比最高的套利就是海力士相关的套利了：\n - 资金容量大，几百万u的仓位起不了一点水花\n - 收益高且稳定，甚至什么都不用做就可以躺着盈利\n - 配合交易所各种稳定币的补贴，资金利用率爆表\n\n和大家一起来回顾一下三种套利方式：\n\n一。资金费率套利\n6月份，SKHYNIX合约的资金费率累计约 6%。\n7月份，SKHYNIX合约的资金费率累计约 6.5%。\n8月份，SKHYNIX合约的资金费率累计约 2%。\n也就是说，只要开了海力士的合约空仓，三个月能累计收到约14.5%的资金费率。\n\n资金费率套利最好的办法是用 IBKR 的 portfolio margin 账户持有海力士韩股，同时在币圈交易所空海力士合约。在IBKR里可以直接 借韩元 -> 买海力士韩股 -> 借美元还韩元的债。\n\n第三步最重要，也有不少朋友在这一步上吃了亏，简单来说，如果想要完美对冲，账户里不能有任何韩元的头寸，不管是借款还是余额。因为交易所里做空SKHYNIX合约已经是以美金计价了，其中包含了韩元与美金的汇率波动。\n\n资金费率套利是最舒服的，开了仓就不用管了。我是大约6月底7月初才开始套，大约十天前全部平仓了，五十天时间约 8% 的收益。\n\n二。价差套利\n价差套利分为两种：币圈交易所的合约跨所价差套利 和 币圈交易所与韩股正股间的价差套利。\n\n两种价差套利的利润都非常高（大家现在也可以去拉一下分钟线的结算价格，比较一下各个交易所之间的价差），但我主要做了币圈交易所和韩股正股间的价差套利，因为收益更显化：\n我只在币圈合约价格高于韩股正股时开仓，在等待价格收敛的同时还能吃资金费率（高价差也同时会带来超高的资金费率）。在7月份时，常常发生一天内价差上下波动2%以上。唯一的问题是我人在欧洲，韩股开盘时间是凌晨2点，高强度做了两个星期后，人实在扛不住了，收益也低了很多，于是就放弃了这个收益源。\n\n三。海力士韩股与美股ADR的套利\n这个策略确实不能说是传统意义上的套利，更像是带着套利的思维做交易。\n\n从美股ADR的溢价在35%以上开始，我先是做了两个来回的收敛的，每次的平均收益在5%左右。第三次也是最后一次是大约三周前，溢价从35%一路冲到43%，且维持了两周，终于在这周又回到了30%左右。持仓体验极差，还好控制了仓位，在最初36%的溢价开仓后，又在42%双倍加仓了，最终平局成本溢价40%，并在溢价回到36%左右止盈平仓了。\n\n这个套利里有三个坑很多朋友都踩到了，甚至有朋友三个坑一起都踩了：\n坑一：韩股和ADR的仓位配比不能是按股数的1:10，而应该是按照仓位价值的1:10。如果是按股数的1:10，收益还会受海力士股票价格的影响，而不是单纯地套利 两者之间的溢价百分比 了。具体不解释了，大家可以自己随便选两个价位模拟一下就明白了。\n\n坑二：如果为了避免开多SKHYNIX的资金费率而去券商直接买韩股正股的，像之前资金费率套利里提到的一样，需要还清借来买正股的韩元，否则韩元对美元的汇率每高1%，你就会有 1%*仓位 的亏损。过去两个月，韩元对美元涨了约10%，如果没有做好这一点，就是 10%*仓位价值 的亏损。\n\n坑三：不留余地一次性打完子弹\n如果我在36%溢价时一次性打完子弹，在溢价到43%时大概已经睡不着觉了。群里有朋友甚至在溢价还在百分之二十多的时候看了无良媒体说海力士ADR要开始开放兑换而满仓做了这个溢价收敛，结果到现在别人已经挣了几个来回的钱，他还被套着。\n\n短期内应该不会再有这么舒服的机会了，尤其是这种低风险高收益的资金费率套利的机会。"
@@ -122,7 +150,8 @@
     "local_images": [
       "images/tw_2084965417399792073_1.jpg",
       "images/tw_2084965417399792073_2.jpg",
-      "images/tw_2084965417399792073_3.jpg"
+      "images/tw_2084965417399792073_3.jpg",
+      "images/pbs_HO9H9x-XsAALmrV.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2084965417399792073",
     "text": "主要的功能：\n1. 在各个交易所用CrossEx的统一保证金手动交易\n2. 资费监控面板，并一键对冲开仓（见图1、图2）\n3. 海力士美股/韩股溢价监控及交易（图3） https://t.co/uduZNFYaf7"
@@ -146,11 +175,12 @@
     "favoriteCount": 369,
     "retweetCount": 42,
     "replyCount": 45,
-    "viewCount": 85054,
+    "viewCount": 87426,
     "local_images": [
       "images/tw_2083183189854417243_1.jpg",
       "images/tw_2083183189854417243_2.jpg",
-      "images/tw_2083183189854417243_3.jpg"
+      "images/tw_2083183189854417243_3.jpg",
+      "images/pbs_HOjxYnWXwAASiMB.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2083183189854417243",
     "text": "昨天看到SKHYNIX和SKHY的溢价到了40%以上，刚好正在做一个工具，于是用测试的6000u开仓了，十倍杠杆，刚才平了，赚了3500u。\n\n这个工具就是 Gate 的 CrossEx，本身确实是个好产品，可以用统一保证金交易包括币安、okx、gate、hyperliquid等7个交易所，特别适合高杠杆价差或资金费套利。但是因为只有API，没有UI，所以我就打算做一个开源出来分享。\n\n我大概从两个多月前就开始做了，花了很多时间。但最近Gate 的这件事大家也知道，搞得我不知道该怎么办了。\n\n后来想想，还是决定过两天最后测试一遍就开源分享出来。就是个工具，大家想用的用，不想用的也别来骂我。毕竟代码无罪？"
@@ -174,10 +204,12 @@
     "favoriteCount": 115,
     "retweetCount": 8,
     "replyCount": 10,
-    "viewCount": 43237,
+    "viewCount": 43439,
     "local_images": [
       "images/tw_2081894215223525583_1.png",
-      "images/tw_2081894215223525583_2.jpg"
+      "images/tw_2081894215223525583_2.jpg",
+      "images/pbs_HORfhnbWgAAHiNh.png",
+      "images/pbs_HORfTF-W0AAAoi8.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2081894215223525583",
     "text": "This is how a single share of 000660 trading at 1,272,000 KRW ($868) \"broke\" the $400M SKHYNIX market on Hyperliquid."
@@ -294,12 +326,13 @@
     "qualityScore": 90,
     "dryScore": 90,
     "shortNote": "海力士价差收敛避坑指南",
-    "favoriteCount": 105,
-    "retweetCount": 6,
+    "favoriteCount": 107,
+    "retweetCount": 7,
     "replyCount": 12,
-    "viewCount": 23473,
+    "viewCount": 24771,
     "local_images": [
-      "images/tw_2099294375704395834_1.jpg"
+      "images/tw_2099294375704395834_1.jpg",
+      "images/pbs_HSIt4w6bMAA_vOS.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2099294375704395834",
     "text": "[ 海力士价差收敛避坑指南 ]\n\n海力士韩股(SKHYNIX/000660)和美股(SKHY) 的价差又到了40%以上\n\n看到群里和X时间线上有不少朋友又开始做价差收敛的交易，所以在这里再把所有的坑温习一遍：\n\n1. 如果只是想做价差收敛，开仓时不能是SKHYNIX和SKHY 股数 1:10，而是要仓位的名义价值1:1。\n如果只是股数1:10，盈利不仅会受到价差%的影响，还会受到价格的影响。即使价差%不变，如果价格上涨，也会导致亏损。但如果是名义价值1:1，价格的涨跌不会影响你的盈亏。\n\n2. 如果是用券商账户(如IBKR)直接买韩股空美股的，买完股票就要马上偿还韩元的债务，否则就是在价差的基础上还做空了韩元。\n最近一个月韩元涨了5%，也就是说，如果你在一个月前借韩元买韩股，什么都没干就已经在韩元的汇率上亏了仓位的5%。\n有很多朋友没想明白，以为把韩股卖了再还借的韩元就行了，其实不是的，一样会亏5%。\n\n3. 最明显但也最容易被忽视的坑：牢记这不是无风险套利。\n溢价随时有可能继续飙升，如果你用5倍杠杆，价差插个15%的针就基本会爆仓了。\n相对来说比较好的方法是像网格一样加仓/止盈，不要一次打完所有子弹。"
@@ -323,9 +356,10 @@
     "favoriteCount": 85,
     "retweetCount": 11,
     "replyCount": 23,
-    "viewCount": 20675,
+    "viewCount": 21149,
     "local_images": [
-      "images/tw_2086434249599525149_1.jpg"
+      "images/tw_2086434249599525149_1.jpg",
+      "images/pbs_HPR8cNNWsAEloPR.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2086434249599525149",
     "text": "以这次的TUT为例，再来说一下CrossEx的优势以及潜在风险（划重点）\n\nCrossEx支持用统一保证金在不同的交易所开仓，且头寸的盈亏互抵，因此非常适合价差套利和资费套利。\n\n以TUT为例，假设用2万u开单边1万u的仓位。\n\n传统套利的方法：\n在币安放1万u，开1万u的看多仓\n在bybit放1万u，开1万u的看空仓\n假设开仓时的价格为0.15，那么只要涨到了0.3，bybit这边就爆仓了。而像今天这样的行情，根本没有反应时间，bybit刚爆仓，价格就下去了，币安这边没赚钱而bybit这边却爆仓了，纯亏1万u。\n\n在crossex开仓：\n用2万u保证金，开单边1万u的仓位\n因为头寸的盈亏互抵，即使价格在一分钟内从0.15涨到了0.3，依然没有任何一边会爆仓。\n因为：从0.15涨到0.3，币安盈利1万，bybit亏损1万，crossex盈亏互抵，账户余额依然是2万u。\n\n听起来很美好，那么现在来说一说风险(已经有群友中招了)。\n最主要的风险就是交易所之间的价差：\n在CrossEx用2万u保证金，开单边1万u的对冲仓位，如果两个交易所的价格一直都是同步，那么永远都不会爆仓，但当两个交易所出现价差时，风险就来了，尤其是当你开了高杠杆时。\n\n比如，TUT在bitget和gate的价格最高点分别插针到了1和0.7，而币安和bybit则只有0.33左右。\n\n如果在价格0.15时bitget或gate开了空单，在bybit或币安开了多单：当空单的价格到达0.6时，空单的亏损高达3万，而多单盈利却只有1万，这时候2万u的保证金就已经归零爆仓了。\n\n总结一下：\nCrossEx并不是对冲仓位避免爆仓的避风港，只是一个提高资金利用率，降低风险的工具。\n\n在同样资金，同样仓位，同样杠杆的情况下，CrossEx的对冲仓位的风险远小于在两个交易所独立开仓的风险。但在极端行情下，CrossEx也无法保护你的仓位，因为风险一直都有，CrossEx只是一个降低风险的工具而不是完全消除风险。"
@@ -376,7 +410,9 @@
     "viewCount": 23825,
     "local_images": [
       "images/tw_2080218011407950330_1.jpg",
-      "images/tw_2080218011407950330_2.jpg"
+      "images/tw_2080218011407950330_2.jpg",
+      "images/pbs_HN5oYUAWgAA_gER.jpg",
+      "images/pbs_HN5p8pZWkAAGLfR.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2080218011407950330",
     "text": "海力士美股韩股的溢价突然又飙升到35%左右\n\n是因为韩国方面正式确认海力士美股ADR的额度（2.5%）已经全部用完，且暂时不会提高额度。\n\n也就是说，韩股转换成美股ADR的路目前已经堵死。价差收敛，只有三种情况：\n\n1. 提高目前 2.5% 美股ADR 的额度\n2. 海力士因为什么原因导致热度消减，投资者抛弃美股ADR\n3. 海力士增发，这样2.5%对应的绝对数量就提高了，但由于增发的比例很小，影响不大"
@@ -402,7 +438,8 @@
     "replyCount": 1,
     "viewCount": 1950,
     "local_images": [
-      "images/tw_2080210033472643433_1.jpg"
+      "images/tw_2080210033472643433_1.jpg",
+      "images/pbs_HN5kABxWQAAYzEw.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2080210033472643433",
     "text": "@Boywus 炒币是币圈内厮杀，海力士套利是币圈和花街抢蛋糕吃😂 https://t.co/o1PqPGuEWv"
@@ -474,9 +511,10 @@
     "favoriteCount": 106,
     "retweetCount": 13,
     "replyCount": 14,
-    "viewCount": 11131,
+    "viewCount": 11412,
     "local_images": [
-      "images/tw_2054493839524847757_1.jpg"
+      "images/tw_2054493839524847757_1.jpg",
+      "images/pbs_HIL_OtnaYAEFNo3.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2054493839524847757",
     "text": "前段时间 Pendle 的 @boros_fi 上线了一个可以直接查看通过Boros中性套利机会的面板。\n\n虽然现在的收益不是特别诱人，但我认为以后绝对有机会用到的，所以可以先学起来。\n\n面板里的固定APR收益都是按照10倍杠杆来计算的，每一个固定收益的套利由四部分组成。以第一行中的机会为例，持有到期的年化为9.06%：\n - 在币安 10x 杠杆开多ETH，支付浮动的资金费率\n - 在 Hyperliquid 10x 杠杆开空ETH，收取 浮动的资金费率\n - 在Boros中开仓币安仓位的多头，支付固定1.47%资金费率，收取浮动资金费率\n - 在Boros中开仓Hyperliquid仓位的空头，支付浮动的资金费率，收取固定的4.01%资金费率。\n\n整理一下，通过这四笔交易，我们可以固定收取资金费率2.54%：\n - 在Boros中支付固定1.47%资金费\n - 在Boros中收取固定4.01%资金费\n\n而浮动资金费率则完全抵消：\n - 在 币安 支付浮动资金费率\n - 在Boros收取 币安 的浮动资金费率\n - 在 Hyperliquid 收取 浮动的资金费率\n - 在Boros支付 Hyperliquid 浮动的资金费率\n\n也就是说，在1倍杠杆的情况下，这个策略可以做到 固定的 2.5%左右的年化收益，在去掉合约交易和boros交易中的手续费，最终在两边各10倍杠杆的情况下，收益就固定在了9%左右。\n\n因为现在整体市场还不活跃，资金费率也常常在0左右徘徊，所以这个策略的收益还不高。但等到市场活跃起来，很有可能用得上，有备无患。"
@@ -500,10 +538,60 @@
     "favoriteCount": 165,
     "retweetCount": 15,
     "replyCount": 22,
-    "viewCount": 37024,
+    "viewCount": 37350,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1991109512846024787",
     "text": "[暂时和 defi 项目说再见了 | 拥抱新的机会]\n\n昨天花了半天的时间整理统计了所有的钱包和账户\n\n留在 defi 项目里的资金大概只有年初的十分之一了，应该是我接触 crypto 以来的最低比例，资金几乎全部移去了 perp dex。\n\n几年前接触 crypto 就是因为 defi 远高于 tradfi 的理财收益，虽然有各种被盗和暴雷的风险，但我也侥幸地躲过了所有的坑。运气是一方面，在风险方面的调研也是一部分原因。\n\ndefi 比起 tradfi 还是很香的。\n\n在 Pendle 依然可以找到收益10%+的优质项目的 PT 或是 LP，aave 5%的稳定币收益也是香，更别说即将推出的app上更高的收益。\n\n但是，perp dex 更香。\n\n1⃣套利的机会\n现在的市场对于有技术的散户是非常友好的。新的交易所出来，市场还没有成熟，机构和工作室还没有抢占全部的市场。\n\n[收益]\n仅仅是最基本的资金费率套利就能以低杠杆简简单单做到15%的收益。而其他稍微复杂一些的策略，更是能做到年化50%+，甚至100%+。比如我之前分享过的 @edgeX_exchange 上的套利。\n\n[风险]\ndefi 复杂的链上架构带来了各种风险，比如项目本身的风险，黑客风险，底层资产风险，底层资产对应项目的风险，等等。而 perp dex 的风险更加简单明了：项目本身的风险和黑客风险。这很难量化，但我个人认为 perp dex 的 risk premium 是更好的。\n\n2⃣存款利息\n现在几乎所有 perp dex 都为存款提供利息，并提供交易所金库。\n\n[收益]\n现在大部分 perp dex 的金库的收益都远高于 defi 理财，我在两三个月前存入了 @edgeX_exchange 的金库，目前的收益大约是10%。也存入了 Lighter 的金库，在经历了1011的大跌后，目前持平。更别说hyperliquid的金库在1011一天就涨了10%+。\n\n另外是简单存款的利息。比如目前在 Backpack 的存款有5%的利息，ethereal的存款也有5%的利息， grvt 的存款更是有10%的利息。\n\n[风险]\nperp dex 的金库并不是保本的投资，本质上是通过做市以及收取清算费用(部分交易所)来提供收益，从长期来看，这个策略是能够稳定盈利的，但同时也有突然事件导致大额亏损的可能。比如hyperliquid发生过的两次被操纵，又比如 lighter 的金库在1011大亏5%。\n\n3⃣积分\nperp dex 的积分就不用多说了，不少的人都在以亏钱的形式刷交易换取积分。赛道大火是原因，对tge空投的预期高是原因，但背后更重要的原因还是 perp dex 真的太赚钱了。明天我会发一条生动的视频，如果你现在还不理解，明天看了就能理解了。\n\n[最后]\n我之前说过，defi 会一直在，这里也适用。\n\n我上面提到的 perp dex 的机会并不会一直存在，市场的有效性会让所有的 收益/风险比 回归到一个正常的水平。所以，等到哪天 perp dex 的 收益/风险比 回到一个不值得我折腾的水平，我就会回到defi，继续存钱收菜。"
+  },
+  {
+    "id": "2118988885468348716",
+    "date": "2026-11-07 08:48",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "Boros新功能Spread解读",
+    "favoriteCount": 82,
+    "retweetCount": 12,
+    "replyCount": 13,
+    "viewCount": 11653,
+    "local_images": [
+      "images/pbs_HWgl9LeXYAAIy6v.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2118988885468348716",
+    "text": "正在做跨交易所合约资金费率套利的朋友们可以看一下 @boros_fi 的新功能： Spread\n\n每个交易所之间或多或少都会有系统性的资金费率差别，比如过去一个月，BTC在Gate的资金费率年化是5.76%，而在Hyperliquid是8.64%。\n\n这3%不到的潜在收益如果想要通过在交易所两边开仓套利是不容易捕捉的，因为有资金利用率、合约仓位开仓磨损等原因，即使加上杠杆，也无法线形提高收益。\n\n而boros新推出的spread刚好可以做类似的交易。\n\n无需开合约的仓位，通过boros的资金费率市场交易直接获得类似的资金费率敞口。\n\n需要注意的是，这和之前分享过的boros四腿固定收益策略刚好相反：\n - spread 像YT，并不是固定收益的，且有可能亏损，但是对于本金来说，收益率可以非常高。如果想要参与，一定要研究清楚了。\n - 四腿套利策略像PT，只要持有到期就有固定收益。\n\n非常有意思的是，spread和四腿策略在订单薄上也是有点像YT和PT的关系，两者刚好相对，互相提供流动性。所以最近大家也可以看到支持spread的几个boros市场的流动性会有好一些。"
+  },
+  {
+    "id": "2122659918356631623",
+    "date": "2026-11-17 11:55",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 87,
+    "dryScore": 87,
+    "shortNote": "持仓奖励账户一鱼两吃做LP",
+    "favoriteCount": 8,
+    "retweetCount": 1,
+    "replyCount": 2,
+    "viewCount": 2785,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2122659918356631623",
+    "text": "一鱼两吃：\n用吃持仓奖励的账户做LP，大不了挂得稍微远一点，只要是25bps内都有奖励，不需要额外资金就能同时吃持仓奖励和LP奖励。\n\n如果技术ok就尽量挂在5bps内，85%的lp奖励都是给挂在5bps内的挂单。"
   },
   {
     "id": "1948674889679794458",
@@ -521,13 +609,15 @@
     "qualityScore": 85,
     "dryScore": 85,
     "shortNote": "年化 395% 的中性策略分享",
-    "favoriteCount": 144,
+    "favoriteCount": 145,
     "retweetCount": 9,
     "replyCount": 28,
-    "viewCount": 32658,
+    "viewCount": 32743,
     "local_images": [
       "images/tw_1948674889679794458_1.png",
-      "images/tw_1948674889679794458_2.png"
+      "images/tw_1948674889679794458_2.png",
+      "images/pbs_GwsTrWVXwAAhs10.png",
+      "images/pbs_GwsTsrqW0AA8Esk.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1948674889679794458",
     "text": "[年化 100%+ 的策略] (说保守了)\n\n最近想出来一个新的中性策略。小资金试跑了一周后，这周一开始加大资金量，跑了四天，效果超出预期。\n\n从开始测试来算的年化大约 180%（实际更高，因为前期资金较小，也不停在调试），而从周一正式开跑后的四天数据折算年化则接近 395%。\n\n四天累计交易量约 $107m，我估计策略的最大容量还能再翻一倍，每月交易量可以到 $1b 以上。所以昨天才发了那条推特请教大家关于交易费优惠的问题。\n\n至于具体策略暂时先不公开，等以后有机会再分享。毕竟容量有限且收益高，一公开可能就被工作室卷没了，我这种非正规军肯定也卷不过专业团队。"
@@ -599,9 +689,10 @@
     "favoriteCount": 154,
     "retweetCount": 23,
     "replyCount": 18,
-    "viewCount": 78225,
+    "viewCount": 78455,
     "local_images": [
-      "images/tw_1993698031640727656_1.jpg"
+      "images/tw_1993698031640727656_1.jpg",
+      "images/pbs_G6sIcMZXwAAgpbZ.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1993698031640727656",
     "text": "[交易所美股合约 <> 美股 套利]\n\n昨天为了测试 Lighter 的美股合约和美股的套利， \n在 Lighter 用1万u的保证金开空了 5万u 的 HOOD 的仓位，吃了 30u 的资金费率。\n\n100% 的年化。  \n\n但是如果我现在平仓，因为美股账号有 $3000 的盈利，我的美股账户要多交大约 $1000 的税\n\n思路打开了，突然想到了很多玩法\n\n在不考虑美股账户税务问题的情况下，\n最好的资金费率套利的玩法应该是卖 deep in the money 的 PUT，如果是 portfolio margin account，就不需要考虑资金占用了。\n\n比币圈的资金费率套利的资金效率应该高了两三倍。"
@@ -628,7 +719,9 @@
     "viewCount": 7720,
     "local_images": [
       "images/tw_1936349735050203269_1.jpg",
-      "images/tw_1936349735050203269_2.jpg"
+      "images/tw_1936349735050203269_2.jpg",
+      "images/pbs_Gt9JxHvWgAEUSVo.jpg",
+      "images/pbs_Gt9JyVbWcAAdDvl.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1936349735050203269",
     "text": "更新一下之前发过的这组稳定币 tvl/fdv 的数据，加上了 刚tge不到2周的Resolv，目前从高位回归，和 USUAL 都在 0.51 左右，Ethena稍高，在0.61左右。\n\n撇开绝对估值，这三个项目的相对估值我觉得还是合理的。Ethena 毕竟是老大哥，Usual依然没有解决一月份骚操作后的信任问题导致的tvl流失，而Resolv则是tvl不见增长又被同类型的ethena压着一头。\n\n所以不管你是持有 ENA, USUAL 还是 RESOLV ，都别哭，大家一起做家人。"
@@ -649,15 +742,40 @@
     "qualityScore": 75,
     "dryScore": 75,
     "shortNote": "Boros费率套利回测逻辑",
-    "favoriteCount": 101,
+    "favoriteCount": 102,
     "retweetCount": 12,
     "replyCount": 7,
-    "viewCount": 23132,
+    "viewCount": 23489,
     "local_images": [
-      "images/tw_2037180469033275590_1.png"
+      "images/tw_2037180469033275590_1.png",
+      "images/pbs_HEV-WdlXYAEEQtb.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2037180469033275590",
     "text": "最近身边很多人都开始玩tradfi或者大宗商品的费率套利，Pendle的 @boros_fi 最近也上了很多大宗商品的交易对，包括Hyperliquid上的 S&P 500。\n\n我之前也说过，最近会开始研究boros来增加一些被动收入。目前做的第一件事就是比较 implied APR 和 backward-looking cumulative realized APR，可以理解为做一些简单的回测。\n\n注意，是 cumulative realized APR，而不是网页上显示的即时的 underlying APR。\n\n先大概解释一下这三个不同的APR。\n - underlying APR：目前该市场的实际费率。比如币安上的BTCUSDT永续合约的合约费率是年化10%，那么 Boros 上的 underlying APR 就是10%\n\n - implied APR：Boros上交易的费率价格所对应的费率。接着上一个例子，如果币安上的费率是10%，而 Boros 上的费率是5%。当你在 Boros 上看多费率时，你就可以按照5%的费率固定付出，并按照 underlying APR 的费率浮动收入。\n\n - backward-looking cumulative realized APR：这是指过去x天实际的费率APR，可以理解为给过去的费率做一个回测。\n\n以配图的币安上的BTCUSDT市场为例，图中的 realized APR 就是从今天开始往前推，计算过去这些天的实际的资金费率的年化。\n\n比如这个Boros上的市场刚开始交易时，implied APR 是5%，而我们倒推回去的realized APR是 2.4%\n\n也就是说，如果我们在11月27日在Boros上看空费率，卖出YU，会收到固定的5%年化，而实际付出的只有2.4%，收益年化是2.6%。实际的回报率约等于 2.6%/5% = 52%。\n\n而如果在2月5日左右做空费率的话，可以收到5%的年化，实际付出是-1%，也就是另外收入1%，总年化达到5%。实际的回报率约等于 6%/5% = 120%。\n\n当然，如果你交易错了方向，也会有大百分比的亏损，这也是为什么我做的第一件事就是观察implied APR和realized APR：他们两者的差就是市场预期与市场实际走向的差额。\n\n如果从这个单独的市场来看，只要无脑空就随时都能赚钱，因为市场预期的费率一直高于实际的费率，但事情显然没有这么简单。\n\n接下来我会把目前Boros上的交易对都回测一遍，看看是不是市场总是这么乐观。"
+  },
+  {
+    "id": "2114261676405170494",
+    "date": "2026-10-25 07:43",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "PendleLoop循环贷机制",
+    "favoriteCount": 47,
+    "retweetCount": 4,
+    "replyCount": 7,
+    "viewCount": 9018,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2114261676405170494",
+    "text": "defi扛把子 @pendle_fi 之前推出了PT loop，让用户可以一键 PT 循环贷。\n\n这次直接推出了 PendleLoop，让可循环贷的资产不仅限于PT，而是各种类型的资产，甚至包括股票代币。\n\n目前 PendleLoop 主要分为两个板块：\n1. 相对稳定的资产的循环贷\n比如apyUSD的循环贷。用户存入apyUSD，借出USDC，买入更多apyUSD，通过持有的apyUSD和借出的USDC之间的利息差获利。\n\n也包括 Pendle PT 的循环贷，比如存入PT-USD3，借出USDC，再用借出的USDC买入更多的PT-USD3。\n\n这个板块更偏向理财，在接受更多风险的前提下增加相对稳定的资产的收益。\n\n2. 波动资产的循环贷\n这个部分其实特别有意思，常见的是BTC或是ETH的现货循环贷：持有BTC，借出稳定币，把借出的稳定币再换成BTC。这么一来就完成了高杠杆看多BTC的仓位，反之则是做空BTC，而付出（看多）或收到（看空）BTC的稳定币利息则是这笔交易的成本/收益。\n\n最有意思的是PendleLoop支持股票代币的看多循环贷。比如，你可以存入TSLAc，借出USDC，再买入TSLAc，不仅可以杠杆做多特斯拉，还能收到约7%的利息（其中4.72%来自补贴）。\n\n所有的借贷仓位目前都由AAVE和Morpho完成。\n\n现在还有两个小优惠：\n - 除了PT的所有资产的PendleLoop在12月31日前都免手续费。\n - 在Base上做的循环贷中的股票代币有3%的额外奖励，可以在Merkl领取，活动时间为26年10月23日到26年11月6日。\n\n循环贷可以带来更高的收益，同时也带来更大的风险，Pendle是一个提供机会的平台和工具，底层资产需要大家自己dyor。"
   },
   {
     "id": "2102714607101960247",
@@ -675,13 +793,37 @@
     "qualityScore": 75,
     "dryScore": 75,
     "shortNote": "Pendle 链上收益黑洞逻辑",
-    "favoriteCount": 30,
+    "favoriteCount": 31,
     "retweetCount": 1,
     "replyCount": 1,
-    "viewCount": 6742,
+    "viewCount": 7879,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2102714607101960247",
     "text": "Pendle 和 Boros 的三个主旋律：稳定币、RWA、Perps，通过这三部分让Pendle成为链上收益的黑洞，所有链上收益都收入其中。\n\n其实从我最初开始链上理财，在不知不觉中就已经和Pendle越靠越近。不论是大家耳熟能详的Pendle的稳定币PT/YT/LP，还是也许还没用过但也听说过的Boros资费套利，基本上链上能做的稳定收益理财都可以在Pendle/Boros完成。\n\n最让我期待的是文中预告了将推出让无收益资产也能做 PT/YT 的新技术，且在 Tokenized RWAs 的文末，也许是股票分红相关的？\n\n在上一轮的各种稳定币发行中，Pendle是毫无疑问的中心，期待在接下来 RWA 链上发展的故事里 Pendle 扮演的角色。"
+  },
+  {
+    "id": "2120499624641196114",
+    "date": "2026-11-11 12:51",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "Pendle与Ethena定期机制",
+    "favoriteCount": 27,
+    "retweetCount": 3,
+    "replyCount": 3,
+    "viewCount": 6639,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2120499624641196114",
+    "text": "[ Pendle x Ethena | 可提前退出的定期 ]\n\nPendle 和 Ethena 合作推出了 USDe 的 PT，到期日从3个月到1年都有，收益在年化5.2% - 6%。\n\n可以理解成Ethena推出了USDe的“定期”存款，并通过Pendle分发，优势是用户可以在到期前就提前卖出，不需要像传统定期那样锁仓到到期日，且推出时大概率依然可以保留收益（根据Pendle上市场的价格决定）。\n\n用户把USDe换成Pendle上的PT-USDe，以1万USDe为例，在100天的定期市场中，可以换成10149 PT-USDe，在到期后，10149 PT-USDe可以换成10149 USDe，收益149 USDe。\n\n也可以在到期前卖出PT-USDe，换成USDe，因为在过程中，PT-USDe会不断增值，所以提前退出也会有大约5.2%的年化收益。\n\n有一点需要注意的：这个市场是专门为Ethena的合作而创建的，所以没有YT，也不要去做LP。\n\nDYOR"
   },
   {
     "id": "2083188068211654741",
@@ -732,6 +874,56 @@
     "text": "@richardgo_go perp dex 跨所的资费套利"
   },
   {
+    "id": "2130233780803674296",
+    "date": "2026-12-08 09:31",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 92,
+    "dryScore": 92,
+    "shortNote": "Ondo持仓奖励与套利年化复盘",
+    "favoriteCount": 121,
+    "retweetCount": 4,
+    "replyCount": 13,
+    "viewCount": 16704,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2130233780803674296",
+    "text": "假如你有5万u，假如你恰巧在9月中看到我发的关于ondo的推特并决定试一试拿持仓奖励\n\n截止今天（约3个月），你会收获：\n - 2450u 每周的现金奖励\n - 2622u 的openai代币（30天后发放）\n\n三个月，收益总计5072u，10%收益，40%年化。\n\n而我则在持仓奖励的基础上还在做交易套利：\n - 纯套利收益年化 25% （仅作为参考）\n - 每周交易带来的现金奖励年化 15%\n - 交易带来的积分奖励年化 18%\n\n我的总收益：年化 88%\n\n目前第二期还在进行中，每周30万u的现金奖励活动依然在继续。\n\n邀请码(30%手续费直接减免)：EVQ02Q\n\n创建账户后可在网页上方的 奖励(rewards) -> 邀请奖励 (referral fees) -> 划到页面最下方输入邀请码激活"
+  },
+  {
+    "id": "2111017865763553791",
+    "date": "2026-10-16 08:54",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 90,
+    "dryScore": 90,
+    "shortNote": "OndoPerps持仓套利30%年化",
+    "favoriteCount": 102,
+    "retweetCount": 6,
+    "replyCount": 11,
+    "viewCount": 15015,
+    "local_images": [
+      "images/pbs_HUvWTopX0AAiri7.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2111017865763553791",
+    "text": "[ OndoPerps 香喷喷 ]\n\nondo 每周的现金奖励真的很香，但没啥人分享，30%年化已经持续一个月了。\n\n前情提要：这个活动本来两周前就该结束了，但到期后Ondo一直在续，不清楚什么时候会停。\n\n每周Ondo都会拿出 $175,000 现金奖励，根据每个用户的交易活动，比如持仓和交易量，每周发放奖励。\n\n以持仓为例，12倍杠杆的仓位大约可以拿到30%的年化。\n\n有人要问了：12倍杠杆也太高了，为了这30%的年化连本金都不要了吗？\n这时候就要又要祭上我们的持仓策略了：空6倍杠杆的BTC，多6倍杠杆的ETH，并在其他交易所对冲。这么一来，虽然风险依然存在，但已经小到再来一个1011都不会爆仓的程度。\n\n同时我也开始做交易套利的策略了，下周更新一下纯交易量大约的奖励比例。\n\n邀请链接（65% 手续费减免）：\nhttps://t.co/gulzRMYc97"
+  },
+  {
     "id": "2079154789745922274",
     "date": "2026-07-20 10:41",
     "volumeId": "vol-1",
@@ -750,7 +942,7 @@
     "favoriteCount": 82,
     "retweetCount": 9,
     "replyCount": 9,
-    "viewCount": 18634,
+    "viewCount": 19152,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2079154789745922274",
     "text": "Pendle 的 @boros_fi 上线了 Hyperliquid 的 SKHYNIX 市场，8月5日到期（15天后），所以现在又多了一个工具来做海力士相关的交易/套利。\n\n1. 首先是直接和Boros相关的：\n可以在Boros上做多/做空SKHYNIX的资金费率。\n\n目前Boros上的隐含费率大概是30% APR，过去一周Hyperliquid上的费率是32% APR，而过去一个月是75%APR。\n\n如果你认为费率会上升，可以在Boros上做多：付出固定30% APR的费率，收入Hyperliquid上实际的费率。\n\n反过来也一样。\n\n2. 结合传统券商，交易所，和Boros，做成一个年化20%+的中性固定收益套利（假设1倍杠杆）：\n\n在券商买入SKHYNIX的正股，在Hyperliquid合约做空，并在Boros做空费率。\n\n这么一来，股价的波动由正股和合约对冲了。由于在Boros上做空了费率，因此在Hyperliquid上做空合约收到的资金费都会交给对手方，而我们则收到Boros上固定的30% APR 的费率。\n\n整个仓位就成了约年化20%+的固定收益。\n\n3. SKHYNIX和SKHY 的价格收敛：\n首先风险提醒一下，这不是简单的套利，而是有风险的交易，因为他们的价格并不是一定会收敛。\n\n因为这个交易需要做多SKHYNIX，很大一部分的交易成本就是资金费率了。现在有了Boros，可以考虑在做多SKHYNIX的同时，做多Boros上的SKHYNIX市场，这样就能够以固定30% APR的资金费率持有SKHYNIX的看多合约。\n\n我自己还是偏向 #2，做成固定收益。因为现在订单簿比较薄，可以挂单等着成交，如果需求比较大的，也可以直接在Boros上申请OTC交易。"
@@ -778,7 +970,8 @@
     "local_images": [
       "images/tw_1944713668211495271_1.jpg",
       "images/tw_1944713668211495271_2.jpg",
-      "images/tw_1944713668211495271_3.jpg"
+      "images/tw_1944713668211495271_3.jpg",
+      "images/pbs_Gvz4XDRWAAAXUrH.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1944713668211495271",
     "text": "之前介绍过 @TermMaxFi，这个平台我一直挺喜欢的，原因有三：\n1⃣ 固定利率的借贷和循环贷机制\n2⃣ 和多个项目的合作激励\n3⃣ 在套利的同时还能顺便拿项目积分\n\n今天介绍一下在 Termmax 上目前挺不错的两个玩法。\n\n玩法 1：Ethereal 固收 + 双重积分\n📈 固定收益：10%\n🎯 积分：1x Ethereal + 30x Ethena + TMX 积分\n适合还在持有 eUSDe 的朋友。现在 Pendle 上的 LP 已经不再有 1.6x 加成，但在 TermMax 上抵押 eUSDe 借出 USDC，固定利率仅 4.53%，LTV有 91.5%（图1）。\n\n借出的 USDC 可转手投入TermMax上的 PT-sUSDe 借贷池，年化利率 14.5%（其中 2% 来自 TMX 收益），稳稳锁定 10%+ 的利差，外加多重积分激励。\n\n玩法 2：Reservoir 套利 或 循环贷\n📈 固定利差：2.5%\n🎯 积分：0.5x Reservoir\nwsrUSD 自带 6.7% 年化收益，在 TermMax 上抵押 wsrUSD 只需支付 4.2% 的固定借贷利率（图3），还能顺带拿 Reservoir 的积分。相当于存进去 1000u 的 wsrUSD ，可以借出来 920u 的 USDC，同时还赚着 1000u 2.5%的利差和 0.5x 的 Reservoir 积分。\n\n如果你打算用资金去买 Pendle 的 PT，完全可以先买 wsrUSD → 抵押借 USDC → 投入其他项目或继续在 TermMax 上放贷赚 14%。一笔资金两次收益，还有积分拿。\n\n📕需要注意的是，因为TermMax上都是固定利率，所以每个池子都有固定的到期时间，最优的方式是在池子刚开的时候进去，这样躺的时间可以久一点。\n\n#TermMax #Ethereal #Reservoir #DeFi #固定利率套利"
@@ -802,13 +995,39 @@
     "favoriteCount": 59,
     "retweetCount": 7,
     "replyCount": 6,
-    "viewCount": 11192,
+    "viewCount": 11292,
     "local_images": [
       "images/tw_1933459983682638121_1.jpg",
-      "images/tw_1933459983682638121_2.jpg"
+      "images/tw_1933459983682638121_2.jpg",
+      "images/pbs_GtT9ek-XYAA1mmw.jpg",
+      "images/pbs_GtUGM6jWMAAQfWk.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1933459983682638121",
     "text": "百万美金 DeFi 记录 - Day 16\n\n昨天 cUSDO 的 PT 到期了，先换成 USDC 存进 Morpho 吃利息，等后天另一笔 PT 到期后再一起处理。\n\n今天分享一个 年化约 25% 的策略，适合能接受一定风险的朋友：\n我上周用交易账户小仓位偷偷试了下 @Lighter_xyz 的 LLP + 合约费率套利，表现不错，但暂时不会用大仓位。在这里分享一下具体做法和风险提示。\n\n📉 先说风险：\n - Lighter 正在审计中，但还没出报告。\n - LLP 是做交易用户对手盘，虽然 APR 有100%，但还是有亏损的可能，过去三个月最大单日回撤 2.42%。\n - 合约费率随时变，数据基于过去一个月，不保证未来一样。\n - 我的策略用了 2.5x 杠杆（非常保守），不至于一觉醒来爆仓。杠杆越高，收益高，但风险也更高。\n\n⚙️ 策略结构：\n总资金：$70,000\n - $10,000 放入 LLP，吃约 100% 的 APR\n - $60,000 分别存在 Lighter 和币安两边，做合约费率套利（以 BTC 合约为例）\n\n🪙 LLP 金库\nLighter LLP 的存款额度由积分决定，新用户只能存 25%，所以假设向 Lighter 共转入 $40,000，那么你可以在 LLP 存 $10,000。\n\n🔄 合约套利细节：\n - 在 Lighter 开 BTC 空仓，在币安用 USDC 合约对冲\n - Lighter 的 BTC 合约过去一个月年化费率 ≈ 13.3%\n - 币安 BTCUSDC 合约过去一个月年化费率 ≈ 3.4%，且限价单免手续费\n - 以 2.5x 杠杆计算，合约套利的实际 APR 约为：2.5 x $30,000 x 10% / $60,000 = 12.5%\n\n📊 年化总收益估算：\nLLP 收益：$10,000 * 100% = $10,000\n合约套利收益：$7,500\n\n总计：$17,500 / $70,000 = 25% 年化\n注意，这只是当前数据的年化推算，未来不一定能持续这么高。\n\n📌 几点补充：\n- Lighter 有积分计划，在套利收益的基础上还有空投加成，积分的收益很有可能非常可观。\n - Lighter 零交易费，任何操作都不收交易费用。\n - Lighter 的 24h 交易量已是 Hype 的 25%-40%，比 Aster 还高，我看好零交易费带来的长期快速增长。\n - 选择币安是因为我本身就在做交易，有现成保证金，资金利用率高，可以让这个策略的实际收益更高\n - 币安 USDC 限价单免手续费 → 因此可以先挂币安限价单、再在 Lighter 市价成交。记得分批小额操作，避免滑点。\n - 如果你愿意手动操作，也可以频繁换仓到费率差额更高的合约对，但需要注意换仓时开关仓位时的滑点。\n - 如果你不想频繁换仓，想和我一样开了仓就躺着吃资金费率差，不建议参考 Lighter 网站上和其他交易平台的利率差来开利率差额最高的仓位（见图2），因为很快就会被填平甚至变负。\n\n如果你熟悉合约套利，我认为这是一个风险和收益性价比不错的策略组合，尤其是考虑到积分的潜在收益。\n\n#defi #lighter #合约套利"
+  },
+  {
+    "id": "2130690275550859326",
+    "date": "2026-12-09 15:45",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 88,
+    "dryScore": 88,
+    "shortNote": "Boros ETH Spread第一期复盘",
+    "favoriteCount": 31,
+    "retweetCount": 6,
+    "replyCount": 3,
+    "viewCount": 6284,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2130690275550859326",
+    "text": ". @boros_fi 的第一个 ETH Spread 市场前段时间到期了，Gareth Davies（@garethtdavies）写了一篇非常好的总结。\n\nBoros 上的 Spread 市场可以简单理解为“预测两个交易所同一个永续合约的资金费率差”。比如第一期就是 Hyperliquid 和 Gate 的 ETH 合约资金费率差。\n\n假设目前 Hyperliquid - Gate 的 Spread 市场报价为 3.5%，做多意味着你愿意付出固定的 3.5% 资金费率差，收入浮动的资金费率差；做空则相反，锁定固定收益、付出浮动。\n\n第一期的数据非常能说明spread的优势：\n- 总成交量 115,039 ETH\n- 订单簿深度和紧密度明显优于分开做两个市场（实际交易时紧 5.6×–6.9×）\n- 初始保证金比分开做少约 43%\n- Peak OI 41,399 ETH\n\n结果很有意思：\n99.4% 的空头（99.9% 的空头成交量）如果持有到期都是赚钱的。唯一亏钱的空头成交几乎全部集中在到期前最后 48 小时。\n多头则是0胜。\n\n当前有两个市场：\n近期（约15天到期），implied spread 3.46%\n远期（约50天到期），implied spread 2.75%\n如果持有近期的，可以考虑开始展期。\n\n刚好今天市场又有回升的迹象，资费也有会一些波动。"
   },
   {
     "id": "2064310432953684211",
@@ -831,10 +1050,37 @@
     "replyCount": 3,
     "viewCount": 9911,
     "local_images": [
-      "images/tw_2064310432953684211_1.jpg"
+      "images/tw_2064310432953684211_1.jpg",
+      "images/pbs_HKXlUkXXQAAsD0I.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2064310432953684211",
     "text": "[ 低风险理财 | 年化~10% ]\n\n好像没怎么看到有人提到Bitget的这个活期简单理财，容量不小，可以多号，且已经20%年化持续一个月了，昨天刚降到10%。\n\n一直没分享也是担心突然就降到0%了，结果昨天降到了10%之后还觉得松了口气，说明至少还能挖一段时间。\n\n在Bitget的简单理财里，存入Ondo发行的部分美股代币，就可以有10%的年化收益，同时用合约开空套保，还能吃费率收益。\n\n几点需要注意的：\n1. 每个代币都有额度，有些已经满了，点进去就能看到。\n2. 即使还有额度，每个代币的额度都不同，比如TSLA每个人有300股的额度，对应约12万u；而AAPL的额度只有100股，对应3万u。\n3. Ondo的代币和合约会有价差，建议挑价差小的代币，或者监控一下价差。"
+  },
+  {
+    "id": "2134231770727952879",
+    "date": "2026-12-19 10:18",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 86,
+    "dryScore": 86,
+    "shortNote": "Spark Savings与循环贷增收益",
+    "favoriteCount": 16,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 4494,
+    "local_images": [
+      "images/pbs_HZ5Qe8LWIAAszQ8.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2134231770727952879",
+    "text": "Spark Savings 在 X Layer 上新增了 USDG，用户可以通过 OKX Wallet 把 USDC、USDT、USDG 存入 Spark Savings 的金库，拿到 spUSDC、spUSDT、spUSDG。目前原生年化收益在 3.7% - 4.25%，收益直接体现在sp代币的价格里，不用领、不用复投。\n\nspUSDG 可以按份额价格链上赎回 USDG：无锁仓、无冷却期、无赎回费，OKX Wallet 里支持直接存取。\n\nSpark 目前也是在 X Layer 上 TVL 第一的协议，金库存款的去向和收益来源都能在链上和 https://t.co/xGyrzOy93v 查到，包括借出时的抵押品等等。\n\nOKX Wallet 官方还给出了在 Morpho 上把 spUSDG 用作抵押品的激励，最高 1.5% 额外 APR，加上原生收益，总收益在5%左右。\n\n这也提供了循环贷的机会，目前把spUSDG 用作抵押品借出USDC大约是2%的借款利率，所以循环一层就能增加2%的收益。但也要注意，只要是循环贷就会有更高的风险，包括清算风险和借款利率风险，所以需要自己做研究，多注意实时利率。"
   },
   {
     "id": "1977324206661538201",
@@ -855,9 +1101,10 @@
     "favoriteCount": 216,
     "retweetCount": 31,
     "replyCount": 31,
-    "viewCount": 75645,
+    "viewCount": 75972,
     "local_images": [
-      "images/tw_1977324206661538201_1.jpg"
+      "images/tw_1977324206661538201_1.jpg",
+      "images/pbs_G3Dby8sWUAA2TzC.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1977324206661538201",
     "text": "[分享一个小小套利的 alpha]\n\n目前的年化约 50%，我自己有约 1000 ETH 的仓位在做这个套利。\n\n套利的市场条件：\n - Lighter 上的 ETHUSDC 合约价格比币安的 ETHUSDC 低 0.1% 左右\n - Lighter 的合约费率是负的\n - 币安的合约费率是正的\n\n因此，可以在Lighter开多，币安开空，在做价差套利的同时获得合约费率的收益。\n\n以我在 Lighter 上做价差套利四个月的经验，我可以负责任地说，这个水平的价差从没维持过3天以上。即使最近的市场比较特殊，但我认为这个价差最久也会在一周内收敛，很有可能明天周一有了流动性后就会收敛。\n\n💻 收益计算\n假设开 3x 杠杆，且差价在 2 天后收敛，那么收益就是：\n - 价差回归后的 0.1% 价差收益，3x杠杆后相较于本金的收益就是 3/2 *0.1% / 2 = 0.15%，年化 27.3%\n - Lighter 开多的合约费率，目前年化 7%，3x杠杆后的年化就是 3/2*7% / 2= 10.5%\n - 币安开空的合约费率，目前年化 9.1%，3x杠杆后的年化就是 3*9.1% / 2 = 13.7%\n\n除以 2 是因为 Lighter 和 币安 两边都需要保证金，所以我们最终计算出来的收益是算入了两边的保证金了的真实收益。\n\n所有收益的年化共计 51.5%，如果你愿意承担更高杠杆的风险，那收益自然也更高。\n\n风险也显而易见：\n - 会不会碰到黑天鹅导致 3x 杠杆的仓位爆仓\n - 价差会不会存在很久都不收敛\n - 合约费率的变化导致两边都需要付合约费率"
@@ -881,9 +1128,10 @@
     "favoriteCount": 121,
     "retweetCount": 6,
     "replyCount": 33,
-    "viewCount": 56969,
+    "viewCount": 57147,
     "local_images": [
-      "images/tw_2007038201706184853_1.png"
+      "images/tw_2007038201706184853_1.png",
+      "images/pbs_G9pshOWX0AEW4Su.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2007038201706184853",
     "text": "[ Ethereal 27% 真实年化收益 + 积分 ]\n\nEthereal 今天出分了，利息收益也更新了。\n\n交叉对冲的策略依然可行，不少群友和我都拿到了27%的年化收益。比如：每个账户5万u本金\n账户A（Ethereal）：空 $15万 ETH，多 $15万 BTC\n账户B（可以在其他交易所）：多 $15万 ETH，空 $15万 BTC\n\n但同时，我们也发现 Ethereal 给分有点迷，应该是有女巫机制，如果直接用两个 Ethereal 账户进行对冲，不仅会女巫积分，还会女巫利息收益。\n\n这周的数据：以5万u本金为例，开30万u仓位，27%利息收益，25万分。\n\n注意：Portfolio 页面显示的利息收益率是根据上周的存款和仓位决定的，这周即使你存入了更多的资金或调整了仓位，不会目前的收益有影响，但会对下周的收益有影响。\n\n如果你是上周周中存的，那大概率这个显示的收益不高，因为会被你没存的那几天稀释了，需要存满1周才能看到真实的收益率。\n\n最后风险提示一下：\n1. 我把 Ethereal 当作理财局，不管积分值多少钱，27%的真实收益对我来说就已经足够了。\n2. 只要开杠杆就会有风险：市场波动本身的风险，市场波动导致的ADL的风险，以及平台故障的风险。\n\n虽然我是真实分享我在做的，但你也需要明白你在做什么，为自己的资金负责。\n\nEthereal 目前仍然是邀请制，邀请链接：\nhttps://t.co/SdDS311OPx"
@@ -905,11 +1153,12 @@
     "dryScore": 85,
     "shortNote": "Ondo现金奖励套利实战",
     "favoriteCount": 105,
-    "retweetCount": 11,
+    "retweetCount": 12,
     "replyCount": 8,
-    "viewCount": 12812,
+    "viewCount": 14035,
     "local_images": [
-      "images/tw_2099854088271696102_1.jpg"
+      "images/tw_2099854088271696102_1.jpg",
+      "images/pbs_HSQt0gxWMAAJySZ.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2099854088271696102",
     "text": "[ 年化 15%-30% + 免费积分 ]\n\n我自己放了几十万u在做这个，资金容量不算很大但也不小，但对于大多数人应该算挺香的了。其实这个alpha有点晚了，我已经存了几个月，目前还剩下三周。\n\n其实就是 Ondo 的交易现金奖励活动，每周分发 $175k。\n\n获得奖励的方式有两种：\n1. 交易\n2. 持仓\n\n最简单的方式是我们已经用了很久的ETH/BTC对冲：在同一个号里同时开仓相反方向的BTC和ETH，并在另一个交易所对冲。这样同账户内有BTC/ETH的对冲，账户波动较小，可以开更高杠杆，跨所之间又能完全对冲。\n\n过去几个月里，按照单边6倍杠杆的持仓计算，年化从15%-30%不等，呈上升趋势，最近一周的年化是30%。\n\n除了30%年化的现金奖励，还能额外拿到ondo perps的积分。\n\n虽然活动只剩下三周了，但大家可以牢记这个持仓方法，以后再看到交易所类似的活动，就可以用上。\n\napp.ondoperps.xyz/?ref=EVQ02Q"
@@ -933,9 +1182,10 @@
     "favoriteCount": 102,
     "retweetCount": 11,
     "replyCount": 19,
-    "viewCount": 60571,
+    "viewCount": 60863,
     "local_images": [
-      "images/tw_2003641260699979931_1.jpg"
+      "images/tw_2003641260699979931_1.jpg",
+      "images/pbs_G85cTfuXgAEt5nZ.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2003641260699979931",
     "text": "[ Ethereal 27.2% 真实现金年化收益 + 积分 ]\n\nEthereal 是 Ethena 扶持的 Perp Dex，这里重点介绍一下存入 Ethereal 的交易保证金的被动收益，目前高达 27.2%。\n\n存入 Ethereal 的资金都可以收到利息，利息分为两部分：\n1. 只要存入USDe就有4.3%的基础利息，这个利息是没有门槛的。\n2. 最高22.9%的额外补贴利息：Ethereal 会拿出每周25%的交易费收入作为补贴，返还给用户。每周根据用户的仓位以及保证金金额按比例分配收益，最高的年化收益为22.9%。\n\n因此，在Ethereal上开仓对冲，放着不动，拿积分的同时吃到25%+ 年化的利息，是非常舒服的。\n\n目前我在账户里放了5万u测试，账户内开多45ETH，开空2BTC，并在其他交易所对冲。以此实现100%对冲的同时，单个账户内也有ETH和BTC的对冲，不需要频繁调整保证金。\n\n单币3倍杠杆，但因为有btc和eth的对冲，价格波动引起的风险较小。\n\n上周这样杠杆的仓位可以吃到完整的27%的现金利息，另外还拿到了17万积分。先不说 Ethereal 积分值不值钱，这27%的真实年化太香了。\n\nEthereal 目前用邀请码才可以参加：\nhttps://t.co/SdDS311OPx"
@@ -959,9 +1209,10 @@
     "favoriteCount": 95,
     "retweetCount": 12,
     "replyCount": 41,
-    "viewCount": 19885,
+    "viewCount": 20005,
     "local_images": [
-      "images/tw_2008494866171392345_1.jpg"
+      "images/tw_2008494866171392345_1.jpg",
+      "images/pbs_G9-acGhWUAAn47p.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2008494866171392345",
     "text": "[ grvt 隐藏的超高收益 ]\n\n今天 grvt 出分了，我存了10万u，60万u的仓位，30万u空BTC，30万u多ETH，并在另一边完全对冲，这一周拿了80分。\n\n现在不少交易所都在做类似于“保证金被动收入”的功能，grvt肯定是最舒服的。只需要每个月交易10笔，不限金额，账户内的保证金就能有固定 10% 年化的收益(最高10万u)，甚至都不需要像其他交易所那样维持仓位。仅仅从这10%的收益，我已经不知不觉赚了 1400 多u了。\n\n在10%年化的基础上，再像我一样维持一个仓位，还能拿每周的积分。\n\ngrvt 每周发放 150,000 积分，第二季目前的总积分约 190 万分，计划在 2026Q1 TGE，预计TGE时总积分约 310 万分，第二季明牌空投12%。\n\n推特上大家都喜欢把每分价值往高了喊，但我更喜欢保守地估计。目前 grvt 的数据在 Paradex 和 Extended 中间，而后面这两个交易所在 polymarket 上 fdv > $300m 的概率都在 75% 左右。\n\n所以如果我们以 $300m 的 fdv 进行保守估计，明牌 12% 的空投，310万总积分，那么每分就是11.6u。按照我这样存款10万u，每周80分，就是 48% 的 APR，再加上10%的保证金固定收益，年化58%。\n\n如果我们再保守一点，假设fdv只有一半， $150m，那也有 34% 的 APR。\n\n妈妈，我再也不怕被反撸了。\n\n使用我的邀请链接还能拿额外30%的积分，最高手续费返佣：\nhttps://t.co/L1jPEgtH7O\n\n风险提示：\n合约只要有杠杆就有风险，所有链上项目都有项目风险，明白你在做什么，为你自己的资金负责。"
@@ -1009,7 +1260,7 @@
     "favoriteCount": 57,
     "retweetCount": 11,
     "replyCount": 10,
-    "viewCount": 30790,
+    "viewCount": 31023,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2017171583542977009",
     "text": "[ 又一个年化20%的 perp dex 理财 ]\n\n目前我自己是在 edgeX 放了 100 ETH 的现货，在币安用USD1作为保证金开了空单套保。\n\n在 edgeX 100 ETH 的收益：\n - 固定 $5000/XP，所以每天大约 55 XP。按照 edgeX 1B 的 fdv 估算，每1 XP 大约值 3u，所以每天收益165u。\n - 还有固定 $5000/20 MARU，也是每天分发。MARU 按照 $0.044 算，每天收益 50u。\n - 每天的总收益215u，年化28.5%\n\n在币安的套保收益：\n - 用USD1作为保证金，配合目前USD1的活动，年化就当作10%来算吧\n - 空单合约的资费大约3%-6%\n - 如果按照一倍杠杆算，币安这边的收益就在年化 13%-16% 左右\n\n两边的整体收益在年化 20% 左右\n\n币安那边可以有更多操作来提高收益率，比如用usd1杠杆借出usdt再循环一遍，但我就懒得搞了。"
@@ -1033,7 +1284,7 @@
     "favoriteCount": 51,
     "retweetCount": 0,
     "replyCount": 8,
-    "viewCount": 10505,
+    "viewCount": 10902,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2095137568035688855",
     "text": "昨天 @variational_io 正式开放 Swaps，目前支持XAU和US100两个标的。\n\n确实牛逼。\n\n牛逼在两个地方：\n1. 点差超低。以US100为例，一键开800万u的仓位也只有不到0.02%的点差。\n2. 资金费率超低。swaps的资金费用本质上是美元的融资成本，和永续合约的“价差”为本质的资金费用完全不同。\nswaps的资金费用低且稳定，而永续合约的资金费用相对高且波动大。\n\n我在看到推特后两个小时左右试图开仓，结果碰到了 “open interest skew”的限制，只能开空，不能开多。所以我也特意去问了团队：\n根据swaps的这个特性，基本上绝大部分仓位都是会开多的，那么长期来说怎么解决这个“open interest skew”的限制呢？\n团队的回答是：现在有这个限制是因为还在逐步放开，长期来说，随着var上的swaps市场逐渐成熟，OI limit会提高，同时与合作方的仓位limit也会提高（目前谈下来的limit已经很高了，只是没有完全放开而已），当所有的仓位都可以丢给合作方时，skew就不再是个问题了。"
@@ -1059,7 +1310,8 @@
     "replyCount": 14,
     "viewCount": 12517,
     "local_images": [
-      "images/tw_2032774693820715325_1.jpg"
+      "images/tw_2032774693820715325_1.jpg",
+      "images/pbs_HDXdRJ_XgAEIXdf.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2032774693820715325",
     "text": "这两天其实一直在关注 @pendle_fi 上的 USDG 理财，像这种不限额又相对安全的理财机会现在真的不多。\n\n担心大家冲得太猛导致收益率会下滑所以一直没有分享，但目前看来已经稳定在年化9%左右了，还不错。\n\nUSDG 是由 @Paxos 和 @global_dollar 发行的合规稳定币，有定期的审计和底层资产的披露。\n\n我看了审计报告，底层资产中有80%以上都是现金和 government money market fund (可以理解成超短期借款，有利息拿)，没有任何风险。\n另外20%是4个月内的短债，即使短债的利率有变化，只要持有到期，就不会有亏损，也是几乎零风险，因此安全方面非常有保障。\n\nPendle上的 USDG LP 大约2个半月后到期，9%的年化收益主要来自于：\n - USDG 本身的收益2.49%\n - USDG 的额外激励 2.87%\n - Pendle 的额外激励 0.86%\n - PT 的收益 1.05%\n - LP 的手续费以及Pendle激励 1.77%\n\n其中最重要的是 USDG 给出的激励的部分。目前USDG拿出了 15万u 的激励，每周3万，持续5周，并有可能在5周后把激励续上。所以至少在接下来5周是有保障的。\n\n现在USDG和其他稳定币的汇率也很好，基本无损，在CEX或者链上直接换就行，在CEX上注意手续费，多比较一下就没什么问题了。"
@@ -1109,7 +1361,8 @@
     "replyCount": 3,
     "viewCount": 8619,
     "local_images": [
-      "images/tw_1932001115995857366_1.jpg"
+      "images/tw_1932001115995857366_1.jpg",
+      "images/pbs_Gs_Ub6DWoAAV_ie.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1932001115995857366",
     "text": "百万美金 DeFi 记录 - Day 12\n\n这几天账户没啥新操作，继续稳定生息。\n\n周末读了 @Lighter_xyz 的白皮书，今天来简单分享一下。总体来看，又是一个挺有意思的项目 - 有意思的点在于 Lighter 上的永续合约是 0 手续费，不管是taker还是maker。\n\n我对 perp DEX 本身兴趣不大，但对它的 LLP（做市池）很感兴趣，类似于 Hyperliquid 的 HLP。LLP 为 Lighter 提供流动性并承担对手盘，目前 APR 约 100%，而 HLP 仅 12%，所以我想搞清楚这个收益差的背后驱动。\n\n先说结论：\n1. 我暂时不会存 LLP，因为项目还在审计中，报告还没出。审计不代表安全，但没审计绝对不碰。\n2. 没有找到关于 LLP 的详细介绍，我猜测高 APR 的原因是项目方限制了存款（只能存账户余额的 25%），导致 LLP 资金少、利用率高，自然 APR 也高。\n3. Lighter 的定位很有意思 - 链上的 Robinhood：散户 0 手续费，只向做市商和 API 用户收费。\n4. 项目正做积分活动，每周结算一次。如果你本来就在做 perp 交易，可以考虑试试，没有手续费，还能拿积分。\n\n📚 项目简介\nLighter 是一个基于 zk-rollup 的 perp DEX，目标是实现 CEX 级别的撮合效率，同时保证链上透明、去信任。\n\n让我比较惊讶的是，按照 https://t.co/rBuzl7pPMU 的数据，它现在已经是交易量排名第二的 perp DEX。目前入场还需要邀请码，不过 Discord 里经常有人发。如果它的 0 手续费模式能跑通，确实有机会和 Hyperliquid 正面刚一波。\n\n💰 融资情况\n虽然没看到公开融资数据，但官网写了两个投资人：\n - a16z：Tier 1，55% 投资项目金额在 $20M+\n - Lightspeed：Tier 2，也有类似的投资规模\n\n👨‍💻 创始人背景\n创始人 @vnovakovski 是哈佛经济学本科，毕业后做了 7 年对冲基金和 HFT，之后去了 Quora 做 Machine Learning Head，又在一家 FinTech 做 VP Engineer，然后开始创业和投资。\n\n整体来看，背景靠谱，履历扎实。\n\n🔐 安全性与透明度\n目前项目还在审计中，报告未出。好在交易撮合逻辑全链上，透明度非常高。\n\n总结：\n我短期不会参与 LLP，但项目本身我会持续关注，也可能未来会在上面做交易。目前有积分活动，交易就能拿分，如果你本来就有交易需求，可以尝试一下，0 手续费 + 积分，性价比还不错。\n\n#DeFi #PerpDEX #Lighter"
@@ -1135,7 +1388,8 @@
     "replyCount": 6,
     "viewCount": 7342,
     "local_images": [
-      "images/tw_2064700705978388881_1.jpg"
+      "images/tw_2064700705978388881_1.jpg",
+      "images/pbs_HKdJsqfXsAAsQt1.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2064700705978388881",
     "text": "[ Pendle LP-srUSDat | 12% 年化 + Saturn积分 ]\n\n在上次的 PT-apxUSD 幸运逃顶后，昨天把资金放进了Pendle 的 LP-srUSDat。\n\n从结构上来说，srUSDat的安全性要比apxUSD高得多，且除了基本收益外，还有Saturn积分的收益，第一季将在8月8日结束。\n\n注意这里是Strata包装的 srUSDat，而不是sUSDat。\n\n来拆分一下srUSDat究竟是什么：\n1. 最底层是 Saturn 的 USDat，是实实在在的稳定币，目前的底层资产是100%的短期美债，和STRC完全没有关系。\n\n2. 将 USDat 存入Strata的金库时有两个选择：\n - srUSDat: 低风险，低收益，赎回快 (目前7.8%年化)\n - jrUSDat：高风险，高收益，赎回满 (目前20%年化)\n\n两个金库都是将USDat质押为saturn的sUSDat（底层资产变成了STRC），但两者最重要的差别是：\n - 当STRC价格波动下降时，jrUSDat首先承担风险，来保护srUSDat的价值。也就是说，只有jrUSDat归零了，srUSDat的价值才会下降。\n - jrUSDat的赎回有14天的锁仓+sUSDat赎回成USDat的7天赎回期，共21天赎回期；而srUSDat赎回没有锁仓，只有底层资产USDat的7天赎回期，也可直接秒赎回成sUSDat。\n\n目前srUSDat的资产大约$10m，jrUSDat大约$3.3m。也就是说，只有当STRC跌超过33%，才会影响srUSDat的价值。另一种可能性是srUSDat的TVL大幅上升，比如翻倍后达到$20m而jrUSDat的TVL不变，那么缓冲就变成16%了。\n\n3. 持有srUSDat只有7.8%的年化，而存入Pendle LP，目前有12%的年化+积分，市场还有77天到期。收益增加了不少，风险则是多了一层智能合约的风险。\n\n之所以一直在看这些STRC相关的资产，主要还是因为现在币圈容量稍大一点的理财收益都不高，目前只有STRC提供的高风险高收益。\n\n如果选择srUSDat，可以考虑vibe coding一个监控，监控srUSDat和jrUSDat的TVL和赎回情况。\n\n如果想要更稳妥一点，也可以选择Pendle上的 PT-USDat，在BSC上有8.6%的年化收益。USDat目前毕竟是100%的短期美债的稳定币，风险收益比是非常好的。\n\nSaturn相关的各个代币风险排序，大家也可以根据自己的风险偏好在Pendle上找相关的LP或者PT：\nUSDat (美债稳定币) < srUSDat (由jrUSDat保护的收益币) < sUSDat (底层就是STRC) < jrUSDat (高风险高收益)"
@@ -1161,7 +1415,8 @@
     "replyCount": 11,
     "viewCount": 10503,
     "local_images": [
-      "images/tw_1969413630912299132_1.jpg"
+      "images/tw_1969413630912299132_1.jpg",
+      "images/pbs_G1S_HI0W0AAq4qA.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1969413630912299132",
     "text": "[edgeX的另类理财 | 超高收益还能治好你的Perp DEX fomo]\n\n今天介绍一下edgeX的金库，我也是存了一段时间了。其实标题党了一下，本来算是另类，但从昨天开始已经不另类了。为什么呢？\n\n昨天之前： 有项目方的托底的8%年化固定收益，保证不亏损，且可以拿edgeX的积分。按照积分的场外价格12u/分计算，总年化约40%。所以我把这个金库称为另类理财 - 积分作为主要收益的年化40%的存款理财。\n\n昨天开始：金库完全放开，项目方不再补贴，也不从中抽成，金库自负盈亏。这意味这存这个金库有亏损的可能，但收益空间也变大。\n\n昨天是放开后的第一天，单日收益达到了0.91%，年化332%。当然，随着新资金的涌入和市场的变化，金库是不可能持续保持这么高的收益的，所以挖矿还是要尽早。另外，如果你最近 fomo perp dex 但又不想刷交易，那这个金库真是太适合你了 - 又有存款收益，又能拿 edgeX 的积分。\n\n有兴趣的朋友可以用我的 EdgeX 大使邀请链接，享受普通邀请码没有的福利： https://t.co/AUEWRSNHcZ\n - 永久 VIP 1 费率\n - 10% 手续费返佣\n - 10% 额外奖励积分"
@@ -1188,7 +1443,9 @@
     "viewCount": 12492,
     "local_images": [
       "images/tw_1932460203854684585_1.jpg",
-      "images/tw_1932460203854684585_2.jpg"
+      "images/tw_1932460203854684585_2.jpg",
+      "images/pbs_GtF4yR-XsAAg6Ze.jpg",
+      "images/pbs_GtF5JgeXQAEez3l.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1932460203854684585",
     "text": "领了 Resolv 的空投，没仔细算，但毛估估在Pendle做LP的年化大概是30%左右。\n\n顺手在 $0.18 做多了 RESOLV，赚了点快钱。我平时不太做交易，但觉得稳定币项目在同类竞品存在的情况下，估值大概率会趋同，不会偏离太远。\n\n比如 Ethena 和 Usual 的 FDV/TVL 都在 0.72 左右，所以我认为 Resolv 最终也会靠近 0.72，甚至更高 —— 毕竟刚 TGE，TVL 也还有上涨空间。看到 RESOLV 跌到 $0.18 时，FDV/TVL 只有约 0.5，就果断冲了一把。"
@@ -1214,7 +1471,8 @@
     "replyCount": 1,
     "viewCount": 8599,
     "local_images": [
-      "images/tw_2090027790640824556_1.jpg"
+      "images/tw_2090027790640824556_1.jpg",
+      "images/pbs_HQFERh_XEAAaVak.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2090027790640824556",
     "text": "前几天 Boros 推出了 P2P 功能，简单的说，就是全自动版的OTC市场。\n\n以前下大单，需要走OTC，靠Boros团队手动匹配，现在又了P2P，就可以直接挂单或吃单了，在完成大额交易的同时，不会对订单簿和市场造成影响。\n\n目前看来确实有很多订单可以吃，但和订单簿补的价格比起来，并不是有绝对优势。\n\n但不管怎么说，这是增加流动性的又一个新的途径，可以持续观察一下。\n\n另外，通过crossEx配合boros进行费率套利的收益依然可观，目前4个月后到期的ETH市场，按照25倍杠杆计算，有固定20%年化的净收益。\n\n我自己不会全仓开这么高的杠杆，之所以这么计算，是因为这是按照crossEx最高资金利用率来算，比如我自己有在做其他一些套利，那么用剩余资金开25倍对冲杠杆的风险其实是远小于“25倍”看上去的风险的。"
@@ -1288,7 +1546,8 @@
     "replyCount": 7,
     "viewCount": 3614,
     "local_images": [
-      "images/tw_2037842017456173131_1.jpg"
+      "images/tw_2037842017456173131_1.jpg",
+      "images/pbs_HEfeg7LXIAAR6BG.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2037842017456173131",
     "text": "15% 积分加成邀请链接：\nhttps://t.co/SdDS311OPx\n\n在使用邀请链接前的一些小提醒：\n1. 务必使用无损出入金路线，否则手续费很高！\n在钱包的 ETH 链准备好 USDe，用 Stargate 将USDe跨链到Ethereal链（无损，固定手续费0.1u），然后就可以无损将Ethereal链上的USDe存入Ethereal交易所了。 \n\n取款是固定2u的手续费，可以无损将 USDe 提到 Ethereal、Arbitrum、Ethereum 三条链上。\n\n2. 额外奖励是根据你上一周的仓位将奖励分配到这一周，所以有一周的延后。\n\n3. Ethena Exchange Points 的 0.5% ENA 空投份额是目前Ethena 透露的信息，但在 Ethena 正式官宣前都有可能变化，最终解释权在Ethena，所以只能作为参考。\n\n对应的积分价值可以用Ethereal社区成员做的这个网站来预估（附图是我的其中一个号）：\nhttps://t.co/y99a2PcNjL\n\n4. 额外的年化收益是根据仓位杠杆决定的，只要在合约开仓，就有风险，DYOR。"
@@ -1314,7 +1573,8 @@
     "replyCount": 1,
     "viewCount": 703,
     "local_images": [
-      "images/tw_1921868327988740562_1.jpg"
+      "images/tw_1921868327988740562_1.jpg",
+      "images/pbs_GqvLCsyXUAAg33U.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1921868327988740562",
     "text": "3. 什么是 USL？\n\nUSL（Usual Stability Loans）是 USUAL 团队基于 Euler 技术架构，在 Euler 上推出的一款创新型借贷产品。\n\nUSL 有四个核心特点：\n- 固定利率借贷：质押 USD0++，可按 5% 固定利率 借出 USD0。\n- 继续赚 USUAL：质押期间，USD0++ 仍能每日获得 USUAL 释放。\n- 无清算风险：采用 1:1 预言机，83% LTV，LLTV 高达 99.99%。\n- 高效杠杆：在固定利率+无清算风险的前提下，可实现 最高 5.86 倍杠杆，当前综合年化收益约 77.75%。"
@@ -1338,7 +1598,7 @@
     "favoriteCount": 142,
     "retweetCount": 11,
     "replyCount": 6,
-    "viewCount": 33714,
+    "viewCount": 34263,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2095261040581726512",
     "text": "CBB和他的兄弟从去年10月开始做链上RWA的perp futures与券商股票之间的套利，赚了$10M。\n\n文末他也写到，年化算下来大约是35%-40%左右。\n\n在文章中他也提到了影响策略很大一部分原因是券商与币圈的资金平衡的问题，导致资金利用率没有那么高。（这也是我没有做这方面套利的原因，直到后来海力士的利润实在太高了）"
@@ -1388,7 +1648,8 @@
     "replyCount": 1,
     "viewCount": 1396,
     "local_images": [
-      "images/tw_1926959793870164151_1.jpg"
+      "images/tw_1926959793870164151_1.jpg",
+      "images/pbs_Gr3t6tgXEAA4mdm.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1926959793870164151",
     "text": "Resolv 应该还有两三天就能领取了，这里根据最新数据更新一下每一百万积分的预估价值。\n\n@ResolvLabs  团队已在 Discord 确认第一季总分为 6.17T，空投占比 10% 也已确定。目前唯一还未知的是开盘 FDV。\n\n但我们可以参考 Ethena 和 Usual 目前的 FDV/TVL 比例来预估 Resolv：\nEthena: $5,775M / $6,660M ≈ 87%\nUsual: $519M / $641M ≈ 81%\n\n所以我认为 Resolv 一个较合理的假设是 FDV ≈ TVL 的 84%。那对应目前 $432M 的 TVL，FDV 约为 $363M，换算下来每 100 万积分约值 $5.9。"
@@ -1412,7 +1673,7 @@
     "favoriteCount": 79,
     "retweetCount": 3,
     "replyCount": 9,
-    "viewCount": 8674,
+    "viewCount": 8771,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2058379681162825891",
     "text": "[ Pendle PT-apxUSD ]\n\n由于APYX的空投预期下降，Pendle上的 YT-apxUSD 的价格下降（大家只愿意付更少的钱来拿apyx的积分了），因此 PT-apxUSD 的年化也从最近的15%下降到了10%。\n\n所以我就提前把我之前买的 PT-apxUSD 卖了，买入时的年化大约是14%，提前卖出时的年化是10%，也就是在吃到14%年化的同时，提前套现了4%的未来收益。\n\n这里顺便科普一下关于Pendle的PT，很多朋友应该已经知道，买入PT就相当于是是固定收益理财。比如买入60天年化12%的PT，那么两个月到期后就能拿到大约2%（年化12%）的收益。\n\n但是关于PT非常重要的一点，就是PT的收益率在持有期间还是根据市场状况会有波动。\n\n用两个比较极端的例子来说明：\n1. PT收益率极端下降：\n假设你买入一个60天到期的PT，年化是12%，结果第二天PT的年化突然下降到了1%，那么你就可以提前卖出PT了。因为PT到期时的价值是固定的，当前到到期日的收益率（PT收益率）越低，PT的当前价值就越高。\n\n所以如果年化在一天内从12%下降到1%，就意味着你在一天内获得了未来11%的年化收益，PT的未来收益只剩下了1%，因此可以提前卖出。\n\n2. PT收益率极端上升：\n假设你买入一个60天到期的PT，年化是12%，结果第二天PT的年化突然上升到了24%，那么千万不要卖出PT。和上面说的一样，因为PT到期时的价值是固定的，当前到到期日的收益率（PT收益率）越高，当前的价值就越低。\n\n所以如果年化在一天内从12%上升到了24%，就意味着你在一天内浮亏了本金的12%的年化收益，因为PT的未来收益增加到了24%。\n\n但是不用担心，只要你的PT持有到期，不管期间的收益率怎么波动，最后都能拿到买入时的年化收益。\n\n提前卖出PT只是一个可以额外选择的优势。\n\n以我这次的PT-apxUSD为例，14%的年化持有了大约一个月，还剩下一个月到期，目前年化下降到了大约10%，也就是说，在我提前卖出后，我持有的一个月的年化收益大约是18%。\n\n在买卖PT时，大家也可以考虑挂单，而不是直接市价，因为挂单可以免手续费。但这也有机会成本，比如你挂单时PT的年化在15%，在等待成交的过程中，PT的年化下降到了10%，就得不偿失了。\n\n所以我比较偏好市价买入PT，如果有好的机会卖出，就再挂单卖出，这样再不济也可以拿到到期。\n\n这也是我为什么一直说Pendle是链上理财非常好的工具，不管是PT、YT、LP，都在本身的收益上又加上了一层可博弈的空间。"
@@ -1436,9 +1697,10 @@
     "favoriteCount": 78,
     "retweetCount": 10,
     "replyCount": 36,
-    "viewCount": 13625,
+    "viewCount": 14117,
     "local_images": [
-      "images/tw_2093023785712570869_1.jpg"
+      "images/tw_2093023785712570869_1.jpg",
+      "images/pbs_HQvp0AnXkAAvtls.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2093023785712570869",
     "text": "[ Pendle @boros_fi 4腿套利活动 | 开仓就送100u ]\n\n之前我分享过用crossEx配合boros的四腿固定收益套利，现在Boros官方也推出了他们的工具，比我之前做工具的更方便。\n\n前100位按照活动规定开仓并分享的还可以拿到 50 PENDLE 的奖励，价值100u。（截止发文时还剩下七十多个席位）\n\n再简单解释一下 Boros 的四腿套利：\n - 在两个交易所开合约对冲仓位（用 Gate 的 CrossEx 能跨所共享保证金 ）\n - 在 Boros 开对冲仓位对应的Boros资金费率仓位\n\n收益就来源于 Boros 固定的资金费率，不熟悉的朋友一定要好好读一下文档或以前介绍的推文，小心不要操作错了。"
@@ -1462,9 +1724,10 @@
     "favoriteCount": 72,
     "retweetCount": 7,
     "replyCount": 14,
-    "viewCount": 20595,
+    "viewCount": 20677,
     "local_images": [
-      "images/tw_2009589930926764156_1.png"
+      "images/tw_2009589930926764156_1.png",
+      "images/pbs_G-N9mupXoAADYw5.png"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2009589930926764156",
     "text": "[ Ethereal 继续 27%真实年化收益 + 积分 ]\n\nEthereal 今天又出分了，也更新了上周的保证金收益率，我们的策略依然奏效，拿满了27%的年化收益。\n\n另外，Ethereal 与 Ethena 即将有一个合作，推出 Ethena Exchange Points，具体细节会在未来几周内推出，现在所有的交易活动都已经在积累分数了，到时候都会被追溯。\n\n所以现在不仅可以拿 27% 的真实年化收益，Ethereal 积分，还有 Ethena Exchange Points。\n\n最后再提醒一下，入金的时候一定要走这个无损路线，否则磨损很大：\n1. 在钱包的ETH链准备好USDe\n2. 用 stargate 将 Ethereum 上的 USDe跨链到 Ethereal 链（固定手续费0.1u）\n3. 去Ethereal交易所将Ethereal链上的USDe无损存入Ethereal交易所，记得要留一点点 gas 在 Ethereal链上\n\n目前 Ethereal 还是邀请制的，可以使用我的邀请链接：\nhttps://t.co/SdDS311OPx"
@@ -1485,12 +1748,13 @@
     "qualityScore": 75,
     "dryScore": 75,
     "shortNote": "Boros 费率回测与套利逻辑",
-    "favoriteCount": 66,
+    "favoriteCount": 67,
     "retweetCount": 5,
     "replyCount": 6,
-    "viewCount": 11230,
+    "viewCount": 11465,
     "local_images": [
-      "images/tw_2061388015033815515_1.jpg"
+      "images/tw_2061388015033815515_1.jpg",
+      "images/pbs_HJt8lpeWIAQzsYY.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2061388015033815515",
     "text": "[ Boros 历史数据回测 ]\n\n上次计算了一次的费率，这次直接做了一个网站，回测了 Pendle 的 Boros 上所有已到期的市场，结果挺让我惊讶的。\n\n这次回测主要分为两个方面：\n1. implied APR vs. forward realized APR\nboros上的费率与未来时间收入/付出的费率\n\n2. implied APR vs. cumulative settled APR\n费率结算时boros上的费率与实际结算的费率\n\n说人话来解释，\n第一种是比较当时boros上的费率以及如果以这个费率在boros上买入/卖出后，未来会收到/付出多少费率。是某一天和到期日这段时间的收益。\n第二种是比较boros上的费率以及实时的结算费率，从第一天开始累积。是从第一天开始到某天的收益。\n\n非常有意思的是，几乎所有的BTC和ETH市场，在Boros上的implied APR 都比实际的费率更高。也就是说，只要在Boros上short rate：支付实际浮动资费，并在Boros上收取固定资费，基本上不会亏。\n\n这只是第一步，没有算上手续费，没有考虑订单簿的深度。\n\n但大家还是可以去玩一下，如果发现哪里计算有问题，欢迎反馈。\n\n网址：\nhttps://t.co/L205MamgOo"
@@ -1518,6 +1782,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2003782002172923960",
     "text": "我自己想了想，又增加了10万u到这个策略。\n\n首先，27% 的现金年化太香了。\n\n其次，这个策略拿的积分其实非常多。上周一共发了6200万分，我拿了35万分，占了0.56%。\n\n按照最最最最差的情况假设 Ethereal 最终的 fdv只有$100m，15%空投分配给交易积分，积分持续一年（50周），那么这一周的积分价值也有 $100m*15%/50 = $30万，我上周拿的 0.56% 也就是 1680u。\n\n如果换算成年化，就是 $1680/$10万 * 52 = 87%。再加上27%的现金利息，总年化就超100%。\n\n这个策略肯定会越来越卷导致收益下降，但现在能拿就拿吧。\n\n邀请链接：\nhttps://t.co/SdDS311OPx"
+  },
+  {
+    "id": "2117917632678514772",
+    "date": "2026-11-04 09:51",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "Ondo奖励测试与挂单策略",
+    "favoriteCount": 60,
+    "retweetCount": 4,
+    "replyCount": 8,
+    "viewCount": 11818,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2117917632678514772",
+    "text": "ondo新奖励的第一周结果出来了，三种奖励方式我都测试了：\n\n1. 持仓\n首先，很不幸，纯持仓没有奖励了，虽然原文中写着“the taker pool will primarily reward trading volume and open interest.”\n\n2.吃单交易奖励\n220万taker交易量拿了大约110u的奖励\n\n3.挂单奖励\n用2000u本金，在11个市场双向800u的挂单，拿到了460u的奖励。成交后在其他交易所对冲所产生的磨损大约是130u，最终收益330u。\n\n看下来挂单奖励目前是比较好撸的。\n\n另外， 从11月13日开始，ondo perps的手续费会有提高，所以本来在吃持仓奖励的朋友们都可以在这几天把仓位平了。"
   },
   {
     "id": "2022264581578518946",
@@ -1588,10 +1876,35 @@
     "replyCount": 17,
     "viewCount": 18686,
     "local_images": [
-      "images/tw_1945766987805634715_1.jpg"
+      "images/tw_1945766987805634715_1.jpg",
+      "images/pbs_GwC9oTKWkAA17bB.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1945766987805634715",
     "text": "这几天市场又热起来了，所有资金费率相关项目的收益也都冲到了近期高点，比如 Ethena 的 sUSDe、Resolv 的 wstUSR 和 RLP。如果单看一些币的资金费率，像 PUMP 这种高达 100%+ 的费率实在是很诱人。\n\n所以趁机介绍一个我其他账户在存的新项目 —— Liminal（@liminalmoney），目前 TVL 约 $50m，还处于 epoch 0 阶段，使用需要邀请码，因为每个账号最多只有5个邀请码，现在我只剩2个邀请码了，如果实在找不到邀请码且认真想要存的可以来dm我。\n\n这个项目做的事情很简单，专注于资金费率套利，没有花哨的稳定币机制，目前也没有积分活动（虽然不排除之后会有）。Liminal 的产品逻辑也很直接：帮助用户在 Hyperliquid 上做现货+永续反向对冲的资金费率套利。\n\n他们的收费结构是从收益中抽成 10%，没有盈利就不收费，用户只需正常承担 Hyperliquid 的交易费。\n\n那问题来了，为什么不自己手动做而要用 Liminal？\n\n✅ Liminal 提供更优的 execution，滑点比手动操作小\n✅ 可以灵活配置多个套利标的，并按百分比分配资金，调整策略也很方便\n✅ 策略执行是自动化的，不用自己一直盯盘\n✅ 如果将来推出积分活动，还能顺手撸毛\n\n其实类似的一键套利产品很多交易所也在做，但 Liminal 毕竟是链上的，资金存在自己钱包里，策略也更自由，收益可以复投或转出，界面设计也相当干净清爽。\n\n由于 Liminal 还在 epoch 0，所以为了风控，只放出了 $10m的 PUMP 的额度，并且在3小时内就没了，大家可以多关注。"
+  },
+  {
+    "id": "2120098415900062077",
+    "date": "2026-11-10 10:17",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "OndoPerps活动套利指南",
+    "favoriteCount": 26,
+    "retweetCount": 1,
+    "replyCount": 6,
+    "viewCount": 13730,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2120098415900062077",
+    "text": "Ondo Perps 在活动这块是真不错，又有新的活动出来了。\n\n新用户在活动期间净入金一定金额并完成规定的吃单交易量就能拿到现金奖励。\n\n最高档是存入5万u，交易500万u，可以拿到1111u。净入金(存款-提款)需要保持到12月9日23:59 UTC，奖励会在12月17日前发放。\n\n用我的邀请码折扣后目前的吃单手续费是0.0175%，500万交易量对应875u手续费，也就是扣除手续费后还净赚236u。\n\n不鼓励为了拿奖励而去纯刷，有能力的朋友可以尝试套利，把ondo当作免手续费的交易所。\n\n最高手续费减免（30%）：\nhttps://t.co/gulzRMYc97"
   },
   {
     "id": "2003800548982542747",
@@ -1638,7 +1951,8 @@
     "replyCount": 1,
     "viewCount": 3194,
     "local_images": [
-      "images/tw_2022265528895639882_1.jpg"
+      "images/tw_2022265528895639882_1.jpg",
+      "images/pbs_HBCG_5cboAATAfC.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2022265528895639882",
     "text": "这是社区成员做的的一个网站，输入地址后点击rewards，滑到最下面，可以直接预估你目前已获得的ENA数量。\nhttps://t.co/y99a2PcNjL\n\n因为 Ethena 最终还是会根据Ethereal和HyENA两个交易所的交易量等数据分配ENA，所以自己去计算的公式比较复杂，可以直接参考这个网站的数据。也因为这样，不存在“HyENA数据差所以更好拿分“的情况，因为最终在HyENA的1分 不等于 在Ethereal的1分。在Ethereal的1 Ethena Exchange Points会更值钱。"
@@ -1716,6 +2030,30 @@
     "text": "@phtevenstrong @infinifilabs Thanks for the analysis. Looks like Pendle LP is a pretty safe bet with good upside too"
   },
   {
+    "id": "2117938482542711123",
+    "date": "2026-11-04 11:14",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "小资金挂单实战复盘",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 384,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2117938482542711123",
+    "text": "@Fish875276 是用2000u本金，在11个市场上挂单边400u的挂单，所有单子的名义价值是400*2*11=8800u\n\n拿到了460u奖励，但是过程中亏损了130u，最终的净利是330u"
+  },
+  {
     "id": "1948293267700752454",
     "date": "2025-07-24 08:04",
     "volumeId": "vol-1",
@@ -1736,7 +2074,8 @@
     "replyCount": 10,
     "viewCount": 9283,
     "local_images": [
-      "images/tw_1948293267700752454_1.jpg"
+      "images/tw_1948293267700752454_1.jpg",
+      "images/pbs_Gwm4z4zXgAAXbmz.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1948293267700752454",
     "text": "我觉得 @pendle_fi 上的 hwHLP-PT 还是挺香的，19.5% 的APY，而且有充足流动性，10万u也没有什么滑点，尤其适合本来就存了 HLP 的朋友。\n\nhwHLP 是 @Hyperwavefi 做的代币化 Hyperliquid 的 HLP金库，我之前也有提到过。本质上就是用户存钱到 hyperwave，然后hyperwave再存钱到HLP，以此做到HLP的代币化。\n\n风险提示：Hyperliquid 的 HLP 本身是有亏损的风险的，hwHLP-PT 在这之上加上了hyperwave和pendle的protocol risk。pendle我觉得基本上没问题，hyperwave有审计但项目比较新，请大家自己做好功课。"
@@ -1790,6 +2129,30 @@
     "text": "@2YpvAkEFtEzOHmw 忘了补充这个信息：\n取款应该是固定2u的手续费，不是0.2%。存款走stargate从主网跨到Ethereal链好像是固定的0.1u手续费，然后再存进ethereal交易所是无损的"
   },
   {
+    "id": "2130693085604753628",
+    "date": "2026-12-09 15:56",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 213,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2130693085604753628",
+    "text": "@callmelaoxu @boros_fi @garethtdavies 如果市场往你的反向走，有爆仓风险的"
+  },
+  {
     "id": "1937449307654738219",
     "date": "2025-06-24 09:54",
     "volumeId": "vol-1",
@@ -1832,9 +2195,10 @@
     "favoriteCount": 88,
     "retweetCount": 11,
     "replyCount": 13,
-    "viewCount": 11344,
+    "viewCount": 11507,
     "local_images": [
-      "images/tw_2044341224086106470_1.jpg"
+      "images/tw_2044341224086106470_1.jpg",
+      "images/pbs_HF7sUhuWQAA8noi.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2044341224086106470",
     "text": "[ Pendle | Crypto + RWA ]\n\n最近 Pendle 上了几个和RWA有关的很有意思的市场，在说这几个具体的市场之前，先闲聊一下。\n\n从产品上来说，我觉得这几个RWA相关的市场时机非常适合，尤其是现在加密市场整体低迷，不仅是链上理财越来越靠近传统金融：曾经的靠做合约基差作为收益的链上稳定币大哥Ethena现在只剩下11%的资产继续在做基差交易，而剩下的89%都是持有的稳定币现金，其中不少都依靠美债获取收益；甚至连币圈的永续合约交易也被rwa抢尽风头：从黄金，到银，再到原油，hyperliquid上的原油单日交易量甚至超过了BTC。\n\n现在不是RWA这个概念最火的时候，最火的时候应该是一年前吧。但看起来现在正是RWA在crypto稳步发展的阶段，且是明确的大势所趋。这也让我想起 Y Combinator 办公室墙上的一张初创公司周期发展图（见配图），大多数初创公司在最开始都会有一波大热，然后降温，面对现实，最后稳步发展，当然，也有不少就在这些过程中消失了。同样的周期也适用于币圈的各种叙事，RWA是为数不多的经历了大热后，目前正在稳步发展的叙事。\n\nPendle 特别适合迎接这些RWA理财产品上链：只要是理财，核心就是收益，有收益就会有波动，有波动就会有人想锁利有人想搏一搏，最后就会有人买Pendle的PT，有人买YT。\n\n如果你还不了解pendle 的PT和YT，强烈建议去仔细阅读一下官方文档。在这里就简单介绍一下：买PT相当于存定期，收固定利率；买YT相当于做PT的对手方，收浮动利率的收益，而买YT时付出的成本就作为PT的固定收益了。  如果这听起来还是有点绕，甚至可以把他当作是一个预测市场。假设一个资产的PT的利率是10%，如果你认为最终的收益大于10%，那就可以考虑买YT；如果觉得最终的收益会小于10%，或者对10%的收益已经满意了，就可以买PT。\n\n* 以上都是为简单说明而作的大概解释，强烈建议大家去读一下文档。\n\n目前Pendle上的几个和RWA相关的市场：\n- Ember的eACRED\n底层资产是Apollo做的 Apollo Diversified Credit Fund，这是传统金融里最大的资管公司，管理规模约 $750B。这个基金目前净值约$1.6B，主要做的就是在放贷收息。像这种基金，在传统金融里最大的缺点就是不容易退出，有退出流动性的限制，而经过securitize上链后就很好地解决了这一点，如果想要退出，可以直接在链上卖出，不需要经过基金繁琐的退出流程。\n\n - Saturn 的 USDAT 和 SUSDAT\nUSDAT的底层资产就是美债，就不多说了。\n有意思的是sUSDAT，底层资产是微策略的STRC。STRT本身的利息是每个月浮动的，目前是11%，而pendle上的sUSDAT的PT目前的收益是14%固定年化。\n\n - apyX 的 apyUSD\n底层资产也是微策略的STRC，目前pendle上的apyUSD的PT收益也是14%固定年化。\n\nPendle作为工具，为博弈的双方提供了一个平台。每次你买一个PT，就意味着有人持有着一个YT，也许是提供流动性的池子，也许是想要博弈更高收益的YT购买者。\n\n@pendle_fi"
@@ -1882,7 +2246,7 @@
     "favoriteCount": 44,
     "retweetCount": 10,
     "replyCount": 8,
-    "viewCount": 18471,
+    "viewCount": 18557,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1947291703884267691",
     "text": "美股要和 $ENA 贴贴了，ENA要起飞了。\n\n今天 @stablecoin_x 完成 $360m 融资，计划在纳斯达克上市，股票代码是 USDE。其中 $60m 由 Ethena 基金会直接出 $ENA，其余 $260m 则将全部拿来在公开市场回购 ENA，用 6 周时间买完，预计每天 $5m 的买盘，占当前流通量 8%。\n\n重点梳理一下：\n- StablecoinX 是一家围绕 USDe 增长做股权配置的公司；\n- 从 Ethena 手里买锁仓 ENA，但资金实际会通过做市商回购现货；\n- Ethena 有权否决 StablecoinX 的 $ENA 抛压，默认就是长期锁死；\n- 后续若继续融资，也会走同样路线，回购现货 ENA → 锁仓 ENA → 股本绑定 ENA 的增长。\n\n这是 $ENA 历史级别的结构性利好。明天还有一个新的 Ethena 体系的项目上线，我也会写一篇文章介绍，已经准备好塞钱进去了。"
@@ -1906,7 +2270,7 @@
     "favoriteCount": 37,
     "retweetCount": 4,
     "replyCount": 3,
-    "viewCount": 11661,
+    "viewCount": 11745,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2041449629745598717",
     "text": "Boros @boros_fi 即将重新开放Hyperliquid上两个原油市场的资金费率交易。\n\n过去的这一两周以及接下来的时间里，原油市场预计会继续大波动，这也意味着资金费率会有很大的波动，因此在Boros上有很大的操作空间。\n\n不论是单方向地交易资金费率，还是作为价差套利时资费对冲的工具，还是通过对冲来固定资费套利。\n\n其中非常重要的是，5月和6月的原油期货价格相差了超过10%，而从明天开始，hyperliquid上的原油合约的指数价格即将从5月的期货价格向6月的期货价格滚动，每天滚动20%。\n\n目前5月的WTI期货价格为$112，6月的WTI期货价格为$98，这意味着指数价格每天都会下降 $2.8，继而影响资金费率。\n\n这会给交易带来更多的复杂度，但也带来很多机会。\n\n如果这段时间在Boros上做原油市场的资费交易，一定要有足够的保证金，因为波动会很大。"
@@ -1960,6 +2324,30 @@
     "text": "@Dex_Jiufeite 我个人认为这个模型没有零手续费吸引人，因为交易员的交易成本远大于vault的收益。一笔交易的手续费可能就能抵三天的收益。\n\n这样就相当于是真正交易的人成了羊，被存款拿收益的人撸了毛。"
   },
   {
+    "id": "2129984273545388046",
+    "date": "2026-12-07 16:59",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 83,
+    "retweetCount": 3,
+    "replyCount": 14,
+    "viewCount": 16809,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2129984273545388046",
+    "text": "玩了 Ondo Perps 的舒服了，我称之为：又吃又拿，赢上加赢。\n\n不懂套利的：存钱，开仓，年化40%+\n懂套利的：存钱，开仓，交易套利，年化70%+"
+  },
+  {
     "id": "2028816043951460838",
     "date": "2026-03-03 12:53",
     "volumeId": "vol-1",
@@ -2005,7 +2393,9 @@
     "viewCount": 10054,
     "local_images": [
       "images/tw_1947220548527783977_1.jpg",
-      "images/tw_1947220548527783977_2.jpg"
+      "images/tw_1947220548527783977_2.jpg",
+      "images/pbs_GwXqvQZWYAEx0qN.jpg",
+      "images/pbs_GwXqw1cXcAAGdj0.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1947220548527783977",
     "text": "分久必合，合久必分。Ethena、Usual、Resolv 三个项目的 FDV/TVL 比例，在经历了一段时间的收敛靠近之后，最近终于又开始出现明显分化。\n\n第一话：Usual 初登场时的英姿。\nUsual TGE 后气势如虹，FDV/TVL 曾高达 4 倍。但江湖有云：“暴涨之后多虚火。” 果不其然，热度退去后，它便一路下探，逐渐与 Ethena 靠拢。从 4 月底开始，两人你侬我侬，如影随形，一度贴得让人分不清谁是谁。\n\n第二话：Resolv 杀入战局。\n时间来到 6 月，Resolv 正式入场。初来乍到，自是备受瞩目，FDV/TVL 一度站上高地。但很快，它也尝到了现实的毒打，从众星捧月跌至与大哥二哥并肩。三兄弟终于在 6 月 18 日 FDV/TVL 同落 0.58，可谓共饮一壶茶，同过一条命。\n\n然而币圈无宁日，随着 ETH 近日风云再起。Ethena、Usual、Resolv 的 FDV/TVL 也开始再次拉开距离，分化幅度甚至到了今年 2 月以来的高点。\n\n三兄弟，是要各奔前程，还是再度把酒言欢？欲知后事如何，且听下回分解。"
@@ -2083,6 +2473,126 @@
     "text": "@cryptocloudpace 我还真不知道，没拿过10m在defi理财。可能就还是最老牌的几个项目吧，就是收益低一点。如果想要收益高一点，风险也稍微高一点，我觉得ethena体系里的几个项目可能相对好一点"
   },
   {
+    "id": "2117953969888571881",
+    "date": "2026-11-04 12:15",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 198,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2117953969888571881",
+    "text": "@Fish875276 应该是第一周所以比较多，后面肯定越来越卷的。\n\n我从20个市场里挑了11个来做挂单，所以比较平均"
+  },
+  {
+    "id": "2114403453133074574",
+    "date": "2026-10-25 17:07",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 160,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2114403453133074574",
+    "text": "@lvn_crypto @pendle_fi 股票代币的底层是走AAVE V4"
+  },
+  {
+    "id": "2120115379544486053",
+    "date": "2026-11-10 11:24",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 244,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2120115379544486053",
+    "text": "@laivietnam91 either X’s translation isn’t good enough, or you just didn’t read it\n\n\"不鼓励为了拿奖励而去纯刷，有能力的朋友可以尝试套利，把ondo当作免手续费的交易所。\""
+  },
+  {
+    "id": "2115064246371565973",
+    "date": "2026-10-27 12:53",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 56,
+    "retweetCount": 5,
+    "replyCount": 6,
+    "viewCount": 11489,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2115064246371565973",
+    "text": "Ondo Perps 的每周现金奖励的机制有了变化，奖金从每周17.5万升级到了22万。\n\n目前奖金分为三部分：\n1. 做市挂单奖励 $10万u/周\n2. 交易行为奖励 $10万u/周 (包括交易量和持仓)\n3. 每周特定奖励 $2万u/周，本周是对OpenAI的交易行为有额外的奖励\n\n目前我自己是依然在做OI奖励，以及交易套利。\n\n使用邀请码，taker手续费从 0.05% 降到 0.0175%：\nhttps://t.co/gulzRMYJYF"
+  },
+  {
+    "id": "2122658431509147915",
+    "date": "2026-11-17 11:49",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 55,
+    "retweetCount": 4,
+    "replyCount": 28,
+    "viewCount": 14143,
+    "local_images": [],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2122658431509147915",
+    "text": "这周Ondo Perps的持仓奖励翻倍了，太舒服了。\n\n已经靠持仓奖励吃了快2万u了，平均下来大概30%年化。\n\n不确定活动还会持续多久，但ondo的这几个活动都还不错。我同时也在做lp奖励，年化非常高，但这个就看技术了。\n\n30%手续费减免：\nhttps://t.co/BUCm0T3ZS5"
+  },
+  {
     "id": "1939965886464463272",
     "date": "2025-07-01 08:34",
     "volumeId": "vol-1",
@@ -2155,6 +2665,33 @@
     "text": "@neoduan23 我个人比较看好noble 和 iusd，但noble现在进去稍微有点晚了，而且积分随着时间有加成，所以如果玩积分的话越晚进去越亏"
   },
   {
+    "id": "2108791872508551431",
+    "date": "2026-10-10 05:28",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-02",
+    "topicCode": "1.2",
+    "topicTitle": "RWA 永续、资金费率与 Pendle 收益",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 82,
+    "retweetCount": 1,
+    "replyCount": 8,
+    "viewCount": 12706,
+    "local_images": [
+      "images/pbs_HUPvBnyaIAATWnO.jpg",
+      "images/pbs_HUPvBn1aAAATik6.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2108791872508551431",
+    "text": "躺着赚钱，让资金为你打工，就在 @pendle_fi @boros_fi https://t.co/NZPFXcC93z"
+  },
+  {
     "id": "1940172860456411457",
     "date": "2025-07-01 22:17",
     "volumeId": "vol-1",
@@ -2197,7 +2734,7 @@
     "favoriteCount": 85,
     "retweetCount": 8,
     "replyCount": 7,
-    "viewCount": 15867,
+    "viewCount": 15988,
     "local_images": [],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1937711158070223297",
     "text": "有朋友觉得这不是套利，而是在赌波动，所以我来详细解释一下，为什么这是超低风险套利，而绝不是在赌方向或波动：\n\n1. 拆单建仓不是为了方向判断，而是成交机制所限\n这笔 iron condor 分成了 bull put spread 和 bear call spread 两部分，是因为如果打成一单，市场不会成交这种“稳赚不赔”的结构。所以我将它拆开，但是在几乎同时下单，确保风险对冲。\n\n2. 保底收益不是来自波动，而是结构错价\n先下单 bull put spread 收到 $8,944 权利金，在成交 bear call spread 之前如果 META 涨了我们赚；即使meta在1分钟内跌到归零，最多也亏 $10,000 - $8,944 = $1,056。\n而这 $8,944 权利金我直接拿去买美债，假设 4.5% 利率、持有 2.5 年（24年7月下单的，26年12月到期的期权），到期能拿回 ~$1,000 利息，几乎刚好覆盖极端情况下的亏损。这意味着在还没做 bear call spread 前，这单已经保本。所以在下单 bull put spread之后，不管市场怎么波动，卖 bear call spread 的收入就是纯利润。\n\n3. 卖期权用到的margin是不收利息的，而我平时就不用margin，所以完全是零成本的。\n\n4. 风险\n唯一可能的风险，是 META 暴跌后导致 deep ITM，被提前行权。这本身不会造成损失，因为只是把同价值的期权换成了股票，但需要提前关仓，过程中出现轻微滑点。这是我能想到的全部风险。\n\n只要先下单 bull put spread，那么这笔交易就完全不会因为市场波动而造成亏损，唯一的风险只是当meta暴跌后被提前行权后关仓的滑点，这能算是超低风险套利了吧？"
@@ -2247,7 +2784,8 @@
     "replyCount": 7,
     "viewCount": 7018,
     "local_images": [
-      "images/tw_2033185052545228961_1.jpg"
+      "images/tw_2033185052545228961_1.jpg",
+      "images/pbs_HDdQoD6aUAAhDg8.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2033185052545228961",
     "text": "看到 @Ledger 推出了 Ledger Recovery Key，对于我的硬件钱包的使用和备份终于有了一个完美的解决方案。\n\nLedger Recovery Key 是一张离线、有 PIN 保护的智能卡，用来安全备份并快速恢复你的 Ledger 钱包。\n\n这相当于是记着助记词的“实体备用钥匙”，但因为有PIN所以又不像写在纸上的助记词那样任何人都可以直接用。\n\n我的(准)全套配备：\n - 家里两个 ledger，一个平时用，一个放着备用\n - 一个 Ledger Recovery Key 放在家里应对需要紧急备份的情况\n - 一份写在纸上的助记词存在银行保险柜里，应对 Ledger 和 Ledger Recovery Key 全部失效的紧急情况"
@@ -2367,9 +2905,10 @@
     "favoriteCount": 82,
     "retweetCount": 7,
     "replyCount": 9,
-    "viewCount": 16503,
+    "viewCount": 16636,
     "local_images": [
-      "images/tw_2016891218689507804_1.jpg"
+      "images/tw_2016891218689507804_1.jpg",
+      "images/pbs_G_1rNBLXYAEmNPv.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2016891218689507804",
     "text": "[ META 期权无风险套利仓位更新 ]\n\n今天META大涨，又回到了$700，我也来更新一下这个24年7月开仓的 META 期权套利仓位。\n\n先简单回顾一下仓位和开仓价格：\nLong 700 PUT: $251.61\nShort 800 PUT: $341.05\nShort 800 CALL: $40.05\nLong 900 CALL: $28.97\n\n都是2026年12月18日到期的期权。\n\n四个期权为一个组合，每一个组合收入权益金 $100.52 * 100:\n$341.05 - $251.61 + $40.05 - $28.97 = $100.52\n\n每一组合的最大亏损是 $10,000 （当META的价格在700以下或900以上时），也就是说，最坏的情况下组合的收益是$52，但是如果算上4%的短期美债利息，每一组合最坏的情况下的收益是：\n$52 + $10,052*0.04*2.5 = $1057.2\n\n这还不是重点，重点是如果META的价格在期权到期时在$700-$900 的区间内时，还能有更高的收益。\n\n如果 META 的价格在期权到期时刚好达到 $800, 那么开仓时收入的权益金就都是利润了：\n$10,052 权益金 + $1057.2 无风险利息 = $11,109.2 收益\n\n我当时胆子小，怕有什么幺蛾子，只做了5个组合，目前浮盈 $8,000 + 一年半4%的无风险利息。\n\n如果今年底 META 的价格在 $800 左右徘徊，那就可以拿到大约 $55k 的收益。\n\n这个套利仓位最舒服的是省心，不管怎么样最后都能拿到4%的无风险利息，外加潜在的上升空间。不像币圈里的套利，每天提心吊胆的，怕爆仓，怕黑客，怕平台跑路。"
@@ -2393,12 +2932,40 @@
     "favoriteCount": 457,
     "retweetCount": 54,
     "replyCount": 22,
-    "viewCount": 154252,
+    "viewCount": 157056,
     "local_images": [
-      "images/tw_1937554377868210500_1.jpg"
+      "images/tw_1937554377868210500_1.jpg",
+      "images/pbs_GuOPYiyWQAQFraN.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1937554377868210500",
     "text": "套利的思维就像一种病毒，一旦入脑，看到什么都忍不住想想有没有无风险或低风险的机会。分享一下去年在美股上做过最完美的一笔套利：\n\n标的是 META Dec ’26 的一个 iron condor 结构：\nLong 700 put + Short 800 put：这边是一个 bull put spread，每套收入 $8,944\nShort 800 call + Long 900 call：这边是一个 bear call spread，每套收入 $1,108\n\n也就是说，整套组合一共收入 $10,052。\n\n这个期权结构到期时的表现是这样的：\n1. 如果 META 到期价格低于 700，bull put spread亏 $10,000，bear call spread归零，总体亏损 $10,000 - $10,052 = 盈利 $52\n2. 如果 META 高于 900，到期时 bear call spread亏 $10,000，bull put spread归零，最终也是盈利 $52\n3. 如果 META 在 700-800 或 800-900 区间内，由于总保费已收入超过 $10,000，最终也是盈利 $52\n4. 如果 META 在 800 附近收盘，两边全部归零，拿满整个 $10,052 收益\n\n另外，因为这是在 portfolio margin account 里做的，所以几乎没有资金成本\n\n把收到的 $10,052 拿去买美债（假设年化收益率 5%），两年（到期在 Dec ‘26）能额外赚约 $1,000+ 的无风险利息，5个组合就是 $5,000+\n如果 META 到期刚好在 $800 附近，两边期权都不被执行，一次性收满 $10,052，5个组合共$50,260\n\n所以这是一笔最低收益 $5,000，最高收益 $50,260 的保本套利。"
+  },
+  {
+    "id": "2132780579082981513",
+    "date": "2026-12-15 10:11",
+    "volumeId": "vol-1",
+    "volumeName": "跨所价差、RWA 与期权套利",
+    "domainId": "01_crossex_rwa_arb",
+    "domainName": "跨所价差、RWA 与期权套利",
+    "topicId": "t-03",
+    "topicCode": "1.3",
+    "topicTitle": "美股期权 Iron Condor 与套利直觉",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 89,
+    "dryScore": 89,
+    "shortNote": "分红结算前的1%无脑对冲",
+    "favoriteCount": 121,
+    "retweetCount": 6,
+    "replyCount": 9,
+    "viewCount": 13910,
+    "local_images": [
+      "images/pbs_HZkk969XUAA3vqU.jpg",
+      "images/pbs_HZkk_JpWMAA7ILC.jpg"
+    ],
+    "tweetUrl": "https://x.com/yourQuantGuy/status/2132780579082981513",
+    "text": "如果看得起一小时赚 1% 的话，这次的机会其实很舒服，当然，前提是要做好监控，不然等你算明白了窗口期就过了。\n\n这不是这次套利里收益最高的路径，但应该是最稳(分红具体数字的公告已经出来，没有任何其他不确定性)、最直观(不用配比，直接1:1多空)的路径。\n\n结算前1小时，okx和币安都前后发公告总分红为16u。我在k线图上随便找个时间点，比如 utc 00:06：\n这一分钟里，币安的价格是140.25-140.86，hyperliquid上的价格是126.69-126.90\n\n假设我们在这一分钟里币安最差的价格开多，也就是140.86；在hyperliquid最差的价格开空，126.69\n\n费率还有最后一次结算，币安这边是收费率的，但太少了所以就忽略不计了，hyperliquid这边是付0.5%的费率(126.69 * 0.5% = 0.63u)\n\n最终收益：\n126.69-140.86+16-0.63 = 1.2u\n\n再毛估估去掉滑点、手续费，就算最后每股收益 1u 吧\n\n最终在1倍杠杆的情况下，roi 是 1 / 126.69 / 2 = 0.4%\n\n因为一小时后结算就能平仓，所以开4倍杠杆轻轻松松，对于总资金就是1.6%的收益。\n\n实际收益比这个数字高，因为我们计算的各种磨损已经是用最差的假设了。"
   },
   {
     "id": "2026599703580692767",
@@ -2419,10 +2986,12 @@
     "favoriteCount": 276,
     "retweetCount": 30,
     "replyCount": 19,
-    "viewCount": 89619,
+    "viewCount": 90448,
     "local_images": [
       "images/tw_2026599703580692767_1.jpg",
-      "images/tw_2026599703580692767_2.jpg"
+      "images/tw_2026599703580692767_2.jpg",
+      "images/pbs_HB_tf6XWEAAGDet.jpg",
+      "images/pbs_HB_thJAWUAAHq8I.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2026599703580692767",
     "text": "分享一个 Alpha，这个月我“只”撸了几万u\n\n事情是这样的，我前段时间不是开始定投 Hype 了吗？\n\n然后我就想着能不能通过期权再增加点收益，一点点也行\n\n就去看了一下各个平台的价格和流动性，结果，这价差大到吓人，按照年化算，能有 1000% 😳 （图1）\n\n而且不是什么复杂的期权结构，就是在一个交易所买一手期权，再去另一个交易所卖一手同样行权价和到期日的期权。\n\n我担心有什么坑，于是只买了一点点试水。几天后到期了，居然一点坑都没有。\n\n于是我开始下单买更多，但是开始贪心了，只想买那些到期日近的，变现快的，放弃了那些远期但套利收益其实更高的期权。\n\n结果还不到一周，套利的机会就没了，明明如果大扫货的话能暴富的，最后却“只”撸了几万u 🥲\n\n虽然这个 alpha 过期了，但是有心的朋友还是可以监控一下，偶尔还是有套利的机会可以小额赚个20%左右的年化，尤其是如果你用统一保证金且账户里本来就有资金，那就是顺便赚的了。（图2）"
@@ -2446,9 +3015,10 @@
     "favoriteCount": 232,
     "retweetCount": 47,
     "replyCount": 25,
-    "viewCount": 43032,
+    "viewCount": 43123,
     "local_images": [
-      "images/tw_1940056023617654991_1.jpg"
+      "images/tw_1940056023617654991_1.jpg",
+      "images/pbs_Gux2jzSXgAAruk8.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1940056023617654991",
     "text": "HOOD 算是我真正意义上的第一只五倍股，今天给它加了一个 collar：买了100 put，卖了140 call，这样就可以安心放着了。\n\ncollar 是我在美股中最常用的策略，也是对冲基金最常用的期权组合之一。在这里简单分享一下：\ncollar 是指在持有股票的同时，买入一个 put + 卖出一个 call\n\n📑以我刚才 HOOD 的操作为例，当前股价 $98，在我已经持有hood的情况下，可以花 $36 买入一张 2027 年 12 月到期的 100 put，同时卖出一张 2027 年 12 月到期的 $140 call，收回 $30，相当于净花 $6 来构建这个保护结构。而这 $6 还包括了目前的价格($98)和 $100 PUT 的差额，所以真实的成本只有 $4 (max loss)。\n\n✅ 如果 HOOD 跌破 100，我可以用 100 的价格卖出\n✅ 如果 HOOD 涨破 140，我的收益封顶，但涨到 140 之前的收益都能享受；\n✅ 如果股价在 100-140 之间，我依然是完整暴露在上涨空间中。\n\n更重要的是：collar 策略可以非常灵活。如果中途遇到大跌，还可以继续操作，比如 roll down put 或者 buy back call 来增加弹性。"
@@ -2472,9 +3042,10 @@
     "favoriteCount": 190,
     "retweetCount": 7,
     "replyCount": 24,
-    "viewCount": 36264,
+    "viewCount": 37856,
     "local_images": [
-      "images/tw_2102376739099832628_1.jpg"
+      "images/tw_2102376739099832628_1.jpg",
+      "images/pbs_HS0hKPfXwAATkMP.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2102376739099832628",
     "text": "[ 持仓2年的套利仓位终于要迎来结果了 ]\n\n虽然这笔套利我已经说过好多次了，但看到昨天 META 大涨后还是忍不住再搬出来分享(显摆)一下，因为实在是喜欢。\n\n这笔持仓我现在还拿着，已经两年了。\n\n虽然不是利润最高的一笔套利，但这是我目前最喜欢的一笔套利：\n - 无本买卖（只要是开了portfolio margin，不占用本金）\n - 持仓最久（24年开的仓位）\n - 风险最小（是真“无风险”套利）\n - 有保底收益（持仓就有约4%的美元利息，$4000）\n - 有上升空间（当meta在到期时价格 $700 - $900 之间，最高收益 $54,000）\n\n如果现在平仓，收益大约 $14,000 （$10,800平仓收益 + $3,500 利息收益）。\n\n还有三个月到期，目前 META 价格是 $741，如果保持目前的价格，收益大约是 $25,000；到期时越接近 $800，收益也越接近 $54,000 的最高收益。"
@@ -2498,9 +3069,10 @@
     "favoriteCount": 84,
     "retweetCount": 7,
     "replyCount": 13,
-    "viewCount": 12299,
+    "viewCount": 12384,
     "local_images": [
-      "images/tw_2006914460800397783_1.jpg"
+      "images/tw_2006914460800397783_1.jpg",
+      "images/pbs_G9n1rQKWsAIpRDH.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2006914460800397783",
     "text": "[ 2025 总结(二)  美股 ]\n\n今年最主要的投资收入依然是美股。\n\n我的收益：27.61%； S&P 500: 16.65%\n我的最大回撤：12%； S&P 500: 19%\n\n今年下半年几乎没操作，因为把精力都放在了 Perp DEX，一直靠着上半年建的仓位在吃老本。\n\n为今年收益做出重大贡献的几个仓位：\n1. 年初低位买入的 TSLA\n2. 从24年开始持有的 HOOD\n3. 一直都持有着的 GOOGL\n4. 从24年开始持有的 SLV\n\n对于美股，我的目标一直都是：比 S&P 更小的回撤，与 S&P 一样或更高的收益。所以我几乎所有的仓位都有 protective put, covered call 或是 collar 作为保护。\n\n对于像我一样生活在海外，对税务比较敏感的人来说，用这些简单期权作为工具的另一个好处是: 通过 tax-loss harvesting 来暂时避税。每个地方具体的税法不一样，但通常来说，roll 一个期权到不同行权价和行权日期，不算 wash sale。因此，假设你有一个计划长期持有的 covered call，在本股涨了的情况下，call options 必定亏了，这时候就可以把 call 给 roll 一下，实现亏损来抵消账户已有的盈利。\n\n今年学习到的新经验：\n即使是好的 trade 也需要谨慎的仓位管理，尤其要考虑到 tail risk 对心态的影响。\n这个经验主要从币股相关的几个交易得来的：\n1. MSTR DEC 17'27 $15 SHORT PUT ($1.5 premium)\n2. BMNR JAN 21'28 25 SHORT PUT ($10 premium)\n3. COIN JAN 21'28 350 SHORT PUT ($110 premium)\n\n这三笔卖 PUT 的交易本身我依然觉得是好的，也是我目前依然持有的。对我自己来说，操作这样的标的时的仓位管理是我新学习到的，因为以前从来没有交易过和币圈相关的股票。尤其是 MSTR 和 BMNR，tail risk 比普通的股票高得多，所以当这两个股票大跌的时候，心里就会嘀咕 “是不是我低估了归零的可能性”。\n\n现在反思后觉得，交易本身没问题，但是我的仓位太重了，因为交易的时候没有想到“当心态发生变化的时候，对tail risk 的判断也会发生变化，从而进一步影响心态”。"
@@ -2526,7 +3098,8 @@
     "replyCount": 4,
     "viewCount": 7623,
     "local_images": [
-      "images/tw_1975569585345556786_1.jpg"
+      "images/tw_1975569585345556786_1.jpg",
+      "images/pbs_G2qZuNgXoAA0OA-.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1975569585345556786",
     "text": "[美股 | 感受牛市的快乐]\n\n对于美股，我自己的目标就是跌的时候比大盘少跌，涨的时候和大盘涨的一样就行了，结果今年跌的时候跌的少，涨的时候涨的多。YTD收益 27%，比S&P 500 高了12%，drawdown 也比 S&P 500 低了一半。\n\n其中近期很大一部分的收益都是通过 BMNR, COIN, GME 的风险可控的期权组合提供的，我之前也分享过。HOOD 也是功臣之一，我从$18持有到现在，虽然之前给它套了100-140的 collar，但依然不妨碍超额收益。\n\n持有 HOOD 的经验也是我长期看好 @Lighter_xyz 的重要原因之一。Fun facts: Lighter 的创始人和 Robinhood 的创始人都叫 Vlad，他们是高中同学，Lighter的Vlad曾经在 Robinhood 的早期做过他们的advisor。另外，如果你看看Lighter的投资人和宣布公测时的祝贺信，就能明白为什么现在 lighter 积分的场外价格已经超过100u一分了：HAUN Ventures, Founders fund (Peter Thiel), a16z, 其中 Joseph Lonsdale (Palantir的联合创始人) 和 Robinhood 的 Vlad 都用私人账户公开祝贺。如果你没听说过这些名字，可以问一下AI，你会被哇哦到。\n\n顺便推荐一下 Howard Marks 的这个视频，我觉得对于 Risk 和 Portfolio Management 的理解非常有帮助。\n\nhttps://t.co/lThwPOdVdL"
@@ -2552,7 +3125,8 @@
     "replyCount": 2,
     "viewCount": 4718,
     "local_images": [
-      "images/tw_1937569854602502352_1.jpg"
+      "images/tw_1937569854602502352_1.jpg",
+      "images/pbs_GuOgO-HXIAA9v-a.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1937569854602502352",
     "text": "@RongKang88190 bull put spread 和 bear call spread 是分开下的，但最快的一单只相差了10秒，最慢的也只相差了80秒，这风险敞口在每个组合保底$1000收益的情况下可以忽略不计了吧。 https://t.co/R5VJeCSFl9"
@@ -2600,9 +3174,10 @@
     "favoriteCount": 265,
     "retweetCount": 31,
     "replyCount": 20,
-    "viewCount": 53420,
+    "viewCount": 53712,
     "local_images": [
-      "images/tw_2027757580357861791_1.jpg"
+      "images/tw_2027757580357861791_1.jpg",
+      "images/pbs_HCQJh5PXYAAQ_X6.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2027757580357861791",
     "text": "今天睡了个懒觉，起床后随手撸了两单错价期权的套利，落袋 200u，都不需要等到到期\n\n我分享的都是干货，就看你自己有没有行动力了\n\n如果你看了我上一个帖子后自己也做了个监控，那么今天你也可以用500u本金在10分钟内赚200u\n\n熊市里的时间线也不一定都是垃圾和撕逼 https://t.co/XkheugDuHQ"
@@ -2626,9 +3201,10 @@
     "favoriteCount": 84,
     "retweetCount": 5,
     "replyCount": 21,
-    "viewCount": 34282,
+    "viewCount": 34370,
     "local_images": [
-      "images/tw_1998203388534591611_1.jpg"
+      "images/tw_1998203388534591611_1.jpg",
+      "images/pbs_G7sLSKzXYAA6Oay.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/1998203388534591611",
     "text": "来更新一下这个策略，两周躺着套利了6.75%。\n\n两周盈利 1450u，但因为HOOD一直在涨，保险起见我把保证金增加到了2万u，所以收益率是 2450/20000 = 6.75%\n\n听说这收益率比存 Stable 高了？（我KYC被卡了，没存进去）\n\n尴尬的是我现在不能平仓，因为HOOD涨太多，股票账户如果有实现盈利的话，交的税可能比套利的收益还高😂😂😂\n\n所以只能等HOOD跌一波再平仓了"
@@ -2727,7 +3303,9 @@
     "viewCount": 4180,
     "local_images": [
       "images/tw_2026624133019086985_1.jpg",
-      "images/tw_2026624133019086985_2.jpg"
+      "images/tw_2026624133019086985_2.jpg",
+      "images/pbs_HCADTwaWsAATBNs.jpg",
+      "images/pbs_HCADXltXYAADxwb.jpg"
     ],
     "tweetUrl": "https://x.com/yourQuantGuy/status/2026624133019086985",
     "text": "@Pro_0xBi 同意，mark price和交割手续费我也花了不少时间去研究，风险确实存在，平时风险不大，主要还是极端情况市场大波动时的tail risk比较高。所以后来我基本都做像你说的那样otm的期权，比如HYPE 80 的 call，两边的价格居然相差 $0.43 https://t.co/VSI8g3EBs7"

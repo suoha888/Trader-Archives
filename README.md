@@ -5,33 +5,33 @@
 
 🌐 **在线阅读总站**：[https://suoha888.github.io/Trader-Archives/](https://suoha888.github.io/Trader-Archives/)  
 👤 **站主与项目维护**：**梭哈.AI**（[@SUOHA_AI](https://x.com/SUOHA_AI)）· [关注站主 X 主页 ↗](https://x.com/SUOHA_AI)  
-🤖 **全站 AI 问答助手**：全站 **19 个子站** 均已统一接入 **一 KOL 一库全量本地 RAG 索引（`data/ai_rag_index.json`，合计 48,132 条索引文档）+ Vercel Edge Serverless 流式网关**（`gemini-3.1-flash-lite` + SSE 实时流式推送，前端零硬编码密钥、支持日期段精准检索、`#t-XX` / `#art-XX` 专题锚点一键跳转、单次会话 3 轮上限与单 IP 限流）。
+🤖 **全站 AI 问答助手**：全站 **19 个子站** 均已统一接入 **一 KOL 一库全量本地 RAG 索引（`data/ai_rag_index.json`，合计 51,831 条索引文档）+ Vercel Edge Serverless 流式网关**（`gemini-3.1-flash-lite` + SSE 实时流式推送，前端零硬编码密钥、支持日期段精准检索、`#t-XX` / `#art-XX` 专题锚点一键跳转、单次会话 3 轮上限与单 IP 限流）。
 
 ---
 
-## 📚 正式上线实战作者名录（已完整收录 19 位实战派 · 77,778 篇全量原推与微博 / 41,929 篇语义去噪精分 · 17,112 篇 S/A 精选 · 270 篇深度长文与专访 · 114 条核心原话模型 · 5,590 张本地实盘配图）
+## 📚 正式上线实战作者名录（已完整收录 19 位实战派 · 83,367 篇全量原推与微博 / 45,114 篇语义去噪精分 · 19,390 篇 S/A 精选 · 295 篇深度长文与专访 · 114 条核心原话模型 · 15,769 张本地实盘配图）
 
 | # | 导师 | Twitter Handle | 核心方向 | 收录规模（清洗 / 全量） | 在线阅读站 | GitHub 开源数据 |
 | :-: | :--- | :--- | :--- | :---: | :---: | :---: |
 | 01 | **allincrypto 熬鹰资本** | [@thankUcrypto](https://x.com/thankUcrypto) | 四源物理隔离全档案（3,420 X 原推 + 943 早期微博 + 56 场币安直播 128 万字逐字稿与真实 K 线 + 3 场专访） | **4,363 篇 + 56 直播 + 3 专访** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/thankucrypto/) | [📂 四源隔离仓](https://github.com/suoha888/Trader-Archives/tree/main/thankucrypto/data/platforms) |
-| 02 | **Wei Paul** | [@coolish](https://x.com/coolish) | BitMEX 时光机、杠铃策略与逆向周期 | **1,909 / 2,581** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/coolish/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/coolish/data) |
-| 03 | **华尔街没有名字** | [@WallStreet0Name](https://x.com/WallStreet0Name) | 裸K多周期、贵金属战役、存储与 13 篇 5 分类长文 | **2,306 / 2,915** + 13 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/wallstreet0name/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/wallstreet0name/data) |
-| 04 | **yourQuantGuy** | [@yourQuantGuy](https://x.com/yourQuantGuy) | Perp DEX 基差套利、微观做市与 4 篇深度长文 | **614 / 673** + 4 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/yourquantguy/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/yourquantguy/data) |
-| 05 | **Meta 猿 🦍** | [@Metabape](https://x.com/Metabape) | 微观机制套利、OLP 负滑点与 6 篇深度长文 | **2,348 / 3,625** + 6 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/metabape/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/metabape/data) |
-| 06 | **川沐｜Trumoo** | [@xiaomustock](https://x.com/xiaomustock) | 美股硬科技、加密大周期与盘口博弈 | **3,103 / 3,866** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/xiaomu/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/xiaomu/data) |
-| 07 | **憨厚的麦总** | [@Michael_Liu93](https://x.com/Michael_Liu93) | Meme 连载教学、链上扒庄与二级轮动 | **2,645 / 5,344** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/michael-liu/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/michael-liu/data) |
-| 08 | **C J** | [@gch_enbsbxbs](https://x.com/gch_enbsbxbs) | DeFi 集中流动性做市与离散网格套利 | **466 / 502** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/cj/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/cj/data) |
-| 09 | **0xWizard** | [@0xcryptowizard](https://x.com/0xcryptowizard) | 四步核心原则、从二级到链上、AI 算力与 FHE | **1,615 / 1,812** + 6 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/0xcryptowizard/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/0xcryptowizard/data) |
-| 10 | **0xSun** | [@0xSunNFT](https://x.com/0xSunNFT) | 链上扫链实战、Meme 赔率与大资金进化 | **1,583 / 2,695** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/0xsun/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/0xsun/data) |
-| 11 | **丰密 · KuiGas** | [@KuiGas](https://x.com/KuiGas) | 大周期配置、以慢制快与 10 篇深度长文 | **3,669 / 5,299** + 10 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/kuigas/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/kuigas/data) |
-| 12 | **风无向** | [@Web3Feng](https://x.com/Web3Feng) | 工作室产业化、长尾确定性套利与 4 篇深度长文 | **4,020 / 5,351** + 4 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/web3feng/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/web3feng/data) |
-| 13 | **magnolia** | [@0xmagnolia](https://x.com/0xmagnolia) | 蓝筹 Alpha 波段与一级链上实战 | **781 / 1,249** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/0xmagnolia/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/0xmagnolia/data) |
-| 14 | **danny · agintender** | [@agintender](https://x.com/agintender) | 合约算法镰刀、做市黑盒、潮汕钱庄与 129 篇深度长文（含早期英文独立区） | **1,295 / 3,277** + 129 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/agintender/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/agintender/data) |
-| 15 | **ZTZZ ₿** | [@ZTZZBTC](https://x.com/ZTZZBTC) | 主观做市、空头纪律与 6.7 万字《慢就是快》 | **715 / 886** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/ztzzbtc/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/ztzzbtc/data) |
-| 16 | **5块的糖** | [@17zxhold](https://x.com/17zxhold) | 小资金山寨滚仓、币安实盘平仓单、强庄识别与提现守财 | **535 / 2,324** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/17zxhold/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/17zxhold/data) |
+| 02 | **Wei Paul** | [@coolish](https://x.com/coolish) | BitMEX 时光机、杠铃策略与逆向周期 | **2,270 / 3,196** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/coolish/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/coolish/data) |
+| 03 | **华尔街没有名字** | [@WallStreet0Name](https://x.com/WallStreet0Name) | 裸K多周期、贵金属战役、存储与 13 篇 5 分类长文 | **2,427 / 3,085** + 13 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/wallstreet0name/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/wallstreet0name/data) |
+| 04 | **yourQuantGuy** | [@yourQuantGuy](https://x.com/yourQuantGuy) | Perp DEX 基差套利、微观做市与 4 篇深度长文 | **750 / 854** + 4 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/yourquantguy/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/yourquantguy/data) |
+| 05 | **Meta 猿 🦍** | [@Metabape](https://x.com/Metabape) | 微观机制套利、OLP 负滑点与 6 篇深度长文 | **2,626 / 4,164** + 6 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/metabape/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/metabape/data) |
+| 06 | **川沐｜Trumoo** | [@xiaomustock](https://x.com/xiaomustock) | 美股硬科技、加密大周期与盘口博弈 | **3,355 / 4,158** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/xiaomu/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/xiaomu/data) |
+| 07 | **憨厚的麦总** | [@Michael_Liu93](https://x.com/Michael_Liu93) | Meme 连载教学、链上扒庄与二级轮动 | **2,769 / 5,520** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/michael-liu/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/michael-liu/data) |
+| 08 | **C J** | [@gch_enbsbxbs](https://x.com/gch_enbsbxbs) | DeFi 集中流动性做市与离散网格套利 | **601 / 722** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/cj/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/cj/data) |
+| 09 | **0xWizard** | [@0xcryptowizard](https://x.com/0xcryptowizard) | 四步核心原则、从二级到链上、AI 算力与 FHE | **1,813 / 2,062** + 7 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/0xcryptowizard/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/0xcryptowizard/data) |
+| 10 | **0xSun** | [@0xSunNFT](https://x.com/0xSunNFT) | 链上扫链实战、Meme 赔率与大资金进化 | **1,659 / 2,825** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/0xsun/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/0xsun/data) |
+| 11 | **丰密 · KuiGas** | [@KuiGas](https://x.com/KuiGas) | 大周期配置、以慢制快与 10 篇深度长文 | **4,041 / 6,156** + 10 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/kuigas/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/kuigas/data) |
+| 12 | **风无向** | [@Web3Feng](https://x.com/Web3Feng) | 工作室产业化、长尾确定性套利与 4 篇深度长文 | **4,297 / 5,824** + 5 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/web3feng/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/web3feng/data) |
+| 13 | **magnolia** | [@0xmagnolia](https://x.com/0xmagnolia) | 蓝筹 Alpha 波段与一级链上实战 | **854 / 1,386** + 1 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/0xmagnolia/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/0xmagnolia/data) |
+| 14 | **danny · agintender** | [@agintender](https://x.com/agintender) | 合约算法镰刀、做市黑盒、潮汕钱庄与 129 篇深度长文（含早期英文独立区） | **1,503 / 3,820** + 149 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/agintender/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/agintender/data) |
+| 15 | **ZTZZ ₿** | [@ZTZZBTC](https://x.com/ZTZZBTC) | 主观做市、空头纪律与 6.7 万字《慢就是快》 | **910 / 1,246** + 2 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/ztzzbtc/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/ztzzbtc/data) |
+| 16 | **5块的糖** | [@17zxhold](https://x.com/17zxhold) | 小资金山寨滚仓、币安实盘平仓单、强庄识别与提现守财 | **609 / 2,554** | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/17zxhold/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/17zxhold/data) |
 | 17 | **憨巴龙王** | [@dotyyds1234](https://x.com/dotyyds1234) | 纯套利打新、魔改海龟波动率仓位、山寨负和模型与跨周期低回撤复利 | **823 / 1,150** + 6 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/dotyyds1234/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/dotyyds1234/data) |
-| 18 | **TingHu♪** | [@TingHu888](https://x.com/TingHu888) | 四年大周期拐点、趋势流动性与群体情绪水温、微博实盘与287条A8经验谈 | **8,232 / 24,655** + 16 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/tinghu888/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/tinghu888/data) |
-| 19 | **Vida · 方程式新闻** | [@Vida_BWE](https://x.com/Vida_BWE) | 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘 | **907 / 1,328** + 70 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/vida_bwe/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/vida_bwe/data) |
+| 18 | **TingHu♪** | [@TingHu888](https://x.com/TingHu888) | 四年大周期拐点、趋势流动性与群体情绪水温、微博实盘与287条A8经验谈 | **8,332 / 24,742** + 16 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/tinghu888/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/tinghu888/data) |
+| 19 | **Vida · 方程式新闻** | [@Vida_BWE](https://x.com/Vida_BWE) | 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘 | **909 / 1,333** + 70 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/vida_bwe/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/vida_bwe/data) |
 
 ---
 
@@ -40,16 +40,6 @@
 | # | 作品 | 作者 | 内容概要 | 规模 | 在线阅读 | 高清 PDF |
 | :-: | :--- | :--- | :--- | :---: | :---: | :---: |
 | 01 | **《老恶魔谈合约》完整典藏版** | 老恶魔（2025.03.28） | 八年主流币合约经验谈：资金管理、短中线、止盈止损、滚仓、杠杆红线、防磨损与出金，附 6 问核心答疑 | **9,555 字 · 14 页** | [📖 在线阅读](https://suoha888.github.io/Trader-Archives/laoemo/) | [⬇️ 下载 PDF](https://suoha888.github.io/Trader-Archives/laoemo/laoemo-contracts.pdf) |
-
----
-
-## 📊 实盘带单档案 · 公开流水复盘
-
-> 无公开交易语录，仅依据交易所公开实盘账本、资金规模与 OKX 四周期真实 K 线留档（含客观风控揭示）。
-
-| # | 带单员 | 项目 ID | 核心规模（AUM / 保证金 / 运行） | 收益 / 提现 / 胜率 / MDD | 数据档案 | 交互式 K 线复盘 |
-| :-: | :--- | :--- | :---: | :---: | :---: | :---: |
-| 01 | **爽翻天** | Binance `5170016259600335617` | **$5.37M**（1,000人）/ **$15,243** / **135 天** | **+$27,652** / **$12,908** / **96.48%** / MDD **47.72%** | [📊 数据档案](https://suoha888.github.io/Trader-Archives/shuangfantian/) | [📈 199 笔复盘](https://suoha888.github.io/Trader-Archives/shuangfantian/trades/) |
 
 ---
 
@@ -73,26 +63,26 @@ Trader-Archives/
 ├── README.md            # 📖 全量开源项目总纲与跳转指引（当前文件）
 │
 ├── thankucrypto/        # 【模范总档】allincrypto 熬鹰资本四源隔离全档案（3,420 X 原推 + 943 微博 + 56 场币安直播 128 万字 + 3 专访）
-├── coolish/             # Wei Paul · BitMEX 时光机、杠铃策略与逆向周期（1,909 / 2,581 · 7 卷 20 节）
-├── wallstreet0name/     # 华尔街没有名字 · 裸K多周期、贵金属战役、存储与 13 篇 5 分类长文（2,306 / 2,915 + 13 长文 · 7 卷 16 节）
-├── yourquantguy/        # yourQuantGuy · Perp DEX 基差套利、微观做市与 4 篇深度长文（614 / 673 + 4 长文 · 6 卷 16 节）
-├── metabape/            # Meta 猿 🦍 · 微观机制套利、OLP 负滑点与 6 篇深度长文（2,348 / 3,625 + 6 长文 · 6 卷 17 节）
-├── xiaomu/              # 川沐｜Trumoo · 美股硬科技、加密大周期与盘口博弈（3,103 / 3,866 · 6 卷 13 节）
-├── michael-liu/         # 憨厚的麦总 · Meme 连载教学、链上扒庄与二级轮动（2,645 / 5,344 · 7 卷 15 节）
-├── cj/                  # C J · DeFi 集中流动性做市与离散网格套利（466 / 502 · 6 卷 16 节）
-├── 0xcryptowizard/      # 0xWizard · 四步核心原则、从二级到链上、AI 算力与 FHE（1,615 / 1,812 + 6 长文 · 7 卷 14 节）
-├── 0xsun/               # 0xSun · 链上扫链实战、Meme 赔率与大资金进化（1,583 / 2,695 + 1 长文 · 7 卷 19 节）
-├── kuigas/              # 丰密 · KuiGas · 大周期配置、以慢制快与 10 篇深度长文（3,669 / 5,299 + 10 长文 · 7 卷 15 节）
-├── web3feng/            # 风无向 · 工作室产业化、长尾确定性套利与 4 篇深度长文（4,020 / 5,351 + 4 长文 · 7 卷 17 节）
-├── 0xmagnolia/          # magnolia · 蓝筹 Alpha 波段与一级链上实战（781 / 1,249 + 1 长文 · 6 卷 16 节）
-├── agintender/          # danny · agintender · 合约算法镰刀、做市黑盒、潮汕钱庄与 129 篇深度长文（含早期英文独立区）（1,295 / 3,277 + 129 长文 · 6 卷 16 节）
-├── ztzzbtc/             # ZTZZ ₿ · 主观做市、空头纪律与 6.7 万字《慢就是快》（715 / 886 + 1 长文 · 6 卷 16 节）
-├── 17zxhold/            # 5块的糖 · 小资金山寨滚仓、币安实盘平仓单、强庄识别与提现守财（535 / 2,324 · 5 卷 11 节）
+├── coolish/             # Wei Paul · BitMEX 时光机、杠铃策略与逆向周期（2,270 / 3,196 · 7 卷 20 节）
+├── wallstreet0name/     # 华尔街没有名字 · 裸K多周期、贵金属战役、存储与 13 篇 5 分类长文（2,427 / 3,085 + 13 长文 · 7 卷 16 节）
+├── yourquantguy/        # yourQuantGuy · Perp DEX 基差套利、微观做市与 4 篇深度长文（750 / 854 + 4 长文 · 6 卷 16 节）
+├── metabape/            # Meta 猿 🦍 · 微观机制套利、OLP 负滑点与 6 篇深度长文（2,626 / 4,164 + 6 长文 · 6 卷 17 节）
+├── xiaomu/              # 川沐｜Trumoo · 美股硬科技、加密大周期与盘口博弈（3,355 / 4,158 + 1 长文 · 6 卷 13 节）
+├── michael-liu/         # 憨厚的麦总 · Meme 连载教学、链上扒庄与二级轮动（2,769 / 5,520 + 1 长文 · 7 卷 15 节）
+├── cj/                  # C J · DeFi 集中流动性做市与离散网格套利（601 / 722 · 6 卷 16 节）
+├── 0xcryptowizard/      # 0xWizard · 四步核心原则、从二级到链上、AI 算力与 FHE（1,813 / 2,062 + 7 长文 · 7 卷 14 节）
+├── 0xsun/               # 0xSun · 链上扫链实战、Meme 赔率与大资金进化（1,659 / 2,825 + 1 长文 · 7 卷 19 节）
+├── kuigas/              # 丰密 · KuiGas · 大周期配置、以慢制快与 10 篇深度长文（4,041 / 6,156 + 10 长文 · 7 卷 15 节）
+├── web3feng/            # 风无向 · 工作室产业化、长尾确定性套利与 5 篇深度长文（4,297 / 5,824 + 5 长文 · 7 卷 17 节）
+├── 0xmagnolia/          # magnolia · 蓝筹 Alpha 波段与一级链上实战（854 / 1,386 + 1 长文 · 6 卷 16 节）
+├── agintender/          # danny · agintender · 合约算法镰刀、做市黑盒、潮汕钱庄与 149 篇深度长文（含早期英文独立区）（1,503 / 3,820 + 149 长文 · 6 卷 16 节）
+├── ztzzbtc/             # ZTZZ ₿ · 主观做市、空头纪律与 6.7 万字《慢就是快》（910 / 1,246 + 2 长文 · 6 卷 16 节）
+├── 17zxhold/            # 5块的糖 · 小资金山寨滚仓、币安实盘平仓单、强庄识别与提现守财（609 / 2,554 · 5 卷 11 节）
 ├── dotyyds1234/         # 憨巴龙王 · 纯套利打新、魔改海龟波动率仓位、山寨负和模型与跨周期低回撤复利（823 / 1,150 + 6 长文 · 6 卷 13 节）
-├── tinghu888/           # TingHu♪ · 四年大周期拐点、趋势流动性与群体情绪水温、微博实盘与287条A8经验谈（8,232 / 24,655 + 16 长文 · 6 卷 13 节）
-├── vida_bwe/            # Vida · 方程式新闻 · 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘（907 / 1,328 + 70 长文 · 6 卷 14 节）
-├── laoemo/              # 📜【单篇典藏】《老恶魔谈合约》完整典藏版在线阅读页 + 14 页高清重排版 PDF
-└── shuangfantian/       # 📊【实盘带单】爽翻天公开带单数据档案 + 14 品种 199 笔 OKX K 线复盘（含马丁与风控揭示）
+├── tinghu888/           # TingHu♪ · 四年大周期拐点、趋势流动性与群体情绪水温、微博实盘与287条A8经验谈（8,332 / 24,742 + 16 长文 · 6 卷 13 节）
+├── vida_bwe/            # Vida · 方程式新闻 · 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘（909 / 1,333 + 70 长文 · 6 卷 14 节）
+├── laoemo/              # 📜【单篇典藏】《老恶魔谈合约》完整典藏版在线阅读页 + 14 页高清重排版 PDF + 15 笔实盘 K 线复盘（trades/）
+└── shuangfantian/       # 📈【实盘档案】爽翻天 · 币安公域带单数据档案（静态非 AI）+ 199 笔 14 品种 OKX K 线复盘（trades/）
 ```
 
 ---

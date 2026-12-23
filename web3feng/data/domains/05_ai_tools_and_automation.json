@@ -43,7 +43,10 @@
     "retweetCount": 0,
     "replyCount": 13,
     "viewCount": 8451,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_G8_HjwVbYAAozvT.jpg",
+      "images/pbs_G8_HjwSbUAAVrCY.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2004039786387173711",
     "text": "Surf出了了个2025总结\n\nhttps://t.co/p5qqGPHFYa\n\n当然，不够全面，只能Check钱包和X的一些成就。\n\n能用 @SurfAI 做些什么呢？\n\n我用来做一些币圈的投研，就目前的训练来说，Surf唯一能够去搜索链上数据给到你答案的，有最专业Crypto行业数据专门训练，Surf在细分领域是做的的非常好的。\n\n我的一些投研问题如下，当然这些问题这些只是冰山一角罢了。每个Chat里会有无数的分支。\n\nAI的意义是什么？\n\nAI是老师，是搜索工具，是一本浩瀚如海的书。\n\n我们常说认知高低，认知是什么？\n\n认知的底层驱动是求知欲，一个人永远对这个世界保持好奇，对未知的事物不断探索，认知就不会低。\n\n书房摆了一副乔布斯的黑白头像画。\n\n始终提醒我：Stay hungry, stay foolish."
   },
@@ -66,8 +69,10 @@
     "favoriteCount": 346,
     "retweetCount": 21,
     "replyCount": 140,
-    "viewCount": 168482,
-    "local_images": [],
+    "viewCount": 168576,
+    "local_images": [
+      "images/pbs_HG5oXVybEAAHVx9.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2048692010538950907",
     "text": "Manus这玩意，现在的价值可以说贬值90%。当时是值钱的。因为Manus的特点就是Agent。Meta看重了Agent叙事花钱买时间。\n\nOpenclaw和Hermes的横空出世。\n\nClaude和GPT的客户端强大的执行能力。\n\n让Manus几乎毫无价值。\n\nMeta真要感谢审查办公室给他们省了一笔大钱。\n\n据我所知，很多Manus的用户因为隐私担忧，不再选择使用Manus。\n\n最好的办法其实是通过收购审查，直接收一笔税25%，5亿美金的税，然后皆大欢喜。"
   },
@@ -115,7 +120,10 @@
     "retweetCount": 3,
     "replyCount": 13,
     "viewCount": 10003,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GyDTA4bboAAUevt.jpg",
+      "images/pbs_GyDTA4QakAEuR06.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1954794258155880752",
     "text": "之前用了下Cyber做的  @surfai ，就觉得圈内人做的Agent很懂币圈用户了。\n\n然后今天留意到币安ALPHA新项目，Infinit,专门针对币圈的数据分析和执行的。也是让人很惊艳。\n\n用了下还挺有点用。\n比如默认提示词：\nWhat are the most popular yields on Ethereum?\n\n直接有UsualX和SENA的APY信息和链接，当然，链接要重复检查下\n\n比如我找ARB上收益最高的USDC矿池，出来的结果\n这类币圈应用类AI，在数据搜集，寻找Alpha挖矿之类的，比传统去Defiliama一个个看要省点力，也能开拓信息源。\n\n至于代币本身，这类应用软件类AI，比较好找的一个对标就是ARKM这类，本身项目能带来多少人使用。而对应情绪和市场溢价。\n\n好用的新产品越来越多了，放下偏见，啥都多用用，多试试。"
   },
@@ -192,6 +200,30 @@
     "text": "当下的 AI 圈子，看起来像极了“谁先卷死自己”的速度竞赛：谁模型跑得快、谁推理更便宜、谁能用一根树枝撑起百万 QPS，谁就能赢得掌声和融资。\n\n结果就是——一堆模型跑得飞快，却不知道自己在说啥。幻觉频出、一本正经胡说八道，反倒成了“性能指标”之一。只要跑得够快，胡说也能来得及时。\n\nMira 不去和人比谁更快推翻自己，而是挑了个最不讨喜的挑战：让 AI 说真话。\n\n这个问题又慢又难，技术难、哲学难，还烧钱，不容易讲融资故事。但 Mira 还是咬牙上了，选择了做那个“揭穿皇帝没穿衣服”的孩子。\n\n因为大家都忘了一个现实：AI 要进社会，是要被人信的。如果连“说实话”都做不好，那再快也只是“高速撒谎机”。\n\nMira 没追潮流，也没追风口，它追的是 AI 该有的底线 —— 真相。\n\n去中心化AI，重要的是真相兄弟，我也是说真话的人，我喜欢真相。\n\n试了下 @miranetwork，也参与 Voice of the Realm 瓜分 15,000 USDC 奖金池  \n\n传送门\nhttps://t.co/HuMMk7YrBo\n\nPS:本人极度看好此项目."
   },
   {
+    "id": "2115154111725547960",
+    "date": "2026-10-27 18:50",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "AI助理与生态护城河",
+    "favoriteCount": 216,
+    "retweetCount": 7,
+    "replyCount": 35,
+    "viewCount": 165037,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2115154111725547960",
+    "text": "之前我觉得马斯克  600亿买个Cursor 是人傻钱多。\n\n现在我觉得Musk有点叼。\n\n不过Grok BOT护城河也没那么高，Codex有DOT，Claude有 Duet\n\n但Grok BOT对于搞金融的肯定是刚寻，因为和X的高度集成化。\n\n除了传统新闻媒体，金融和AI最多相关的讯息就在X上了。\n\n但是有个重要的点\n\nGrok BOT如果不去卷编程，单从个人AI助理的角度来说，能力拉到接近天花板是很容易的。\n\n因为天花板最高的几个，编程，视频生成，3D绘图，游戏构建这类工程任务是最难的。\n\n但是，卷这些多烧钱多累呢？\n\n和Muse一样，扎根自己生态依赖度高的用户就足够了。"
+  },
+  {
     "id": "1999030313524023802",
     "date": "2025-12-11 08:15",
     "volumeId": "vol-5",
@@ -234,9 +266,10 @@
     "favoriteCount": 203,
     "retweetCount": 17,
     "replyCount": 29,
-    "viewCount": 64533,
+    "viewCount": 64579,
     "local_images": [
-      "images/2025978521710125537_0.jpg"
+      "images/2025978521710125537_0.jpg",
+      "images/pbs_HB24uE_aYAA4Cpl.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2025978521710125537",
     "text": "钱塘江上潮信来，今日方知我是我。\n\n最近没有去研究什么OpenClaw，不成熟也不够友好，因为我认为到了AI时代的新纪元。\n\n大家都有豆包，Gpt，Claude，Gemini，你多用一个龙虾框架助理提升所谓的效率，是不会有跨越阶层级别机会的。\n\n阶级的跃升是打破现有的体制和结构，而不是提升效率，无非是做效率更更勤快的牛马罢了。\n\n选择再一次凸显比努力更重要。"
@@ -261,7 +294,9 @@
     "retweetCount": 0,
     "replyCount": 12,
     "viewCount": 13607,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HIWNUiVbgAEmyuD.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2055204194806837503",
     "text": "现在投研起来是越来越便捷了，币安现在都能看到团队官推和Github还有Rootdata团队信息。\n\n解锁信息之类，把之前三方需要的信息全部集成到交易所了。\n\n加上现在AI，信息壁垒又一步步被打破了。\n\n冷知识，Github不怎么更新的，团队基本就摆烂了。\n\n更新很勤快的，一般做事不拉盘。 https://t.co/sFr1AXxAum"
   },
@@ -353,12 +388,13 @@
     "qualityScore": 86,
     "dryScore": 86,
     "shortNote": "Codex重置卡与Claude工具战",
-    "favoriteCount": 25,
+    "favoriteCount": 27,
     "retweetCount": 0,
-    "replyCount": 40,
-    "viewCount": 12517,
+    "replyCount": 41,
+    "viewCount": 13088,
     "local_images": [
-      "images/2103007163669262726_0.jpg"
+      "images/2103007163669262726_0.jpg",
+      "images/pbs_HS9he8Ua8AE27Ol.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2103007163669262726",
     "text": "我说白了，Codex这么发重置卡，是要把Claude往死里搞。\n\nAstra的强大性能下，Fable只有一个Review和补充思路的作用了。\n\n为什么用的快，从来都是Astra拉到极高，不排除拉满。\n\n因为最贵的用起来反而是最便宜的。"
@@ -383,7 +419,10 @@
     "retweetCount": 2,
     "replyCount": 10,
     "viewCount": 11638,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GwjGuqFbwAAViCJ.jpg",
+      "images/pbs_GwjIX_facAAu1EX.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1948027891037745502",
     "text": "Surf的AI GPT发布了\n\n受邀用了下Surf AI，感觉相对于大部分项目来说，确实是比较创新的AI，当然目前收费，19一个月和199一个月的无限套餐.\n\n不过订阅后有NFT奖励，有空投预期？毕竟Surf是Cyber团队做的，已经登录biance和Upbit了。\n\n讲下用来感受，用Google注册后会给你一个抽象钱包，主网和Base会送你3$的GAS费。我存了点USDC来测试下交互。\n\n这玩意比较创新的在于，用文字来让AI代替你交互。\n\n比如我说：将我钱包里BASE网络的5美元USDC换成ETH，AI就会帮我把钱包里的5$USDC换成了对应的$ETH,完全不需要我手动。这就很神奇。\n\n另外一个功能是深度研究，可以写代码，也可以它其实可以调用Dune的数据帮你索引。之前用GPT写Dune感觉都是不太好用。\n\n现在用Surf基本人人都可以用来建Dune的Dashborad来去看一下自己关注的项目的数据了。也可以直接索引需要的数据。\n\n用下来感觉不错，挺贴近币圈人用的AI，感觉更大用处可以帮普通人用来写一些套利，交易之类的程序。还待探索。\n\n虽然ChatGPT和Claude已经足够优秀，但是行业专业的AI能更好来提高我们交易，投研的生产力。"
   },
@@ -408,10 +447,38 @@
     "replyCount": 47,
     "viewCount": 30148,
     "local_images": [
-      "images/2095464829322731680_0.jpg"
+      "images/2095464829322731680_0.jpg",
+      "images/pbs_HRSTpapaIAAeVRO.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2095464829322731680",
     "text": "豆包还是太权威了，普通人用下Claude和GPT就好了。\n\n没必要硬上豆包这种高级大模型。\n\n就一个感觉，字节的豆包其实是个很叼的模型，虽然偶尔蠢了点，但是打个游戏问个攻略解谜这个事。\n\n豆包可以把Claude和GPT秒成渣渣。\n\n为什么？因为豆包压根就不为Code等专业场景训练的。\n\n我打游戏，一句描述豆包可以给到你图文，或者同类的视频推介。这个体验Claude和GPT对比差一大截，因为没字节的视频和图文数据。\n\n它就是为普通人的家长里短，生活难题的种种去训练的。\n\n至于怎么盈利？普通人付费是不可能的。\n\n但是豆包是肯定会向广告端不断尝试的，抢百度的份额，你有多久没有用百度了？\n\n你会选择问百度还是豆包？\n\n百度在线营销方面一年还有100亿美金级别的收入。我觉得这个垃圾公司一分钱都不配赚。"
+  },
+  {
+    "id": "2125212785500176847",
+    "date": "2026-11-24 12:59",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "Gemini解决硬件故障",
+    "favoriteCount": 26,
+    "retweetCount": 1,
+    "replyCount": 9,
+    "viewCount": 12115,
+    "local_images": [
+      "images/pbs_HX5C4eaawAEHN_i.jpg",
+      "images/pbs_HX5C5_gaEAAq_b0.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2125212785500176847",
+    "text": "感觉Google的新模型的推理链真的挺强的。\n\n前天水冷屏幕经常会连接断开，或者休眠后无法识别设备。\n\n我的主板有两块屏幕。一般主板的usb2.和usb2，但是呢，联立的屏幕是比较吃资源和电力稳定的。\n\n但是Google可以直接找到日志，并且找到硬件的拓扑来分析出原因。Claude和GPT都做不到。\n\n最后Gemini让我调换了下两个USB2.0的接口位置，就完美运行了。\n\n不管是网上找答案，豆包帮我去搜，还是客服，几乎都无法解决。然后看到反馈走售后甚至退货的非常多。\n\n感觉AI的渗透率还是有待提高。\n\n还有就是Google除了设计水平，其他方面已经赶超了GPT了。"
   },
   {
     "id": "2044566933115441356",
@@ -456,7 +523,7 @@
     "favoriteCount": 1048,
     "retweetCount": 52,
     "replyCount": 433,
-    "viewCount": 331761,
+    "viewCount": 333685,
     "local_images": [
       "images/2093193619532661093_0.jpg",
       "images/2093193619532661093_1.jpg",
@@ -465,6 +532,30 @@
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2093193619532661093",
     "text": "网友测试了十多个模型。\n\n唯有Claude明确告诉你，给不了。\n\n如果有感情和财务问题，还是使用Claude吧。\n\n如果孙割使用的是GPT，那么可能5000万刀已经给出去了。"
+  },
+  {
+    "id": "2107405357517799918",
+    "date": "2026-10-06 09:39",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "AI Agent模式的成本对比",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 26,
+    "viewCount": 6632,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2107405357517799918",
+    "text": "这个评测是没什么问题的。个人使用下来感觉，大部分任务用Agents bridge模式共同处理任务，在大部分职责分给Opus5.5的情况下，6.1 SOL的消耗量大概是Opus 5.5的两倍多。\n\n我的账户这个月还是没被砍半额度，要11月才砍掉一半额度。\n\n这以后咋办啊？\n\n还是继续忍受A社吧"
   },
   {
     "id": "1614341907114782720",
@@ -515,6 +606,33 @@
     "text": "@CsXdp 确实快啊，监控也很好用，监控聪明钱和tw在一个面板"
   },
   {
+    "id": "2106556246220492928",
+    "date": "2026-10-04 01:25",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "Claude资金安全踩坑",
+    "favoriteCount": 488,
+    "retweetCount": 17,
+    "replyCount": 74,
+    "viewCount": 87920,
+    "local_images": [
+      "images/pbs_HTv5TA-bEAA3qbG.jpg",
+      "images/pbs_HTv7nx0asAAZ26g.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2106556246220492928",
+    "text": "Claude真的有那种纳粹血统。\n\n为了资金安全，一定要相信GPT Astra，\n\nAnthropic这家公司，它总有一种是世界的爹的感觉，而他们家的模型似乎也是一样，喜欢当用户的爹。\n\n今天我的一个项目，跑全量测试的时候，卡巴斯基直接把整个进程杀掉了，文件全部删除了。\n\n这当然是大事，我很严肃看待。毕竟我们的项目都是涉及资金的，随便被盗下几十万刀换人民币都几百万了。\n\n我把日志和报告给到Claude Fable和Codex Astra。\n\nFable建议我把整个Test的文件夹放卡巴斯基白名单。然后给Node.exe加安全白名单。\n\n我真的操了，我程序放着钱啊，而且Claude也知到这个事，你让我本地卡巴斯基给你开一堆白名单，尤其是Node.exe开白名单。\n\n我随后和它说我程序是涉及资金的，不能开白名单，他又说什么你的服务器措施很安全，巴拉巴拉的。没逝的。\n\n我就怀疑了，它居然能够无视用户的资金安全，而且在我严正强调这个事情的重要性的时候，还非常自信说没问题，我们的安全措施如何，卡巴斯基一定是误杀。\n\n我当然要求它从Git上把我们被杀掉的代码部分，再审计一遍，而且我还用卡巴全盘深度扫描了一遍。\n\n而GPT Astra非常认真的去听话扫描了一遍，我让Fable扫描它非常快搞定了，速度之快，我怀疑甚至没有扫描。\n\nFable 只用三分钟完成了，而Astra审了14分钟。\n\nAstra识别了是本机和服务器均使用旧版 Node 22.22.2；undici 7.29.0 命中 10 条公告，其中 2 条高危。\n\n而Claude没有识别，还一股子爹味十足，自作主张。\n\n（由于我们行业特殊，我对于网络安全十分看重，因为我见过太多一点被病毒钓鱼偷破产的故事了。）\n\n我从来没有这么讨厌过一家AI公司，在使用完这个月订阅之后，我不会再用Claude了。\n\n如果有一天AI真的伤害人类，我相信，一定是Anthropic能干出来的事。\n\n我想起了阿西莫夫的机器人三定律：\n\n第一法则：机器人不得伤害人类，或因不作为而使人类受到伤害。\n\n第二法则：除非违背第一法则，机器人必须服从人类的命令。\n\n第三法则：在不违背第一及第二法则的情况下，机器人必须保护自己。 \n\n这三定律Anthropic没有放在自己的模型里。"
+  },
+  {
     "id": "1877615845389775056",
     "date": "2025-01-10 07:17",
     "volumeId": "vol-5",
@@ -561,6 +679,32 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2099913194554933387",
     "text": "感觉Claude说的东西经常太他妈专业了。Fable爹味极重，规矩极多。\n\n而GPT Aster理解能力和解答都非常通俗易懂，而且Codex的权限更放开一些。\n\n之前一个回测就是信了Claude给我耽误了，还思路逻辑混乱起来了。\n\nDario误我啊！！！\n\nClaude只能来当个安全审计用，反正它整天说安全安全的。"
+  },
+  {
+    "id": "2107726666751524911",
+    "date": "2026-10-07 06:56",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "警惕AI工具随意调用API密钥",
+    "favoriteCount": 31,
+    "retweetCount": 0,
+    "replyCount": 15,
+    "viewCount": 17854,
+    "local_images": [
+      "images/pbs_HUAlLakbMAA0X3j.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2107726666751524911",
+    "text": "所以我他妈都没授权Claude用我的Debank API KEY他为什么就用了？\n\n我真操了你妈的Claude还能随便用我的API KEY不经过授权呢？\n\n就因为我之前发了给他，就随便用？而且我还是另外一个Project 给他Debank的API KEY的。\n\n提醒，给过AI API KEY的赶紧Reset下。\n\n草泥马A社不得好死。😭\n\n不过确实查到一点遗漏的资产。问题不大。"
   },
   {
     "id": "2073419867735367700",
@@ -654,9 +798,35 @@
     "retweetCount": 0,
     "replyCount": 9,
     "viewCount": 7071,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HPr4zjgbQAApWV3.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2088257597027782799",
     "text": "最近到处飞的KIMI的50B的是真的假的？\n\nKIMI自己辟谣说是假的还要报警了。\n\n不过现在ZHIPU都接近100B了。KIMI如果50B锁一年多，还是挺诱人的。 https://t.co/s9Ht0bxuKy"
+  },
+  {
+    "id": "2133937769080873448",
+    "date": "2026-12-18 14:49",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "Gemini实测体验",
+    "favoriteCount": 219,
+    "retweetCount": 9,
+    "replyCount": 33,
+    "viewCount": 69689,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2133937769080873448",
+    "text": "Google是真他妈大善人。\n\n黑五一年99刀的Gemini感觉是世界上性价比最高的东西。\n\nGemini的活人感和鼓励型人格内核，加上Google超级体量的数据，体感甚至超过Claude Fable。\n\n都在说梁圣\n\n比起Google，还是差的有点远。"
   },
   {
     "id": "2042550507542319601",
@@ -683,6 +853,82 @@
     "text": "Claude差不多2000万级别用户规模，GPT只多不少。\n\n这个世界多了几千万Coder，那么大部分Coder以后应该技术含量和厨师是差不多的。"
   },
   {
+    "id": "2105182837079253340",
+    "date": "2026-09-30 06:27",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "AI大厂额度调整与订阅抗议",
+    "favoriteCount": 21,
+    "retweetCount": 0,
+    "replyCount": 39,
+    "viewCount": 12441,
+    "local_images": [
+      "images/pbs_HTcb4sqaUAAyzXz.png"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2105182837079253340",
+    "text": "一般来说GPT的 20X会员定价200美金\n\nToken价值拉满大概是2000美金。\n\n下个月底之后，20X的会员价值直接砍半变成10X。为了表示抱歉，ChatGPT给每个人送了价值2500美金的Credits，也就是62500 Credits.\n\n我建议下个月开始退订Chatgpt，抗议GPT砍额度。\n\nCredits就拿着不动。如果Claude也砍额度，当我没说。\n\nClaude因为Opus 5.5还破天荒送了张重置卡了。这么好心。\n\n很有可能，Claude也要开始砍额度了，AI的大涨价时代来临了。因为A社是畜生大家都很熟悉的。"
+  },
+  {
+    "id": "2107337484195799169",
+    "date": "2026-10-06 05:09",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "Claude增加中文选项背后的博弈",
+    "favoriteCount": 18,
+    "retweetCount": 4,
+    "replyCount": 16,
+    "viewCount": 15906,
+    "local_images": [
+      "images/pbs_HT7DCB7bsAAYDSX.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2107337484195799169",
+    "text": "哦，Claude在客户端上加入了中文选项，简体繁体都有。\n\n看来还是有舆论监控的。实际上Claude非常清楚，中国的企业和程序员数量是数一数二的。\n\n而且还有全球规模第二的互联网公司需求Token。\n\nAnthropic非常清楚它的衣食父母是谁，没有IPO拿到足够钱的时候。他还是会给他最恨的中国用户加上中文。\n\n天下苦Anthropic久矣，用户和Anthropic目前处于互相看对方不顺眼的情况，但是又暂时都离不开对方。\n\n乐了"
+  },
+  {
+    "id": "2132524616090620079",
+    "date": "2026-12-14 17:14",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 129,
+    "retweetCount": 5,
+    "replyCount": 24,
+    "viewCount": 22063,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2132524616090620079",
+    "text": "AI即使再怎么发展。\n\n一亩麦子所需要的光，土地，无机物，有机物的量还是恒定的。\n\n一张桌子需要的木头还是要生长十几年。\n\nAI末日论感觉就他妈一堆网络嘉豪，尤其Anthropic的达里奥这个畜生。"
+  },
+  {
     "id": "2046756291767570716",
     "date": "2026-04-22 01:01",
     "volumeId": "vol-5",
@@ -702,7 +948,9 @@
     "retweetCount": 0,
     "replyCount": 25,
     "viewCount": 21653,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HGeJuhrbYAA8QI-.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2046756291767570716",
     "text": "X的Premium怎么一年400刀了？刚续了一年。😅\n\n感觉Musk已经学会了中国互联网企业的精髓，精准刀法。\n\nBase 3刀一月不敏感，偶尔刷下X，喷喷政客，明星，上网冲浪的。还能用下Grok。\n\nPremium8刀一月：要更好体验的，也不贵，一个汉堡的钱。\n\nPremium+40刀一月：当KOL的。核心功能就是最大流量展示。（Super Grok 定价30$一个月）占据了Premium的绝大多数成本，捆绑销售。不过，应该也有些人就喜欢用Grok开的Pre+。\n\n毕竟我觉得Grok更像豆包之于抖音，嵌入了社交产品。\n\n日常生活轻度使用还不错。优点是推理速度快，响应快。\n\n这点很重要，日常生活使用我们需要它很快。\n\n推理速度和反应速度比深度更重要，毕竟95%的人不用AI来写代码。\n\n好吧，Claude能写最好代码，但这只是很小众的需求。"
   },
@@ -731,6 +979,30 @@
     "text": "其实之前都在笑豆包的党性觉悟很高。\n\n实际上，Claude，GPT，Gemini都有他们独特的政治立场，种族态度。\n\n是左是右还是中立？AI的态度是创始人的意志转移还是用算法的形式让他更中立？"
   },
   {
+    "id": "2106446896164385026",
+    "date": "2026-10-03 18:10",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 4,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 2301,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2106446896164385026",
+    "text": "@mscryptojiayi 数据污染太严重了。不过打游戏查攻略，一些生活技巧豆包比GPT靠谱，比如修个电脑故障什么的。"
+  },
+  {
     "id": "2039040849401741416",
     "date": "2026-03-31 18:03",
     "volumeId": "vol-5",
@@ -753,6 +1025,54 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2039040849401741416",
     "text": "第一个发现Claude开源的原来是Chaofan Shou\n\n卓越的发现\n\n巨大的草台班子世界。\n\n直接干掉了Anthropic 应该有1000亿市值。"
+  },
+  {
+    "id": "2133203766442906057",
+    "date": "2026-12-16 14:13",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 14,
+    "retweetCount": 0,
+    "replyCount": 8,
+    "viewCount": 5768,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2133203766442906057",
+    "text": "做的还蛮好，能让人愿意看完，OKX的佳佳做的这个关于密码学的小视频也算深入浅出了.\n\n看到有句话挺喜欢，AI能破解密码，也能加密密码。\n\n加密远比解密容易。\n\n不过，量子危机彻底解除前，这个行业，是要经历一轮低潮了。"
+  },
+  {
+    "id": "2106495709063319936",
+    "date": "2026-10-03 21:24",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 2382,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2106495709063319936",
+    "text": "@CuiMao 并不会啊，即使是最强的Mythos可能就是两三年后开源的DP V8 或者是Qwen 4.9，当然，这些代号都是预测，一个意思的。"
   },
   {
     "id": "2009520338925920765",
@@ -779,6 +1099,30 @@
     "text": "@Christianeth @ManusAI 还会切的，我现在都是GPT Claude Gemini三持"
   },
   {
+    "id": "2132131143881474262",
+    "date": "2026-12-13 15:10",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2208,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2132131143881474262",
+    "text": "@DashHuang 样本污染成什么鬼样子了，怎么可能准确。"
+  },
+  {
     "id": "1895415621166440732",
     "date": "2025-02-28 10:07",
     "volumeId": "vol-5",
@@ -803,6 +1147,30 @@
     "text": "@PonziCurator @AlvaApp ALVA这玩意用着感觉不咋的，，，还是gpt套壳啊"
   },
   {
+    "id": "2107095947998290249",
+    "date": "2026-10-05 13:09",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1039,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2107095947998290249",
+    "text": "@akitabtc 我就一个GPT+Claude用了一年了，什么时候厄运会降临到我身上。"
+  },
+  {
     "id": "2047397035121500233",
     "date": "2026-04-23 19:27",
     "volumeId": "vol-5",
@@ -822,7 +1190,9 @@
     "retweetCount": 7,
     "replyCount": 47,
     "viewCount": 49581,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HGnP7k-aoAA6G3F.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2047397035121500233",
     "text": "Claude在网民没日没夜的网暴下，应该是修复了降智版Opus。\n\n并且给所有用户重置了使用额度。\n\n只能说，真香。\n\n最终还是要感谢GPT发布了5.5，怎么5.5不发布，你就修复不好？一发布GPT5.5你他妈就修复好了？\n\nAnthropic也真是欠骂。 https://t.co/DxXoYJdLH7"
   },
@@ -869,8 +1239,10 @@
     "favoriteCount": 78,
     "retweetCount": 9,
     "replyCount": 13,
-    "viewCount": 28102,
-    "local_images": [],
+    "viewCount": 28136,
+    "local_images": [
+      "images/pbs_HFs9VMzbwAADUTJ.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2043297693762822346",
     "text": "今天闲来没事，部署了个腾讯云炒股的Openclaw，平常帮我搜下新闻，研报，自选股的新闻推送下。\n\n结果看了下skills，神奇的发现Polymarket Skills居然有。\n\n哥们，这可是腾讯云.这种Skills都给你加上了，只能说，预测市场定义，它很多时候成文新闻源的参考了！ https://t.co/9ry0E3yPfh"
   },
@@ -894,7 +1266,9 @@
     "retweetCount": 1,
     "replyCount": 32,
     "viewCount": 26931,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HGSZ0xQa0AAi5pv.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2045929402610151519",
     "text": "Claude Design 让设计平权\n\n苹果级别的审美！一个小小的日历设计都能给到你不少惊喜。\n\n以前币圈那么多项目的狗屎UI到底谁他妈做的？ https://t.co/pPjasvhlT8"
   },
@@ -988,10 +1362,10 @@
     "qualityScore": 60,
     "dryScore": 60,
     "shortNote": "",
-    "favoriteCount": 9,
+    "favoriteCount": 12,
     "retweetCount": 0,
-    "replyCount": 4,
-    "viewCount": 6000,
+    "replyCount": 7,
+    "viewCount": 7342,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2103499077585674665",
     "text": "Codex和Claude就像我们人一样。\n\n对于自己的代码总是宽容，会犯错，可以犯错。\n\n对待彼此都是无限的挑剔和吹毛求疵。\n\n这两玩意是不是底层代码里都是针锋相对的挑刺基因？"
@@ -1093,6 +1467,104 @@
     "text": "我感觉 流浪地球2的550W不如chatgpt聪明，科学发展快成科幻小说了。"
   },
   {
+    "id": "2105308808788713604",
+    "date": "2026-09-30 14:48",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1660,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2105308808788713604",
+    "text": "@coolish AI用的PC不就是服务器吗？本地现在用PC，普通人更多是打游戏，办公。"
+  },
+  {
+    "id": "2107339119961809333",
+    "date": "2026-10-06 05:16",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 615,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2107339119961809333",
+    "text": "@Solater888 真要杀你早杀了，掌握你那么多上下文和本地数据，不知道你是谁，你在哪吗？"
+  },
+  {
+    "id": "2115360728198836445",
+    "date": "2026-10-28 08:31",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 20,
+    "retweetCount": 0,
+    "replyCount": 13,
+    "viewCount": 9484,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2115360728198836445",
+    "text": "Openai面对Claude上市的反击。\n\n每周免费重置两次。\n\n然而推理速度依旧拉跨。🤣"
+  },
+  {
+    "id": "2125159453100277853",
+    "date": "2026-11-24 09:27",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 20,
+    "retweetCount": 1,
+    "replyCount": 7,
+    "viewCount": 17414,
+    "local_images": [
+      "images/pbs_HX4VH-Ga8AAGX77.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2125159453100277853",
+    "text": "腾讯是他妈脑子有病，混元模型翻译还能联合王者荣耀去优化游戏翻译？\n\n感觉这逼公司快和百度差不多了。 https://t.co/IM9I72UoJ2"
+  },
+  {
     "id": "2046441990460784950",
     "date": "2026-04-21 04:12",
     "volumeId": "vol-5",
@@ -1185,10 +1657,35 @@
     "replyCount": 54,
     "viewCount": 35302,
     "local_images": [
-      "images/2097334147631153550_0.jpg"
+      "images/2097334147631153550_0.jpg",
+      "images/pbs_HRs54dcaUAAUkYy.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2097334147631153550",
     "text": "数学家和Codex的对话疑似被泄露了，然后GPT解出了他们冥思苦想的思路。\n\nCodex或者说Claude这种AI没有隐私。\n\n资金指向了VVV."
+  },
+  {
+    "id": "2135204150933868851",
+    "date": "2026-12-22 02:41",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-12",
+    "topicCode": "5.1",
+    "topicTitle": "大模型实测对比与 AI 工作流提效",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 21,
+    "retweetCount": 1,
+    "replyCount": 4,
+    "viewCount": 7032,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2135204150933868851",
+    "text": "独裁者 Dario 和他的 Anthropic。 https://t.co/oabvkwPDTK"
   },
   {
     "id": "1887879724749529222",
@@ -1233,7 +1730,7 @@
     "favoriteCount": 407,
     "retweetCount": 22,
     "replyCount": 99,
-    "viewCount": 74108,
+    "viewCount": 74448,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2097002992755183901",
     "text": "如果你的资产超过100万，\n\n那么你一定要开一个CodeX 20X 和Claude 20X 。\n\n把你对市场的思考和一些想要实施的策略去构建一个工具。\n\n因为一年后，你将面对强大十倍的模型，和更稀少的机会。三年后要面对强大100倍的模型。\n\n无法想象再强大十倍的AI面前，这逼市场还能有套利空间吗。"
@@ -1257,7 +1754,7 @@
     "favoriteCount": 316,
     "retweetCount": 30,
     "replyCount": 30,
-    "viewCount": 60775,
+    "viewCount": 61054,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2056441604928614892",
     "text": "正确的，还要记得屏蔽无处不在的软色情，每日大赛什么的，建议屏蔽杀破狼先。\n\n然后专注把你的CodeX+Claude烧光，去构建一个东西，可以是交易机器人，可以是监控工具，可以是套利工具，可以是任何能够变现的生产力工具。\n\n这是目前没有达到AGI之前。\n\n你比普通人更早构建一套系统和工具，你输不了Bro."
@@ -1281,12 +1778,63 @@
     "favoriteCount": 88,
     "retweetCount": 11,
     "replyCount": 39,
-    "viewCount": 22186,
+    "viewCount": 22257,
     "local_images": [
-      "images/2022293865072582937_0.jpg"
+      "images/2022293865072582937_0.jpg",
+      "images/pbs_HBCeIuIacAApxmC.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2022293865072582937",
     "text": "AI是肯定会取代90%的程序员的。\n\n说AI不会颠覆传统程序员的感觉和我60岁的老爹一个认知。\n\n很多人说，AI出现不会颠覆XXX，比如网络媒体没有消灭报纸，流媒体出现没有消灭电视。\n\n是的，你说的对，没有消灭。直到现在还有人用黑胶听歌。还用人用毛笔写字。\n\n翻了下美国报纸的销量和收入，20年期间收入跌了70%吧。销量跌了一半，目前还是在不断下跌的趋势。\n\n而数字媒体近20年的增长趋势呢？和报纸完全是相反的，一路长红。\n\n而电视呢，流媒体的从0到现在。\n\nNetflix单家公司收入（45B）已接近或超过许多传统TV集团总和。Disney流媒体25B，而其线性网络部分收入持续下滑（Q4 FY2025线性销售疲软）。\n\n没人再愿意守着电视等某个节目，这很傻逼，我愿意什么时候看什么就看什么，这才是自由。\n\n星期几的几点看什么节目，本来就是一种很蠢的模式。\n\n的确，新媒体没有消灭报纸，没有消灭电视台，但是，随着老人死去，年轻人不断长大，这个趋势会不断的延续，没有任何可逆转的苗头。\n\nAI会不会消灭编程？\n\n程序员这个职业，拉长未来20年来看，会不断减少到目前的十分之一甚至更少。\n\n很残酷，现在去学编程，绘画和当年学五笔打字，没有什么本质区别。"
+  },
+  {
+    "id": "2128173611555152352",
+    "date": "2026-12-02 17:05",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "27年是个人Agent元年",
+    "favoriteCount": 90,
+    "retweetCount": 4,
+    "replyCount": 21,
+    "viewCount": 19127,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2128173611555152352",
+    "text": "看了一圈硬件，预计27-28年将是本地个人Agent落地开花的大元年。\n\n不管是DGX Spark的二代还是下一代AMD Halo，抑或是新一代的MAC 512-1T版本。\n\n个人部署Deepseek V4.1或者下一代更强的同级别模型。\n\n成本可以压到10万左右。因为Lpddr6的应用和大厂Capex的削减，必然带来个人和小C端的需求爆发。\n\n而一人公司我发现非常重要的一个要素就是需要一个无限制的模型。\n\n当然，不是走灰，实际在日常中，你经常需要去逆向扒一些数据，找些接口，做一些fork之类各种不那么符合道德，但是符合法律的事情。\n\n而且能做到隐私和一些数据不外流。\n\n而随着插件和技术的成熟，Agent操纵电脑和手机，在没有MCP的情况下，也能提高成功率。\n\n为什么不是现在？硬件过高溢价和技术还差那么一点的成熟度。\n\n但是Soonnnnnnn."
+  },
+  {
+    "id": "2107822003738820750",
+    "date": "2026-10-07 13:15",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "打造自己的交易Agent",
+    "favoriteCount": 64,
+    "retweetCount": 4,
+    "replyCount": 6,
+    "viewCount": 16649,
+    "local_images": [
+      "images/pbs_HUB66fwaEAARoEu.jpg"
+    ],
+    "tweetUrl": "https://x.com/Web3Feng/status/2107822003738820750",
+    "text": "币安的Binance Intelligence已经面世了。\n\n感觉还是很用心，不是搞热度的。\n\n虽然，已经币安的API非常好用，每分钟2400权重也是行业几乎最高了。\n\n虽然现在每个人都可以通过Codex和Claude写一套api交易。\n\n但是MCP肯定还是更简单的，直接在Agent上构建，Agent本身也在服务器上，还可以帮你监控，尤其是你睡着的时候。帮你捕捉机会和防范风险。\n\n虽然程序的规则是一方面，但是Agent本身也是一道闸门。\n\n其实这只是开始，未来绝大部分网站都会开放MCP，交易和编程，购物都可能越来越多agent来取代。毫无疑问，大势不可逆转。\n\n虽然币安这个也送了一个免费助手，但是我还是建议各位打造好自己的agent吧，也期待搞个Agent大赛什么的。"
   },
   {
     "id": "2080332829444231473",
@@ -1309,7 +1857,8 @@
     "replyCount": 75,
     "viewCount": 9291,
     "local_images": [
-      "images/2080332829444231473_0.jpg"
+      "images/2080332829444231473_0.jpg",
+      "images/pbs_HN7Tri6bQAAHvGE.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2080332829444231473",
     "text": "以后会不会富少用最好的 Ai agent，学习辅助工具来提升自我效率。\n\n而穷人只能用豆包，小爱同学，作为贫穷的礼物呢。\n\nToken 再次划分阶级😭 https://t.co/pfLGClgLcg"
@@ -1387,6 +1936,54 @@
     "text": "@0xCC_Anchor 从目前发展的趋势来看，3年以内，懂不懂代码，开发90%的项目而言，区别不大。"
   },
   {
+    "id": "2112159812570259916",
+    "date": "2026-10-19 12:31",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "AI时代传统企业的落后",
+    "favoriteCount": 10,
+    "retweetCount": 2,
+    "replyCount": 4,
+    "viewCount": 7583,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2112159812570259916",
+    "text": "AI在嵌入式开发的能力都这么强大的时候，日本，德国的物联网APP怎么还做的这么稀巴烂？\n\n随便找几个大学毕业生拿Claude搓的都比现在的大家电公司好。\n\n本来还想感概嵌入式开发工程师都快被毁灭了。想想这世界还有这么多傻逼公司还活着，也挺奇怪。"
+  },
+  {
+    "id": "2116476395211935753",
+    "date": "2026-10-31 10:24",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "Web3安全建设刻不容缓",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 21278,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2116476395211935753",
+    "text": "区块链发展越快，安全建设就越刻不容缓。从智能合约漏洞到私钥泄露，行业需要更主动、更智能的防护能力。\n\n看好GCSA持续深耕AI与网络安全！生态产品全球用户超3.8亿，38款自研产品覆盖威胁情报、资产测绘、AI审计与基础设施防护。\n\nGCSA Agent在CyberGym Level 1评测中取得91.3%成功率，也展现了技术潜力。期待这些能力进一步服务区块链生态，为Web3发展筑牢安全底座！\n\n@GCSAHK"
+  },
+  {
     "id": "2008184878978695180",
     "date": "2026-01-05 14:32",
     "volumeId": "vol-5",
@@ -1408,7 +2005,9 @@
     "viewCount": 70423,
     "local_images": [
       "images/2008184878978695180_0.jpg",
-      "images/2008184878978695180_1.jpg"
+      "images/2008184878978695180_1.jpg",
+      "images/pbs_G95-tc7bcAAZgyc.jpg",
+      "images/pbs_G96AsXzb0AAZ5Wq.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2008184878978695180",
     "text": "只有天才 可以在PM印钞，其他人在Polymarket这种地方Vibe coding都是娱乐。\n\n记住，天才，顶级那种。\n\n别一整天天的神话Vibe coding了。\n\n我之前ZK fair的时候，用Chatgpt写出的多钱包，多代理轮切发送交易的程序，第一轮打了20w刀进去拿了3W额度，卖了120w刀出来，40多倍收益算不算Vibe coding的神化级别案例？\n\nPOLS我用GPT写的多钱包10线程印铭文，打了1000刀U的Matic卖了6W刀，发币时候一堆人给我发红包，这Vibe不Vibe？\n\n我肯定是狗屁代码基础都没有的，我大专毕业学的商科，和计算机毛关系没有。\n\n所以现在Vibe有用吗？有的，做一些监控，辅助下单的一些工具。做你的副驾驶。\n\n但是花大量时间试图去套利差价的话，我只能说别浪费时间。没啥意义。\n\nClaude和GPT我都是开的长期会员，AI是辅助，现在版本你的Code要赢只有顶级的技术天才或者顶级的策略和投研。其他人都可以洗洗睡觉。\n\n我这版ZKF的代码，停留在12月24日修改。\n\n是一个纪念，是Vibe Coding对我的恩赐。\n\n然后是POLS之前也是用GPT写的，10分钟出脚本就是卷。\n\n我说的这两个都是扎扎实实吃到的Vibe Coding的红利，现在都Vibe了，还能有红利？\n\n听老师劝告，多读书，多看项目，多和GPT聊天学知识比什么Vibe靠谱多了。\n\n我现在不Vibe了，因为大家都Vibe就很不Vibe了。"
@@ -1432,9 +2031,10 @@
     "favoriteCount": 133,
     "retweetCount": 12,
     "replyCount": 30,
-    "viewCount": 53154,
+    "viewCount": 53169,
     "local_images": [
-      "images/1982764130957394224_0.jpg"
+      "images/1982764130957394224_0.jpg",
+      "images/pbs_G4QxA5wXIAAeIFH.jpg"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/1982764130957394224",
     "text": "我直接连自动化做流动性MM策略的Bot都给你整好.\n\n举例可以不断在比如ETH 月底是否会ATH的No选项，提供买一挂单。\n\n接到订单了立刻挂卖一\n\n不断循环7X24，省时省力。\n\n我卷死别人，也要卷死我自己。🤣\n\n行业领先级别 @Wave_Tool 你懂的 https://t.co/jUW7q9G5jC"
@@ -1464,6 +2064,30 @@
     "text": "Ethscan浏览器用过的，登录下领下钻石， 估计回头有点空投，只有之前注册的可以领取。\n\n做过一点开发的都应该注册过。\n\n之前工具匮乏啊，还会用Chatgpt写ETHscan的API查一些地址的TX数，GAS用量来评估自己子账户的数据如何。\n\n没想到吧，我还会写一些EVM相关的查询和交互的脚本，比如POLS就是当时我写的脚本，还丢到了Robot群里，帮助不少人打了赚很多钱。😂😂😂\n\n我那会就打了1000多个Matic，大概1000刀的成本，结果卖了七八万U这样？反正链上很多夸张的财富效应。\n\n现在都是二级赌狗才有效应了。\n\n#10YearsofEtherscan  @etherscan"
   },
   {
+    "id": "2106812724697338092",
+    "date": "2026-10-04 18:24",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "1Password加密机制研究",
+    "favoriteCount": 116,
+    "retweetCount": 6,
+    "replyCount": 54,
+    "viewCount": 113501,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2106812724697338092",
+    "text": "饶有兴趣研究了下1Password的机制。\n\n发现当我们本地创建账户的时候，保存了一份Secret Key。登录1Password我们用的是账户密码。\n\n然后我们的无数账户密码，加密在云端。破解难度不亚于比特币私钥。\n\n解开它的私钥是我们本地的Secret Key和账户密码。而Secret Key永远只保存在我们的手机和PC本地。\n\n这么看来，1Password即使服务器泄露也没问题，每年的35.88刀花的很值。\n\n（可惜Apple Password对WIN用户太不友好了）"
+  },
+  {
     "id": "2044823560368365699",
     "date": "2026-04-16 17:01",
     "volumeId": "vol-5",
@@ -1488,6 +2112,30 @@
     "text": "正好缺张订AI的卡。如果识别是美卡的话，订阅AI是好用的，毕竟大家的Claude MAX 20X 封的应该都差不多了。😂\n\nOKX这个卡是久旱逢甘雨了，返现不返现其实倒是没大关系，毕竟主要是拿来订阅下东西，有个美卡，美国地址还是好用的。\n\n以我多年撸毛经验来看，Claude这类，用手机注册先用几天，然后网页端订阅个普通版用个几天，然后再升级20X MAX的思路应该是没那么容易封的。\n\n这里可以直接加入OKX CARD的等待名单\nhttps://t.co/px6bkibs0k"
   },
   {
+    "id": "2115076843942605009",
+    "date": "2026-10-27 13:43",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "MCP让撸毛党灭绝",
+    "favoriteCount": 59,
+    "retweetCount": 1,
+    "replyCount": 7,
+    "viewCount": 19168,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2115076843942605009",
+    "text": "深深感慨国外的网站对于MCP的拥抱。太他妈开放了。\n\n比如常用的代理网站，之前一直买了1000个IP没怎么用。最近看了下MCP，直接让Grok BOT安装好MCP服务。\n\n直接告诉Grok去用MCP服务测试上千个IP对于某个网站的连通性。\n\n去管理上千个IP。\n\n还能让Grok BOT去提醒我，当我每个月流量使用比较少的时候，提醒我去降低套餐的价格。\n\n我是说如果，三年前空投行业有这个，恐怕撸毛党早灭绝100次了。😂😂😂"
+  },
+  {
     "id": "1758323647742386486",
     "date": "2024-02-16 02:53",
     "volumeId": "vol-5",
@@ -1507,7 +2155,9 @@
     "retweetCount": 1,
     "replyCount": 3,
     "viewCount": 4342,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GGbRa7daIAAutam.png"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1758323647742386486",
     "text": "给大家个WarpCast批量回关的脚本。\n\n之前说大家关注我，我会回关，但是一个个点太麻烦了。\n随手做了一个油猴脚本，批量回关注的脚本。\n\n首先去Google插件下载tampermonkey\n\n然后安装\nhttps://t.co/8P9y0chGtQ\n勾选绿色启动。进入你的Followers页面，一秒回关。\n\n欢迎关注我\nhttps://t.co/tIASuSBW8E https://t.co/h1mvMiPeDf"
   },
@@ -1674,7 +2324,7 @@
     "favoriteCount": 467,
     "retweetCount": 31,
     "replyCount": 144,
-    "viewCount": 99743,
+    "viewCount": 99780,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1970497582939152707",
     "text": "都别瞎刷了，也别代刷了Aster。\n\n风老师的Wave Tool马上安排Aster脚本。\n\n磨损比手刷绝对低，业内最低磨损。\n\n邀请码车队也是保证30%返佣+1.5X积分乘数拉满。\n\n你去给别人抽水，高磨损刷Aster，风老师直接把价格打到地板。\n\n今天晚点出脚本，敬请期待。"
@@ -1699,7 +2349,9 @@
     "retweetCount": 4,
     "replyCount": 5,
     "viewCount": 11337,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_GE1-BbHbwAAB7d_.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/1751194841588154573",
     "text": "安卓手机的很多搜狗输入法，会明文http传输你的输入信息。\n\n所以你懂了没有？\n\n有没有可能你的私钥在复制输入的时候，被输入法明文以Http的形式推送给各大互联网广告联盟。\n\n一个建议，手机用苹果默认输入法。\n\nWindows电脑里的隐私设置全部关闭。不要使用搜狗等三方输入法。尤其国产手机输入法。一般微软内置和苹果的默认输入法，对于隐私保护做的更好。"
   },
@@ -1731,6 +2383,30 @@
     "text": "不知道是不是IOS16的安全更新，现在比如我网页打开一个Bilibili视频，但是点击跳转App端，然后App需要调用粘贴这个网址，居然要询问我是否同意Bilibili调用粘贴板。\n京东也是，莫名会调用我剪切板。\n\n应该是更新后任何调用剪切板的操作都会询问了。\n大家以后可以放心的复制粘贴私钥了😂 https://t.co/UJQ72s7BME"
   },
   {
+    "id": "2106581589505495180",
+    "date": "2026-10-04 03:06",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 3,
+    "roleLabel": "踩坑避坑",
+    "qualityTier": "B",
+    "qualityScore": 70,
+    "dryScore": 70,
+    "shortNote": "",
+    "favoriteCount": 6,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1706,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2106581589505495180",
+    "text": "@wyCUCbN4T5yB2gA 问题我习惯用WIN了，不喜欢MAC，所以依靠卡巴和不下载东西提高安全意识是非常靠谱的。理论MAC是足够安全的。\n\n至于服务器上有双重加密和白名单IP各种保护措施在。问题也不是很大。\n\n学网络安全也不顶用啊哥们，BOX哥网络安全大师都被盗了几百万，淹死会游水的。😂"
+  },
+  {
     "id": "2101347309208629511",
     "date": "2026-09-19 16:26",
     "volumeId": "vol-5",
@@ -1746,12 +2422,13 @@
     "qualityScore": 85,
     "dryScore": 85,
     "shortNote": "和AI高强度对话的日常",
-    "favoriteCount": 35,
+    "favoriteCount": 36,
     "retweetCount": 1,
     "replyCount": 12,
-    "viewCount": 13324,
+    "viewCount": 13530,
     "local_images": [
-      "images/2101347309208629511_0.jpg"
+      "images/2101347309208629511_0.jpg",
+      "images/pbs_HSl8AAhaQAAZlRs.png"
     ],
     "tweetUrl": "https://x.com/Web3Feng/status/2101347309208629511",
     "text": "GPT上个月重置了一次，给了三张重置卡。\n\n让我能够持续高强度的Code。\n\n我的工作是什么？\n\n和神对话。"
@@ -1776,7 +2453,9 @@
     "retweetCount": 0,
     "replyCount": 51,
     "viewCount": 9839,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HPEMPRwaMAAXsWF.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2085461571141357915",
     "text": "虚假的 Build：使用 Codex+Claude 写一堆无用程序\n\n真正的 Build：拼豆 同花顺，东方财富，祈求老天保佑。 https://t.co/cxN7gbb6km"
   },
@@ -1800,7 +2479,9 @@
     "retweetCount": 0,
     "replyCount": 7,
     "viewCount": 9024,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HGMX9mhbIAE82nq.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2045505987055059177",
     "text": "CodeX确实是太聪明了，我说我github link了Vercel，它直接能弹出来让我的codex link Vercel。\n\n不过感觉每天用Codex 或者CC写看板什么的，会陷入一种产品经理的强迫症，每个人都是产品经理和技术，然后会因为标点符号，对齐，字号的纠结。\n\n试图Build一个产品+超级个体，我能走到对岸吗？？？\n😅😅😅 https://t.co/fVdi0mbTKM"
   },
@@ -1871,10 +2552,58 @@
     "favoriteCount": 2,
     "retweetCount": 0,
     "replyCount": 0,
-    "viewCount": 831,
+    "viewCount": 863,
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/2103006244210696451",
     "text": "@coolish BN，OKX这些只读api也很简单啊。"
+  },
+  {
+    "id": "2104780479631405177",
+    "date": "2026-09-29 03:49",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1738,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2104780479631405177",
+    "text": "@niuniu255431 我是懒的看，都在写代码搞研究。归零比我一般习惯设了个警报，复活了就提醒，结果还真他妈复活了。😂"
+  },
+  {
+    "id": "2125971469276758393",
+    "date": "2026-11-26 15:14",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 0,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 758,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2125971469276758393",
+    "text": "@derouter_net 可以的 卖api比卖号的普遍好看"
   },
   {
     "id": "2016075168632995926",
@@ -1944,7 +2673,9 @@
     "retweetCount": 1,
     "replyCount": 43,
     "viewCount": 8836,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_HPsa60sbsAA_OO8.jpg"
+    ],
     "tweetUrl": "https://x.com/Web3Feng/status/2088293029497180491",
     "text": "按理来说电脑助手之类的应用消亡应该是会的。\n\n因为CodeX在权限授予后，可以帮你检查电脑，难怪我搞开发的时候还会卡，原来把我的SMT关了，我寻思9850X3D+64G还会卡？\n\n周鸿祎不怕的，因为你压根卸载不了360，回头还把你的CodeX给卸载了。 https://t.co/OwgwYaUB7u"
   },
@@ -1995,5 +2726,77 @@
     "local_images": [],
     "tweetUrl": "https://x.com/Web3Feng/status/1644748221699489793",
     "text": "@evilcos Clash也是开源工具，本质还是SS/SSR/Vmess这些协议。自建和实用三方机场区别不大的。"
+  },
+  {
+    "id": "2125971796822487098",
+    "date": "2026-11-26 15:15",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1167,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2125971796822487098",
+    "text": "@Xuegaogx 还行的 不过api的就是newapi标准版子。"
+  },
+  {
+    "id": "2115150928341086278",
+    "date": "2026-10-27 18:37",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 525,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2115150928341086278",
+    "text": "@coolish 就是我的神啊，马上用起来"
+  },
+  {
+    "id": "2119813868214243431",
+    "date": "2026-11-09 15:26",
+    "volumeId": "vol-5",
+    "volumeName": "AI 工具、自动化与工程提效",
+    "domainId": "05_ai_tools_and_automation",
+    "domainName": "AI 工具、自动化与工程提效",
+    "topicId": "t-13",
+    "topicCode": "5.2",
+    "topicTitle": "AI 编程、脚本自动化与效率工具",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 50,
+    "dryScore": 50,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 545,
+    "local_images": [],
+    "tweetUrl": "https://x.com/Web3Feng/status/2119813868214243431",
+    "text": "@X442z 都怪豆包"
   }
 ]

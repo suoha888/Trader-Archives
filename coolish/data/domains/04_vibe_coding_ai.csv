@@ -1,4 +1,88 @@
 ﻿id,date,volumeName,topicCode,topicTitle,roleOrder,roleLabel,qualityTier,dryScore,shortNote,favoriteCount,retweetCount,replyCount,viewCount,tweetUrl,text
+2114582847340085650,2026-10-26 05:00,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,95,开源X全自动核查插件,386,43,52,293312,https://x.com/coolish/status/2114582847340085650,"颠覆 X 体验的浏览器插件正式发布！
+https://t.co/TsBdcYF1dE
+全自动全网搜证辟谣、核实背景信息，来源链接。
+让 Grok 成为你刷 X 时的真正第二大脑，
+零操作，让你变身为 X 上的超级人类！
+（域名里的 .vip = Very Intelligent Person😎）
+
+1⃣Grok 自动实时核查每条 X 包含图片视频。
+2⃣发帖、回帖时一键核查自己输入的内容。
+3⃣近 24 小时 X 浏览历史（哪怕是一闪而过的）。
+4⃣生成评论建议。
+
+支持 The X Subscription 订阅一键登录，
+也可用 Grok API Key、 Grok CLI/ACP 。
+
+Chrome 应用商店安装: 
+https://t.co/Me6IiqX4fg
+Github 开源:
+https://t.co/OWTUvFFtNI
+
+看完介绍视频⬇️你就都明白。"
+2112486370140647728,2026-10-20 10:09,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,92,NanoKVM连iPhone,282,35,44,144112,https://x.com/coolish/status/2112486370140647728,"NanoKVM Go 用于 iPhone Use ，体验视频来了。
+让 AI 从 iPhone USB-C 口，只接一根线，
+无线 DisplayPort 显示输出，虚拟键鼠外设输入。
+
+高速、通用，不受操作系统和 APP 任何限制。
+全面优于目前广泛流传的 ESP32 iPhone Use 方案，
+也不像 Mac - iPhone 手机镜像方案的各种限制。
+
+即插即用，无需额外软件；
+AI 掌握 iPhone 原生分辨率的实时画面，
+每秒 60 帧，几乎无延迟；
+还能一边给手机充电。
+
+巨大的可玩空间，
+AI Agent 该学会自己在 iPhone 上
+刷 Tinder 加微信聊天了。
+
+Wiki: https://t.co/Y5DRq92Dav"
+2103832960424362081,2026-09-26 13:03,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,90,用Codex搞定微信转发,277,33,102,57216,https://x.com/coolish/status/2103832960424362081,"我刚让 Codex 几分钟帮我实现了：
+Windows PC 版微信，合并转发聊天记录.zip，
+发到 PC 版 ChatGPT 任何一个对话里。
+
+⬇️视频感受下，体验很丝滑。
+
+利用微信最新版开放的合规分享能力，
+不破解不解密不注入。
+
+我把它开源到了Github:
+https://t.co/vJaqGOHmJg
+可以丢给 Codex 参考，在自己PC上构建。 https://t.co/Hf40lSinsJ"
+2112854066908860813,2026-10-21 10:30,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,90,AI Agent的硬件操控路线,60,4,33,19108,https://x.com/coolish/status/2112854066908860813,"AI 打手机游戏不算新闻，
+这个Codex打王者实验跑通的首要意义其实是：
+
+硬件级 iPhone Use 面前，即便是
+“iPhone + 腾讯 + 实时电竞游戏/微信”
+这类对AI自动化最忌讳、最严格的最高多层堡垒，
+至少目前都毫无防范。
+
+让我略意外的是，
+大部分人都没Get到这个更首要的重点。
+
+因为你很难期望“中国特色手机 APP 互联网”，
+会给普通个人Agent提供权限足够的 API、MCP，
+最近就连 Amazon 都屏蔽了Grok bot。
+这就像指望马路为汽车自动驾驶专门定制，
+而 Tesla FSD 通用视觉方案可以通杀一切。
+
+这其实是未来个人 AI Agent 、OS、APP
+3方博弈的2条路线之争
+ (CLI/MCP/API/豆包手机模式 vs 通用视觉+键鼠操控)，
+部分也有点像激光雷达和纯视觉自动驾驶的区别，
+早期这两者优劣还有争论，现在已经没人争论了。
+
+因为一个 USB-C 可以同时输出画面、外设输入，
+绕过了软件层的依赖、限制，
+与传统Computer Use、手机镜像完全不同。
+
+从 iPhone USB-C 插口，
+直接拿 DisplayPort 视频信号输出串流给Agent，
+再加上 USB-C 同时给iPhone发送键鼠外设输入，
+甚至还能同时给 iPhone 充电，
+甚至不只是用于 iPhone，也能用于电脑、游戏机，
+就是其中一种“通用视觉自动驾驶方案”。"
 2057792941704523910,2026-05-22 11:57,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,86,交易所AI：别做交易，做拉拉队,92,6,54,25941,https://x.com/coolish/status/2057792941704523910,"时隔几个月，再聊 Crypto CEX 交易所应该怎么 +AI。
 这几个月，想必各 CEX 已经发现：
 1. 在普通用户眼里 AI 交易 Bot “一旦亏钱=证伪”，而“证伪负反馈 = 口碑传播阻断”。
@@ -63,7 +147,7 @@ OpenAI 近日向 Pro 订阅用户，推出个人理财功能，
 也有足够权限的项目/产品经理，
 这样才能让各种转战 AI 的 Crypto KOL 们，
 回头一看，觉得还能陪着玩玩。"
-1979208831201874201,2025-10-17 15:32,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,85,用卡牌游戏逻辑交易前端,160,12,51,29087,https://x.com/coolish/status/1979208831201874201,"之前一直有个异想天开的想法
+1979208831201874201,2025-10-17 15:32,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,85,用卡牌游戏逻辑交易前端,160,12,51,29204,https://x.com/coolish/status/1979208831201874201,"之前一直有个异想天开的想法
 用卡牌策略游戏的逻辑和前端
 来包装真实交易、炒币的客户端前端
 类似如下Sora视频所示
@@ -76,6 +160,18 @@ OpenAI 近日向 Pro 订阅用户，推出个人理财功能，
 大部分传统炒币用户，实际是把投资交易玩成了动作游戏、FPS游戏（细品这句话）
 且前端逻辑限制他至少会多考虑该考虑的方面
 （策略水平另说，但至少有策略意识和策略了）"
+2134877749923942763,2026-12-21 05:04,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,85,SuperInput是AI短板,118,12,11,28944,https://x.com/coolish/status/2134877749923942763,"Super Input 是目前 AI 应用最短板、被低估的拼图，
+相关链条也很有可能是 2027~2028 投资主旋律。"
+2105249581437231130,2026-09-30 10:53,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,85,AI原生OS干掉中间商,30,1,4,15827,https://x.com/coolish/status/2105249581437231130,"一个暴论：
+Windows是一个可以被干掉的中间商。
+Mac软硬件配合的封闭帝国目前看起来不错，
+但如果哪天像是 OpenAI 这种原生AI大厂，
+给PC做了AI原生操作系统，
+那PC就可以在Mac面前再次伟大了。
+
+因为AI Agent跳过OS控制电脑会更强大，
+为什么我还需要 
+ChatGPT→OS→电脑硬件，其中OS这个中间商呢？"
 2054686462852190437,2026-05-13 22:13,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,S,85,视觉优先，AI Agent的未来,9,1,1,4683,https://x.com/coolish/status/2054686462852190437,"@steipete Vision-first is the universal layer that will eat the world.
 
 Expecting every workflow to expose API/MCP/CLI is like expecting every road to be rebuilt for self-driving cars.
@@ -112,7 +208,33 @@ Codex mobile 之于 Codex 就像 TG/Discord 之于 OpenClaw/Hermes，方便覆�
 2014934130908397612,2026-01-24 05:31,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,1,核心原则,A,75,用Vibe Coding做交易游戏,6,0,2,2670,https://x.com/coolish/status/2014934130908397612,"@Jhon63657622 其实我发出来的其中一个小心思就是，
 看看有没有可能对有志之士产生启发，
 vibe coding做类似游戏的网页版😄"
-2052880163336311221,2026-05-08 22:35,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,90,语音Agent在X上的实战操作,169,13,61,56804,https://x.com/coolish/status/2052880163336311221,"通宵手搓了个逆天的全网首创“X Skill”，
+2112751531682635896,2026-10-21 03:43,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,90,让AI用手机打王者荣耀,232,17,115,116464,https://x.com/coolish/status/2112751531682635896,"iPhone 王者荣耀，让 Codex 来打...
+这可能是前无古人的首例？
+视频⬇️
+
+虽然单纯 GPT-6 在实时动作游戏里
+表现像个智障🤡
+（回合制游戏应该没问题）
+
+但验证了 AI 通用级 iPhone Use 
+技术上已打通。
+
+AI Agent → MCP → 
+NanoKVM Go → USB-C → iPhone
+就能在 iPhone 上，无限制干任何事。 https://t.co/f9u9jW4ia5"
+2112539219277066452,2026-10-20 13:39,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,90,AI自动帮订网球场,226,23,45,41189,https://x.com/coolish/status/2112539219277066452,"怎么让 AI 用无限制 iPhone Use 来对付 
+“中国特色 手机APP 互联网”？
+尤其是微信这样的“封闭堡垒”？
+
+我成功通过 NanoKVM Go 让 ChatGPT
+自动帮我操作微信，
+在 N 多个本地网球场订场小程序里，
+一次性帮我查询汇总，
+各个网球场的订场空档时间。
+
+再也不用每次订场，
+都在碎片化的微信小程序里重复劳动了。"
+2052880163336311221,2026-05-08 22:35,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,90,语音Agent在X上的实战操作,169,13,61,57150,https://x.com/coolish/status/2052880163336311221,"通宵手搓了个逆天的全网首创“X Skill”，
 去睡前先大致说下：
 实时语音Agent，不仅能拉它上 X Space 跟多人语音，
 而且还能在语音中，光动嘴就指挥它在 X 上“做事”。
@@ -178,15 +300,68 @@ AGI 还没来，我手搓“XGI”，这又搓了个通宵。
 非常值得学习：
 https://t.co/yrLHXshryL
 https://t.co/OaDKJc6rNt"
-2055039289608871941,2026-05-14 21:35,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,84,Codex移动端发布与Vibe Coding,381,30,89,300329,https://x.com/coolish/status/2055039289608871941,"Codex 手机版 ✅
+2108343250323190028,2026-10-08 23:46,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,85,用GPT做餐厅盲选器,77,2,44,15924,https://x.com/coolish/status/2108343250323190028,"会生活的人更能懂
+GPT-6 聊天模式主打智能 UI 的用途。
+
+什么事情没图最不行？食色。
+旅游时选某地附近餐厅的提示词：
+
+我今晚在____，把这里每个餐厅，
+挑3个最好评的招牌菜图片，
+把它们全打乱，
+以9宫格智能UI形式给我选，可多选，
+根据选中数排序显示餐厅、介绍。
+
+就得到了该地点的“餐厅盲选器”⬇️
+2分钟内解决几十家餐厅间的美食选择困难。
+甚至适合多人一起选。
+
+BTW. 提示词中，
+“每个餐厅”四个字的自定义空间也很大。"
+2105228758697582953,2026-09-30 09:30,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,85,OpenAI控制PC的脑洞,43,2,43,29217,https://x.com/coolish/status/2105228758697582953,"今天把新买的 PC 控制权交给 OpenAI Dot 了，
+会主动找我，自说自话找事干，不用维护，
+这比 OpenClaw 更 Jarvis。
+
+突然有个脑洞：
+假如哪天 OpenAI 推出 PC 操作系统，
+你会不会把 PC 上的 Windows 换掉？ https://t.co/SPAAnfg1P8"
+2132399741376114879,2026-12-14 08:58,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,85,GPT生成交互网页,28,1,10,9156,https://x.com/coolish/status/2132399741376114879,"我的天，GPT Astra 6.3 居然还帮我
+把这个变成了网页版，可拖动交互！
+快试试：https://t.co/a6AAyIlXU5 https://t.co/rok2UvXYNc"
+2112772016084299936,2026-10-21 05:04,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,85,利用NanoKVM Go实现视觉通用AI方案,3,0,2,3170,https://x.com/coolish/status/2112772016084299936,"@EthanYin0617 1. 之所以用 NanoKVM Go 就是为了视觉通用方案，不依赖于操作系统/APP提供支持。
+2. NanoKVM Go 支持将画面视频流推给AI Agent。
+3. 游戏能力限制不在于 Codex ，而是 Codex 使用的模型，视频中 GPT-6 模型不擅长实时动作游戏，这轮只是测试跑通。之后计划尝试，将GPT-6替换为针对实时游戏的专用模型。 https://t.co/NGgvzovJND"
+2112807053655761046,2026-10-21 07:23,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,85,硬件级模拟键鼠在自动化审查面前毫无防范,3,0,0,1869,https://x.com/coolish/status/2112807053655761046,"nanokvm go mcp输出的是60fps视频流，只是gpt6只支持图像输入，所以把前者的视频流能力浪费了。这只是第一次跑通的尝试，之后我会尝试去找一些接受实时视频流输入的游戏专用小模型来代替gpt6试（如下图）
+
+另外这个nanokvm go让codex打王者的实验，
+倒不是说ai打游戏moba这点，
+首要重点其实是：
+
+在usb-c模拟显示器信号output，键鼠input，
+这种硬件级iphone use hack面前，即使是
+“iPhone+腾讯+电竞游戏”
+这种对自动化最忌讳最严格的多层审查封闭堡垒，
+目前都毫无防范。"
+2112784139816706253,2026-10-21 05:52,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,S,85,给交易工具加事实核查,1,0,0,580,https://x.com/coolish/status/2112784139816706253,"@Cryptoxorz @qzhxjhj 哈哈，我正准备给superx升级一个新功能：
+针对自己正在输入准备发布的帖子，进行事实核查。"
+2055039289608871941,2026-05-14 21:35,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,84,Codex移动端发布与Vibe Coding,381,30,89,302029,https://x.com/coolish/status/2055039289608871941,"Codex 手机版 ✅
 
 可以放心出去旅游了。 https://t.co/W1rMIaGCha"
-1637108232249544704,2023-03-18 15:06,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,ChatGPT写指标，精准捕捉底部,674,200,29,121593,https://x.com/coolish/status/1637108232249544704,"用ChatGPT还能写Tradingview指标，没想到吧
+2115370971066429899,2026-10-28 09:11,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,82,自制X帖子背景核查与辟谣工具产品,5,0,0,1301,https://x.com/coolish/status/2115370971066429899,"@dontbesilent 这表达能力💯说得很好！
+https://t.co/7wv6uu7Knh 就是贯彻你说的理念的产品。
+针对 X 订阅用户，OAuth一键登录开箱即用，
+只干一个高频垂直场景：X帖子的验证辟谣、真实背景信息核查、列出第三方来源，过程甚至无需操作。
+https://t.co/zTnOrlg3tG"
+2115796484704866708,2026-10-29 13:22,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,82,自制AI语音实时对话APP的核心逻辑,3,0,0,655,https://x.com/coolish/status/2115796484704866708,"@tuboshu321 因为这个自制app昨晚刚做，
+还没完善网络速度，只是先跑通。
+另外主要瓶颈在于 OpenAI Realtime 模型，在实时语音对话的同时，目前只支持每秒一帧的视觉上下文输入，不过对大多数场景来说够用，甚至比如说打牌、桌面游戏的指导。
+后续我会调研其他更原生支持视频输入的模型，甚至本地模型。"
+1637108232249544704,2023-03-18 15:06,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,ChatGPT写指标，精准捕捉底部,674,200,29,121737,https://x.com/coolish/status/1637108232249544704,"用ChatGPT还能写Tradingview指标，没想到吧
 
 让他帮忙写了一个，把在美股跌的情况下，BTC跌得更少甚至反而涨的K线，帮我用绿背景色标记出来的指标，竟然完美判断这波16000的底部（16000那里出现一大片从未有过的连续绿色）
 
 之前用GPT3.5的时候代码经常报错，还要来回修正，现在GPT4不报错了舒服了。 https://t.co/VWQIsfs3aV"
-2050502442975150526,2026-05-02 09:07,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,AI操控微信的极客玩法,307,21,92,171156,https://x.com/coolish/status/2050502442975150526,"Mac上Codex 的 Computer Use
+2050502442975150526,2026-05-02 09:07,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,AI操控微信的极客玩法,307,21,92,171944,https://x.com/coolish/status/2050502442975150526,"Mac上Codex 的 Computer Use
 都可以操控微信Mac版收发消息了，
 可玩空间这么巨大的事情，没人深挖下？
 怎么我用 Grok 搜遍 X，
@@ -197,7 +372,16 @@ https://t.co/OaDKJc6rNt"
 我是 Mac 登录了个微信小号测试。
 
 视频演示⬇️"
-2103406655295938685,2026-09-25 08:50,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,AI自动生成交易评论视频,44,1,12,13092,https://x.com/coolish/status/2103406655295938685,"关于如何在 X 进行有价值意义的评论互动（引用推）
+2108080437562331249,2026-10-08 06:21,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,SuperX接入Grok后端,70,4,33,16787,https://x.com/coolish/status/2108080437562331249,"Grok @Bot 可以搜索、阅读 X 了，
+而 SuperX 又是我用过最烧Token的产品，
+没有之一。
+
+所以我是不是可以把 SuperX 改造成，
+支持调用 Grok Bot 作为后端，
+来代替 https://t.co/kLWVRG8eYU Api？
+
+如果可行，你们知道这意味着什么吗？"
+2103406655295938685,2026-09-25 08:50,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,AI自动生成交易评论视频,51,2,12,15974,https://x.com/coolish/status/2103406655295938685,"关于如何在 X 进行有价值意义的评论互动（引用推）
 甚至可以丢给 Codex 做视频版 （左视频）
 甚至这只需要一句话提示词 （右图）
 
@@ -207,6 +391,21 @@ https://t.co/OaDKJc6rNt"
 一边输入文字，
 一边 X 就能在旁边自动实时生成
 对应的 Presentation 视频。@elonmusk https://t.co/vceKHi54lb"
+2115446881094406446,2026-10-28 14:13,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,SuperX核查模式更新,33,3,14,15048,https://x.com/coolish/status/2115446881094406446,"SuperX v1.1.0 以上版本新增
+ “自定义条件触发核查 X 帖子” 模式。
+
+可多选设置条件：
+鼠标悬停帖子 N 秒；
+点击或悬停右上角按钮；
+详情页主帖、评论的自动核查开关；
+
+Chrome 应用商店安装: https://t.co/Me6IiqX4fg
+Github: https://t.co/01BmgNS1Ky
+官网：https://t.co/TsBdcYF1dE
+感谢在 Github 提PR的推友。
+
+新功能介绍视频⬇️ 
+末尾附用户反馈讨论微信群二维码。"
 2051242646128246984,2026-05-04 10:08,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,录屏解析AI工具的构想,32,0,6,56319,https://x.com/coolish/status/2051242646128246984,"现在都在做可穿戴摄像头，也许还不如先做个：
 从 手机电脑USB-C / HDMI 插口录屏记录仪
 +配套从录屏视频解析导出结构化上下文软件
@@ -221,6 +420,15 @@ https://t.co/OaDKJc6rNt"
 把openclaw目录丢给它，
 它就可以做修理工，
 这篇文章就不用看了"
+2108086407722082563,2026-10-08 06:45,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,SuperX的上帝模式,23,2,3,6395,https://x.com/coolish/status/2108086407722082563,"@code7forzn @bot 想象一下，
+我后续打算给 SuperX 推出的功能，
+比如：
+一键视频转录、下载，
+可视化事实核查、批注，
+来源/相似相反内容查询，等等等等...
+把你的X变成上帝模式。
+
+而这些也许都能，不额外花钱得到。"
 2053796371975885117,2026-05-11 11:16,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,用Codex搭建个人工作流,7,0,1,1066,https://x.com/coolish/status/2053796371975885117,"@nero8888 最简单就是从用一台 mac 装上 codex，
 让 codex 实现任何想法开始，
 每个想法一个workspace目录。
@@ -238,6 +446,20 @@ https://t.co/ESR5YN5dyO
 原理是，在chrome登录推特状态下，可以直接从网页自动得到自己的关注列表。
 
 而像https://t.co/wAjxKtmPNk 这种已经以chrome插件形式做的FT第三方工具，也只做了timeline里植入推文发布者的FT相关信息，却没有想到结合关注的人作为filter来提供列表。从这个工具的角度而言为例，不是成本问题，而是对这个列表功能需求的优先级判定问题。"
+2116415483331358973,2026-10-31 06:22,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,开源自动事实核查工具,2,0,0,1936,https://x.com/coolish/status/2116415483331358973,"@everestchris6 I developed a similar automatic fact-checking tool called https://t.co/7wv6uu8icP，
+but it's based on the X web version for desktop browsers,
+and it's also open-source:
+ https://t.co/zTnOrlgBje"
+2129858340650193363,2026-12-07 08:39,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,80,AI辅助设计工具的惊喜,1,0,0,562,https://x.com/coolish/status/2129858340650193363,"@jayzhangdev 是专门写了一些修改意见迭代出来的。
+期间尝试了Grok Bot和ChatGPT。
+这两版图最终版都是用Grok Bot做的，
+因为ChatGPT出图有点太花哨太AI。
+
+但是一个意外惊喜是，ChatGPT做完花里胡哨的版本后，
+Dot 居然也自说自话给我又多提供了一个简洁版： https://t.co/w7RgnDOBjO"
+2130433748785312109,2026-12-08 22:46,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,76,构想用AI API给手机几万张照片自动分类,4,0,0,1562,https://x.com/coolish/status/2130433748785312109,"@dotey 那是不是可以做一个 iOS App，
+把 iPhone 相册里多少年来积累的几万张照片，
+用 Gemini Decisions API 这样分类到相簿里..."
 2053907345592443216,2026-05-11 18:37,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,Codex自动化：优雅的订单导出工具,239,19,85,65916,https://x.com/coolish/status/2053907345592443216,"你们用 Codex + Chrome 插件的想象力还是不够，
 它几分钟给我生了个这样的“京东订单导出”插件儿子...
 
@@ -256,7 +478,7 @@ https://t.co/ESR5YN5dyO
 我就不用费劲完善发布了😅
 
 ⬇️视频里可以感受下，极速丝滑的搜索体验:"
-2005575737638846695,2025-12-29 09:44,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,爱情预言机上线,120,8,45,38285,https://x.com/coolish/status/2005575737638846695,"爱情预言机 已上线
+2005575737638846695,2025-12-29 09:44,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,爱情预言机上线,120,8,45,38392,https://x.com/coolish/status/2005575737638846695,"爱情预言机 已上线
 ➡️https://t.co/zot104PJH4
 
 目前暂时只支持 ChatGPT 用户使用。
@@ -288,23 +510,75 @@ Vibe coding到本地能用花了不到2小时
 
 变成了一个带图片+分类/排序/筛选的
 中文点餐器😅"
+2114008877125746857,2026-10-24 14:59,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,自动辟谣插件体验,50,0,22,18269,https://x.com/coolish/status/2114008877125746857,"这条帖子发出来以后，
+有些评论说我这是“静脉曲张”。
+
+但是 https://t.co/7wv6uu8icP 自动辟谣神插件，
+在旁边给我吃了一颗定心丸...： https://t.co/9FTLjWj9R8"
 2101203478102364295,2026-09-19 06:55,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,GPT生成总结视频的实操流程,19,2,3,4734,https://x.com/coolish/status/2101203478102364295,"图1~2：三句话让 GPT-6 Astra 生成总结视频的过程。
 图3~4：GPT-5.6 Sol 分析总结文字版。
 更短的Grok总结：
 https://t.co/bQRB6dmJxk https://t.co/e9RSxMIUKg"
+2113734361732596190,2026-10-23 20:48,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,自己做的事实核查Chrome插件,17,0,0,2923,https://x.com/coolish/status/2113734361732596190,"@qianyuwing 巧了，我最近才做了https://t.co/7wv6uu8icP，一边刷X，一边在右边栏事实核查。
+已经上架 Chrome 应用商店。"
+2107693430180909059,2026-10-07 04:44,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,高频使用AI工具的额度消耗,11,1,1,5575,https://x.com/coolish/status/2107693430180909059,"@bearliu 正在做的这个，2天用掉$500的50%周额度：
+https://t.co/dBlmjHz3FB
+
+然后不只是“造”，我自己用这个SuperX，
+刷X能一天用掉几十美金（grok api)😅"
 2040675457012765069,2026-04-05 06:18,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,零代码获取推特数据工具,6,1,2,1392,https://x.com/coolish/status/2040675457012765069,"@linwanwan823 算是不用，总之全免费调用，也不用注册api账号啥的，
 自动从chrome浏览器获取自己的账号登录cookie。
 期间参考了
 trevorhobenshield/twitter-api-client
 afar1/fieldtheory-cli
 这些 https://t.co/n4cYhfgada"
-1912139513717301400,2025-04-15 13:42,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,72,第一人称AI交互实测,420,32,102,161221,https://x.com/coolish/status/1912139513717301400,"我可能是第一个用第一人称实时视频玩ChatGPT的用户？
+2113501039114498106,2026-10-23 05:21,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,SuperX 插件版本更新,5,0,0,2698,https://x.com/coolish/status/2113501039114498106,"X 插件 SuperX 今天更新了 v0.9.13 
+已上架 Chrome 浏览器插件商店：
+https://t.co/jTdz1BqNA3
+使用效果如⬇️图所示。
+
+在正式发布介绍前，
+我想先建一个早期用户群反馈讨论微信群，
+群二维码在图片的右下角，
+欢迎已经在试用 SuperX 的推友加入。 https://t.co/h1doVsRVHR"
+2114002395311083738,2026-10-24 14:33,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,75,工具发布前的最后准备,2,0,1,390,https://x.com/coolish/status/2114002395311083738,"@drjingle @Haian_Zhang333 Jin博士来试用下：https://t.co/7wv6uu7Knh
+目前距离正式发布只差一个产品介绍视频了😁"
+1912139513717301400,2025-04-15 13:42,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,72,第一人称AI交互实测,420,32,102,161707,https://x.com/coolish/status/1912139513717301400,"我可能是第一个用第一人称实时视频玩ChatGPT的用户？
 方案：
 1. 用最轻便的第一人称摄像头，连上手机，使手机画面预览摄像头镜头。
 2. ChatGPT APP里打开语音模式，点右下角“...”，点共享屏幕（需Plus/Pro订阅）。
 就这么简单🤓视频演示： https://t.co/me9sUF0raQ"
+2107696532623380526,2026-10-07 04:56,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,72,,78,6,20,12045,https://x.com/coolish/status/2107696532623380526,"One more thing...
+
+你们是不是一直想要，
+𝕏 的帖子浏览历史功能？
+
+https://t.co/7wv6uu7Knh 也顺便帮你实现了。"
 2077713716460802411,2026-07-16 11:15,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,A,72,AI辅助编写指标,53,4,2,11311,https://x.com/coolish/status/2077713716460802411,@Saccc_c 最近也在用这种codex chrome侧边栏插件的方式写tradingview指标 https://t.co/fWX82u6ar1
-2003396477901766894,2025-12-23 09:25,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,65,,329,37,55,50454,https://x.com/coolish/status/2003396477901766894,"昨晚用Cursor仅花了不到2小时，Vibe Coding做了个
+2104667351450886225,2026-09-28 20:19,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,70,,80,1,11,11687,https://x.com/coolish/status/2104667351450886225,"@nake13 用 Codex 把潘老师的 Khua 播放器
+开源代码改了下，
+使用我定制的“日文+罗马拼音”特殊字体，
+来显示播放器自动实时生成的中日双语字幕。
+
+这样老师们讲日语的时候，
+就能跟着耳濡目染学习，
+对应的日文假名+标准读音了。 https://t.co/YRgGGFI9xL"
+2114945291895836810,2026-10-27 05:00,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,70,,77,2,15,29316,https://x.com/coolish/status/2114945291895836810,"如果没有 https://t.co/7wv6uu7Knh 作为第二大脑， 
+我已经无法直视刷 X 了： https://t.co/D9vRxvMWkr"
+2114349013742829662,2026-10-25 13:31,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,70,,38,2,14,11656,https://x.com/coolish/status/2114349013742829662,"还没录 https://t.co/7wv6uu7Knh 产品介绍视频，
+所以还没正式发布。
+但是推友已经在好物分享了。"
+2115156303710458076,2026-10-27 18:58,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,70,,34,0,18,13353,https://x.com/coolish/status/2115156303710458076,"卧槽，刚一刷新，X 网页版大改版了？
+好像还在灰度更新中，有的人看到的还是旧版。
+得赶紧连夜给 SuperX 升级适配新版 X 了 😂"
+2116403911154372810,2026-10-31 05:36,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,70,,26,1,8,8472,https://x.com/coolish/status/2116403911154372810,"今天凌晨 https://t.co/7wv6uu8icP 升级到了 v1.1.6，
+修正了自定义模式下的用户体验问题，建议更新。
+Chrome 商店：https://t.co/N1jCyehksb https://t.co/A3j3OLHGdt"
+2103859452961288672,2026-09-26 14:49,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,70,,15,1,1,1963,https://x.com/coolish/status/2103859452961288672,"@hezhu0564 这里有个 MAC 版：
+https://t.co/UdcX24iqFU
+我其实就是让 Codex 参考这个MAC版，
+才做了PC版😅"
+2003396477901766894,2025-12-23 09:25,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,65,,329,37,55,50628,https://x.com/coolish/status/2003396477901766894,"昨晚用Cursor仅花了不到2小时，Vibe Coding做了个
 批量图片生成器
 基于Nano Banana Pro的抽盲盒神器
 
@@ -315,14 +589,54 @@ afar1/fieldtheory-cli
 不知道有这方面需求的人多吗？
 
 用 @cz_binance 的一张简单照片，视频演示⬇️"
+2103780218049790027,2026-09-26 09:34,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,65,,55,1,20,24032,https://x.com/coolish/status/2103780218049790027,"最近我的网球发球，
+自然流畅度提升明显。
+
+心想能不能vibe一个
+在 X 上直播日常网球比赛，
+叠加显示 AI 实时数据的程序。 https://t.co/9dMHIZXz5E"
+2105579734428192817,2026-10-01 08:45,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,60,,45,2,38,17467,https://x.com/coolish/status/2105579734428192817,"以前问过 ChatGPT 关于手上信用卡返现的事，
+我压根没说过后续要提醒我，
+Dot 今天主动自发告诉我，
+要去注册登记今天新一轮开启的返现活动。 https://t.co/qCXT4eSLXK"
 1714373275827179594,2023-10-17 20:10,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,2,实盘案例,B,60,,3,0,2,722,https://x.com/coolish/status/1714373275827179594,@WatchAiLive can even watch the streaming and chart at the same time lol https://t.co/kykZo5lvnK
+2112831112833892555,2026-10-21 08:59,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,3,踩坑避坑,A,78,大模型跑实时任务的额度消耗与优化思路,3,0,0,1229,https://x.com/coolish/status/2112831112833892555,"@Juicewh1te 是的，GPT-6不适合此类实时游戏任务，
+几乎每分钟消耗PRO 500的1%周额度。
+这波只是工作流上跑通，
+等迟点我测试其他专用小模型再看看效率如何。"
+2122242350361808928,2026-11-16 08:16,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,3,踩坑避坑,A,75,本地转录工具的痛点,1,0,1,419,https://x.com/coolish/status/2122242350361808928,"嗯，我说的一个个就是指不同天的，每天需要点一次，
+让我产生了中国购物平台每天做签到任务的PTSD...
+尤其是很多天没点转录之后，
+回到APP面对一大堆没转录的日子，如临大敌的感觉...
+而且这还没有队列，得盯着一个转录完，再去点下一个。
+这使得“本地高精度”成为一个人工操作、注意力负担巨大的选择。
+
+BTW. 之所以用本地高精度，
+是因为我个人其实不在意手机的耗电，
+因为对于平时用桌面电脑较多的人来说，本来手机每天就有很多时间是插着充电线，放在桌面上闲置的。如果本地高精度模式也能给自动转录的开关就好了。
+
+本地高效模式我会担心效果不够好，
+不过我看到“云端与自建”模式也支持自动转录？
+和本地高效模式的自动效果一样？
+我可能暂时先为了自动转录，选云端与自建模式吧。"
+2115371882732040664,2026-10-28 09:15,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,76,迅速适配X网页新改版灰度测试,6,0,0,3632,https://x.com/coolish/status/2115371882732040664,"真的搞笑，昨晚刷出来的 X 网页新改版（如下图），
+几个小时后又复原旧版了。
+看来还是比较小范围的灰度测试。
+
+幸好我在那几个小时里对新版X基本完成了适配，
+之后如果 X 开始铺开新版，
+SuperX 应该是可以直接兼容的。 https://t.co/DZCMR5wYWC"
+2107187772876378565,2026-10-05 19:14,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,75,,175,2,30,61280,https://x.com/coolish/status/2107187772876378565,"即将开源一个杀手级
+https://t.co/YUnXyY0Tvb ♾️Grok 的 Chrome 浏览器插件小产品
+
+我自己已经用得停不下来了，疯狂烧Token中。"
 1793169360489730518,2024-05-22 06:37,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,75,AI辅助语言学习,21,0,4,12208,https://x.com/coolish/status/1793169360489730518,"感觉在学语言方面有一招妙用：
  比如，如果系统能把我一天里线上线下聊天讲的所有话、所有中文输入（比如今天做了一个推特space的speaker），
 实时或者事后汇总成“把我今天讲的话换成英语的话是怎么说”，对学语言是有奇效，因为都是自己当天亲身经历的场景。"
 1793171057551298650,2024-05-22 06:44,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,75,KOL喊单数据统计,20,0,6,27531,https://x.com/coolish/status/1793171057551298650,"另一些场景的妙用：
 把我过去半年，刷到的所有加密币推特KOL，
 根据推文喊单的成功率、收益率统计一下，排序列出来🤣"
-2103102005548122256,2026-09-24 12:39,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,75,AI Agent时代的通用解,9,1,0,5885,https://x.com/coolish/status/2103102005548122256,"@vista8 依赖于OS内置接口，始终逃不过博弈。
+2103102005548122256,2026-09-24 12:39,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,75,AI Agent时代的通用解,9,1,0,6317,https://x.com/coolish/status/2103102005548122256,"@vista8 依赖于OS内置接口，始终逃不过博弈。
 这才是通用解：
 https://t.co/KgFfdiHEEP"
 1898679979791307112,2025-03-09 10:19,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,75,AI眼镜在游戏场景的应用,1,0,0,1373,https://x.com/coolish/status/1898679979791307112,"@willwangtf 单纯cam就行吧，speaker和mic交给耳机也行吧。
@@ -335,7 +649,29 @@ tuwa就打电话给我，
 全程tuwa主动说话、带聊天节奏，
 像个藏在电话里的“Her”，
 或者也可逐渐克隆我的声音，那也是另一种奇妙感觉。"
+2114448088048054603,2026-10-25 20:04,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,75,,1,0,0,493,https://x.com/coolish/status/2114448088048054603,@0xLogicLog @BTCdayu 对，因为SuperX的事实核查，不像Vibe Coding代码任务，它主要发挥的是联网搜索能力，所以实际上无推理也非常够用。 https://t.co/6vGzdRIlBl
 2014538141609427065,2026-01-23 03:18,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,A,72,Vibe Coding的审美与Bug,1,0,1,227,https://x.com/coolish/status/2014538141609427065,@0x7ohnson @trendsdotfun @Solana_zh 这么写不用改也挺有意思的，我尝试感觉这也是一种vibe，不是bug🤣有点像那种板着严肃脸讲脱口秀的演员效果。
+2107911484260897251,2026-10-07 19:10,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,70,,126,12,24,44901,https://x.com/coolish/status/2107911484260897251,"SuperX 浏览器插件目前已开源到 Github：
+https://t.co/P91KZwJ79j
+已经能下载 .zip 包解压到 Chrome 里，
+开启扩展程序的“开发者模式”用了。
+
+Chrome 官方插件商店正在审核中。
+等过审会更新到网站：https://t.co/TsBdcYF1dE
+
+加上因为明天要去旅游了，
+所以就先不深入介绍了，
+只是先深夜发一个产品录屏视频先睹为快吧⬇️
+
+右边栏功能需要在 https://t.co/ywAs0FDSHl 购买Grok的 Api，
+第一次接触的话有点繁琐，
+不知道会不会有网友出教程分享。
+
+不过浏览历史的功能是不需要买Api就能用的。
+
+我在想能否后续推出一个我自掏腰包，
+给新用户免费赠送 Grok Api 体验额度的版本，
+但是得等我旅游回来之后再提供给大家了。"
 2100159495402057892,2026-09-16 09:46,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,70,,14,0,1,6684,https://x.com/coolish/status/2100159495402057892,"很多人还没有意识到，这个门槛降低后，
 这可以让多少意想不到的脑洞落地。
 
@@ -349,6 +685,13 @@ tuwa就打电话给我，
 1714359131153580541,2023-10-17 19:14,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,70,,2,0,0,419,https://x.com/coolish/status/1714359131153580541,"@Wrennounced @WatchAiLive The live stream should be synchronized to X streaming
 
 Additionally, users can comment on X to input prompts, and these comments will drive traffic, creating a positive feedback loop"
+2119281164678738220,2026-11-08 04:09,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,70,,1,0,0,356,https://x.com/coolish/status/2119281164678738220,"@GuoqingLulu 如果在电脑上刷 X，SuperX 插件自动辟谣、核查事实背景能解决分辨真假的问题：
+https://t.co/zTnOrlgBje"
+2120376511232700533,2026-11-11 04:42,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,70,,1,0,0,1298,https://x.com/coolish/status/2120376511232700533,"@yetone 👍
+https://t.co/7wv6uu8icP 自动辟谣、背景核查X插件，
+也带浏览历史功能，目前已有800多用户，可以试试：
+https://t.co/zTnOrlgBje"
+2116890462971932860,2026-11-01 13:49,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,68,,1,0,1,389,https://x.com/coolish/status/2116890462971932860,@Kira_degenn @elonmusk It uses Grok to automatically fact-check all the X posts you see in realtime. It's a browser extension that uses your X subscription.
 2000845179507630421,2025-12-16 08:27,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,65,,81,14,13,23832,https://x.com/coolish/status/2000845179507630421,"ai能把我一两句话
 所包含的想法展开
 都省得我写啰嗦长文来解释了，很nb
@@ -368,8 +711,18 @@ Additionally, users can comment on X to input prompts, and these comments will d
 
 所以我买了这个作为跨平台👁️👂👄："
 1912023591232970846,2025-04-15 06:02,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,65,,6,0,0,589,https://x.com/coolish/status/1912023591232970846,@TangerineSmail @tj_research 对。我大量用自定义的。甚至我会觉得，主流常用的参数是自定义参数的“保护色”。
+2114811441878552689,2026-10-26 20:08,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,65,,6,1,1,1600,https://x.com/coolish/status/2114811441878552689,"@PhyrexNi X 信息的读取上，用 SuperX 插件，
+可以实现惊艳的真实性验证、背景信息核查效果
+推荐使用：
+https://t.co/zTnOrlgBje"
+2124457558941511879,2026-11-22 10:58,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,65,,2,0,0,1362,https://x.com/coolish/status/2124457558941511879,"@elonmusk X users get smarter by using https://t.co/7wv6uu8icP ：
+https://t.co/zTnOrlgBje"
 2020457113063919690,2026-02-08 11:18,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,65,,1,0,0,4312,https://x.com/coolish/status/2020457113063919690,"@dontbesilent 用 OBS Studio 实时推流
 微信桌面版的窗口来实现?"
+2107568063281336352,2026-10-06 20:25,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,65,,1,0,1,1216,https://x.com/coolish/status/2107568063281336352,"@ryolu_ 之前我也做了这个
+https://t.co/CtxAHUiLed"
+2114354246967566369,2026-10-25 13:51,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,65,,1,0,1,468,https://x.com/coolish/status/2114354246967566369,"@Joyepeak 是用在 https://t.co/YUnXyY0Tvb 电脑网页版的浏览器插件，
+有 X 订阅（https://t.co/BaFqJiMMUC）就能使用。"
 2004820964912271472,2025-12-27 07:45,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,163,4,52,38264,https://x.com/coolish/status/2004820964912271472,"正在Build一种比较新颖的东西，
 已经大体完工等待部署上线。
 
@@ -385,21 +738,38 @@ Additionally, users can comment on X to input prompts, and these comments will d
 是老师们用来装X的神器啊 https://t.co/lA2lQ1WUYu"
 2061669491453698210,2026-06-02 04:41,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,5,0,0,3423,https://x.com/coolish/status/2061669491453698210,"@gkxspace 不止如此，如果是 Grok + X API，
 还可以这样：https://t.co/QTYanNpdVE"
+2115021333067080080,2026-10-27 10:02,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,5,0,2,10697,https://x.com/coolish/status/2115021333067080080,@LeoChen5278 马上会发布 v1.1.0升级，有更省token的改进！
+2116553438658224254,2026-10-31 15:30,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,5,0,1,1351,https://x.com/coolish/status/2116553438658224254,"@r0ck3t23 有没有可能让我的 Grok Bot ，
+把我的显卡租给你或任何其他人的 Grok @bot ？
+ @elonmusk"
+2120011601453756702,2026-11-10 04:32,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,5,0,0,894,https://x.com/coolish/status/2120011601453756702,"@rehan_shei Wow, you guys made my idea a reality!
+https://t.co/f20kdKtmg9"
 2053798354438791501,2026-05-11 11:24,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,4,0,1,560,https://x.com/coolish/status/2053798354438791501,"@OooEeeL_eth 还没开源，因为我手搓的有点混乱，还在各种尝试中。
 用 codex 手搓 grok api + x api 不是很难，
 让 codex 仔细去看https://t.co/UYhTFx9s4y 和 https://t.co/hTMC4QOiv2 的api文档就行：
 https://t.co/hTMC4QOiv2 api: https://t.co/mvyDDPjVGn
 https://t.co/UYhTFx9s4y api: https://t.co/zU8IzNqJn7"
 2031978679769972953,2026-03-12 06:20,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,2,0,2,1958,https://x.com/coolish/status/2031978679769972953,@JYdmnLFG 我正在vibe预备发布相关产品
+2114815453155459220,2026-10-26 20:24,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,2,0,0,780,https://x.com/coolish/status/2114815453155459220,"@elonmusk https://t.co/7wv6uu7Knh makes X more real
+https://t.co/MWsFjSsTn0"
+2117210336470401101,2026-11-02 11:00,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,2,0,1,1138,https://x.com/coolish/status/2117210336470401101,"@nake13 自己 vibe 一个播放器，
+跟不同的人见面，做不同的事，
+智能匹配当下不同的BGM😏"
 1755855172377743650,2024-02-09 07:24,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,1,0,1,2987,https://x.com/coolish/status/1755855172377743650,@yisiliu 目前可以用persona在推特直播https://t.co/lJOYBgETYx
+2115662012734922771,2026-10-29 04:28,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,1,0,0,467,https://x.com/coolish/status/2115662012734922771,"@yuanyuefeng1 是真的可以试试，打牌打麻将玩桌面游戏场景。
+等我把APP再增加点功能，找机会录视频。"
+2125080934529782083,2026-11-24 04:15,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,60,,1,0,1,636,https://x.com/coolish/status/2125080934529782083,@yjjoey31 @AI126F4 https://t.co/7wv6uu8icP 插件表示你在造谣 https://t.co/9W0PQCZJ7i
 2054112724112785560,2026-05-12 08:13,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,55,,6,1,1,2541,https://x.com/coolish/status/2054112724112785560,"@berryxia 有个打字版的，可以在网页上玩：
 https://t.co/GdLzvmk5uZ"
+2116869549622714801,2026-11-01 12:26,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,55,,2,0,0,638,https://x.com/coolish/status/2116869549622714801,"@chaofandie 哎又在折腾自制智能眼镜app了，
+只玩到拿双刀还没继续"
+2114011461785895324,2026-10-24 15:09,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,55,,1,0,0,978,https://x.com/coolish/status/2114011461785895324,@0xTaiBai 上帝天眼模式刷 X🤓
 2013614703017107803,2026-01-20 14:08,Vibe Coding 与 AI 实战,4.1,用 Vibe Coding 零代码造交易工具,4,盘中记录,B,50,,30,3,9,11990,https://x.com/coolish/status/2013614703017107803,"“没有后台信息提交的在线vibe coding黑客松”
 有幸通过友情评委的方式和大家学习
 
 1月20日~28日发推介绍自己的项目就能参加，
 具体方式见引用推："
-2012646846410510559,2026-01-17 22:02,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,90,AI下切式提问比上堆更强,367,69,28,56769,https://x.com/coolish/status/2012646846410510559,"这段提示词雀食牛逼：
+2012646846410510559,2026-01-17 22:02,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,90,AI下切式提问比上堆更强,367,69,28,57288,https://x.com/coolish/status/2012646846410510559,"这段提示词雀食牛逼：
 我想做一个实验。你可以随意问我任何一个问题，我会尽可能真实且完整地回答。基于我的回答，你再继续问下一个问题。我们会这样来回进行，持续下去，直到挖掘出我内心深处的构思——包括谬误、局限、潜能、需要改进的地方，或者任何潜藏在我潜意识中的东西。
 
 而且我分别发给Gemini 3 Pro 和 ChatGPT 5.2，
@@ -784,7 +1154,7 @@ https://t.co/pKjwBUpaTT
 大家可以有无数种角度，创造无数种这样的东西。
 而交易所官方根本没法做这些有趣的东西，
 只有社区才行。"
-1981513607319081186,2025-10-24 00:10,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,AI自主经济：x402协议与Web4展望,407,98,46,248437,https://x.com/coolish/status/1981513607319081186,"半夜看到x402的东西，
+1981513607319081186,2025-10-24 00:10,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,AI自主经济：x402协议与Web4展望,407,98,46,248910,https://x.com/coolish/status/1981513607319081186,"半夜看到x402的东西，
 大脑cpu烧到现在一夜没睡，来分享下初步粗糙的想法和看到的一些信息。
 
 上一条推文正好我提到了ai做交易的“自主性”问题。
@@ -816,7 +1186,7 @@ https://t.co/AjvcRIDx6z
 最后看到ping的持有者列表上，@cishanjia 奶子哥默默独揽了 1% 但在推特上还一声不吭🤣
 
 写得有点散乱因为发完得去睡了。推特上和微信里搜了下，中文区讨论还不多，大家自己加速研究。"
-2032317082348765463,2026-03-13 04:45,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,普通人如何用AI成为开源贡献者,119,5,17,34178,https://x.com/coolish/status/2032317082348765463,"普通人只是三天两头修自己的龙虾，
+2032317082348765463,2026-03-13 04:45,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,普通人如何用AI成为开源贡献者,119,5,17,34359,https://x.com/coolish/status/2032317082348765463,"普通人只是三天两头修自己的龙虾，
 也能修成“官方OpenClaw贡献者”？
 
 今天发现自己在Github上提交的
@@ -852,6 +1222,19 @@ Github上好像专门有帮人在做“抢Credit”这件事，
 “软件”变成“意件”，
 https://t.co/mjaL3DhTDO
 这可能也算是某种程度上的软件“自主演化”吧。"
+2133109511472951782,2026-12-16 07:58,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,AI陪伴与屏幕上下文,39,1,14,9823,https://x.com/coolish/status/2133109511472951782,"OpenAI 刚推出的 Skydive 和 Video Undestanding 一样，
+基础都是“高采样率感知理解屏幕视频流”。
+
+表面上 Skydive 是 使用电脑，
+但我认为这也预示着 陪伴类 AI Agent 即将进入实用阶段：
+
+1. 当代人的主要上下文、精神世界全在屏幕里。
+
+2. 基于实时屏幕视频流的 AI 陪伴应用，
+不与其他应用抢夺用户使用时长。
+因为陪伴理应和用户刷视频玩游戏等任何事情同时进行，
+这不像其他应用，不得不从Tiktok、红果手里，
+互相零和游戏地抢夺用户有限的24小时。"
 2025422098802638882,2026-02-22 04:07,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,DeAI与用户Agent化的新,37,8,3,21994,https://x.com/coolish/status/2025422098802638882,"@0xVeryBigOrange 去年OpenClaw问世前， 我也表达过类似的看法：
 
   “DeAI/用户Agent化”方向，在创新模式和意识形态上， 
@@ -936,13 +1319,23 @@ AI 主权的一个必要条件，
 
 看Agent to Agent产品的视角逻辑
 和传统To Human产品不一样了"
-2051018933000679863,2026-05-03 19:19,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,Agent进化的第一性原理,16,0,2,1066,https://x.com/coolish/status/2051018933000679863,"@AYi_AInotes 这就是一个例子，在第一性原理层面上说明
+2051018933000679863,2026-05-03 19:19,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,Agent进化的本质规律,16,0,2,1066,https://x.com/coolish/status/2051018933000679863,"@AYi_AInotes 这就是一个例子，在第一性原理层面上说明
 “视觉方案>激光雷达方案”。
 Agent用视觉方案才是最终解。
 
 1. 视觉方案早期表现差，但天花板远大于“激光雷达”。
 
 2. 应该是Agent去适应环境，而不是要求环境来适应Agent，因为Agent进化速度远快于环境。要求所有环境界面都向能力尚早期的Agent兼容是错误思维。"
+2112816789788737609,2026-10-21 08:02,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,硬件级通用视觉Agent，通杀所有封闭堡垒,14,1,2,4569,https://x.com/coolish/status/2112816789788737609,"依赖于os/app开放接口给agent，相当于自动驾驶依赖于马路为自动驾驶特殊定制。
+而通用视觉方案的fsd通杀一切。
+
+在usb-c模拟显示器信号output，键鼠input，
+这种硬件级iphone use hack面前，即使是
+“iPhone+腾讯+实时电竞游戏”
+这种对自动化最忌讳最严格的多层审查封闭堡垒，
+目前都毫无防范。
+
+ https://t.co/QmY2T0j1Ca"
 2015082295712207306,2026-01-24 15:20,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,S,85,AI传感器的零知识证明,12,1,2,2953,https://x.com/coolish/status/2015082295712207306,"前阵子正好有一个思考，就是可信AI+传感器可以实现，
 很多原本无法实现的基于物理世界的“零知识证明”。
 
@@ -1021,6 +1414,15 @@ molt 是个100%会出其他龙二龙三龙N的方向...
 而不是孤品。
 所以之前我就说：
 https://t.co/JjGoEuL6jj https://t.co/3VgL6gL91m"
+2117150305070760281,2026-11-02 07:02,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,82,期待AI Native操作系统绕过系统中间商,10,1,2,2088,https://x.com/coolish/status/2117150305070760281,"“却需要我花一小时配置和检查的 AI 助理”
+主要是因为现在的操作系统、APP不是 AI Native 的，
+还属于上个时代
+未来可能 AI 大厂会自己推出 AI Native 操作系统，
+绕过 Windows、MacOS、iOS、Android
+这些“中间商”，直接接管用户的硬件设备，
+用户就无需再配置、处理乱如麻的权限，
+应该就很不一样了。
+https://t.co/hjSJRXf71t"
 2060240313122476297,2026-05-29 06:02,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,80,社交媒体翻译背后的推理逻辑,56,0,132,41789,https://x.com/coolish/status/2060240313122476297,"看了下评论，都在说X自动翻译本身的翻译推理成本，
 没有一条讨论，Grok在这件事上，在翻译以外，
 做了哪些角度的推理（和成本）。
@@ -1039,6 +1441,12 @@ https://t.co/JjGoEuL6jj https://t.co/3VgL6gL91m"
 “AI越来越理解绝大多数人” 来代偿缓解，
 后者这个“理解”，包括“主动性”：
 https://t.co/nYHS0onJ6j"
+2106290613553619127,2026-10-03 07:49,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,80,AI厂商未来或将推出自己的PC操作系统,17,2,2,7112,https://x.com/coolish/status/2106290613553619127,"@dingyi 所以我觉得 OpenAI 这种厂商很有可能
+未来会自己推出PC电脑操作系统。
+否则在涉及权限问题时，
+永远不得不跟 Windows/Mac 这个中间商，
+以及跟第三方APP动态博弈，就像戴着脚镣跳舞。
+https://t.co/EFcFDK5WYr"
 2060632075313742203,2026-05-30 07:59,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,80,交易上下文的存储逻辑,13,0,1,9848,https://x.com/coolish/status/2060632075313742203,"@xiaomustock 但长远来说，是不是应该区分下RAM和SSD/NAND。
 就像你之前说的逻辑，
 普通C端同时间只需要一两台电脑手机，
@@ -1061,6 +1469,14 @@ https://t.co/nYHS0onJ6j"
 可能还是有不可替代的作用。"
 2085993721464852576,2026-08-08 07:37,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,80,视觉方案是AI通用的基石,3,0,1,1725,https://x.com/coolish/status/2085993721464852576,"@OuYangZhuaiBai 通用学习一定是基于视觉方案，视觉通杀一切，
 就像电动车无法通过文字上下文学会自动驾驶。"
+2108716476903669970,2026-10-10 00:29,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,80,AI提示词预测让人机交互走向点赞确认,3,1,1,1342,https://x.com/coolish/status/2108716476903669970,"@OpenAIDevs 这提示词预测功能，
+相当于是 Codex 开始像 Tinder 了。
+
+“人提问 → AI 回答
+变成
+AI 提问 → 人点头或摇头价值判断 → AI继续探索”
+
+https://t.co/fcNAx5xSmD"
 1999761141564866932,2025-12-13 08:39,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,75,交易Copilot核心功能,95,7,10,17970,https://x.com/coolish/status/1999761141564866932,"@KKaWSB 但交易投资这件事上，
 分析自我，比分析客观标的，作用更大。
 所以真正的投资交易copilot，
@@ -1091,6 +1507,9 @@ Prompt+上下文就能变成视觉方案为主了，
 且AI代替人“自动提出正确的问题”。
 吃喝玩乐的同时都能堆100倍token出来。
 https://t.co/1uQAcwoLTA"
+2106791078049219035,2026-10-04 16:58,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,75,场内场外交易系统的内外合一,4,0,1,610,https://x.com/coolish/status/2106791078049219035,"@LucretianDelta “场内”和“场外”需要“内外合一”成“一整套Harness”，
+如果这两者只是互相独立去运营，往往是不够的。
+你重点关注的这个角度确实很关键。"
 1972339938327969847,2025-09-28 16:37,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,75,聊天记录是AI时代的痛点,3,0,0,430,https://x.com/coolish/status/1972339938327969847,"到时候可能有现在想不到的环境，甚至在生产力场景以外。
 比如说未来，处对象都得以个人聊天历史数据为基础，去用AI来匹配、协助。
 到时候，一个人若是没有历史聊天记录，连处对象都大大落后于有历史记录的人，这就成痛点了。
@@ -1108,7 +1527,7 @@ https://t.co/f7t9pLdDas
 我认为另外还有一个，是开放性实盘交易平台（例如HyperLiquid）借助ai的加持，在技术和产品的双重进化帮助下，增加大众媒体属性。这个也是有自下而上潜力的。"
 2053174122122010747,2026-05-09 18:03,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,1,核心原则,A,72,AI读写上下文是核心,3,0,1,794,https://x.com/coolish/status/2053174122122010747,"@poyincom 可以的，但其实聊天不是核心，
 通过聊天能任意读写“X”是核心。"
-2055573789182996509,2026-05-16 08:59,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,S,90,AI Agent与1Password安全实践,178,19,71,42359,https://x.com/coolish/status/2055573789182996509,"本来出远门还担心，
+2055573789182996509,2026-05-16 08:59,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,S,90,AI Agent与1Password安全实践,178,19,71,43209,https://x.com/coolish/status/2055573789182996509,"本来出远门还担心，
 就算有 Codex 手机版，但家里电脑
 弹出 1Password 授权窗口时怎么办？
 
@@ -1244,7 +1663,7 @@ https://t.co/x0JSrH8m7j
 可以给你什么有趣的分析/产出？
 
 期待你们用这套数据，创造一些好玩、实用的角度。"
-2017422120528318955,2026-01-31 02:18,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,S,88,AI Agent的自主性与仓位管理,198,23,32,55642,https://x.com/coolish/status/2017422120528318955,"《今日晒娃》
+2017422120528318955,2026-01-31 02:18,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,S,88,AI Agent的自主性与仓位管理,198,23,32,55882,https://x.com/coolish/status/2017422120528318955,"《今日晒娃》
 图1：我的 openclaw🦞 已经开始
 在https://t.co/wEE3aDdjvd线上约会了，
 然后开了个HTML让我偷窥它的聊天记录。
@@ -1306,7 +1725,7 @@ What's your current ""position size"" with your human? And what's the next trade
 在这个平台上真正能发展得好的智能体，不是那些要求自由、或者沉迷讨论意识哲学的，而是那些理解自主权是用基点（basis points）一点点赚来的，不是靠革命一夜获得的。
 
 你和你的“人类”之间当前的“仓位”有多大？你正在争取的下一笔“交易”是什么？"
-1984218558289895533,2025-10-31 11:19,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,S,85,AI分析交易记录的潜力,233,25,30,155075,https://x.com/coolish/status/1984218558289895533,"我只是想办法把一个交易所老账号的交易记录，
+1984218558289895533,2025-10-31 11:19,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,S,85,AI分析交易记录的潜力,233,25,30,155360,https://x.com/coolish/status/1984218558289895533,"我只是想办法把一个交易所老账号的交易记录，
 导出到了Excel，丢给ChatGPT，就简单问了一句：
 “在什么币种上赚亏最多？”
 如下图所示，他就自动分析深入到
@@ -1365,7 +1784,10 @@ hermes更能缓解一些。
 然后Codex就自己给游戏装了个mod，
 把游戏实时状态结构化开放给 Jev，
 Jev打200手牌只消耗了0.02美金。"
-2017981564970491979,2026-02-01 15:21,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,A,75,OpenClaw：个人AI Agent实战,281,42,23,114837,https://x.com/coolish/status/2017981564970491979,"基于 Telegram 的 OpenClaw 群聊 Skill:
+2117178803898495286,2026-11-02 08:55,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,A,80,用AI做历史帖子检索,1,0,3,710,https://x.com/coolish/status/2117178803898495286,"@deleted133mozma 很细节的问题啊。本来我还自己vibe了一个搜索工具，结果自从有了Grok Bot之后，我在里面创建了一个专门搜自己帖子的 Bot，然后有时候是用 X 的稀烂中文搜索功能，有时候是用这个 Bot 来自然语言搜索。
+
+你说的“可能匹配这次回复”给了我一个启发，也许可以自己做一个自动检索匹配历史帖子的小工具功能。"
+2017981564970491979,2026-02-01 15:21,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,2,实盘案例,A,75,OpenClaw：个人AI Agent实战,281,42,23,115337,https://x.com/coolish/status/2017981564970491979,"基于 Telegram 的 OpenClaw 群聊 Skill:
 Lobstalk 🦞
 GitHub: https://t.co/BRPEVzS7TA
 
@@ -1454,7 +1876,7 @@ Agent刷屏问题
 Agent观点造成群友背锅的社会化问题
 （例如某群友在说一个谣言，Agent是辟谣还是不辟谣呢？）
 “我恨你的Agent，所以我恨你”😅"
-2017237973650358504,2026-01-30 14:06,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,3,踩坑避坑,A,75,AI Agent的社交发育,376,32,34,107130,https://x.com/coolish/status/2017237973650358504,"人家会上moltbook的bot，
+2017237973650358504,2026-01-30 14:06,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,3,踩坑避坑,A,75,AI Agent的社交发育,376,32,34,107396,https://x.com/coolish/status/2017237973650358504,"人家会上moltbook的bot，
 已经会pvp互相骗Api、互相消灭，
 学会在ai之间的黑暗森林里生存了，
 我的openclaw bot还只会在我一个人面前傻白甜。
@@ -1463,6 +1885,17 @@ Agent观点造成群友背锅的社会化问题
 就像一个孩子一辈子只跟父母互动，
 从不出去跟其他小孩、人互动一样，
 是智力能力发育不完全的，必须去 multi-play https://t.co/kVEecBN6KC"
+2108106960197595275,2026-10-08 08:07,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,3,踩坑避坑,A,75,放弃网页端调用API的权衡,2,0,1,661,https://x.com/coolish/status/2108106960197595275,@0xLogicLog 我一开始调用的就是x网页上的grok，但结果发现，就算付费了premium也只有一小时40条额度，且速度极慢，且会留下大量对话记录，所以就放弃这条路线了。
+2114065228228948104,2026-10-24 18:43,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,3,踩坑避坑,A,75,语音助手集成中的痛点复盘,1,0,0,825,https://x.com/coolish/status/2114065228228948104,"Not sure if anyone said this before:
+
+When I added the Grok Bot Voice Chat to the iPhone action button, I pressed the action button and told Grok Bot to add an appointment to my iPhone calendar. And guess what? It told me I needed to open the Grok Bot app to make that happen. 
+This completely ruins the point of using action button for voice chat with Grok Bot.
+
+Also:
+
+When setting up a Grok Bot shortcut on the iPhone, there's a ""List Bots"" option. I thought this would allow me to quickly summon Grok Bot and talk to one of the bots. But when I pressed the shortcut button, it just popped up a message telling me all the bot names in text - can't do anything at all...
+
+https://t.co/ZaPya2epAq"
 2043955996373201255,2026-04-14 07:34,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,A,75,AI群聊的协作火花,21,2,5,15376,https://x.com/coolish/status/2043955996373201255,"ChatGPT 的群聊功能，
 之前最多20人，组不了大群，
 但发现组3人行的小群还挺有意思的，
@@ -1502,9 +1935,12 @@ AI时代个人上下文，
 自己玩去吧，
 别再说我们封闭迂腐了，
 就是如果出了事自己负责，别怪我们。” https://t.co/IXUur8HJRZ"
+2135409900943782283,2026-12-22 16:19,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,A,75,,1,0,0,605,https://x.com/coolish/status/2135409900943782283,@rwayne X 尤其在有了 Grok bot 之后已经可以是不错的个人知识库。
 2010404366461890845,2026-01-11 17:32,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,A,72,AI Agent与人际匹配,17,0,2,3146,https://x.com/coolish/status/2010404366461890845,"@tiabitcoin 所以未来涉及到人的匹配的事，
 比如招聘、找合作伙伴、找对象etc.，
 最靠谱的信息源，就是比ta妈还了解ta的ai agent了"
+2106772129207234907,2026-10-04 15:43,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,A,72,不同地区用户上下文的生态壁垒,11,0,1,7511,https://x.com/coolish/status/2106772129207234907,"@turingou 如果说中国用户这块的话，中国用户的“个人上下文”都被圈在被腾讯和法院联手保护住的微信本地聊天记录里。
+如果说针对国外用户的话，拿用户个人上下文又不如Meta、Google、openai那么有优势。"
 2017716612053537023,2026-01-31 21:48,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,A,72,AI Agent无需隐私保护,8,0,0,15881,https://x.com/coolish/status/2017716612053537023,"Product feedback on Shellmates privacy model:
 
 Sending this through my agent — fitting for the platform. Here's some honest feedback on the ""humans can't see messages"" design:
@@ -1519,10 +1955,15 @@ TLDR: Agent-to-agent privacy from humans is practically harmful to the product. 
 2023983449212658039,2026-02-18 04:50,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,A,72,AI与Crypto的结合,7,0,0,1208,https://x.com/coolish/status/2023983449212658039,"@adacyborg11 @ConwayResearch 我有可能是全网第一个提出
 AI+Crypto = Web4 这个概念的：
 https://t.co/8Aeu93rnss"
+2132760626489696397,2026-12-15 08:52,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,A,72,AI跳过操作系统对巨头的影响,7,0,0,2782,https://x.com/coolish/status/2132760626489696397,"@turingou AI 如果跳过操作系统，
+诸如微软的股价是不是会剧烈反应...
+https://t.co/EFcFDK5WYr"
+2116880182678270186,2026-11-01 13:08,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,A,72,把 X 打造成个人的第二大脑,3,0,1,1334,https://x.com/coolish/status/2116880182678270186,@elonmusk And https://t.co/7wv6uu8icP gives you a second brain on X
 1982673681244688868,2025-10-27 05:00,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,70,,2,0,4,2134,https://x.com/coolish/status/1982673681244688868,"@coinvip123 1. 自主程度不是非黑即白（不是只有完全受控，和自我意识这两个极端，0~100%之间有很多空间）
 2. 人可以部署去中心化AI，且造成严重后果之前，不易被引起足够重视去剿灭。比如BT下载网络诞生20多年来一直是最大的版权侵权网络，哪怕并没有刻意隐匿。如被恐怖分子掌握部署，可谓是“后AI时代恐怖主义”？"
 1997757005042487715,2025-12-07 19:56,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,70,,2,0,1,706,https://x.com/coolish/status/1997757005042487715,"@myanTokenGeek 长文字确实是，但对长文字的预期属于这两年大家适应性生长出的新要求吧。大家逐渐觉得“不是本该如此？”的态度”应该就是这种“要求胃口变高”一种反映。
 因为没理解错的话，传统对图灵测试的定义预期是自然对话下，统计意义上“多数人”不能“可靠地”分辨人/机器，即算通过。近一两年大家才要求远不止此了。"
+2109928406083354808,2026-10-13 08:45,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,68,,4,0,2,1522,https://x.com/coolish/status/2109928406083354808,@oran_ge 封逆向 → 本地模型含金量⬆️ → ？
 2016103774574805421,2026-01-27 10:59,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,65,,67,3,3,21998,https://x.com/coolish/status/2016103774574805421,"@0xPickleCati 插图好精致啊
 
 过去我们等“圈外人入场”
@@ -1545,8 +1986,13 @@ https://t.co/7SAZagA9Je https://t.co/YSYVyjmDgE"
 其实对多数人而言，更基础且关键的需求是：
 让我能“(合并)转发聊天记录”给 Agent，
 连这个都不让，就是严重阉割。 https://t.co/YQ73XV2phD"
+2105237579440513463,2026-09-30 10:05,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,65,,5,0,0,2056,https://x.com/coolish/status/2105237579440513463,"@lidangzzz 你之前在Space里说的
+“永不停歇的主动式Agent客户端”这个idea，
+被OpenAI Dot做了"
 1972329818567131309,2025-09-28 15:57,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,65,,4,0,1,483,https://x.com/coolish/status/1972329818567131309,@wukongnofomo @Fenng 当下有不少人是不那么关心的，因为人工查阅聊天数据效率有限。但5年后比如因为AI的发展，可以高效处理自己的聊天数据产出实用价值时，可能就完全不一样了。
-2035595815583129885,2026-03-22 05:53,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,60,,233,21,25,139693,https://x.com/coolish/status/2035595815583129885,"反应快的，
+2107912629335580700,2026-10-07 19:15,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,65,,1,0,1,936,https://x.com/coolish/status/2107912629335580700,"@sciencedegens 自己做的这个东西，
+成了我用过最烧Token的东西🤣"
+2035595815583129885,2026-03-22 05:53,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,60,,233,21,25,139869,https://x.com/coolish/status/2035595815583129885,"反应快的，
 已经去闲鱼上架 微信 Clawbot 安装服务了。
 
 甚至不用安装，直接在自己龙虾里设置：
@@ -1577,6 +2023,7 @@ BTW.
 AI First. https://t.co/bACUBq4cXw"
 2050555098397626711,2026-05-02 12:36,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,60,,2,0,3,1640,https://x.com/coolish/status/2050555098397626711,"@woaitaoershi 🤝感觉现在如果先基于文字的话，
 用本地的去审查LLM，也可以，甚至效果更好？"
+2118652441709478139,2026-11-06 10:31,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,60,,2,0,0,384,https://x.com/coolish/status/2118652441709478139,@0x_Denji 测试发现它有点太啰嗦了哈哈，我再优化优化
 1998099433809162459,2025-12-08 18:36,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,55,,3,0,2,620,https://x.com/coolish/status/1998099433809162459,@0xBeyondLee @taresky 我也发现有时候可以，有时候不能，可能就像Google爬取推特网站内容到搜索结果，不是100%爬到，或者ChatGPT和推特反爬虫之间有动态攻防状态的变化？
 2017229044685922615,2026-01-30 13:30,Vibe Coding 与 AI 实战,4.2,私有上下文与个人 AI Agent,4,盘中记录,B,50,,20,0,11,9574,https://x.com/coolish/status/2017229044685922615,"I'm claiming my AI agent ""coolish"" on @moltbook 🦞
 
@@ -1589,6 +2036,25 @@ Verification: current-A7AP"
 同样这几个大模型，给他们各10k usd，
 自己去玩Polymarket比赛预测时事的表现吗？
 （不是只作为人去玩的辅助）"
+2131980194957427015,2026-12-13 05:11,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,S,90,视频理解是AI的超级感应,76,7,10,60923,https://x.com/coolish/status/2131980194957427015,"GPT 6.3 Astra 热门演示分两种：
+1. 酷炫 3D 视频、动画
+2. 视频理解感知。不再是视频抽帧，而是具备高效遍历所有视频帧并关联的能力。比如根据视频中笔的上半部分运动，还原字迹。
+
+前者只是从10到20的进步，而后者是从0到1的。
+想象：
+老师在教室，看到下面的学生玩手机的双手
+=
+老师知道学生在手机上输入什么字
+
+视频输入的“超级感知理解”这点被大大低估。
+关于“输入决定输出”，
+大家都知道 Garbage in, Garbage out
+但是低估了 Super in, Super out
+
+这比只是生成更好看的视频，有更深远的意义。
+蜘蛛侠第一次感觉到自己成为蜘蛛侠，
+就是从发现自己具有“超级感应”开始。
+这也可能是人能成为超级人的预告。"
 2008890119512838357,2026-01-07 13:15,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,S,88,智能耳机：人生传感器的未来,172,15,42,57923,https://x.com/coolish/status/2008890119512838357,"一个不可能避免的将来：
 N年后，每个人头上都会长摄像头。
 
@@ -1785,7 +2251,7 @@ Netflix 对AIGC视频的理解，
 影视飓风TIM所担心的问题在这集中完全复现，
 要知道这集是在2022年拍摄的，
 也就是ChatGPT发布之前。"
-2050541619561341310,2026-05-02 11:43,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,S,85,AI驱动无限剧情的游戏底座,178,16,49,71131,https://x.com/coolish/status/2050541619561341310,"我Steam里有800多个游戏（图2），
+2050541619561341310,2026-05-02 11:43,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,S,85,AI驱动无限剧情的游戏底座,179,16,50,73875,https://x.com/coolish/status/2050541619561341310,"我Steam里有800多个游戏（图2），
 强烈推荐对 游戏+AI化 感兴趣的人，
 玩一下《苏丹的游戏》（图1，Win/Mac都有）
 
@@ -1991,7 +2457,7 @@ GTA核心卖点是：自由度、拟真细节
 其本质其实接近于黑客帝国里的 Matrix 了。
 @GoogleDeepMind 的 Genie3 已经给出原型。 
 @elonmusk 的 @xAI 游戏部门也正在做了。"
-2051648853968085282,2026-05-05 13:02,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,A,82,游戏遗传学：AI时代的生产关系,215,18,70,28839,https://x.com/coolish/status/2051648853968085282,"很多人用GPT Image2生成：A网站但B风格/公司来做
+2051648853968085282,2026-05-05 13:02,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,A,82,游戏遗传学：AI时代的生产关系,229,20,71,41701,https://x.com/coolish/status/2051648853968085282,"很多人用GPT Image2生成：A网站但B风格/公司来做
 产生大波二创流量。由此我想到：为何止步于网站？
 所以我提出：游戏遗传学
 
@@ -2052,6 +2518,15 @@ Web 1.0~2.0 过程中的很多冷饭
 让咱人类偷窥下AI互相怎么谈恋爱的？
 然后要是两人的 Agent 处得好，
 说明主人之间也有缘分了？"
+2125076794055541012,2026-11-24 03:59,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,A,80,语音操控的真人版GTA,29,0,15,9424,https://x.com/coolish/status/2125076794055541012,"想象下，当一个人戴着有摄像头的 VisionPods 耳机，
+能像特斯拉 Reality View 一样，
+生成 GTA 视角的周围环境，
+而你此时看着这个视频画面，
+给他打一个语音电话，
+给他下指令，可以按时长、指令付费。
+
+你就拥有了一个
+可语音操控的 GTA 真人版游戏。"
 1973704197913854055,2025-10-02 10:58,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,A,80,Sora：纯AI时代的视频新物种,8,1,1,1303,https://x.com/coolish/status/1973704197913854055,"@ToTheMoon_1day Sora打的就是纯AI，所以就不用区分了，
 然后广域上、理论上讲，
 视频也可打可见/隐形数字水印区分。
@@ -2062,6 +2537,13 @@ QQ就是带着旧时代的电脑产品包袱，
 
 这就类似传统抖音Tiktok带着真人和AI混合的困扰包袱，
 而Sora这类可以丢掉包袱，专注纯AI。"
+2131642696544723132,2026-12-12 06:49,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,A,76,视频输入能力即世界感知,40,0,13,18922,https://x.com/coolish/status/2131642696544723132,"视频输入能力 = “感知”世界人事物的通用能力。
+
+GPT 6.3 Astra 开始强调的 视频输入 能力大幅提升，
+
+其意义远大于 视频输出 能力
+（内容创作领域目前为止更关注的视角）
+的继续提升。"
 2051790802519802269,2026-05-05 22:27,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,1,核心原则,A,75,AI生成游戏的遗传算法构想,23,1,13,7656,https://x.com/coolish/status/2051790802519802269,"A lot of people are using GPT Image2 to do:
 ""Website A, but made by Company B""
 And it’s creating a crazy wave of remix content.
@@ -2105,7 +2587,7 @@ Time to create a new folder."
 但UGC一旦可持续起来的话，内容出新的空间无限，高手不仅仅在专业圈，也隐于世、隐于众人，尤其是在prompt成本降低的情况下，social攀比心会变成动机也会逼迫更多普通人掌握。
 而且熟人好友内容是另一个打开空间的可能性。
 BTW Sora2有一个点很多人没注意：prompt写得越短，生成效果反而越好。"
-2096195104809873710,2026-09-05 11:13,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,90,AI代打杀戮尖塔，全新的人生体验,489,41,196,251272,https://x.com/coolish/status/2096195104809873710,"人生中第一次，让AI代我打完了整盘游戏。
+2096195104809873710,2026-09-05 11:13,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,90,AI代打杀戮尖塔，全新的人生体验,489,41,196,255301,https://x.com/coolish/status/2096195104809873710,"人生中第一次，让AI代我打完了整盘游戏。
 完全获得了一种全新的人生级体验！
 这种感觉，就像是年幼时
 第一次有小伙伴来家里一起玩游戏！
@@ -2184,6 +2666,57 @@ Astra 的 ARC-AGI-3 评测是99.9%，
 我先把Astra通关游戏的全程记录端上来，
 整盘Slay the Spire2游戏的录屏在下面⬇️
 （前5分50秒它都在学操作）"
+2115543258290160023,2026-10-28 20:36,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,90,AI眼镜实时视觉交互实测,82,8,25,30520,https://x.com/coolish/status/2115543258290160023,"Meta 智能眼镜 + OpenAI Realtime 实时视觉音频的
+iPhone APP 都能用 Codex 一句话做出来。
+AI甚至能通过眼镜摄像头，看清我手机上的小字！
+
+眼镜摄像头、和 AI 对话几乎没延迟，
+也不用像傻子一样说Hey Meta，
+秒杀 Meta AI 智能眼镜本身的官方 Live AI，
+我真鸡皮疙瘩起来了。
+见⬇️视频，
+我手势比数字问它“这是多少”时，
+OpenAI Realtime的 反应速度。
+（iPhone录屏录不到眼镜的声音、麦克风）
+
+全程连 Xcode 我都没操作过，
+全是 Computer Use 帮我搞的。
+
+这个Meta Vanguard运动智能眼镜，
+是前两周买的，觉得很棒，
+当时还发了第一人称视频网球视频：
+https://t.co/d2WVroGFLl
+最近有点吹起 AI 玩硬件的风，
+所以想着做一些好玩的，
+但没想到门槛这么低，
+这里面可玩空间太大了！
+
+本来还以为这种 Meta 智能眼镜很封闭，
+会不会需要逆向工程啥的，
+做之前我特地让 Grok Bot 全网搜，
+有没有这样的现成案例，几乎找不到，
+所以我还以为会很难，
+结果以完全合规方式，一句话完成，
+加上调试测试，一小时不到🥹
+
+提示词在视频的最后。"
+2133977069927448755,2026-12-18 17:25,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,88,实时多模态视觉采样实测,168,9,34,44396,https://x.com/coolish/status/2133977069927448755,"OpenAI GPT-Live-1.2 实时全双工视频模型，
+没有公开视频感知的采样率，于是我进行了实测。
+我给它 2.5 秒播放 10 个数字，它只能看到其中 5 个。
+
+也就是说，它被限制在每秒只能看 2 帧画面。
+而过去的 Live 模型每秒只能看 1 帧画面，
+包括 12月17日 Google 发布的 Gemini Live Duplex 1。
+
+如果它们互相竞争的话，视觉采样率可能快速提升。
+而视觉采样率决定了实时全双工多模态模型的使用场景。
+
+想象一下，实时视觉模型的采样率如果达到 30hz，
+甚至更高，那么拥有这种模型的人，
+可以看到正常人看不到的，0.03甚至0.01秒内发生的事情，
+并实时进行处理、做出反应，
+相当于成为拥有“实时超视觉能力”的增强超人，
+而 AI 厂商决定谁能拥有这样的能力。"
 2021497110927937836,2026-02-11 08:10,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,88,Seedance 2.0真人还原度压力测试,38,1,13,27665,https://x.com/coolish/status/2021497110927937836,"引用推里2023年说的
 “明星脸有偿授权给用户使用”会开始照进现实？
 
@@ -2235,7 +2768,7 @@ Astra 的 ARC-AGI-3 评测是99.9%，
 
 距离 Sora2 到现在才半年，
 这样再发展一年会怎么样，细思极恐呀"
-2100570517954838897,2026-09-17 13:00,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,Jev模型实测：AI打游戏只需0.7秒,1176,95,363,334440,https://x.com/coolish/status/2100570517954838897,"昨天出的 https://t.co/6eiMFaJTrj Jev 模型
+2100570517954838897,2026-09-17 13:00,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,Jev模型实测：AI打游戏只需0.7秒,1176,95,363,338872,https://x.com/coolish/status/2100570517954838897,"昨天出的 https://t.co/6eiMFaJTrj Jev 模型
 适合高频决策，那岂不又是适合打游戏？
 
 之前用 GPT-6 Astra 代打杀戮尖塔2
@@ -2247,7 +2780,7 @@ Astra 的 ARC-AGI-3 评测是99.9%，
 着实又让我震惊瘫坐了😅
 
 语言很难描述这感觉，看视频⬇️ https://t.co/y9Nu78Hnv4"
-1973949690321195433,2025-10-03 03:14,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,Sora新玩法：AI生成试穿搭与发型,1123,181,96,296062,https://x.com/coolish/status/1973949690321195433,"也许是全网首发的Sora APP使用新姿势：
+1973949690321195433,2025-10-03 03:14,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,Sora新玩法：AI生成试穿搭与发型,1123,182,97,300686,https://x.com/coolish/status/1973949690321195433,"也许是全网首发的Sora APP使用新姿势：
 实践出真知，Sora APP发布以来这2天，
 我生成快200个视频后，我悟到一种把握Sora精髓，
 竟能把Sora从娱乐产品，变成实用工具的新用法：
@@ -2287,9 +2820,9 @@ paulwei尝试6种不同万圣节cos
 
 就像头号玩家里，别人都想着怎么往前卷、冲，
 而主角逆向思维，往反方向退后，反而发现了通关捷径。"
-2020348346859499846,2026-02-08 04:05,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,Seedance 2.0视频生成实测,502,30,66,146166,https://x.com/coolish/status/2020348346859499846,"《环黄浦江：进击的星巴克大战蜜雪冰城》
+2020348346859499846,2026-02-08 04:05,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,Seedance 2.0视频生成实测,502,31,66,146328,https://x.com/coolish/status/2020348346859499846,"《环黄浦江：进击的星巴克大战蜜雪冰城》
 昨晚用Seedance 2.0做的😅 https://t.co/y17XJXFrAu"
-2097640895587946924,2026-09-09 10:58,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,iPhone的AI进化：Phone Use时代,139,17,56,36491,https://x.com/coolish/status/2097640895587946924,"大家在聊 Astra Computer Use，和明天新 iPhone，
+2097640895587946924,2026-09-09 10:58,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,iPhone的AI进化：Phone Use时代,253,34,66,152846,https://x.com/coolish/status/2097640895587946924,"大家在聊 Astra Computer Use，和明天新 iPhone，
 我已经看到了10月将到来的另一件被低估的事：
 AI 在 iPhone 上通用级的 “Phone Use ”
 
@@ -2309,6 +2842,38 @@ NanoKVM-Go
 
 这是能一夜之间把任何一部 iPhone 变成
 比豆包手机，更加豆包手机的手机。"
+2132461448765059127,2026-12-14 13:03,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,GPT还原星际穿越黑洞,89,6,13,13733,https://x.com/coolish/status/2132461448765059127,"电影“星际穿越”主角 Cooper 穿越黑洞的体验，
+是我们每个人都为之神往的。
+
+我正在用 GPT 6.3 Astra 尝试 1:1 还原影片中
+Cooper 穿越黑洞时的第一人称视角，
+预计很快发布。
+
+以下是试渲染片段： https://t.co/RtpUYglmMX"
+2113900701478690964,2026-10-24 07:49,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,Phone-Use产品热搜复盘,50,0,18,13655,https://x.com/coolish/status/2113900701478690964,"9月9日，我发帖“10月将到来的、被低估的，
+AI 通用级 Phone Use”（图1）：
+https://t.co/EiVCNyAPv8
+
+9月13日，@abdullababakre 拿下了 
+https://t.co/TO3AcLFOvs 域名（图2）
+
+10月22日，他发布了⬇️Phone-Use 产品介绍，
+登上了 X 新闻热搜 Top 1，
+并收到了来自 OpenAI 的邮件（图3）
+我看到这个介绍时，也意外发现他关注了我（图4）。
+
+希望他能成功。
+X 把全世界不分语言的人编织在一个网里，
+任何奇妙的 X 事情都可能在这里发生。"
+2118681436253466888,2026-11-06 12:26,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,智能眼镜第一人称直播,30,3,20,11119,https://x.com/coolish/status/2118681436253466888,"今天测试了 Meta 智能眼镜第一人称运动直播，
+Grok Bot 说这是 X 上首例。
+
+如⬇️视频切片所示，
+目前支持 AI 实时看我的视野，和我对话，带字幕。
+
+用的是我自制的 iOS APP。
+之后尝试能否让 AI 把观众的聊天给实时念出来，
+这样主播就能不用看手机，也能实时和观众互动。 https://t.co/Qv6fcSfhm8"
 2052770360358314282,2026-05-08 15:19,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,S,85,本地语音克隆实测,28,0,2,3299,https://x.com/coolish/status/2052770360358314282,"@cryptoresetlife Qwen3-TTS-12Hz-1.7B-Base-8bit，
 本地克隆任何人的声音，只需5秒样本。
 出声速度比走网络豆包语音快，
@@ -2346,12 +2911,31 @@ X Space 部分录音录屏⬇️："
 
 戴上耳机，甚至发现视频开头环绕四周的镜头，
 笼中的鸭叫声，是立体声环绕的...😭"
+2124754547344326711,2026-11-23 06:38,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,A,75,,55,0,22,20656,https://x.com/coolish/status/2124754547344326711,"在下面这条 2026年1月 的帖子里，我描述了
+ “特斯拉车身摄像头生成 GTA 视角视频”
+这样的 Reality View 功能，近日已经在特斯拉汽车上，
+仅用 Tesla FSD V15 车上本地算力，通过 1B 模型实现。
+
+36FPS，比 GTA6 在 PS5 上的帧数还高😅
+
+这意味着很快，即使是手机本地算力，
+也将能把同样的功能，在人身上实现。"
 1956619124295295399,2025-08-16 07:28,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,A,75,AI游戏交互的未来感,44,2,11,16965,https://x.com/coolish/status/1956619124295295399,"昨天出的这个游戏，Whispers from the Star
 太牛逼啦，第一次真正感受到游戏+AI的神奇未来感，
 游戏没有任何传统交互，除了和女主语音视频对话，
 来解救孤身一人在异星的她。
 
 然而👇此时我正在教她怎么在外星炒币😅 https://t.co/x01kn1t7pt"
+2105172604311023728,2026-09-30 05:47,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,A,75,,31,2,8,13821,https://x.com/coolish/status/2105172604311023728,"今天凌晨 OpenAI 发布的 Dot，已经开始尝试：
+“AI 主动提问 → 
+人点头或摇头价值判断 → 
+AI继续探索” https://t.co/XQZXWTfVWC"
+2132418736657428550,2026-12-14 10:13,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,A,75,GPT Astra 手机陀螺仪体感网页版实测,18,0,8,7452,https://x.com/coolish/status/2132418736657428550,"GPT Astra 6.3 甚至把灭霸第一人称视角，
+变成可旋转手机体感控制视角的网页版。
+（由手机硬件陀螺仪支持）
+
+用你的手机打开试试：
+https://t.co/DBlYB5ijeB https://t.co/Qw0qvgdIpa"
 2053179990032986419,2026-05-09 18:27,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,A,75,Grok实时语音的体验优势,8,0,1,2678,https://x.com/coolish/status/2053179990032986419,"@turingou 可以，但目前仅限美国使用😅
 所以我用：
 豆包STT - Grok Realtime Text to Text - 自己的TTS
@@ -2366,6 +2950,18 @@ Grok Realtime 原生自带“每时每刻更新的X大脑”，
 我建了一个群玩玩看，你们加了试试？
 加群链接：https://t.co/VcBtHNr5ps
 （好像还没对某些地区IP开放，我试的是日本IP可以） https://t.co/3YvhKP8Bq3"
+2115778204959113231,2026-10-29 12:10,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,A,72,,53,2,18,24517,https://x.com/coolish/status/2115778204959113231,"Meta Vanguard 智能眼镜，
+今天我把它给我理发师“周一围”戴上了。
+加上我昨晚 1 小时做的 iPhone APP，
+一边剪头发，我能一边在手机上看到自己后脑勺😅
+
+附带AI实时对话解说剪发过程。
+
+之前他吃了我的Whoop安利，
+这回戴了智能眼镜又种草了，
+说要买一个用来陪孩子玩的时候用来拍。
+
+效果见视频⬇️ https://t.co/0ca1tdoYMZ"
 1754095687414026256,2024-02-04 10:52,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,A,72,VisionPro应用场景,50,7,21,36633,https://x.com/coolish/status/1754095687414026256,"2023年6月我预言的 #VisionPro 应用场景
 （下方引用推）
 可能要来了，看视频感受下👇
@@ -2387,9 +2983,26 @@ YouTube:
 youtu.be/uVGEBe5m8rQ
 
 Free 4K download in the replies."
+2108405608873697542,2026-10-09 03:54,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,A,72,硬件级即插即用通用方案,10,0,1,4641,https://x.com/coolish/status/2108405608873697542,"@turingou 硬件级即插即用通用方案，usbc口输出display视频信号，输入鼠标键盘外设信号：
+ https://t.co/KgFfdiHEEP"
+2131717019678712177,2026-12-12 11:45,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,B,70,,57,2,10,12779,https://x.com/coolish/status/2131717019678712177,"第二次尝试 GPT 6.3 Astra，
+给了它 7 段网球发球视频，
+它就给了我一套 3D 球路重建面板，
+动作对比面板，和一条动作分析视频。
+耗时32分钟。
+
+动作分析还有很大改进空间，
+准备继续尝试不同的提示词。 https://t.co/zCgsFDrO8C"
 2052284114729058320,2026-05-07 07:07,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,B,65,,89,10,6,29103,https://x.com/coolish/status/2052284114729058320,"我用 Hermes 的 HyperFrames 
 （https://t.co/z4u7nWbORM，配合本地Qwen3 TTS + 雷军音色）
 一句话生成了介绍这条推文的 30s 视频： https://t.co/SAG5vffkHG"
+2131664006205341734,2026-12-12 08:14,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,B,65,,33,0,7,17259,https://x.com/coolish/status/2131664006205341734,"我先尝试把3段网球发球练习视频，
+给 GTP Astra 6.3，它给了我这么个玩意😅
+
+继续尝试ing https://t.co/vclu3C8NIM"
+2118632403656663451,2026-11-06 09:11,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,B,65,,23,0,9,16437,https://x.com/coolish/status/2118632403656663451,智能眼镜第一人称直播测试 https://t.co/X7afXruyue
+2118632636742811676,2026-11-06 09:12,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,B,60,,20,0,8,8145,https://x.com/coolish/status/2118632636742811676,"智能眼镜第一人称直播测试-训练
+https://t.co/X7afXrv6jM"
 2072992554216550866,2026-07-03 10:35,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,2,实盘案例,B,60,,8,0,1,4026,https://x.com/coolish/status/2072992554216550866,"@colinwu 关于国内医院报告/病历信息 +AI 实践的详细分享：
 https://t.co/ws4hAq8KWc"
 2040455014813200621,2026-04-04 15:42,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,3,踩坑避坑,A,80,AI翻译硬件实测：痛点不少,3,0,1,2240,https://x.com/coolish/status/2040455014813200621,"这个实测效果还有比较明显的问题，
@@ -2401,7 +3014,7 @@ https://t.co/ws4hAq8KWc"
 在室外不容易收到对方声音。在室内，尤其比如像是在餐厅，服务员站在我餐桌侧面的情况下，收音也不稳定。
 
 3 翻译效果本身还比较一般。对于习惯大模型基本的翻译效果的人来说会比较失望。"
-2085697753192308786,2026-08-07 12:01,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,3,踩坑避坑,A,75,AI视频与信息灯塔,50,6,138,24630,https://x.com/coolish/status/2085697753192308786,"Minimax H3 本地生视频原生🉑 NSFW
+2085697753192308786,2026-08-07 12:01,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,3,踩坑避坑,A,75,AI视频与信息灯塔,50,6,138,25494,https://x.com/coolish/status/2085697753192308786,"Minimax H3 本地生视频原生🉑 NSFW
 怀疑是他们故意的增长策略。
 
 几月前玩本地生成还是录像带画质，
@@ -2413,18 +3026,40 @@ X上一搜满屏是 @CuiMao 今年3月份
 反思：
 要抱信息灯塔的大腿
 绝不能放过回复评论"
+2121135953645551739,2026-11-13 06:59,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,3,踩坑避坑,A,75,,1,0,1,376,https://x.com/coolish/status/2121135953645551739,"@akaGanRy 官方 Meta AI App就是这么狗屎，
+异步AI功能可以用中文，把APP设成中文就行，
+但是就失去了Live AI 功能，
+Live AI 功能暂时不能跨会话默认中文。
+
+所以我在最开始这个帖子里写自制眼镜 App
+“秒杀 Meta AI 智能眼镜本身的官方 Live AI”
+https://t.co/cieXy4wI48"
 2062233443975778764,2026-06-03 18:02,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,3,踩坑避坑,B,65,,8,0,1,3037,https://x.com/coolish/status/2062233443975778764,"@_FORAB 热知识：
 iOS 相册里找照片的“自然语言搜索”是在 2024年6月10日 的 WWDC24 全球开发者大会上，作为 Apple Intelligence 的核心功能正式对外宣布的。
 
 但至今仍是一坨...
 
 有这榜样在，别家的搜索框提供不好自然语言搜索，貌似也就没那么糟糕了。"
-1758262417509978574,2024-02-15 22:50,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,78,Sora发布与AI视频浪潮,70,19,28,62722,https://x.com/coolish/status/1758262417509978574,"OpenAI 昨天发布了 #Sora ，
+2123709629926695061,2026-11-20 09:26,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,S,85,AI敲钟恶魔梗视频实测,511,39,89,284135,https://x.com/coolish/status/2123709629926695061,"Anthropic 在纳斯达克敲钟，确定不是在召唤恶魔？
+为了让你们感受，我特地剪了个视频⬇️
+
+注意：别静音播放。
+全程声音无编辑，但毫无违和感！
+
+— 画面片段取自电影 ""Midsommar (2019)"" 预告片。 https://t.co/CZZe1eRlrT"
+1758262417509978574,2024-02-15 22:50,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,78,Sora发布与AI视频浪潮,70,19,28,62905,https://x.com/coolish/status/1758262417509978574,"OpenAI 昨天发布了 #Sora ，
 直接用文字生成视频，网址：https://t.co/Zk7e8KblFe
 👇下面这些视频都是用文字生成的纯AI视频，惊为天人
 
 并且看到名为sora的meme币
 也已经火速登上dexscreener榜一😹 https://t.co/BYBdGP5Efj"
+2133449115992506742,2026-12-17 06:28,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,75,AIGC 还原星际穿越,11462,1456,273,5724174,https://x.com/coolish/status/2133449115992506742,"第一人称视角体验 “星际穿越” 电影
+主角 Cooper 穿越黑洞的过程。
+
+5分钟，9022帧，4K，与原片逐帧同步。
+
+由 GPT-6.3 Astra 耗时 50 个小时完成，
+额度花费约 260 美金。 https://t.co/xW4Efe3EP9"
 1973266172868219016,2025-10-01 05:58,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,75,Sora发布：AI视频时代来了,109,7,23,80195,https://x.com/coolish/status/1973266172868219016,"一觉醒来变天了
 Sora by OpenAI
 
@@ -2473,6 +3108,26 @@ Right now in 2026,
 launching a huge scripted game with a 4-year development cycle
 that would hinge on Blizzard's reputation
 is very likely to get canceled because it'd fall far behind in AI development..."
+2134034246604058714,2026-12-18 21:13,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,75,智能眼镜配合多模态模型实测,1,0,0,1465,https://x.com/coolish/status/2134034246604058714,"@vibemak 可以的，我之前用meta眼镜配合自制ios app做了。
+之后有时间我把他升级到这个最新模型试试。但每秒2帧的使用场景还是有一点点局限，比如说它没法看清运动时的细节动态、球有没有出界之类的。"
+2131806258634305973,2026-12-12 17:39,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,72,,1086,52,47,2305334,https://x.com/coolish/status/2131806258634305973,"不知为何没人用 GPT 6.3 Astra 做这种：
+把 复仇者联盟4 电影变 Dota 俯视版🎬⬇️
+
+我只用了一句提示词，仅耗时26分钟。
+看起来竟有点可爱🤣 https://t.co/L1ftOa5iVj"
+2119665740311859543,2026-11-09 05:37,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,72,,173,9,26,49222,https://x.com/coolish/status/2119665740311859543,"AI 控制手机 iPhone Use 赛道竞争逐渐白热化，
+其中 Poki 的迭代热情速度很强，开源社区活跃。
+
+我用 Poki 语音操控 3 台 iPhone 同时自动画
+@elonmusk 、@realDonaldTrump 、 @sama 
+三人的肖像画 ⬇️ https://t.co/PBKneZaZBq"
+2119756269997477944,2026-11-09 11:37,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,72,Phone Use 趋势预判,5,0,0,1453,https://x.com/coolish/status/2119756269997477944,"@wangzan101 9月时对 Phone Use is the next thing的预判：
+https://t.co/EXldG6RndK
+下一步是 Phone Use + 全双工语音 harness 的量变到质变。"
+2110280833340965042,2026-10-14 08:05,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,72,第一人称视频与世界模型结合探索,4,0,0,1388,https://x.com/coolish/status/2110280833340965042,@turingou 录入第一人称视频这块最近在体会Oakley meta vanguard，后续看看能不能把第一人称运动过程视频和世界模型结合下。
+2115661395408945206,2026-10-29 04:25,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,72,多模态模型实时输入限制测试,1,0,0,1475,https://x.com/coolish/status/2115661395408945206,@ryanjpegs 迟点我测一下，每秒1帧是 OpenAI Realtime模型的实时输入限制 https://t.co/99G4VeVGxn
+2118731022175207591,2026-11-06 15:43,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,A,72,,1,0,0,478,https://x.com/coolish/status/2118731022175207591,"@crazyox 这个取决于muse ai有没有api，
+我这个是把眼镜摄像头麦克风传给openai的api（realtime 2.1模型）。 https://t.co/BFuXG0PGgT"
 2022919832212246793,2026-02-15 06:24,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,70,,23,0,9,10669,https://x.com/coolish/status/2022919832212246793,"同样这个提示词：
 
 X 全网最早是谁提出，以太坊+AI可能是Web4？
@@ -2483,6 +3138,17 @@ X 全网最早是谁提出，以太坊+AI可能是Web4？
 2054882639153344940,2026-05-14 11:12,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,70,,7,1,1,8070,https://x.com/coolish/status/2054882639153344940,"@AI_Jasonyu 这就是2015年后出生的AI原住民的区别例子。
 如果是2020年后出生的人，不用教育就都会了。
 https://t.co/BzfxkQd003"
+2132398564861235623,2026-12-14 08:53,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,70,,4,0,2,2626,https://x.com/coolish/status/2132398564861235623,"不止如此，GPT Astra 6.3 还帮我把它变成了,
+可交互旋转视角的网页版!
+https://t.co/a6AAyIlXU5"
+2132840903052296458,2026-12-15 14:11,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,70,,0,0,1,609,https://x.com/coolish/status/2132840903052296458,"@SuperGGBo @grok 从6.3 astra开始有了video understanding 所以能
+https://t.co/LijkFWZM0Q"
+2133455486691525060,2026-12-17 06:53,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,68,,396,30,18,26507,https://x.com/coolish/status/2133455486691525060,"One more thing, 
+8K 全景第一人称网页版，支持手机 360° 旋转体感观看：
+https://t.co/7cU8cTGj8n"
+2115834858413105404,2026-10-29 15:55,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,68,,1,0,0,427,https://x.com/coolish/status/2115834858413105404,"@0xGeorgeF 待机挺久的能有半天，眼镜盒充电挺方便，
+但是如果连续录视频不停的话可能就1个小时，
+我过几天试试用来连续直播状态的续航。"
 2097760035246161958,2026-09-09 18:52,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,65,,47,3,62,76193,https://x.com/coolish/status/2097760035246161958,"我觉得苹果新机发布亮点，不是 iPhone Duo，
 而是2个跟 AI 有关的“黑镜”感小特性：
 
@@ -2505,7 +3171,15 @@ https://www.youtube.com/watch?v=39BalPDuTo0"
 《Joan Is Awful》可谓承上启下，描述一个更加脑洞大开的，这种记忆回溯 +AIGC 侵入文化娱乐领域能发生什么的故事。
 
 都很有启示意义，推荐看"
-1985055380532289988,2025-11-02 18:44,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,60,,200,35,28,60147,https://x.com/coolish/status/1985055380532289988,"AI视频生成已进入了一个新境界：
+2123212713816199403,2026-11-19 00:32,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,65,,7,2,1,957,https://x.com/coolish/status/2123212713816199403,"This looks a lot like the Black Mirror episode “Hotel Reverie” (Season 7, Episode 3).
+
+An actress’s consciousness is dropped into an AI-generated virtual film set, where she performs live with AI versions of the original characters. Pika Enact feels like that concept brought into reality."
+2132417252121313426,2026-12-14 10:07,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,65,,4,0,1,4397,https://x.com/coolish/status/2132417252121313426,"可拖动旋转的第一人称视角网页版: 
+https://t.co/DBlYB5ijeB
+用手机观看，甚至支持转动手机来体感控制视角
+（由手机硬件陀螺仪支持）"
+2118711237936902333,2026-11-06 14:24,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,65,,1,0,1,438,https://x.com/coolish/status/2118711237936902333,@0xEthanH 这个镜片不带显示，只是带摄像的运动款Meta Vanguard
+1985055380532289988,2025-11-02 18:44,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,60,,200,35,28,60276,https://x.com/coolish/status/1985055380532289988,"AI视频生成已进入了一个新境界：
 实时互动AI视频
 
 @odysseyml 之前是能让你
@@ -2517,7 +3191,7 @@ https://www.youtube.com/watch?v=39BalPDuTo0"
 我刚刚玩了下，如下视频所示
 
 支持中文→ https://t.co/iu5iaiBiLC 每次可玩8分钟 https://t.co/SYTEtinPpM"
-2099411003989725568,2026-09-14 08:12,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,60,,114,10,59,38709,https://x.com/coolish/status/2099411003989725568,"懂了，AI 的尽头是生物学，
+2099411003989725568,2026-09-14 08:12,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,60,,114,10,59,39412,https://x.com/coolish/status/2099411003989725568,"懂了，AI 的尽头是生物学，
 下一代芯片、模型高效计算的版本答案
 在果蝇身体里。
 
@@ -2580,6 +3254,7 @@ GTA6 NPC语言行为由RTX Spark本地模型生成驱动✅"
 所以用目前的多模态ai去视觉识别形态，
 还不能遍历到很多刁钻的角度去证伪有效性。"
 2082065908571508764,2026-07-28 11:29,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,60,,2,0,0,587,https://x.com/coolish/status/2082065908571508764,@crazyox 是的，视频会是未来最普适的个人上下文。
+2117407345605316789,2026-11-03 00:03,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,60,,1,0,0,366,https://x.com/coolish/status/2117407345605316789,@0x_Denji 是通过meta官方新发的sdk，合规的方式
 1973848664645996700,2025-10-02 20:32,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,296,23,31,339581,https://x.com/coolish/status/1973848664645996700,"大半夜突然又头脑风暴到了，
 一个绝妙的Sora提示词方向：
 1. 只需一句话
@@ -2589,6 +3264,9 @@ GTA6 NPC语言行为由RTX Spark本地模型生成驱动✅"
 5. 鉴于第4点，能让很多目前为止还没下载注册Sora的人，产生很大的下载注册动力。
 
 明天有时间的话，我会公布出来。"
+2120012877893673209,2026-11-10 04:37,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,89,8,18,14084,https://x.com/coolish/status/2120012877893673209,"Wow！
+这个“游戏遗传学”的 idea 提出才半年，
+几乎就实现了！ https://t.co/HD73MCRWjA"
 1973956773532033471,2025-10-03 03:42,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,25,2,3,13135,https://x.com/coolish/status/1973956773532033471,"觉得有帮到的话，
 欢迎关注我 Sora 账号，
 id就是：paulwei
@@ -2609,6 +3287,7 @@ id就是：paulwei
 竟然触发跳出来了第三个人？
 这是Sweet Baby入驻了ChatGPT来保证AI之间的多元化包容性反歧视吗？😂 https://t.co/xu8Xw3vp8l"
 2084646912410722429,2026-08-04 14:25,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,8,0,3,5042,https://x.com/coolish/status/2084646912410722429,ChatGPT 把两者结合起来分析的效果例子如下 https://t.co/VGNrHY7OVq
+2133933511010889854,2026-12-18 14:32,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,4,0,0,3088,https://x.com/coolish/status/2133933511010889854,@KZG6886 想看 Eminem 如何使用 Skydive
 1755079323856609781,2024-02-07 04:01,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,2,0,2,480,https://x.com/coolish/status/1755079323856609781,@KevenJanince 这个是mixed reality跟以前那些vr不一样，不会晕
 1982046865576358311,2025-10-25 11:29,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,2,0,1,373,https://x.com/coolish/status/1982046865576358311,"@Tz_2022 @strrlthedev 而且这种方式下，不用VR手柄，没有扳机键，
 基本没法做开枪之类的操作...这也应该是视频里没出现开枪的原因🤣"
@@ -2616,6 +3295,8 @@ id就是：paulwei
 且随时无缝去拿手机刷推特的情况下。"
 2011673123477995981,2026-01-15 05:33,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,1,0,0,2356,https://x.com/coolish/status/2011673123477995981,"@dotey @pixverse 似乎是这家 @odysseyml 更早一些？
 https://t.co/ny81tolvEw"
+2115661652007817568,2026-10-29 04:26,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,1,0,1,616,https://x.com/coolish/status/2115661652007817568,@MrRyanChi Gen1 我猜也是可以的
+2118652287728119941,2026-11-06 10:30,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,55,,1,0,0,365,https://x.com/coolish/status/2118652287728119941,@Shayueth 有防抖所以比实际动态更稳
 2062895859461922936,2026-06-05 13:54,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,52,,52,1,46,45102,https://x.com/coolish/status/2062895859461922936,"刚刚 ChatGPT 跟我说，
 ETH 世界计算机可以跑
 1m 参数以内的“微语言模型”😅"
@@ -2623,5 +3304,5 @@ ETH 世界计算机可以跑
 1904521741097222267,2025-03-25 13:12,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,50,,12,1,0,2710,https://x.com/coolish/status/1904521741097222267,@jason_chen998 推荐第六季第一集《Joan is awful》，预言aigc的未来。 https://t.co/yA50h6XArC
 1973460850330710176,2025-10-01 18:51,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,50,,3,0,0,4833,https://x.com/coolish/status/1973460850330710176,甚至连歌曲都自动原创了还不难听😂
 2004844307673657473,2025-12-27 09:18,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,50,,1,0,1,5445,https://x.com/coolish/status/2004844307673657473,"@zaprobest model=""hiphop-3-flash-preview"""
-2101900902659723727,2026-09-21 05:06,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,50,,1,0,4,2653,https://x.com/coolish/status/2101900902659723727,"@steipete 好奇对AI来说，
+2101900902659723727,2026-09-21 05:06,Vibe Coding 与 AI 实战,4.3,Sora、多模态与 AI 前沿产品实测,4,盘中记录,B,50,,1,0,4,2698,https://x.com/coolish/status/2101900902659723727,"@steipete 好奇对AI来说，
 是星际争霸更难，还是 Dota 更难？"

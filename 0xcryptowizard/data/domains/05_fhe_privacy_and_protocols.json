@@ -39,13 +39,15 @@
     "qualityScore": 88,
     "dryScore": 88,
     "shortNote": "隐私应作为乐高嵌入各类应用",
-    "favoriteCount": 86,
-    "retweetCount": 14,
-    "replyCount": 26,
-    "viewCount": 28767,
+    "favoriteCount": 115,
+    "retweetCount": 17,
+    "replyCount": 31,
+    "viewCount": 45185,
     "local_images": [
       "images/2103271869688496305_0.png",
-      "images/2103271869688496305_1.png"
+      "images/2103271869688496305_1.png",
+      "images/pbs_HTBRUAZbIAAzg5S.png",
+      "images/pbs_HTBRUkzakAA-Uou.png"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2103271869688496305",
     "text": "每个链，每个defi应用，都会标配zama隐私层。\n\n隐私，不该是一个单独的应用，不该有隐私swap，隐私perp，隐私链这种东西，只有概念很难获取用户。\n\n隐私，应该作为乐高，嵌入到用户所在的任何地方，在eth，在solana，在bsc，rh，在现有的任何应用，搭配zama隐私层。\n\n这才是答案。 https://t.co/5USFwe3K9V"
@@ -69,7 +71,7 @@
     "favoriteCount": 30,
     "retweetCount": 0,
     "replyCount": 8,
-    "viewCount": 6560,
+    "viewCount": 6788,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102189987878130118",
     "text": "@lanhubiji 先拉zec（btc）拉出叙事，再看zama（eth）落实应用，privacy才能真正走实。"
@@ -138,10 +140,10 @@
     "qualityScore": 83,
     "dryScore": 83,
     "shortNote": "FHE与隐私嵌入式落地",
-    "favoriteCount": 8,
+    "favoriteCount": 9,
     "retweetCount": 1,
     "replyCount": 0,
-    "viewCount": 1740,
+    "viewCount": 1865,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102198977848594819",
     "text": "@lanhubiji 对，而且落地需要实际，单独搞隐私perp，隐私swap，隐私链，很难搞来用户，zama这种直接嵌入到已有产品里的思路，类似link做预言机，实际可落地。"
@@ -213,7 +215,7 @@
     "favoriteCount": 13,
     "retweetCount": 0,
     "replyCount": 0,
-    "viewCount": 2272,
+    "viewCount": 2423,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102567301233164611",
     "text": "@Guilin_Chen_ 垃圾也有垃圾的价值，很多妖币已经开始动了。\n\nzama确实是信念交易。"
@@ -243,6 +245,54 @@
     "text": "@0x1231NFT 对，跟btc隐私性一致了，但是可以后续用一些方式弥补。"
   },
   {
+    "id": "2107736102757187666",
+    "date": "2026-10-07 07:33",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 80,
+    "dryScore": 80,
+    "shortNote": "隐私应作为功能嵌入生态",
+    "favoriteCount": 87,
+    "retweetCount": 7,
+    "replyCount": 28,
+    "viewCount": 26327,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2107736102757187666",
+    "text": "大部分链和应用都没法独立存在，因为用户不会因为你某个feature就迁移，除非你有很深的护城河。\n\n这就是为什么我一直认为类似隐私这种feature应该像zama一样嵌入到已经有竞争优势的链上，和dapp上，而不应该做独立链和应用。\n\ncrypto未来真正成功的代币，应该符合商业逻辑，而不是只有叙事。"
+  },
+  {
+    "id": "2109965070176604606",
+    "date": "2026-10-13 11:10",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "Zama：构建区块链的HTTPS",
+    "favoriteCount": 85,
+    "retweetCount": 8,
+    "replyCount": 29,
+    "viewCount": 23356,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2109965070176604606",
+    "text": "链上本该如此。\n\n很难想象离开 https，互联网会变成什么样子。\n\nzama 就在构建区块链的 https 。"
+  },
+  {
     "id": "1989891270177951802",
     "date": "2025-11-16 03:00",
     "volumeId": "vol-5",
@@ -263,7 +313,8 @@
     "replyCount": 75,
     "viewCount": 108396,
     "local_images": [
-      "images/1989891270177951802_0.jpg"
+      "images/1989891270177951802_0.jpg",
+      "images/pbs_G52Dj3hbkAAFl8W.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1989891270177951802",
     "text": "隐私币是 crypto 的信仰赎罪券。 https://t.co/CVVxjWjxai"
@@ -291,6 +342,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1989863032324067749",
     "text": "@Guilin_Chen_ 现在pvp讲究拔吊无情，热点直接掏了浇。\n隐私是在喊口号，讲的是初心。\n\n都是叙事。"
+  },
+  {
+    "id": "2116678027014992223",
+    "date": "2026-10-31 23:45",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 74,
+    "dryScore": 74,
+    "shortNote": "合规隐私与黑客混币的区别",
+    "favoriteCount": 139,
+    "retweetCount": 2,
+    "replyCount": 48,
+    "viewCount": 38998,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2116678027014992223",
+    "text": "多一点为用户服务的隐私（zama)\n\n少一点帮黑客洗钱的“隐私”（混币器）"
   },
   {
     "id": "2080327530289246348",
@@ -357,9 +432,9 @@
     "dryScore": 91,
     "shortNote": "Zama的真实流通市值与冷知识",
     "favoriteCount": 305,
-    "retweetCount": 19,
+    "retweetCount": 20,
     "replyCount": 131,
-    "viewCount": 95836,
+    "viewCount": 98954,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102218215959232817",
     "text": "回顾2024年底，改变很多人命运的那天，trump发出来没多久我就看到了，链上就有2m资金，不需要从交易所调。\n\n为什么没买？\n除了自己认知问题，交易习惯（不喜欢一段，习惯二段），最重要的是，当时非常懒，没有搞清楚 trump 的真实市值（大部分锁了），只看全流通了，觉得太贵，大脑短路没买。\n\n对于zama，我想分享一个冷知识，zama流通市值三分之二锁在质押里，这么优质的项目，真实流通市值只有1亿美金。"
@@ -382,8 +457,8 @@
     "shortNote": "Zama横纵双向策略与隐私终局",
     "favoriteCount": 189,
     "retweetCount": 36,
-    "replyCount": 36,
-    "viewCount": 63997,
+    "replyCount": 38,
+    "viewCount": 65815,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2101288418483519787",
     "text": "观察 zama 未来发展，有两个维度可以思考：\n\n1️⃣ 横向：成为大部分defi的标配\n\n目前正在陆续整合，tvl也因此飙升到80m+，未来观察是否能成为大部分链上defi的隐私插件，我认为这个并不难。\n\n当初建仓zama，其中一个考虑就是，zama提供的隐私选项并不需要用户离开熟悉的链和应用，而是将隐私作为乐高插件，融入这些链和应用内。\n\n2️⃣ 纵向：成为机构rwa上链的选择\n\n目前还是大部分由散户资金，在已经整合了zama隐私的defi协议（如morpho等）在实验。\n\n后续更大的tvl（百亿甚至更多），来自于这轮牛市最重要主题，rwa上链。\n\n当机构参与链上rwa时，考虑合规和隐私的权衡，很可能会选择zama。\n\n3️⃣ 当前观察：\n\n我认为zama现在开局已经很好的在执行横向策略，为纵向策略铺路。\n\n如果你考虑隐私这条线，最纯粹的选择，就是zama，他已经用80m+tvl证明了产品的可行性。\n\n而机构上链，则是真正的高潮部分，我们拿好观察就好。"
@@ -409,7 +484,8 @@
     "replyCount": 43,
     "viewCount": 43931,
     "local_images": [
-      "images/2084904344009560263_0.jpg"
+      "images/2084904344009560263_0.jpg",
+      "images/pbs_HO8Rc1lbQAAmqlv.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2084904344009560263",
     "text": "拿了两周多，中间浮亏20个点，拿到浮盈50个点，美股不懂，但交易略懂。\n\n现在是反弹还是反转？\n\n币圈也蠢蠢欲动，链上还是跟着领导走，猜上所，能不能来点特别创新的？\n\n山寨还拿着 zama，这属于长线，什么时候止盈？到 zama 成为链上各种协议隐私标配时，类似 link 成为各种 defi 标配。 https://t.co/EmlI3CmS1f"
@@ -457,10 +533,34 @@
     "favoriteCount": 40,
     "retweetCount": 3,
     "replyCount": 47,
-    "viewCount": 19687,
+    "viewCount": 19938,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2067190632540774551",
     "text": "zama 节奏挺稳的，一直围绕机构客户需求，在做链上隐私 defi 。\n\n这确实是 crypto 真正能做好的重要领域之一。"
+  },
+  {
+    "id": "2110970260719595979",
+    "date": "2026-10-16 05:45",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "Zama盘面资金与韩国力量",
+    "favoriteCount": 17,
+    "retweetCount": 1,
+    "replyCount": 6,
+    "viewCount": 8737,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2110970260719595979",
+    "text": "zama昨天在支撑时，upbit放量（均量3倍）买上去，相对bn溢价0.4%，韩国力量。"
   },
   {
     "id": "2101881158430790008",
@@ -481,7 +581,7 @@
     "favoriteCount": 16,
     "retweetCount": 0,
     "replyCount": 4,
-    "viewCount": 5480,
+    "viewCount": 5772,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2101881158430790008",
     "text": "@Ati_Song 年初到现在，我只说了一个山寨，zama"
@@ -577,7 +677,7 @@
     "favoriteCount": 11,
     "retweetCount": 0,
     "replyCount": 4,
-    "viewCount": 5258,
+    "viewCount": 5338,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2101538169061818427",
     "text": "@snow949494 ethereum:0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3 = 隐私 + defi 乐高 + rwa 叙事"
@@ -627,7 +727,8 @@
     "replyCount": 83,
     "viewCount": 53880,
     "local_images": [
-      "images/2080235548896301237_0.jpg"
+      "images/2080235548896301237_0.jpg",
+      "images/pbs_HN57NSabcAA39KK.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2080235548896301237",
     "text": "zama 是我在今年以来一直在聊的唯一山寨。\n\n之于合规 rwa上链，就是新一轮周期的 link。 https://t.co/7ozaWiCzky"
@@ -675,7 +776,7 @@
     "favoriteCount": 91,
     "retweetCount": 6,
     "replyCount": 38,
-    "viewCount": 50273,
+    "viewCount": 50439,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2070855745625886879",
     "text": "未来在链上，只要重视隐私，不想被追踪的人和机构，都会使用zama的服务。"
@@ -699,7 +800,7 @@
     "favoriteCount": 40,
     "retweetCount": 3,
     "replyCount": 6,
-    "viewCount": 3996,
+    "viewCount": 4397,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102234471852601725",
     "text": "@Sea_Bitcoin 这一轮，我对于纯meme有一定的怀疑（也许在牛中/牛末会有主力拉升的meme），这也是为什么建仓zama。\n\n目前看牛初拉升的是隐私，rwa，defi，链上明确主线rwa。\n\n围绕rwa和隐私叙事的技术币（zama），以及真实有利润回购的币。"
@@ -723,7 +824,7 @@
     "favoriteCount": 116,
     "retweetCount": 10,
     "replyCount": 59,
-    "viewCount": 29765,
+    "viewCount": 29839,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2011614401489748085",
     "text": "最近观察到的叙事  :\n\n🌟 二级\n\nzec core dev 辞职引发的替代隐私币选择 , 以及 zec 是否依然具备吸引力 , 资金围绕这个叙事流入和博弈 ;\n\ncz与bn围绕链上 ( bsc meme ) 与交易所标的 ( 币安人生 ) 进行的一系列动作 , 社区从群嘲到质疑“是否这次不一样” , 到明显做市痕迹以及资金跟随与 pump ;\n\ntrump 集团借着行情搞事的 wlfi 和 dolo , 这里 dolo 作为 trump 概念币里市值最低的 , 被资金当成兼具 defi 与 meme 属性的标的进行炒作 ;\n\n 🌟 链上\n\nbsc 的各种 meme ( 捕捉中文热点 / 二圣行为 )\nvs. \nsolana 的 ai 概念币"
@@ -795,10 +896,34 @@
     "favoriteCount": 55,
     "retweetCount": 5,
     "replyCount": 32,
-    "viewCount": 23315,
+    "viewCount": 23459,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2080322726330515461",
     "text": "刚需，链上隐私交易。"
+  },
+  {
+    "id": "2134856188185776336",
+    "date": "2026-12-21 03:39",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 22,
+    "retweetCount": 0,
+    "replyCount": 4,
+    "viewCount": 5072,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2134856188185776336",
+    "text": "@brian_armstrong 还有隐私，少数只有crypto能做的领域。"
   },
   {
     "id": "2102957699411644536",
@@ -819,10 +944,178 @@
     "favoriteCount": 14,
     "retweetCount": 1,
     "replyCount": 1,
-    "viewCount": 3271,
+    "viewCount": 3607,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102957699411644536",
     "text": "@tempo 你们可以考虑跟zama合作，基于zama已经有一个正在构建的隐私支付，@raycashxyz"
+  },
+  {
+    "id": "2112715819826495839",
+    "date": "2026-10-21 01:21",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 13,
+    "retweetCount": 0,
+    "replyCount": 3,
+    "viewCount": 9019,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2112715819826495839",
+    "text": "@alphawifhat agree\n\nthe ticker is zama"
+  },
+  {
+    "id": "2133771926841835629",
+    "date": "2026-12-18 03:50",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 13,
+    "retweetCount": 1,
+    "replyCount": 1,
+    "viewCount": 5178,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2133771926841835629",
+    "text": "@TraderS18 一个共同的敌人，量子威胁。"
+  },
+  {
+    "id": "2111032508821254628",
+    "date": "2026-10-16 09:52",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 9,
+    "retweetCount": 2,
+    "replyCount": 2,
+    "viewCount": 1987,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2111032508821254628",
+    "text": "@randhindi 现在每天4m增量，更快了"
+  },
+  {
+    "id": "2113042502802653578",
+    "date": "2026-10-21 22:59",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 9,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 2971,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2113042502802653578",
+    "text": "@alphawifhat zec \nzama"
+  },
+  {
+    "id": "2123216251900264498",
+    "date": "2026-11-19 00:46",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 8,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1583,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2123216251900264498",
+    "text": "@zama @Ondo zama没有停止前进。"
+  },
+  {
+    "id": "2107082144707481792",
+    "date": "2026-10-05 12:15",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 3036,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2107082144707481792",
+    "text": "@zeroibtc zama不是链上资产。\n\n隐私是二级热点，包括老defi受益rwa，都是二级。"
+  },
+  {
+    "id": "2132479877920297314",
+    "date": "2026-12-14 14:16",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 5,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 1666,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2132479877920297314",
+    "text": "@zama @BNBCHAIN 隐私应该成为每个链的标配"
   },
   {
     "id": "2101308454199824811",
@@ -873,6 +1166,30 @@
     "text": "@luge517 必然是zama"
   },
   {
+    "id": "2107280441753674083",
+    "date": "2026-10-06 01:23",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 65,
+    "dryScore": 65,
+    "shortNote": "",
+    "favoriteCount": 2,
+    "retweetCount": 0,
+    "replyCount": 1,
+    "viewCount": 1600,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2107280441753674083",
+    "text": "@zama tvl uponly"
+  },
+  {
     "id": "2084286855823167906",
     "date": "2026-08-03 14:34",
     "volumeId": "vol-5",
@@ -912,10 +1229,10 @@
     "qualityScore": 60,
     "dryScore": 60,
     "shortNote": "",
-    "favoriteCount": 328,
-    "retweetCount": 45,
-    "replyCount": 83,
-    "viewCount": 135735,
+    "favoriteCount": 407,
+    "retweetCount": 52,
+    "replyCount": 112,
+    "viewCount": 185975,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2100844648407449894",
     "text": "zec = bitcoin with privacy \nzama = ethereum with privacy"
@@ -939,7 +1256,7 @@
     "favoriteCount": 16,
     "retweetCount": 1,
     "replyCount": 6,
-    "viewCount": 3186,
+    "viewCount": 3421,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102737689913278860",
     "text": "@WuBlockchain @VitalikButerin we need zama"
@@ -987,7 +1304,7 @@
     "favoriteCount": 15,
     "retweetCount": 0,
     "replyCount": 3,
-    "viewCount": 5663,
+    "viewCount": 5771,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2101971492003254689",
     "text": "@randhindi 刚开始热身，zama"
@@ -1011,7 +1328,7 @@
     "favoriteCount": 5,
     "retweetCount": 0,
     "replyCount": 2,
-    "viewCount": 3293,
+    "viewCount": 3484,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2101547952204607634",
     "text": "@AndrewBit2337 zama越研究越上头吧"
@@ -1041,6 +1358,30 @@
     "text": "@hellosuoha 自然是zama"
   },
   {
+    "id": "2107631532932489696",
+    "date": "2026-10-07 00:38",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-10",
+    "topicCode": "5.1",
+    "topicTitle": "FHE 全同态加密与链上隐私基础设施",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "B",
+    "qualityScore": 55,
+    "dryScore": 55,
+    "shortNote": "",
+    "favoriteCount": 1,
+    "retweetCount": 0,
+    "replyCount": 2,
+    "viewCount": 2624,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2107631532932489696",
+    "text": "@zama awsome"
+  },
+  {
     "id": "2101324305011532142",
     "date": "2026-09-19 14:55",
     "volumeId": "vol-5",
@@ -1059,7 +1400,7 @@
     "favoriteCount": 54,
     "retweetCount": 6,
     "replyCount": 10,
-    "viewCount": 32019,
+    "viewCount": 32936,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2101324305011532142",
     "text": "try zama confidential swap"
@@ -1107,7 +1448,7 @@
     "favoriteCount": 483,
     "retweetCount": 90,
     "replyCount": 108,
-    "viewCount": 357746,
+    "viewCount": 357849,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1845292509997695322",
     "text": "cex 会面临新的洗牌，这是新玩家的巨大机遇，也是领先者的巨大挑战。\n\n为何这么说？我们回顾一下 bn 的崛起。\n\n94后，火币ok这些在国内的大所，束手束脚，而迅速出海的bn，迅速上线大量ico代币。\n\n币圈永远是追着财富效应走的，当时的ico代币属于新资产和叙事，小市值垃圾币配合热钱fomo，为bn带来了全球范围内的大量用户。\n\n现在，币圈也面临类似情况，历史不会重复，但总是押韵。\n\n所谓vc币问题，简单来说就是原来的代币制造和销售模式，无法带来财富效应。\n\n从去年开始的铭文，到今年的sol meme狂潮，现在的cto，都是一个意思。\n\n用新的代币制造和销售方式，再一次产生财富效应。\n\n哪里有财富效应，哪里的新叙事小市值垃圾资产好拉盘，哪里就有热钱和fomo，这就是为何币圈很多的牛逼趋势，全是自下而上，而非至上而下。\n\nok的star对这个是有思考的，所以大力投入ok钱包，但我认为，做的不够。\n\n用户不是因为你有好用的工具而留在你那里，而是因为能赚钱，就这么简单。\n\n当前的链上行情数据交易一体化网站，就是新的 cex 替代，之前我说过，飓风起于青萍之末，你看不上的终究有一天会挑战甚至超越你。\n\n那bn有办法应对么？在我看来很难，这也是领先者的困境。\n\n这一次上neiro其实已经是bn很快跟进的反应，但是，\n\n还远远不够。\n\n现在的加密市场，再一次来到类似 94后的状态，原有资产已经不再符合市场需要。\n\n这不是一个预言，也不是一个判断，而是一个事实，需要你仔细想想，就能想明白的事实。"
@@ -1131,7 +1472,7 @@
     "favoriteCount": 576,
     "retweetCount": 133,
     "replyCount": 80,
-    "viewCount": 191542,
+    "viewCount": 191757,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1897659183572607062",
     "text": "每个币圈趋势，都是至下而上的，ico defi 铭文 meme 。\n\n两个原因：\n\n第一，我提出的牛市发动机三定律里“批量产生新资产”，必须要有足够多的拆分盘，不断产生财富效应，这种资产不会至上而下产生。\n\n第二，币圈的源头活水是散户，不是etf，一种资产发行方式，会经历完整的圣诞树：\n\n圣诞树左侧，开始产生散户的财富效应，回顾 ico defi 铭文 meme 无不如此，不管是早年的ico参与者，defi挖矿的，打了铭文的，p了meme的，都要开始产生散户财富效应；\n\n圣诞树右侧，财富效应逐渐消失，至上而下的力量开始收割，ico时代“徐老师们”带着一堆“精英”进圈收割，defi时代鲸鱼逐渐垄断所有挖矿财富效应，铭文时代开始组建“假社区”，meme时代米莱们开始疯狂组局30分钟浇给。\n\n当这种能给散户创造财富效应的新资产发行模式，在圣诞树左侧时，会伴随着生态代币的蓬勃向上（老技术新玩法），以及新叙事和新的代币发行方式（新叙事新希望）带来的新的一批生态玩家和博弈群体。\n\n在圣诞树右侧时，“精英”和垄断了生态资源的一批既得利益者开始收割新进入这个模式的流动性，这种趋势逐渐衰弱，直至失去散户财富效应。\n\n我对币圈资产发行方式的观察，是连贯的。\n\n如果你曾经读过关于“牛市发动机三定律”，也读过“整个世界就是一棵圣诞树”，还读过“生态代币+新的资产发行方式+新叙事新赛道批量产生拆分盘”。\n\n那么这个推，就是把这几件事连贯起来，形成对同一个事物的新切片视角。"
@@ -1203,7 +1544,7 @@
     "favoriteCount": 418,
     "retweetCount": 76,
     "replyCount": 118,
-    "viewCount": 286754,
+    "viewCount": 286938,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1887358576756404449",
     "text": "除了 btc 以外，99.99% 币的最终宿命都是归零。\n\n为什么有些被夸，有些被骂？\n\n第一，币价\n不能上来就一波流，你至少玩几波再死，这也是我说 bn 上的新币，能不能给个二段。\n\n第二，做事\n不能像麻吉老薛欧美名人币这些，来了就骗，从没想过“做事”。你做点事，至少散户还能互相cx一下，有希望解套。\n\n能玩的久一点，第一波或者第二波高点稍微高一些，来个10倍，自然大家都夸了。\n\n即使最终都还是归零，也认赌服输了。\n\n有些刚来币圈的兄弟不信，defi那么多基础设施，都有真实收入，美国也开始搞了，未来是星辰大海。\n\n首先，我承认，有的公链和defi是能跨越周期的，有收入的。不过目前为止，回看这些有收入的币，在熊市跌的不比xrp这些老垃圾少。\n最终都是叙事，熊市流动性没了，收入从哪来？价值投资，是建立在牛市流动性充沛带来的周期性繁荣之上。\n\n其次，币圈有的应用能否脱离周期，走向实体世界，比如这一轮的美国合规大规模采用？\n也许有，我也希望有，不过没发生的事情，不去猜和自我洗脑了，真的发生了再说。\n\n最后，那巫师你为什么还要玩？有的币能玩1年有的币能玩1个月，尽量找到其中能玩的久一点，高点高一点的币，就够了。\n\n两年前能玩铭文，今年能玩ai，叙事和赛道还在，就好好玩。\n\n认清泡沫拥抱泡沫。\n\n这里依然是全世界最自由的，最狂野的西部世界，对散户来说奇迹也只会发生在这里。"
@@ -1275,7 +1616,7 @@
     "favoriteCount": 458,
     "retweetCount": 166,
     "replyCount": 84,
-    "viewCount": 317485,
+    "viewCount": 317546,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1777551587780776026",
     "text": "我想用几个事实，来做一个关于 bicoin 生态未来的推论：\n\n🌟事实1：bitcoin 很适合做资产发行。\n\n理由：\n1️⃣足够去中心化；\n2️⃣足够安全；\n3️⃣已承载足够大体量的资金。\n\n🌟事实2：bitcoin 主链需要 L2 扩展\n\n理由：\n1️⃣为保证足够去中心化和安全性，主链不会提速，扩容区块等；\n2️⃣主链具备有限的智能合约能力，不适合运行更复杂的应用；\n3️⃣如果未来有mass adoption发生，主链绝对无法承载；\n4️⃣主链上发行的资产，需要得到充分的应用和流动性。\n\n🌟事实3：未来，这样的扩展，需要足够去中心化/无需许可\n\n理由：\n1️⃣现阶段，也许为了速度和体量做一些妥协；\n2️⃣未来，若不能真正实现对主链拓展过程，是足够去中心化/无需许可的，那所有基于bitcoin资产发行的意义，基础将经不起推敲。\n\n🌟推论：web5=web2+web3 会是 bitcoin 生态未来的路。\n\n理由：\n\n1️⃣基于事实1，bitcoin适合做资产发行。\n\n当前和未来会出现一些胜出的资产协议，基于这些协议发行的资产规模将达到千亿甚至万亿美金规模。\n\n2️⃣基于事实2，bitocin主链需要拓展。\n\n基于主链发行的资产，在主链上去获取流动性和智能合约能力，是绝对不能满足这样大规模需求的。\n\n所以，我们需要L2甚至L3，去完成发行资产之后的事情。\n\n3️⃣基于事实3，我们需要一条可行的路，完成主链与L2/L3之间的无需许可+去中心化的链接。\n\n目前有几条路线在探索，长线我最看好的就是“同构绑定”，因为它直接省略了“跨链”，让utxo-base的智能合约公链直接去承载所有的资产应用行为。\n\n4️⃣未来会是什么样子？\n\n让我们来展望未来：\n\nL1 一层\n我们会在主链上有若干个被市场选择的资产发行协议，他们大部分会是基于utxo发行，具备主链安全性的；\n\nL2 二层\n我们会通过同构绑定，将这些资产以很btc的方式跨到L2上，让这些资产获得图灵完备的智能合约能力；\n\nL3 三层\n我们会通过L2和L3之间的“通道”，如闪电网络，rgb的客户端验证，类似nostr的点对点通讯协议，让能承载几亿用户的额应用以web2的形式在 L3 上运行。\n\n同时，这些应用是可以与L2上的各种具备智能合约能力的 btc 主链发行资产进行快捷的/无需许可的/去中心化的交互和流动。\n\n这就是我们能够展望的未来，一个web5的世界。\n\n一个真正能够在资产上具备 web3 一切特性：去中心化的，无需许可的，主权个人特征的。\n\n以及，能够不受区块链本身各种限制，作出 web2 级别应用承载数亿用户的dapp，与web3的资产进行无缝的链接，以真正crypto的方式。\n\n这才是我们能看到的 btc 生态的未来，一个真正激动人心的，btc与btc生态资产能够自由的，快速的流动在L1/L2/L3上的世界。"
@@ -1659,7 +2000,7 @@
     "favoriteCount": 447,
     "retweetCount": 54,
     "replyCount": 109,
-    "viewCount": 86233,
+    "viewCount": 86327,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1940687905363743105",
     "text": "稳定币，美股上链，都挺好，都是宏观上对币圈的拓展和接纳。\n\n但，都不是发财机会。\n\n币圈发财，我指的是倍数（到a8），从来是自下而上。\n\nico \ndefi \n撸毛 \n铭文 \nsol meme\n\n无一例外。"
@@ -1683,7 +2024,7 @@
     "favoriteCount": 359,
     "retweetCount": 46,
     "replyCount": 309,
-    "viewCount": 427274,
+    "viewCount": 427335,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1838757321058787683",
     "text": "全流通 meme，令人印象深刻的独特叙事，热点流量汇集，强庄➕大所。\n\n这个周期的版本答案。"
@@ -2044,7 +2385,9 @@
     "retweetCount": 1,
     "replyCount": 10,
     "viewCount": 78752,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F_MYRvja0AA-EWs.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1725749837109612888",
     "text": "基本面就是meme\nmeme就是基本面 https://t.co/FM1dUVuFaw"
   },
@@ -2067,9 +2410,10 @@
     "favoriteCount": 277,
     "retweetCount": 18,
     "replyCount": 142,
-    "viewCount": 151892,
+    "viewCount": 152035,
     "local_images": [
-      "images/1981278918436147281_0.jpg"
+      "images/1981278918436147281_0.jpg",
+      "images/pbs_G37p4MsWsAAO4cK.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1981278918436147281",
     "text": "即使今天看，ordinals 的叙事我依然认为很棒：\n1️⃣铭刻在 btc 上的永存概念\n2️⃣超越 eth nft 的真正全部上链\n3️⃣我很喜欢的有艺术性有个性的 NFT （如下图的pups）\n\n但，很可惜，依然会归零。\n\n只要不上大所的，就是这个结果，不管你的叙事，你的品味，有多好。\n\n再听到一个新叙事时，回想一下这个标吧。 https://t.co/BDUtmCEYXH"
@@ -2141,7 +2485,7 @@
     "favoriteCount": 247,
     "retweetCount": 23,
     "replyCount": 124,
-    "viewCount": 61247,
+    "viewCount": 61916,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2092485617414549954",
     "text": "不同于很多“山寨已死”的论调。\n\n新牛市，新趋势上限，我反而挺看好的。  \n\n纯玩热度的/社区的/梗的 meme，已经被 pump 的发射模式完全解构，变成短线博弈，持续在链上存在。 \n\n这个周期的新趋势，一定是类似结合 rwa tokenization/结合AI，这种有机制和应用的“一大类新山寨”。 \n\n这种类型的创新，因为确实有“功用”反而持久，类似 defi summer，更容易形成比较久的共识。"
@@ -2982,7 +3326,11 @@
     "retweetCount": 1,
     "replyCount": 0,
     "viewCount": 6032,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F00bqtIaAAAdJXD.jpg",
+      "images/pbs_F00btRRaAAAm--E.jpg",
+      "images/pbs_F00bynYakAAysxx.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1679032389694279681",
     "text": "Messari一篇研报，寻找 crypto 原生的商业模式：\n🌟IP创造与分配机制（图1）\n🌟应用与开放架构利润分配机制（图2）\n🌟应用与平台协议模式（图3）\n\n这种共生的商业模式，在 Web2 也一样在呈现，用中心化方式解决的也挺好的：youtube 的播主，抖音的网红，都在创造内容的同时，分享平台的流量与广告收益。\n\n个人感觉，crypto 更本质区别：\n用轻量级的协议与代币激励，吸引其他重量级的资源（分布式）参与，共同构建一种产品与服务。\n比如：uniswap 对 LP 的激励，filecoin 对存储资源的激励等。\n其特点：这种重量级的资源获取成本较高，并天然适合去中心化的方式提供，资源提供方一起分享产品产生的收益与协议成长带来的代币增值。"
   },
@@ -3437,7 +3785,7 @@
     "favoriteCount": 295,
     "retweetCount": 23,
     "replyCount": 50,
-    "viewCount": 210215,
+    "viewCount": 213834,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2094626014848856136",
     "text": "rwa tokenization ，很可能是这个周期创新主旋律。\n\nrh 和 bsc 会是接下来链上主战场。\n\n无它，一个强在 rwa ，一个强在 token。"
@@ -3683,6 +4031,30 @@
     "text": "别人做的 btc 发币协议\n\n“全是诈骗，垃圾，应该全部消失”\n\n自己做的 btc 发币协议\n\n“ there's some kind of fundamental there ”"
   },
   {
+    "id": "2107328256198533181",
+    "date": "2026-10-06 04:33",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "新玩法共识、NFT 观察与协议代币估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 78,
+    "dryScore": 78,
+    "shortNote": "链上价值证明vs早期蹿局",
+    "favoriteCount": 27,
+    "retweetCount": 1,
+    "replyCount": 2,
+    "viewCount": 9548,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2107328256198533181",
+    "text": "有价值的，不用早期蹿局，也能在链上证明有价值，让团队和用户都受益的赚到钱。\n\n没价值的，早期蹿局上所，也没人买单，只能0和博弈，坑前面的兄弟呗，还有什么其他可能性？"
+  },
+  {
     "id": "1966499332351234555",
     "date": "2025-09-12 13:49",
     "volumeId": "vol-5",
@@ -3895,7 +4267,8 @@
     "replyCount": 12,
     "viewCount": 0,
     "local_images": [
-      "images/1476448649529933824_0.jpg"
+      "images/1476448649529933824_0.jpg",
+      "images/pbs_FH1f4s2WQAIA9Ll.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1476448649529933824",
     "text": "1/6\n\nMetaverse 产业图谱🧵\n\n由底层 -> 应用层：\n基础硬件 - 人机交互 - 去中心化网络 - 建模 - 创作者经济 - 信息索引 - 应用\n\n目前，基础硬件成熟，人机交互建设中，去中心化网络建设中，建模工具成熟，创作者经济逐渐繁荣（经济利益驱动，底层设施建设中），信息索引成熟，应用初级形态显现。 https://t.co/NkIoqTXaVD"
@@ -4093,6 +4466,30 @@
     "text": "从第一性原理考虑，这让 ⭕️rdinals生态从局域网变成了互联网，不只是组合，更多是“互联”。\n\n从而从容量了拓展了铭文的内涵，从互相引用上拓展了铭文的外延。"
   },
   {
+    "id": "2107328660034523380",
+    "date": "2026-10-06 04:34",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "新玩法共识、NFT 观察与协议代币估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "A",
+    "qualityScore": 75,
+    "dryScore": 75,
+    "shortNote": "融资成功即项目结束",
+    "favoriteCount": 3,
+    "retweetCount": 0,
+    "replyCount": 0,
+    "viewCount": 1989,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2107328660034523380",
+    "text": "@milly_rock7 融资成功，项目就结束了。"
+  },
+  {
     "id": "1728741088092135875",
     "date": "2023-11-26 11:42",
     "volumeId": "vol-5",
@@ -4183,7 +4580,7 @@
     "favoriteCount": 524,
     "retweetCount": 27,
     "replyCount": 168,
-    "viewCount": 85374,
+    "viewCount": 86923,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2096547504397697493",
     "text": "这一轮纯meme很难，看看trump和币安人生。\n\n一个埋了无数老炮，一个拉起来也没人跟。\n\n一定要新玩法，才可能出来新共识。\n\n刚牛初，不急。"
@@ -4204,10 +4601,10 @@
     "qualityScore": 70,
     "dryScore": 70,
     "shortNote": "",
-    "favoriteCount": 81,
-    "retweetCount": 0,
-    "replyCount": 51,
-    "viewCount": 23602,
+    "favoriteCount": 82,
+    "retweetCount": 1,
+    "replyCount": 52,
+    "viewCount": 27127,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102960904220578096",
     "text": "价值投机"
@@ -4259,6 +4656,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1451733871435812873",
     "text": "@Brian_Yueng 问题是，现在NFT市场的宏观大周期分析没有足够数据，无法判断任何相关性，只能看实际发生的交易量和一些聪明钱的做法。\n低谷如果你资金足够，也可以慢慢买。"
+  },
+  {
+    "id": "2134103542386565220",
+    "date": "2026-12-19 01:48",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "新玩法共识、NFT 观察与协议代币估值",
+    "roleOrder": 1,
+    "roleLabel": "核心原则",
+    "qualityTier": "B",
+    "qualityScore": 60,
+    "dryScore": 60,
+    "shortNote": "",
+    "favoriteCount": 411,
+    "retweetCount": 28,
+    "replyCount": 127,
+    "viewCount": 78578,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2134103542386565220",
+    "text": "以 pump 为代表的 meme 链上模式，已经走到尾声了。\n\n很像22年之后的 defi 和 nft ，等新模式吧。"
   },
   {
     "id": "1735210840851427644",
@@ -4543,7 +4964,7 @@
     "favoriteCount": 370,
     "retweetCount": 34,
     "replyCount": 190,
-    "viewCount": 144679,
+    "viewCount": 144736,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1926917517739483599",
     "text": "把 meme 分类又过了一遍，站在当前来看，排除掉：\n\n超大市值 meme，上升空间有限；\n同质化，没有传播度，只有cabal的；\n没有大所流动性支持，纯链上控盘拉盘的；\n不符合当前热点的。\n\n如果接下来有山寨季，最佳选择还是 pnut，最有可能伟大的。"
@@ -4640,7 +5061,9 @@
     "retweetCount": 4,
     "replyCount": 15,
     "viewCount": 68071,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_F96ks0OaMAASnhG.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1719993660740337696",
     "text": "10月24日，提醒：可以重新关注btc小图片。\n\n下图：btc小图片龙头，比特蛙从24日（绿框）翻倍。\n\n说了，ordi 价格决定 btc 小图片热度，不要不信。 https://t.co/HZvLQks2jp"
   },
@@ -4667,6 +5090,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1921541610585698653",
     "text": "doge -> shib -> pepe -> pnut\n\n二段盘整，主升浪拉盘暴涨\n\n一样的模式，不同阶段不同主题\n\n这个阶段，所有金融市场就是分析宏观和美国政治\n\n拯救了美国的 $pnut 就是这段行情的主角"
+  },
+  {
+    "id": "1759153434861732295",
+    "date": "2024-02-18 09:50",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "新玩法共识、NFT 观察与协议代币估值",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "S",
+    "qualityScore": 85,
+    "dryScore": 85,
+    "shortNote": "BTC生态下一波爆发方向",
+    "favoriteCount": 272,
+    "retweetCount": 62,
+    "replyCount": 108,
+    "viewCount": 171186,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/1759153434861732295",
+    "text": "聊聊下一波 btc 生态可能的方向：\n\n⭐让资产动起来：\n\nEvm兼容的L2，梅林应该是巅峰了，也是未来百亿美金俱乐部有力竞争者；\n\nUtxo base 的L2，目前还在酝酿；\n\nDapp里面各种Defi基础设施的龙一争夺也会比较激烈，从借贷稳定币到dex，机枪池，衍生品，perp；\n\n⭐资产创造：\n\n纯L1资产创新已经在上一轮发行了多个，接下来最关注的就是符文；\n\n结合L2的资产创造，接下来我比较期待，包括nostr结合闪电，rgb等；\n\n我目前关注和有仓位的：\n梅林第一meme音乐盒，以及质押资产在梅林挖币，关注好的挖矿策略和可能的金狗；\ndefi基础设施，建仓了笑脸的黑卡，借贷稳定币+衍生品协议bitrc20比较期待；\nnostr+闪电，建仓了两个铭文项目，lips和noss；\nrgb目前没有特别好的标的，密切关注。"
   },
   {
     "id": "1988528881889145322",
@@ -4738,7 +5185,9 @@
     "viewCount": 360115,
     "local_images": [
       "images/1771773239632834736_0.jpg",
-      "images/1771773239632834736_1.jpg"
+      "images/1771773239632834736_1.jpg",
+      "images/pbs_GJaYx8lbQAAFaqa.jpg",
+      "images/pbs_GJaYzFYacAAqpLt.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1771773239632834736",
     "text": "最近大家说 btc 生态不行了，我有点不同意见：\n\n🌟对比 defi\n\n我一直说 btc 生态最像上一轮的 defi，对比 defi 几个蓝筹在第一轮拉升之后的洗盘。\n\nyfi（图1）比 ordi（图2）洗的凶狠多了，这一轮由于大家都有经验了，都在抢跑，洗的反而没有之前彻底。\n\n第一轮拉升洗盘后，btc 前高稳住，就是 defi 蓝筹的主升浪；\n这也是为什么我拿着 btc 生态的筹码，一点不慌，主升浪还没来呢，别急，兄弟们。\n\n🌟生态内创新和活力\n\n1️⃣资金\n\n近期空投的rsic和runestone的市值都达到几亿美金，这是在符文没出来的情况下，很难把这个叫做“不行了”；\n\n梅林生态进入30多亿美金质押，过去48小时，又跨进去1亿美金以上的btc做流动性；\n\n2️⃣创新\n\n梅林生态内的dapp，在我看来很多都是具备btc生态特性的，不管是社区/公平性/btc主链资产特性等，都是其他链没有的；\n\n420资产 和 rgb++ 分别代表了btc资产发行上，产品与技术上的创新典范；\n\nrunes将带来更多来自西方社区的关注。\n\n结论：\n在我看来，btc 生态依然是本轮牛市最大 alpha ；\n现在所处位置，是主升浪之前的酝酿期，我的生态内筹码都拿的稳稳的。"
@@ -4884,7 +5333,8 @@
     "replyCount": 48,
     "viewCount": 208732,
     "local_images": [
-      "images/1783325768262823981_0.jpg"
+      "images/1783325768262823981_0.jpg",
+      "images/pbs_GL-kp53b0AADHLF.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1783325768262823981",
     "text": "回看，3个月前的判断：\n\n🌟拿住rsic和runestone\n知行合一，拿住了；当前不算nft，空投的代币价值30万美金左右。\n\n🌟casey会fair launch一个\n判断正确；确实自己只部署了0号runes\n\n🌟一个龙一，两个争龙二\n判断错误；casey自己的fair launch这轮牛市见不到，这俩直接就是龙一龙二。 https://t.co/0o2TJftlHC"
@@ -4956,10 +5406,62 @@
     "favoriteCount": 16,
     "retweetCount": 0,
     "replyCount": 7,
-    "viewCount": 4248,
+    "viewCount": 4572,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2102574502135914776",
     "text": "@agintender 对，一年一个够了，23年的ordi 30倍，24年的act 50倍，25年的pnut 3倍但后面遇到10.11失败了。"
+  },
+  {
+    "id": "1776426041189572735",
+    "date": "2024-04-06 01:45",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "新玩法共识、NFT 观察与协议代币估值",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 84,
+    "dryScore": 84,
+    "shortNote": "详解RGB++与CKB资产逻辑",
+    "favoriteCount": 260,
+    "retweetCount": 90,
+    "replyCount": 71,
+    "viewCount": 172381,
+    "local_images": [
+      "images/pbs_GKceRMjbYAA90K9.png"
+    ],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/1776426041189572735",
+    "text": "由于 rgb++ 的火热，昨晚大家开始 fomo 接下来的“第二个 rgb++ 资产”。\n\n生态有更多开发者加入，是好事，但 rgb++ 和 ckb 都是开放无需许可的，任何开发者都可以加入，请做好调研和判断。\n\n由于 rgb++ 的独创特性，请你看完下面的一些事实，再决定是否参与打“第二个 rgb++ 资产”：\n\n🌟你要打的，暂时不是 rgb++，是ckb资产\n\n目前，由于协议还在进一步完善（看下图），还不能从二层 leap 回一层。\n\n所以，本质上，你即将参与的二层打新，都是ckb资产，不是rgb++。\n\n🌟未来，是不是可以变成 rgb++ 资产\n\n可以，现存的任何 ckb 资产，未来用leap回到 bitcoin 一层时，都会是 rgb++ 资产。\n\n🌟所以，哪个才是“第二个 rgb++”\n\n问这个问题，需要理解一件事情，rgb++是一个一层资产，除了第一个官方部署的 seal 。\n\n一层暂时由于还没有 sdk 开放，所以在一层要等待一下。开放后，才能在一层开始打“第二个 rgb++ ” 资产。\n\n🌟你说二层的ckb可以变成 rgb++资产，又说 rgb++ 是一层资产，矛盾么？\n\n不矛盾，这就是 L1/L2 二象性。理论上官方开放二层leap回一层后，任何一个ckb资产，都可以变成 rgb++，那就看哪个资产手最快，从时间维度上往回跨。\n\n所以，现在热议的“第二个rgb++”资产打新，既不是一层的“第二个”，也很可能不是二层的“第二个”。\n\n🌟那要不要参与呢？\n\n目前宣传的“第二个 rgb++”是错误的，以及你要关注这个打新平台的背景，是否是可以信赖的，打新过程中有没有隐形收费等等问题后，再自己决定。\n\n本质上，是不是第二个其实没那么重要，回看 brc20，src20，arc20等协议，第一个资产是协议 beta，但是时间顺序上的第二个甚至前10个，都没有成为生态内的最重要资产之一。\n\n哪个资产能成为 rgb++ 的第一meme，还要看未来的社区共识。\n\n🌟未来 rgb++ 打新是什么形式？\n\n由于独创而有趣的L1/L2二象性，其实未来 rgb++ 资产的打新在一层二层都可以进行。\n\n一层打新方式，应该就是我们 btc 生态社区熟悉的一些打新模式；\n\n二层打新方式，类似于前面在二层去弄的打铭文，以及梅林上分发的voya。\n区别在于：\nvoya需要项目方在一层部署一个brc20；\nrgb++在二层的打新，用户不需要项目方，直接自己跨回一层就是rgb++资产。\n\n具体哪种方式最好？\n\n我觉得还是那句话，rgb++是一个全新的物种，之前从来没见过，打新形式也好，社区形成也好，都是未来我们才能看到。\n\n就像ordi出来很久，我们才看到 sats一样，rgb++的第一社区资产是哪个，到底是一层打的还是二层打的，这些都是未知数，只有密切关注和参与生态，才能得到这个巨大的机会。"
+  },
+  {
+    "id": "1777623764869746723",
+    "date": "2024-04-09 09:05",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "新玩法共识、NFT 观察与协议代币估值",
+    "roleOrder": 2,
+    "roleLabel": "实盘案例",
+    "qualityTier": "A",
+    "qualityScore": 82,
+    "dryScore": 82,
+    "shortNote": "从Pups看图币全链流动性",
+    "favoriteCount": 270,
+    "retweetCount": 89,
+    "replyCount": 91,
+    "viewCount": 202843,
+    "local_images": [
+      "images/pbs_GKthwAIbUAAKhwM.png"
+    ],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/1777623764869746723",
+    "text": "这是 brc20的代币 $pups 这几天的线，从无人问津到几亿美金市值，怎么做到的？\n\n🌟木偶的币，出身 meme\n🌟ansem 喊单，带来大量solana资金\n🌟跨到solana上，方便更大的资金进入\n\n从这里，我们能看到什么机会？\n\n梅林的各个项目方看好了。这是你们建设一个极其牛逼 dapp 的机会。\n\n420的图币互换，完全可以展现出另外一种形态：\n\n🌟原来设计：ordinals图对应供应量一定的brc20代币，叫图币二象性；\n🌟新的设计：ordinals图，对应供应量一定的 brc20/runes/rgb++/arc20等，以及eth/solana代币。\n\n图币n向性，看明白了么？\n\n这里有几点好处：\n\n🌟独创性概念资产：第一个全链各协议赋能和流动性资产；\n🌟全链流动性：在btc上的资产，可以获得eth/solana等各种链的流动性；\n🌟kol赋能：原本各个kol只在自己的生态有影响力，比如ansem的能量在sol，怎么扩展到btc生态资产？通过这个dapp，甚至可以把他的影响力扩展到全链各协议。\n\n420资产天然可以成为最早的实验品，比如音乐盒这个420的第一meme，来个全链各协议适配，如何？"
   },
   {
     "id": "1781897645990257021",
@@ -5127,7 +5629,9 @@
     "viewCount": 78022,
     "local_images": [
       "images/1751816563379089814_0.png",
-      "images/1751816563379089814_1.png"
+      "images/1751816563379089814_1.png",
+      "images/pbs_GE-xuRJbUAAnK5f.png",
+      "images/pbs_GE-xvPgagAEtPoy.png"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1751816563379089814",
     "text": "第三个符文空投项目：derp丑水獭\n\n图1是项目背景：\n项目方拉屎的时候想到一个很愚蠢的主意，用毫无艺术性的图片空投给最愚蠢的社区，没有任何价值；\n\n图2是项目规则：\n🌟当你收到这个丑水獭的时候，代表你被空投了10k个NFT中的一个；\n🌟每个NFT发生交易一次，此NFT积分就加1；\n🌟最终持有NFT的地址可以在4月符文上线时，去claim这个符文代币\n\n我的理解：\n\n从规则来看：\n想未来获取这个符文币，持有一个NFT就足够了，然后自己不停的用两个地址来回买卖（项目方明确说了，支持刷量）；\n\n从策略来看：\n如果你持有一个NFT，没必要现在就卷着刷，在符文上线之前这个项目热度依然很高，后面刷是一样的。\n\n未来？\n这个项目明显是走反叛路线，我也看不出有没有刷的必要，还是等符文上线前，观察热度和共识再决定，毕竟刷交易也是要付出gas费的。\n\n不过，有趣的玩法，应该会在casey符文上线前不断出来，4月会是有趣的一个时间点。"
@@ -5175,7 +5679,7 @@
     "favoriteCount": 264,
     "retweetCount": 19,
     "replyCount": 59,
-    "viewCount": 60378,
+    "viewCount": 62197,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2101970999256461736",
     "text": "new bull，new coin\n\n新牛市，玩新币，充满朝气想象力。\n\n新币里，拉的最猛，有充分叙事/基本面的：\n\nzama"
@@ -5441,7 +5945,8 @@
     "replyCount": 22,
     "viewCount": 32688,
     "local_images": [
-      "images/1736598318040711377_0.jpg"
+      "images/1736598318040711377_0.jpg",
+      "images/pbs_GBmiRIeaMAACO10.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1736598318040711377",
     "text": "裸蛙终于又回到了0.04，上一波ordinals nft牛市，提过一次，后面熊市跌下去，就有兄弟给我私信，让我提提裸蛙。\n\n我能说什么呢？只能告诉他，我持有的ordinals nft基本没出过，手里裸蛙一直拿到现在，还有10只。\n\n对整个ordinals nft 生态，我是一直看好的，后来的朋友只知道brc20，没关系，不急。 https://t.co/1V5KaGdT7L"
@@ -5467,7 +5972,8 @@
     "replyCount": 15,
     "viewCount": 36699,
     "local_images": [
-      "images/1725138138518208516_0.jpg"
+      "images/1725138138518208516_0.jpg",
+      "images/pbs_F_DrPnxbkAAqqUD.jpg"
     ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1725138138518208516",
     "text": "市场噪音很多，尤其现在 defi 产品弄的越来越复杂，各种功能发布，架构设计。\n\n但其实本质还是很简单：\n比如， $rune 在8月一个不起眼的发布，里面提到用借贷引入旁氏模型（克制版luna），就开启了堪比 $ordi 的涨幅。 https://t.co/BSKeWZhXVy"
@@ -5564,7 +6070,12 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FCY7adoVEAA2FQH.jpg",
+      "images/pbs_FCY7ccUVQAUozQS.jpg",
+      "images/pbs_FCY7eByVUAEGbKn.png",
+      "images/pbs_FCY7gIJVcAQPA4b.png"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1451917023223549956",
     "text": "16/18 价格复盘：\n复盘一下今年punks价格涨势的历史：\n第一波2021年1月-5月（从不到2ETH涨到20ETH左右）\n第二波2021年7月-8月（从20ETH拉升到120ETH左右） https://t.co/laaTi3m9dz"
   },
@@ -5660,7 +6171,9 @@
     "retweetCount": 0,
     "replyCount": 3,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FCYz6I7VgAAS76k.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1451916933566062596",
     "text": "4/18 历史：\nMashable也觉得这个项目比较特殊，便在6月16日发表了一篇题为《这个基于以太坊的项目可能会改变我们对数字艺术的看法》的文章。\n这篇文章带来了轰动效应，所有的像素头像一天之内被领取一空。还好两位创始人有先见之明，预先给自己留了1,000个Punks（编号是1-1000）。 https://t.co/h8RVPPVqoi"
   },
@@ -6308,7 +6821,9 @@
     "retweetCount": 0,
     "replyCount": 1,
     "viewCount": 0,
-    "local_images": [],
+    "local_images": [
+      "images/pbs_FCYxiC_VgAMsiCP.jpg"
+    ],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1451916918470823939",
     "text": "2/18 历史：\n两位创始人一开始也不知道该怎么处理这些像素头像，那时ERC-721标准还未问世，只有ERC-20可用。\n为了让ERC-20能代表单个且唯一的代币，Matt Hall对其进行了修改和增添，代码上尽可能接近ERC-20标准。\n很幸运的，Matt的这些改动让Cryptopunks成为了以太坊上第一个艺术收藏类NFT项目。 https://t.co/QVBQZCfAlt"
   },
@@ -6335,6 +6850,30 @@
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/2012742985939824852",
     "text": "链上 meme 开始 nft 化了，或者有点像 defi 2.0 之后，链上 defi 的样子。\n\n有点价值的还有人相信和持有（x402这些），但炒不起来；纯炒的不存在第二波（最近的新ai新meme），pump dump 越来越快。\n\n一个周期渐渐结束了。\n下个周期的链上新叙事，新玩法是什么，没人知道，要耐心等待了。"
+  },
+  {
+    "id": "2106652253377699869",
+    "date": "2026-10-04 07:46",
+    "volumeId": "vol-5",
+    "volumeName": "FHE 全同态加密与新协议估值",
+    "domainId": "05_fhe_privacy_and_protocols",
+    "domainName": "FHE 全同态加密与新协议估值",
+    "topicId": "t-11",
+    "topicCode": "5.2",
+    "topicTitle": "新玩法共识、NFT 观察与协议代币估值",
+    "roleOrder": 4,
+    "roleLabel": "盘中记录",
+    "qualityTier": "A",
+    "qualityScore": 72,
+    "dryScore": 72,
+    "shortNote": "这轮链上的税币创新",
+    "favoriteCount": 304,
+    "retweetCount": 34,
+    "replyCount": 98,
+    "viewCount": 162592,
+    "local_images": [],
+    "tweetUrl": "https://x.com/0xcryptowizard/status/2106652253377699869",
+    "text": "这轮链上，从机制看，就是税币大创新。"
   },
   {
     "id": "1782253884016406718",
@@ -6427,7 +6966,7 @@
     "favoriteCount": 373,
     "retweetCount": 42,
     "replyCount": 181,
-    "viewCount": 186132,
+    "viewCount": 186210,
     "local_images": [],
     "tweetUrl": "https://x.com/0xcryptowizard/status/1859134582848974924",
     "text": "加密社区的缘起，就有很大一部分反抗情绪。\n\n可以从很多meme里看到影子：\n包括今天大家玩的小孩哥，之前的neiro，act；昨天的eliza，lester。\n\n需要识别的是，它到底是一种短期情绪，还是长期叙事，能否凝聚社区，形成理念？价值几何？\n\n这就涉及到审美和判断，大家持有标的不同，不做评判。"

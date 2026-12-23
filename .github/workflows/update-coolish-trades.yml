@@ -1,0 +1,41 @@
+name: Update Coolish Hyperliquid Snapshot
+
+on:
+  schedule:
+    # Every 4 hours (UTC): refresh Hyperliquid live snapshot & baseline when trades/orders change
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coolish-hl-update
+  cancel-in-progress: false
+
+jobs:
+  update-hl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.11"
+
+      - name: Refresh Hyperliquid public data
+        run: python scripts/update_coolish_hl.py --only-if-material
+
+      - name: Commit & push if changed
+        run: |
+          if [ -n "$(git status --porcelain coolish/trades/data/hyperliquid coolish/trades/data/manifest.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add coolish/trades/data/hyperliquid/baseline.json coolish/trades/data/hyperliquid/live_snapshot.json coolish/trades/data/manifest.json
+            git commit -m "chore(coolish/trades): auto-update Hyperliquid snapshot"
+            git push
+          else
+            echo "No material Hyperliquid changes."
+          fi
