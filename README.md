@@ -1,15 +1,15 @@
 # 🏛️ Trader-Archives | 推特实战交易员与投资导师分类归档大典
 
-> **告别碎片化噪音与信息遗忘。将推特 19 位实战交易员与投研作者的数万篇公开推文与深度长文，按统一标准去噪精分、整理为可随查随用的在线研报阅读站与 GitHub 全量开源数据湖。持续收录更新中。**  
+> **告别碎片化噪音与信息遗忘。将推特 23 位实战交易员（另附 4 部经典典藏专刊与 1 份实盘带单档案，合计 28 位）的数万篇公开推文与深度长文，按统一标准去噪精分、整理为可随查随用的在线研报阅读站与 GitHub 全量开源数据湖。持续收录更新中。**  
 > *所有子站统一采用象牙暖白古典研报排版、本地全量 RAG 检索与 Vercel Edge 流式 AI 助手，既适合人类顺着目录系统精读，也适合直接喂给 AI Agent 做投研复盘。*
 
 🌐 **在线阅读总站**：[https://suoha888.github.io/Trader-Archives/](https://suoha888.github.io/Trader-Archives/)  
 👤 **站主与项目维护**：**梭哈.AI**（[@SUOHA_AI](https://x.com/SUOHA_AI)）· [关注站主 X 主页 ↗](https://x.com/SUOHA_AI)  
-🤖 **全站 AI 问答助手**：全站 **19 个子站** 均已统一接入 **一 KOL 一库全量本地 RAG 索引（`data/ai_rag_index.json`，合计 51,831 条索引文档）+ Vercel Edge Serverless 流式网关**（`gemini-3.1-flash-lite` + SSE 实时流式推送，前端零硬编码密钥、支持日期段精准检索、`#t-XX` / `#art-XX` 专题锚点一键跳转、单次会话 3 轮上限与单 IP 限流）。
+🤖 **全站 AI 问答助手**：全站 **23 个 AI 研报子站** 均已统一接入 **一 KOL 一库全量本地 RAG 索引（`data/ai_rag_index.json`，合计 53,718 条索引文档）+ Vercel Edge Serverless 流式网关**（`gemini-3.1-flash-lite` + SSE 实时流式推送，前端零硬编码密钥、支持日期段精准检索、`#t-XX` / `#art-XX` 专题锚点一键跳转、单次会话 3 轮上限与单 IP 限流）。
 
 ---
 
-## 📚 正式上线实战作者名录（已完整收录 19 位实战派 · 83,367 篇全量原推与微博 / 45,114 篇语义去噪精分 · 19,390 篇 S/A 精选 · 295 篇深度长文与专访 · 114 条核心原话模型 · 15,769 张本地实盘配图）
+## 📚 正式上线实战作者名录（已完整收录 23 位实战派 · 86,512 篇全量原推与微博 / 46,589 篇语义去噪精分 · 19,630 篇 S/A 精选 · 319 篇深度长文与专访 · 132 条核心原话模型 · 16,440 张本地实盘配图）
 
 | # | 导师 | Twitter Handle | 核心方向 | 收录规模（清洗 / 全量） | 在线阅读站 | GitHub 开源数据 |
 | :-: | :--- | :--- | :--- | :---: | :---: | :---: |
@@ -32,6 +32,10 @@
 | 17 | **憨巴龙王** | [@dotyyds1234](https://x.com/dotyyds1234) | 纯套利打新、魔改海龟波动率仓位、山寨负和模型与跨周期低回撤复利 | **823 / 1,150** + 6 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/dotyyds1234/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/dotyyds1234/data) |
 | 18 | **TingHu♪** | [@TingHu888](https://x.com/TingHu888) | 四年大周期拐点、趋势流动性与群体情绪水温、微博实盘与287条A8经验谈 | **8,332 / 24,742** + 16 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/tinghu888/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/tinghu888/data) |
 | 19 | **Vida · 方程式新闻** | [@Vida_BWE](https://x.com/Vida_BWE) | 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘 | **909 / 1,333** + 70 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/vida_bwe/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/vida_bwe/data) |
+| 20 | **法师Tony · 逍遥XTony** | [@xy_xtony](https://x.com/xy_xtony) | 趋势滚仓、资金管理五原则、135 页教学群无水印原件（含 60 张内嵌原图）与 12 页策略流程图 | **263 / 449** + 6 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/fashitony/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/fashitony/data) |
+| 21 | **KKing2020** | [@Btc_kking](https://x.com/Btc_kking) | 纯右侧合约交易、形态突破、执行心理与 53 节系统讲稿原文 | **274 / 468** + 5 讲稿 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/kking2020/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/kking2020/data) |
+| 22 | **半木夏** | [@HalfWS](https://x.com/HalfWS) | 低杠杆波段、周期+流动性+波浪框架、2019–2021 微博日记与 2025 复出原版波浪图 | **74 / 111** + 10 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/banmuxia/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/banmuxia/data) |
+| 23 | **欧阳拽白** | [@OuYangZhuaiBai](https://x.com/OuYangZhuaiBai) | 牌桌仓位生存、低杠杆全仓陷阱、BTC 周期、美股存储与 2019 币coin 实盘曲线原图 | **864 / 2,117** + 3 长文 | [📖 进入阅读](https://suoha888.github.io/Trader-Archives/ouyangzhuaibai/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/ouyangzhuaibai/data) |
 
 ---
 
@@ -40,6 +44,9 @@
 | # | 作品 | 作者 | 内容概要 | 规模 | 在线阅读 | 高清 PDF |
 | :-: | :--- | :--- | :--- | :---: | :---: | :---: |
 | 01 | **《老恶魔谈合约》完整典藏版** | 老恶魔（2025.03.28） | 八年主流币合约经验谈：资金管理、短中线、止盈止损、滚仓、杠杆红线、防磨损与出金，附 6 问核心答疑 | **9,555 字 · 14 页** | [📖 在线阅读](https://suoha888.github.io/Trader-Archives/laoemo/) | [⬇️ 下载 PDF](https://suoha888.github.io/Trader-Archives/laoemo/laoemo-contracts.pdf) |
+| 02 | **《比特皇（Xavier）交易实录全集》** | 比特皇（2019–2021） | 71 页零水印原始微博截图画廊、2019 金色财经专访全文与 7 张手绘 K 线原图、29 条心法与 50 问（社区复盘物理隔离） | **10,889 字 · 78 原图** | [📖 在线阅读](https://suoha888.github.io/Trader-Archives/bithuang/) | [⬇️ 71页原图 PDF](https://suoha888.github.io/Trader-Archives/bithuang/bithuang-weibo-screenshots.pdf) |
+| 03 | **《肥宅比特币（肥仔）交易实录全集》** | 肥宅比特币（2015–2021） | 滚仓定义原始微博截图、2021-01-06 橙子大学专访实录、十大交易心得分区与 9 组精选问答（零水印纯净版） | **5,797 字 · 2 原图** | [📖 在线阅读](https://suoha888.github.io/Trader-Archives/feizhai/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/feizhai/data) |
+| 04 | **《Bit浪浪（浪哥）交易体系全集》** | Bit浪浪（2019–2024） | 万倍寄语、2 张微博亲笔问答原图、77 组高频问答、25 期实盘复盘图文课、45 条原则词条与物理隔离 4,808 笔统计原表 | **79,283 字 · 25 期课** | [📖 在线阅读](https://suoha888.github.io/Trader-Archives/bitlanglang/) | [📂 开源数据](https://github.com/suoha888/Trader-Archives/tree/main/bitlanglang/data) |
 
 ---
 
@@ -59,7 +66,7 @@
 
 ```text
 Trader-Archives/
-├── index.html           # 🏛️ 全景大典总门户（全局统计看板 + 全部 19 位作者卡片 + 单篇典藏）
+├── index.html           # 🏛️ 全景大典总门户（全局统计看板 + 全部 23 位 AI 子站卡片 + 单篇典藏）
 ├── README.md            # 📖 全量开源项目总纲与跳转指引（当前文件）
 │
 ├── thankucrypto/        # 【模范总档】allincrypto 熬鹰资本四源隔离全档案（3,420 X 原推 + 943 微博 + 56 场币安直播 128 万字 + 3 专访）
@@ -82,6 +89,13 @@ Trader-Archives/
 ├── tinghu888/           # TingHu♪ · 四年大周期拐点、趋势流动性与群体情绪水温、微博实盘与287条A8经验谈（8,332 / 24,742 + 16 长文 · 6 卷 13 节）
 ├── vida_bwe/            # Vida · 方程式新闻 · 新闻交易、量化套利、TG 投机之路实盘、知乎专栏与真实 K 线复盘（909 / 1,333 + 70 长文 · 6 卷 14 节）
 ├── laoemo/              # 📜【单篇典藏】《老恶魔谈合约》完整典藏版在线阅读页 + 14 页高清重排版 PDF + 15 笔实盘 K 线复盘（trades/）
+├── fashitony/           # 法师Tony · 逍遥XTony · 趋势滚仓、135页无水印原件（60张原图内嵌）与 12 页流程图（263 / 449 + 6 长文）
+├── kking2020/           # KKing2020 · 纯右侧合约交易、形态突破与 53 节系统讲稿（274 / 468 + 5 长文）
+├── banmuxia/            # 半木夏 · 低杠杆波段、周期+流动性+波浪与 2025 复出原版波浪图（74 / 111 + 10 长文）
+├── ouyangzhuaibai/      # 欧阳拽白 · 牌桌仓位生存、BTC 周期、美股存储与 2019 币coin 实盘曲线原图（864 / 2,117 + 3 长文）
+├── bithuang/            # 📜【经典典藏】比特皇（Xavier）71 页零水印微博原图画廊 + 2019 专访 7 张手绘 K 线（静态非 AI）
+├── feizhai/             # 📜【经典典藏】肥宅比特币 · 滚仓定义微博原图、十大心得与 2021 橙子大学专访（静态非 AI）
+├── bitlanglang/         # 📜【经典典藏】Bit浪浪 · 77 问、25 期实盘复盘图文课、45 原则与 4,808 笔统计原表隔离区（静态非 AI）
 └── shuangfantian/       # 📈【实盘档案】爽翻天 · 币安公域带单数据档案（静态非 AI）+ 199 笔 14 品种 OKX K 线复盘（trades/）
 ```
 
@@ -89,8 +103,8 @@ Trader-Archives/
 
 ## 🤖 统一本地全量 RAG + Vercel Edge 流式 AI 助手架构
 
-全站 19 个子站均已统一为“**一 KOL 一独立全量索引 + 无客户端密钥流式控本**”架构：
-1. **19 份独立全量本地 RAG 索引（0 向量库/Embedding 费用）**：每位作者目录均独立生成 `data/ai_rag_index.json`（覆盖 100% 清洗后原推、核心原话模型、全部分类小节与深度长文分段切片），打开抽屉按需懒加载，浏览器端毫秒级混合检索真实原文并支持指定年月精准查询，严格事实锚定、绝不跨 KOL 串台；
+全站 23 个 AI 研报子站均已统一为“**一 KOL 一独立全量索引 + 无客户端密钥流式控本**”架构：
+1. **23 份独立全量本地 RAG 索引（0 向量库/Embedding 费用）**：每位作者目录均独立生成 `data/ai_rag_index.json`（覆盖 100% 清洗后原推、核心原话模型、全部分类小节与深度长文分段切片），打开抽屉按需懒加载，浏览器端毫秒级混合检索真实原文并支持指定年月精准查询，严格事实锚定、绝不跨 KOL 串台；
 2. **前后端双重 3 轮上限与控本机制**：单次会话硬限 **3 轮**（历史仅保留纯问答不重复携带前轮检索原文），服务端强制 `max_tokens <= 960`、单条输入 `<= 300` 字、角色白名单与单 IP 限流（`12 次/分钟`），首轮重复问题命中本地缓存实现 **0 Token 秒回**；
 3. **前端零密钥与实时 SSE 富文本排版**：彻底移除前端硬编码密钥，凭证托管于 Vercel Edge，严格校验 Origin/Referer（非本站一律 `403`），基于 `gemini-3.1-flash-lite` 流式输出并支持 `#t-XX` / `#art-XX` 锚点一键跳转。
 

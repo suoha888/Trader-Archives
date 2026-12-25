@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>比特皇（Xavier）经典典藏版 — 71页无水印微博原图集 &amp; 2019专访手绘K线图文实录 | Trader-Archives</title>
+  <meta name="description" content="比特皇（Xavier · 猴哥）经典典藏版：完整收录本人原始微博头像、2019年金色财经专访全文与 7 张本人手绘 K 线原图、29 条微博实盘心法（4大主题精分）、50 条粉丝实战问答（5大主题精分）及 71 页零水印微博高清截图原件画廊。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="192x192" href="../images/favicon.png?v=suoha">
+  <link rel="shortcut icon" href="../favicon.ico?v=suoha">
+  <style>
+    :root {
+      --bg-page: #FAF8F3;
+      --bg-paper: #FDFBF7;
+      --bg-card: #FFFFFF;
+      --bg-amber-soft: #FEF7E6;
+      --border-main: #EAE2D2;
+      --border-light: #F2ECE0;
+      --border-amber: #D97706;
+      --text-main: #1A1A1A;
+      --text-heading: #111827;
+      --text-sub: #4B5563;
+      --text-muted: #78716C;
+      --brand-amber: #B45309;
+      --brand-amber-hover: #92400E;
+      --brand-amber-light: #FEF3C7;
+      --green: #15803D;
+      --green-bg: #ECFDF5;
+      --shadow-paper: 0 6px 28px rgba(31, 27, 22, 0.055);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.82;
+      font-size: 16px;
+      letter-spacing: 0.012em;
+      -webkit-font-smoothing: antialiased;
+    }
+    .top-bar {
+      position: sticky; top: 0; z-index: 100;
+      background: linear-gradient(90deg, #92400E, #B45309, #D97706);
+      color: #FFFFFF; box-shadow: 0 2px 10px rgba(31,27,22,0.12);
+    }
+    .top-bar-inner {
+      max-width: 1200px; margin: 0 auto; padding: 10px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; font-weight: 600;
+    }
+    .top-bar a { color: #FEF3C7; text-decoration: none; font-weight: 700; white-space: nowrap; }
+    .top-bar a:hover { color: #FFFFFF; text-decoration: underline; }
+    .top-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .top-mini-av { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; border: 1.5px solid #FEF3C7; }
+    .top-dl {
+      padding: 5px 12px; border-radius: 999px; background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35); color: #FFFFFF !important; font-size: 12.5px;
+    }
+    .progress-track { width: 100%; height: 2.5px; background: rgba(255,255,255,0.18); }
+    .progress-bar { height: 100%; width: 0%; background: #FEF3C7; transition: width 0.08s linear; }
+
+    /* 2-column layout: sticky left sidebar + main editorial paper */
+    .layout {
+      max-width: 1200px; margin: 26px auto 56px; padding: 0 18px;
+      display: grid; grid-template-columns: 248px minmax(0, 1fr); gap: 24px; align-items: start;
+    }
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static !important; }
+    }
+    .sidebar {
+      position: sticky; top: 68px;
+      background: var(--bg-paper); border: 1px solid var(--border-main); border-radius: 14px;
+      padding: 18px 16px; box-shadow: 0 4px 16px rgba(31,27,22,0.04);
+    }
+    .sb-profile {
+      display: flex; align-items: center; gap: 11px; padding-bottom: 14px; margin-bottom: 12px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .sb-av {
+      width: 48px; height: 48px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--border-amber); flex-shrink: 0; background: #FFF;
+    }
+    .sb-name { font-family: "Noto Serif SC", serif; font-weight: 900; font-size: 16px; color: var(--text-heading); line-height: 1.25; }
+    .sb-role { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+    .sb-search {
+      width: 100%; padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-main);
+      background: #FFFFFF; font-size: 13px; color: var(--text-main); margin-bottom: 12px; outline: none;
+    }
+    .sb-search:focus { border-color: var(--border-amber); box-shadow: 0 0 0 3px rgba(217,119,6,0.12); }
+    .sb-nav-title { font-size: 11.5px; font-weight: 800; color: var(--brand-amber); letter-spacing: 0.06em; margin: 6px 0 8px; text-transform: uppercase; }
+    .sb-nav a {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      padding: 7px 10px; border-radius: 8px; font-size: 13.5px; font-weight: 600;
+      color: var(--text-sub); text-decoration: none; transition: background 0.15s, color 0.15s;
+    }
+    .sb-nav a:hover { background: var(--bg-amber-soft); color: var(--brand-amber-hover); }
+    .sb-nav a .sb-cnt { font-size: 11.5px; color: var(--text-muted); font-weight: 500; }
+    .sb-nav a.sub-link { padding: 4px 10px 4px 20px; font-size: 12.5px; font-weight: 500; color: var(--text-muted); }
+    .sb-divider { height: 1px; background: var(--border-light); margin: 10px 0; }
+    .sb-badge {
+      display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-muted);
+      padding-top: 4px;
+    }
+    .sb-badge img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border-main); }
+
+    .paper {
+      background: var(--bg-paper); border: 1px solid var(--border-main); border-radius: 16px;
+      padding: 36px 40px; box-shadow: var(--shadow-paper); min-width: 0;
+    }
+    @media (max-width: 680px) { .paper { padding: 22px 16px; } }
+
+    /* Hero with dual avatar identity */
+    .hero { text-align: center; padding-bottom: 26px; border-bottom: 1px solid var(--border-main); margin-bottom: 26px; }
+    .avatar-stage {
+      display: inline-flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 16px;
+    }
+    .hero-av-main {
+      width: 88px; height: 88px; border-radius: 50%; object-fit: cover;
+      border: 3px solid var(--border-amber); padding: 3px; background: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(180, 83, 9, 0.18);
+    }
+    .hero-av-x { font-size: 16px; font-weight: 800; color: var(--text-muted); }
+    .hero-av-curator {
+      width: 44px; height: 44px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--border-main); background: #FFFFFF;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: 999px;
+      background: var(--brand-amber-light); color: var(--brand-amber-hover); font-size: 12.5px; font-weight: 800;
+      border: 1px solid #FDE68A; margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-family: "Noto Serif SC", serif; font-size: 34px; font-weight: 900; color: var(--text-heading);
+      line-height: 1.25; margin-bottom: 10px;
+    }
+    .hero-sub { color: var(--text-sub); font-size: 15px; max-width: 680px; margin: 0 auto 18px; }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 16px;
+    }
+    @media (max-width: 680px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+    .kpi-card {
+      background: #FFFFFF; border: 1px solid var(--border-main); border-radius: 10px; padding: 12px 10px;
+    }
+    .kpi-val { font-family: "Noto Serif SC", serif; font-size: 20px; font-weight: 900; color: var(--brand-amber); }
+    .kpi-lbl { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+    /* Zone sections */
+    .zone { padding-top: 24px; margin-top: 32px; border-top: 1px solid var(--border-main); }
+    .zone:first-of-type { border-top: none; margin-top: 0; padding-top: 0; }
+    .zone-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12.5px; color: var(--text-muted); margin-bottom: 8px; }
+    .badge-ok { background: var(--green-bg); color: var(--green); border: 1px solid #BBF7D0; border-radius: 999px; padding: 2px 10px; font-weight: 700; }
+    .badge-amber { background: var(--brand-amber-light); color: var(--brand-amber-hover); border: 1px solid #FDE68A; border-radius: 999px; padding: 2px 10px; font-weight: 700; }
+    .zone-title { font-family: "Noto Serif SC", serif; font-size: 24px; font-weight: 900; color: var(--text-heading); margin-bottom: 10px; }
+    .zone-lead { font-size: 14.5px; color: var(--text-sub); margin-bottom: 18px; }
+
+    /* Quote cards */
+    .quote-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (max-width: 680px) { .quote-grid { grid-template-columns: 1fr; } }
+    .q-card {
+      background: var(--bg-amber-soft); border: 1px solid #FDE68A; border-left: 3.5px solid var(--border-amber);
+      border-radius: 10px; padding: 14px 16px;
+    }
+    .q-card-t { font-family: "Noto Serif SC", serif; font-weight: 800; font-size: 16.5px; color: var(--brand-amber-hover); margin-bottom: 4px; }
+    .q-card-d { font-size: 13.5px; color: var(--text-sub); line-height: 1.6; }
+
+    /* Filter pills */
+    .pill-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .pill-btn {
+      padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border-main);
+      background: #FFFFFF; color: var(--text-sub); font-size: 13px; font-weight: 600; cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill-btn:hover { border-color: var(--border-amber); color: var(--brand-amber-hover); }
+    .pill-btn.active { background: var(--brand-amber); color: #FFFFFF; border-color: var(--brand-amber); }
+
+    /* Illustrated Interview */
+    .iv-subhead {
+      font-family: "Noto Serif SC", serif; font-size: 19px; font-weight: 800; color: var(--brand-amber-hover);
+      margin: 26px 0 12px; padding: 8px 14px; background: var(--bg-amber-soft);
+      border-left: 4px solid var(--border-amber); border-radius: 0 8px 8px 0;
+    }
+    .iv-host {
+      background: #FFFFFF; border: 1px solid var(--border-main); border-radius: 10px;
+      padding: 10px 14px; margin: 12px 0; font-size: 14px; color: var(--text-sub);
+    }
+    .iv-msg { margin: 12px 0 8px; }
+    .iv-who { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+    .tag-bh { background: var(--brand-amber-light); color: var(--brand-amber-hover); font-size: 12px; font-weight: 800; padding: 1px 8px; border-radius: 999px; }
+    .tag-host { background: #F3F4F6; color: #374151; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 999px; margin-right: 6px; }
+    .tag-fan { background: #EFF6FF; color: #1D4ED8; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 999px; }
+    .iv-ts { font-size: 11.5px; color: var(--text-muted); font-family: ui-monospace, monospace; }
+    .iv-fan {
+      background: #FFFFFF; border: 1px solid #DBEAFE; border-left: 3px solid #2563EB;
+      border-radius: 10px; padding: 11px 14px; margin: 16px 0 8px;
+    }
+    .iv-txt { font-size: 15px; font-weight: 600; color: var(--text-heading); margin-top: 3px; }
+    .iv-cont { margin-left: 0; }
+    .iv-fig {
+      margin: 16px 0 20px; background: #FFFFFF; border: 1px solid var(--border-main);
+      border-radius: 12px; padding: 10px; box-shadow: 0 3px 12px rgba(31,27,22,0.05);
+    }
+    .iv-fig img {
+      width: 100%; height: auto; display: block; border-radius: 8px; cursor: zoom-in;
+      border: 1px solid var(--border-light);
+    }
+    .iv-fig figcaption {
+      margin-top: 8px; font-size: 13px; color: var(--text-sub); text-align: center; font-weight: 500;
+    }
+    .zoom-hint { color: var(--brand-amber); font-size: 12px; font-weight: 700; }
+
+    /* Thematic subzones & Note cards */
+    .subzone { margin-bottom: 24px; }
+    .subzone-head {
+      margin: 18px 0 12px; padding-bottom: 8px; border-bottom: 1.5px dashed var(--border-main);
+    }
+    .subzone-head h3 { font-family: "Noto Serif SC", serif; font-size: 18px; font-weight: 800; color: var(--text-heading); }
+    .subzone-head p { font-size: 13.5px; color: var(--text-muted); margin-top: 2px; }
+    .note-card {
+      background: #FFFFFF; border: 1px solid var(--border-main); border-radius: 12px;
+      padding: 16px 18px; margin-bottom: 12px; transition: border-color 0.15s;
+    }
+    .note-card:hover { border-color: #D97706; }
+    .note-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .note-num {
+      font-family: ui-monospace, monospace; font-size: 12px; font-weight: 800;
+      background: var(--brand-amber); color: #FFFFFF; padding: 2px 8px; border-radius: 6px;
+    }
+    .note-tag {
+      font-size: 12px; font-weight: 700; color: var(--brand-amber-hover);
+      background: var(--bg-amber-soft); padding: 2px 9px; border-radius: 999px;
+    }
+    .article-p { margin-bottom: 10px; color: var(--text-main); }
+    .article-p:last-child { margin-bottom: 0; }
+
+    /* Q&A cards */
+    .qa-card {
+      background: #FFFFFF; border: 1px solid var(--border-main); border-radius: 12px;
+      padding: 14px 16px; margin-bottom: 11px;
+    }
+    .blk-q { font-weight: 700; color: var(--text-heading); margin-bottom: 8px; display: flex; align-items: baseline; gap: 8px; }
+    .blk-a {
+      background: var(--bg-amber-soft); border-left: 3px solid var(--border-amber);
+      border-radius: 0 8px 8px 0; padding: 10px 13px; display: flex; align-items: baseline; gap: 8px;
+    }
+    .q-tag {
+      flex-shrink: 0; font-size: 11.5px; font-weight: 800; color: #FFFFFF;
+      background: var(--brand-amber); padding: 1px 7px; border-radius: 5px;
+    }
+    .a-tag {
+      flex-shrink: 0; font-size: 11.5px; font-weight: 800; color: var(--green);
+      background: var(--green-bg); border: 1px solid #BBF7D0; padding: 1px 7px; border-radius: 5px;
+    }
+    .a-body p { margin-bottom: 6px; font-size: 15px; }
+    .a-body p:last-child { margin-bottom: 0; }
+
+    /* 71-page Weibo Screenshot Gallery */
+    .gal-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+    }
+    @media (max-width: 780px) { .gal-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .gal-grid { grid-template-columns: 1fr; } }
+    .gal-card {
+      background: #FFFFFF; border: 1px solid var(--border-main); border-radius: 12px;
+      overflow: hidden; transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    .gal-card:hover { transform: translateY(-2px); border-color: var(--border-amber); box-shadow: 0 8px 18px rgba(31,27,22,0.08); }
+    .gal-thumb-wrap {
+      height: 310px; overflow: hidden; background: #F5F2EB; border-bottom: 1px solid var(--border-light);
+      position: relative;
+    }
+    .gal-thumb-wrap img {
+      width: 100%; height: 100%; object-fit: cover; object-position: top center;
+      display: block; cursor: zoom-in;
+    }
+    .gal-card figcaption {
+      padding: 8px 12px; display: flex; align-items: center; justify-content: space-between;
+      font-size: 12.5px; font-weight: 700; color: var(--text-sub);
+    }
+    .gal-zoom { color: var(--brand-amber); font-size: 12px; }
+
+    /* Download Box */
+    .dl-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+      padding: 13px 16px; background: #FFFFFF; border: 1px solid var(--border-main);
+      border-radius: 10px; margin-bottom: 10px;
+    }
+    .dl-name { font-weight: 700; font-size: 14.5px; color: var(--text-heading); }
+    .dl-meta { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+    .dl-btn {
+      padding: 8px 16px; border-radius: 999px; background: var(--brand-amber); color: #FFFFFF;
+      text-decoration: none; font-size: 13px; font-weight: 700; white-space: nowrap;
+    }
+    .dl-btn:hover { background: var(--brand-amber-hover); }
+
+    /* Community Isolation */
+    .comm-box {
+      margin-top: 34px; border: 1.5px dashed #D97706; border-radius: 14px;
+      background: #FFFBEB; padding: 18px 20px;
+    }
+    .comm-box summary { cursor: pointer; font-weight: 800; color: var(--brand-amber-hover); font-size: 15.5px; list-style: none; }
+    .comm-box summary::before { content: "▸ "; }
+    .comm-box[open] summary::before { content: "▾ "; }
+    .comm-warn {
+      font-size: 13.5px; color: #92400E; margin: 10px 0 16px; padding: 10px 12px;
+      background: #FEF3C7; border-radius: 8px;
+    }
+    .comm-item { margin-top: 16px; padding-top: 14px; border-top: 1px solid #FDE68A; }
+    .comm-item h3 { font-size: 17px; color: var(--text-heading); margin-bottom: 10px; }
+    .blk-lead { border-left: 3px solid var(--border-amber); padding: 8px 14px; background: #FFFFFF; margin: 10px 0; color: var(--text-sub); }
+    .blk-date { font-size: 12.5px; font-weight: 700; color: var(--brand-amber); margin: 12px 0 4px; }
+
+    .is-hidden { display: none !important; }
+    .search-status { font-size: 12.5px; color: var(--brand-amber-hover); font-weight: 700; margin-bottom: 10px; display: none; }
+
+    /* Fullscreen Lightbox */
+    .lb-mask {
+      position: fixed; inset: 0; z-index: 999; background: rgba(26, 22, 18, 0.88);
+      display: none; flex-direction: column; align-items: center; justify-content: flex-start;
+      padding: 20px; overflow-y: auto;
+    }
+    .lb-mask.open { display: flex; }
+    .lb-bar {
+      position: sticky; top: 0; width: 100%; max-width: 1040px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      background: #FDFBF7; color: #1A1A1A; padding: 10px 16px; border-radius: 10px;
+      margin-bottom: 14px; box-shadow: 0 6px 20px rgba(0,0,0,0.25); z-index: 5;
+    }
+    .lb-cap { font-size: 13.5px; font-weight: 700; color: #111827; }
+    .lb-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .lb-btn {
+      padding: 5px 12px; border-radius: 8px; border: 1px solid #EAE2D2; background: #FFFFFF;
+      color: #1A1A1A; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .lb-btn:hover { background: #FEF3C7; border-color: #D97706; }
+    .lb-close { background: #B45309; color: #FFFFFF; border-color: #B45309; }
+    .lb-close:hover { background: #92400E; }
+    .lb-img { max-width: 100%; width: auto; height: auto; border-radius: 10px; background: #FFFFFF; box-shadow: 0 10px 34px rgba(0,0,0,0.35); }
+
+    footer {
+      margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--border-main);
+      font-size: 13px; color: var(--text-muted); text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <div class="top-brand">
+        <a href="../">← 返回 Trader-Archives</a>
+        <img src="images/bithuang_avatar.jpg" alt="比特皇头像" class="top-mini-av">
+        <span>比特皇（Xavier）经典典藏版</span>
+      </div>
+      <a class="top-dl" href="bithuang-weibo-screenshots.pdf" target="_blank" rel="noopener">📄 71页无水印原图 PDF</a>
+    </div>
+    <div class="progress-track"><div class="progress-bar" id="pbar"></div></div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sb-profile">
+        <img src="images/bithuang_avatar.jpg" alt="比特皇原始微博头像" class="sb-av">
+        <div>
+          <div class="sb-name">比特皇 · Xavier</div>
+          <div class="sb-role">微博实盘传奇 · 低频趋势派</div>
+        </div>
+      </div>
+      <input type="search" id="searchInput" class="sb-search" placeholder="🔍 搜索心法 / 问答关键词...">
+      <div id="searchStatus" class="search-status"></div>
+      <div class="sb-nav-title">六大主题分区导航</div>
+      <nav class="sb-nav">
+        <a href="#sec-models"><span>1. 核心心法模型</span><span class="sb-cnt">4 条</span></a>
+        <a href="#sec-interview"><span>2. 2019 专访图文实录</span><span class="sb-cnt">7 原图</span></a>
+        <a href="#sec-weibo-notes"><span>3. 微博实盘心法</span><span class="sb-cnt">29 条</span></a>
+        <a href="#wb-mindset" class="sub-link">3.1 人性与心态</a>
+        <a href="#wb-trend" class="sub-link">3.2 周期与趋势</a>
+        <a href="#wb-risk" class="sub-link">3.3 杠杆与复利</a>
+        <a href="#wb-journey" class="sub-link">3.4 历程与书单</a>
+        <a href="#sec-qa"><span>4. 粉丝实战高频问答</span><span class="sb-cnt">50 问</span></a>
+        <a href="#sec-gallery"><span>5. 原始微博长图画廊</span><span class="sb-cnt">71 页</span></a>
+        <a href="#sec-downloads"><span>6. 无水印 PDF 与数据</span><span class="sb-cnt">下载</span></a>
+        <a href="#sec-community"><span>7. 社区复盘（隔离）</span><span class="sb-cnt">参考</span></a>
+      </nav>
+      <div class="sb-divider"></div>
+      <div class="sb-badge">
+        <img src="images/suoha_avatar.jpg" alt="梭哈.AI">
+        <span>梭哈.AI · 零水印精校版</span>
+      </div>
+    </aside>
+
+    <main class="paper">
+      <header class="hero">
+        <div class="avatar-stage">
+          <img src="images/bithuang_avatar.jpg" alt="比特皇原始微博头像" class="hero-av-main">
+          <span class="hero-av-x">×</span>
+          <img src="images/suoha_avatar.jpg" alt="Trader-Archives 梭哈.AI 精校" class="hero-av-curator">
+        </div>
+        <br>
+        <div class="eyebrow">经典典藏版 · 零第三方水印 · 图文原件完整嵌入</div>
+        <h1>比特皇（Xavier）交易实录全集</h1>
+        <p class="hero-sub">完整收录 2019–2021 比特皇本人微博原话、50 条实战问答、2019 金色财经《半年85倍》专访全文（含 7 张本人手绘 K 线图）以及 71 页零水印微博原始截图高清画廊。</p>
+        <div class="kpi-grid">
+          <div class="kpi-card"><div class="kpi-val">10,889</div><div class="kpi-lbl">本人一手精校中文字</div></div>
+          <div class="kpi-card"><div class="kpi-val">7 张</div><div class="kpi-lbl">专访手绘 K 线原图</div></div>
+          <div class="kpi-card"><div class="kpi-val">71 页</div><div class="kpi-lbl">无水印微博高清原图</div></div>
+          <div class="kpi-card"><div class="kpi-val">6 大分区</div><div class="kpi-lbl">一手与社区物理隔离</div></div>
+        </div>
+      </header>
+
+      <!-- 分区一 -->
+      <section class="zone" id="sec-models">
+        <div class="zone-meta"><span class="badge-amber">分区一 · 核心提炼</span><span>比特皇实盘系统的四条底层支柱</span></div>
+        <h2 class="zone-title">一、核心交易心法与风控模型</h2>
+        <div class="quote-grid"><div class="q-card"><div class="q-card-t">“慢就是快”</div><div class="q-card-d">比特币突破两万美元时借龟兔赛跑连写三遍「慢就是快」——低频大波段、少犯大错，远胜高频拼命。</div></div><div class="q-card"><div class="q-card-t">“仓位会影响心态”</div><div class="q-card-d">核心风控不在指标复杂度，而在于资金越大越要主动降低杠杆、控制单笔心理承压。</div></div><div class="q-card"><div class="q-card-t">“小资金等高盈亏比”</div><div class="q-card-d">宁可大部分时间空仓观望，只等 30% 级别大波动与高赔率入场机会，小止损试错、大幅盈利回撤一半止盈。</div></div><div class="q-card"><div class="q-card-t">“活着永远比收益重要”</div><div class="q-card-d">做错方向果断止损，留得青山在。从爆仓负债走出来的人，最敬畏的是黑天鹅与扛单。</div></div></div>
+      </section>
+
+      <!-- 分区二：2019 专访图文实录（含 7 张原图） -->
+      <section class="zone" id="sec-interview">
+        <div class="zone-meta"><span class="badge-ok">分区二 · 本人一手图文实录</span><span>2019-08-29 金色财经《大咖零距离》 · 完整嵌入 7 张原始配图</span></div>
+        <h2 class="zone-title">二、《半年 85 倍的收益是这样炼成的》图文专访全记录</h2>
+        <p class="zone-lead">以下全文与 7 张配图均直接提取自 5 页零水印原稿（<code>bithuang-interview-2019.pdf</code>），完整保留比特皇本人在 BTC/USDT 2 小时、日线、1 小时 K 线上手绘的趋势箭头与三角形形态标注。<strong>点击任意图表可高清放大。</strong></p>
+        <div class="iv-host"><span class="tag-host">主持 · 金色盘面</span><span class="iv-ts">18:01:04</span> 直播现在开始，首先感谢@实盘大V Xavier 微博@比特皇做客金色财经《大咖零距离》！</div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:02:39</span></div><p class="article-p">大家好，感谢金色财经的邀请，今天分享的主题是《半年85 倍的收益是这样炼成的》。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:05:19</span></div><p class="article-p">在接到金色财经邀请的时候其实分享的主题考虑了蛮久的，因为最近的行情中我自己的回撤也蛮大的，但是约定好的事情我还是硬着头皮来和大家做一些分享。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:06:11</span></div><p class="article-p">今年这波牛市感觉和往年最大的区别就是玩合约和杠杆的投资者越来越多。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:07:23</span></div><p class="article-p">其实在合约市场，我自己也是一个在不断学习的新人，知道在这个市场中存活下来的不易。所以决定比较系统性分享一下我做合约过程中踩过得坑和自己总结的一些经验，希望能帮助到大家。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:08:54</span></div><p class="article-p">一、确定交易级别和止损、开单、止盈。</p></div>
+<p class="article-p iv-cont">1.交易级别</p>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:09:46</span></div><p class="article-p">确定交易级别，这是做交易的第一步，为什么说要先确定交易级别，因为这个关系到后面的开单，止盈一系列的动作。下面我用最近两个月的行情做一下解释。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:10:50</span></div><p class="article-p">图中每一个箭头都可以理解为小时级别的趋势行情，K 线图为2 小时。</p></div>
+<figure class="iv-fig"><img src="images/interview/fig01.jpg" alt="图 1 · 比特币 2 小时 K 线趋势级别划分（蓝色箭头为小时级别趋势波段，比特皇原图标注）" loading="lazy" class="zoomable" data-caption="图 1 · 比特币 2 小时 K 线趋势级别划分（蓝色箭头为小时级别趋势波段，比特皇原图标注）"><figcaption>图 1 · 比特币 2 小时 K 线趋势级别划分（蓝色箭头为小时级别趋势波段，比特皇原图标注） <span class="zoom-hint">（点击放大查看原图）</span></figcaption></figure>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:11:42</span></div><p class="article-p">切换到日线级别，这里是一个日线级别的震荡行情。</p></div>
+<figure class="iv-fig"><img src="images/interview/fig02.jpg" alt="图 2 · 切换至日线级别视角：同一段行情表现为大级别震荡结构（比特皇原图）" loading="lazy" class="zoomable" data-caption="图 2 · 切换至日线级别视角：同一段行情表现为大级别震荡结构（比特皇原图）"><figcaption>图 2 · 切换至日线级别视角：同一段行情表现为大级别震荡结构（比特皇原图） <span class="zoom-hint">（点击放大查看原图）</span></figcaption></figure>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:12:32</span></div><p class="article-p">综上所述，严格来讲，我认为所有的交易都是趋势交易。只不过趋势的级别不一样而已。所以明白这个道理后，开单前先确定自己的交易级别后，开单和止盈就不会太盲目。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:13:41</span></div><p class="article-p">2.止损、开单、止盈</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:14:53</span></div><p class="article-p">说到止损，我想大家很多人都不想面对这个话题，因为尤其是面对窄幅的震荡行情，止损会损到让人奔溃。但又不得不面对，如果关注我实盘的人应该能看出我收益曲线有几次比较大的回撤。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:16:08</span></div><p class="article-p">我实盘能活到现在，就是因为在行情做错的时候，能果断止损，留得青山在不愁没柴烧，活着永远比收益重要。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:17:21</span></div><p class="article-p">框选的这两段震荡，没有什么明显的方向，肯定会经常遇到止损的问题。</p></div>
+<figure class="iv-fig"><img src="images/interview/fig03.jpg" alt="图 3 · 窄幅震荡区间框选：无明显方向时最易反复触发止损（比特皇原图标注）" loading="lazy" class="zoomable" data-caption="图 3 · 窄幅震荡区间框选：无明显方向时最易反复触发止损（比特皇原图标注）"><figcaption>图 3 · 窄幅震荡区间框选：无明显方向时最易反复触发止损（比特皇原图标注） <span class="zoom-hint">（点击放大查看原图）</span></figcaption></figure>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:19:10</span></div><p class="article-p">另外我为什么把止损放在第一位，因为在我目前的交易系统中，开单前首先考虑的不是盈利多少，而是离止损位有多少，止损的幅度是否在自己的承受范围之内。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:20:06</span></div><p class="article-p">然后才是开单，止盈。开单和止盈根据压力和支撑或者各种指标分批开单或者止盈都是可以的。</p></div>
+<h3 class="iv-subhead">二、K</h3>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:21:33</span></div><p class="article-p">线形态关于形态，我没有太深入的了解过，这里主要讲几个自己交易过程中总结的比较容易分辨和胜率比较高的几个形态。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:22:40</span></div><p class="article-p">下面我从BTC 的K 线图中找几个图举例说明一下。</p></div>
+<p class="article-p iv-cont">1.这张图是最近1 小时K 线图的一个看涨三角形形态</p>
+<figure class="iv-fig"><img src="images/interview/fig04.jpg" alt="图 4 · BTC/USDT 1 小时级别看涨三角形形态（空军节节败退，比特皇原图标注）" loading="lazy" class="zoomable" data-caption="图 4 · BTC/USDT 1 小时级别看涨三角形形态（空军节节败退，比特皇原图标注）"><figcaption>图 4 · BTC/USDT 1 小时级别看涨三角形形态（空军节节败退，比特皇原图标注） <span class="zoom-hint">（点击放大查看原图）</span></figcaption></figure>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:23:38</span></div><p class="article-p">2.这是BTC 在2018 年6000 上方的看跌三角形。</p></div>
+<figure class="iv-fig"><img src="images/interview/fig05.jpg" alt="图 5 · 2018 年 BTC 6000 美元上方看跌三角形形态（多军节节败退，比特皇原图标注）" loading="lazy" class="zoomable" data-caption="图 5 · 2018 年 BTC 6000 美元上方看跌三角形形态（多军节节败退，比特皇原图标注）"><figcaption>图 5 · 2018 年 BTC 6000 美元上方看跌三角形形态（多军节节败退，比特皇原图标注） <span class="zoom-hint">（点击放大查看原图）</span></figcaption></figure>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:24:41</span></div><p class="article-p">这些形态都是在对应级别K 线图中的一个盘整过程，可以看做是多空双方在战场中博弈的结果。看涨三角形可以理解为空军节节败退，看跌三角形可以理解为多军节节败退。这样会比较容易理解一些。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:25:47</span></div><p class="article-p">3.这张K 线图是7500-14000 之前的1 小时级别盘整筑底形态。</p></div>
+<figure class="iv-fig"><img src="images/interview/fig06.jpg" alt="图 6 · 7500–14000 主升浪前的 1 小时级别盘整筑底形态（B 点过 A 点、D 点不破 C 点，比特皇原图标注）" loading="lazy" class="zoomable" data-caption="图 6 · 7500–14000 主升浪前的 1 小时级别盘整筑底形态（B 点过 A 点、D 点不破 C 点，比特皇原图标注）"><figcaption>图 6 · 7500–14000 主升浪前的 1 小时级别盘整筑底形态（B 点过 A 点、D 点不破 C 点，比特皇原图标注） <span class="zoom-hint">（点击放大查看原图）</span></figcaption></figure>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:28:50</span></div><p class="article-p">这里给大家解释一下，在一段下跌行情过程中出现这种盘整形态，就是盘整中第二次反弹B 点过A 点，第二次下跌D 点没有过C 点，这也是一种底部反转的形态。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:29:29</span></div><p class="article-p">反之亦然，如果图中B 点比A 点低，那么大概率会是一个下跌中继，后面还会继续下跌。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:31:12</span></div><p class="article-p">上面所举例的三种形态，都是我自己实际操作过程中经常参考的几个形态，当然这里只是相对胜率较高的几个形态，交易过程中没有绝对的事情。理论上来讲，级别越大的形态的准确性越高。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:32:47</span></div><p class="article-p">三、复盘关于复盘对交易的重要性来讲不言而喻。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:34:13</span></div><p class="article-p">《股票大作手回忆录》的作者利弗莫尔刚开始做交易的时候，靠的就是对历史行情的记忆来预期未来行情的走势。</p></div>
+<figure class="iv-fig"><img src="images/interview/fig07.jpg" alt="图 7 · 比特皇摘录《股票大作手回忆录》原书片段：通过海量复盘形成对价格行为的直觉记忆" loading="lazy" class="zoomable" data-caption="图 7 · 比特皇摘录《股票大作手回忆录》原书片段：通过海量复盘形成对价格行为的直觉记忆"><figcaption>图 7 · 比特皇摘录《股票大作手回忆录》原书片段：通过海量复盘形成对价格行为的直觉记忆 <span class="zoom-hint">（点击放大查看原图）</span></figcaption></figure>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:36:30</span></div><p class="article-p">上图是我从《股票大作手回忆录》中摘取的片段。这里说一下我对复盘的理解，二级市场本质是交易，实则反应的是人性的贪婪与恐惧。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:38:21</span></div><p class="article-p">为了方便理解，可以把K 线图的每一段K 线组合，每一段行情走势，分别类比成一个词语，一段段落。那么接下来就简单了，复盘其实就是一个看书学习的过程，你复盘看过的行情越多，相当于你看过的书越多。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:39:19</span></div><p class="article-p">“书读百遍，其义自见”复盘也是一样。复盘时间越久，渐渐的就会锻炼出所谓的“盘感”。然后面对当下的行情走势，脑海中会浮现出确定性最大的一种走势。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:40:34</span></div><p class="article-p">四、战略和战术前面分享的内容主要是关于找开单、止盈点位，如何判断行情，这是制定交易策略，我称之为战略。那么战术也是成败的关键，就是如何执行你制定的交易策略。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:42:11</span></div><p class="article-p">1.仓位这里不得不谈到仓位控制的问题，我目前操作是1-3 成仓。对待不同行情来区别仓位，一般来讲遇到一段特别吻合自己交易系统的行情，仓位最大，然后依次递减。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:44:39</span></div><p class="article-p">2.开单开单我分两种情况，一种是在比较确定性的时候一次性开满，另外一种是不太确定的时候观察行情然后在一个比较小的区间分批开。这里不涉及加仓的问题。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:46:39</span></div><p class="article-p">3.止损很多情况下我都会遇到连续扫损的问题，这个很苦恼。目前我的办法是这样的，第一次止损后再次进场会在原先的基础上加一部分仓位。比如第一次3 成仓位，被止损。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:49:33</span></div><p class="article-p">第二次3.2 成仓位，被止损。第三次3.5 成仓位。这样的好处就是如果后面做对了，可以把前面止损的损失补回来，如果第三次还是止损了，那就无条件休息了。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:51:10</span></div><p class="article-p">4.加仓一般只有在比较大级别的趋势行情中才会考虑加仓，这里需要说明的是浮盈加仓，如果亏损加仓我认为在战略上就是错误的，这样会扩大你的亏损。加仓一般不会超过底仓的1 倍，同时加仓的部分也要设置止损。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:52:46</span></div><p class="article-p">5.止盈止盈的方式有三种，一次性止盈、分批止盈和对冲。一般遇到行情不符合预期走势或者符合预期走势到达到止盈点位，我会选择一次性全部止盈。如果在行情发展过程中遇到不确定性的走势，我会选择分批止盈或者对冲。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:53:37</span></div><p class="article-p">五、交易纪律和心态</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:55:18</span></div><p class="article-p">我把这部分放到最后来讲，是因为我觉得这才是期货交易中最重要的一部分，在我的交流群里面也多次提到过做交易的最重要的是修身养性。见过很多技术分析比较厉害的交易员最终还是赚不了什么钱或者还大幅亏损。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:56:47</span></div><p class="article-p">说到这个我自己也做不好，一直在努力克服。我自己总结大幅的回撤的主要原因是“心浮气躁”，“心浮”指大幅盈利之后开始盲目自信，骄兵必败。“气躁”指连续多次止损后心态已经面临奔溃，这时候开单已经不太理智。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:57:38</span></div><p class="article-p">我自己做中短线交易比较多，我给自己制定的交易纪律是当日连续止损三次无条件暂停交易一日。</p></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">18:59:22</span></div><p class="article-p">其实最好的结果就是交易过程中把自己锻炼成机器人，能够不带情绪的去交易。看盘技术时间久了自然会慢慢的有所领悟，但是人性的贪嗔痴，知行不合一，不管怎样都改不了，只能慢慢的去克服。这是做交易一生都需要修行的课程。</p></div>
+<div class="iv-host"><span class="tag-host">主持 · 金色盘面</span><span class="iv-ts">19:01:03</span> 感谢老师的精彩分享，接下来进入互动环节。</div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝一</span><span class="iv-ts">19:02:29</span></div><div class="iv-txt">我想问下，那个止损你平均都设置多少？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:03:39</span></div><p class="article-p">止损我一般习惯前低止损，有的人可能习惯按亏损比例。我的话一般情况是亏损保证金的10-20%之间止损。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝二</span><span class="iv-ts">19:04:32</span></div><div class="iv-txt">止损点设置你是怎么定触发和交易价的？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:05:07</span></div><p class="article-p">这个建议你看交易所的教程会说的详细点。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝三</span><span class="iv-ts">19:05:51</span></div><div class="iv-txt">X 皇，一直关注你，从实盘到微博还有QQ 群，请教一下，小时级别的行情，1 小时、2 小时、4小时，哪一个对中线行情更有参考价值呢？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:06:22</span></div><p class="article-p">我认为2 小时和4 小时和6 小时比较有参考价值。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝四</span><span class="iv-ts">19:07:11</span></div><div class="iv-txt">小白有哪些学习资料或网站？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:08:01</span></div><p class="article-p">有基础之后我现在实盘的大V 很多，可以碎片化学习，每个人都有自己总结的独到的经验，能吸收就是你自己的。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝五</span><span class="iv-ts">19:09:03</span></div><div class="iv-txt">x 皇对这一波重7 月份一来的调整有逾期吗？大概底部在什么位置？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:10:27</span></div><p class="article-p">其实行情必须要承认是不可预测的，我之前微博也发过很多主观性的预测，很多次都打脸了。这里还是先不探讨底部这个了。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝六</span><span class="iv-ts">19:12:23</span></div><div class="iv-txt">一直关注你，我是做一分钟短线打突破的，一般看一小时线，请教一下，一般向打短线突破操作上有什么技巧嘛？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:13:29</span></div><p class="article-p">如果是做突破的话我建议你可以回头看一下我刚才讲的两种三角形形态这种做突破相对胜率高一些收益也比较客观。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝七</span><span class="iv-ts">19:14:36</span></div><div class="iv-txt">x 皇能不能介绍下盯盘都盯什么。专职的交易员喜欢盯小级别k，和托亚单以及成交情况。而把交易当做兼职的人更多的是图表上画好线挂好单等着成交。从专业的角度x 皇觉得专职交易员的操作有哪些小细节小技巧呢？我觉得大家做交易应该更精进，所以更想知道盯盘盯什么，如何发现一些小规律小技巧？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:16:09</span></div><p class="article-p">我在观察行情中最重要的是看交易量，这个需要多去研究。一般来讲，不管上涨还是下跌的趋势行情中交易量的缩小意味着多头或者空头的衰竭。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝八</span><span class="iv-ts">19:17:16</span></div><div class="iv-txt">再请教一下，如何判断确定支撑位，压力位，止损位呢？谢谢！</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:18:19</span></div><p class="article-p">压力和支撑我了解的一般大家应该都知道，就是趋势线或者顶部和底部多次进攻不破，这些吧。止损可以压力位破了止损。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝九</span><span class="iv-ts">19:19:05</span></div><div class="iv-txt">仓位杠杆倍数你是怎么调节的？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:19:38</span></div><p class="article-p">我一般习惯用20 倍杠杆，如果是全仓保证金的话没有区别。如果是逐仓的话，要根据你自己的情况设置。</p></div>
+<div class="iv-fan"><div class="iv-who"><span class="tag-fan">粉丝十</span><span class="iv-ts">19:20:08</span></div><div class="iv-txt">比特皇，这次行情如何判断要结束上升，重归上升？</div></div>
+<div class="iv-msg"><div class="iv-who"><span class="tag-bh">比特皇</span><span class="iv-ts">19:21:11</span></div><p class="article-p">最后回答一下这个问题吧，如果是右侧交易者，我觉得需要行情突破11000 站稳才会大概率结束调整。左侧真的不好说。</p></div>
+<div class="iv-host"><span class="tag-host">主持 · 金色盘面</span><span class="iv-ts">19:22:08</span> 直播到此结束，感谢@实盘大V Xavier 微博@比特皇的精彩分享及耐心解答！</div>
+      </section>
+
+      <!-- 分区三：29 条微博实盘心法（4 大主题精分） -->
+      <section class="zone" id="sec-weibo-notes">
+        <div class="zone-meta"><span class="badge-ok">分区三 · 本人一手微博原文</span><span>共 29 条完整收录 · 已按四大交易主题精分</span></div>
+        <h2 class="zone-title">三、比特皇微博实盘心法（按主题分区）</h2>
+        <p class="zone-lead">保留 29 条微博原始编号与逐字原话，按「人性与心态」「周期与趋势」「杠杆与复利」「历程与书单」四个维度重新分区，便于专题复盘。</p>
+        <div class="pill-bar"><button class="pill-btn active" data-group="wb" data-filter="all">全部 29 条</button><button class="pill-btn" data-group="wb" data-filter="mindset">人性与心态 (9)</button><button class="pill-btn" data-group="wb" data-filter="trend">周期与趋势 (7)</button><button class="pill-btn" data-group="wb" data-filter="risk">杠杆与复利 (4)</button><button class="pill-btn" data-group="wb" data-filter="journey">历程与书单 (9)</button></div>
+        <div class="subzone" data-wb-zone="mindset" id="wb-mindset"><div class="subzone-head"><h3>3.1 人性博弈、逆人性与心态修炼</h3><p>克服主观预测成见、直面大幅回撤、慢就是快与逆人性交易心法。</p></div><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#01</span><span class="note-tag">人性与心态</span></div><p class="article-p">蜀道之难，难于上青天。交易之难，难于逆人性。</p><p class="article-p">为什么大家来到这个市场无论最后成功与否，交学费都是必经之路，主要难在克服人性。想想我们 一生中有多少决策是感性思维主导的，与生俱来的“贪嗔痴”，这些才是导致亏损的主要源头，因为绝 大部分人一生中从来没有对克服人性这项技能有过系统性的训练。</p><p class="article-p">人性的弱点容易给交易带来的弊端：高买低卖；不止损；频繁做短线；害怕回撤；畏首畏尾；人云亦云；幻想一夜暴富；涨多了恐高，跌多了死扛。</p><p class="article-p">逆人性训练的结果：低买高卖；止损认错；抓大趋势；忍受回撤；杀伐果断；独立思考；与时间做朋友；别人贪婪时我恐惧，别人恐惧时我贪婪；顺势而为，耐得住寂寞，守得住繁华。</p><p class="article-p">而这里面的每一点都需要大量的非刻意的训练才能有所改变，非刻意说白了就是交学费。</p><p class="article-p">另外接触过一些优秀的交易员共有的一个特点就是情绪稳定，我不知道这是被动训练的结果还是本身的性格特征</p><p class="article-p">以上我对交易中受人性影响的一些心得体会，好多我也做不好，在努力克服。</p></article><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#03</span><span class="note-tag">人性与心态</span></div><p class="article-p">要相信你的眼睛，而不要相信你的脑筋，更不要让你的脑筋动了你的眼睛。被脑筋动了的眼睛充满了成见，而所有的成见都对应着把你引向那最终陷阱的诱饵。</p></article><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#04</span><span class="note-tag">人性与心态</span></div><p class="article-p">我自己在交易过程中遇到一个比较大的坑，就是总喜欢主观的预测行情走势。明知道是不对的，但就是改不掉。（因为有时候预测对了利润会非常丰厚，缺点就是预测错了利润回撤比较严重）而且还很贪，喜欢鱼头吃到鱼尾，骨头都不想落下。</p><p class="article-p">人性太难克服了。</p></article><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#05</span><span class="note-tag">人性与心态</span></div><p class="article-p">最近一段时间没有说话，想必关注我得粉丝朋友们应该猜到了，说实话有点自闭了。实盘收益回撤到膝盖了，这种大幅回撤印象中应该是第三次了，每次到这个时候能做到的就是尽量保住自己的本金，慢慢恢复心态和找回信心了。这段时间收到了不少朋友和粉丝的关心和鼓励，在这里谢谢大家了</p></article><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#06</span><span class="note-tag">人性与心态</span></div><p class="article-p">去年资金回撤到谷底的时候看到这条私信还是蛮受鼓舞的，然而到了现在也仅仅是过了半年的时间。真的是期货一天似人间十年。这条路太难了</p></article><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#08</span><span class="note-tag">人性与心态</span></div><p class="article-p">最近读了十年一梦，发现像一面镜子，心路历程有点太像了。很认同书中这句话，“学好交易技术和知识，一两年可能就够了，但是投机者要培养出一个稳定良好的心态，在修养上达到高瞻远瞩，超凡脱俗，即使花上十年功夫，也不算多。”我觉得交易就是一场修行，尤其是在期货交易中能否取得一定的成绩跟一个人的性格关联很大，比如易冲动，不理性，胆小怯懦，不善于学习总结，没主见等性格特征的人是不太适合做交易或者说很难取得好成绩的。相反，那些做交易比较成功的人一定是善于思考，被磨平了棱角的人。</p></article><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#18</span><span class="note-tag">人性与心态</span></div><p class="article-p">在负债累累的时候，天天都在想什么时候能把窟窿补上。补上之后又想着能赚个五百万就挺满意了，结果很快就赚了一千万，本来这下该满足了吧，还远远没有，因为又认识和接触了很多千万和上亿的大佬，感觉自己啥也不是。我真的太难了！</p></article><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#19</span><span class="note-tag">人性与心态</span></div><p class="article-p">在比特币突破历史新高2万刀之际，来讲一下大家耳熟能详的“龟兔赛跑的故事”</p><p class="article-p">为什么提到这个故事，因为我觉得和做交易挺像的，据我的了解大部分人来到这个市场只是相当一只兔子，也就是说赚快钱，所以这里一直都是流星多，恒星少。但是我觉得做交易不是比谁跑的快，更不是百米冲刺，而是一场艰难的马拉松，比拼的不是速度，是耐力，是谁能活到最后。</p><p class="article-p">我们来看乌龟有什么特点，跑得慢，有韧性，坚毅，稳扎稳打，遇到危险先缩头，当然更重要的是活的久。</p><p class="article-p">所以在交易市场，我更愿意当一只王八，无视兔子跑的有多快，只做好自己。</p><p class="article-p">这个故事给我最重要的一个启发就是</p><p class="article-p">慢就是快</p><p class="article-p">慢就是快</p><p class="article-p">慢就是快</p></article><article class="note-card searchable" data-wb="mindset"><div class="note-head"><span class="note-num">#27</span><span class="note-tag">人性与心态</span></div><p class="article-p">我命由我不由天&quot;，</p><p class="article-p">当时看电影的时候莫名的被这句话触动了，等了大半年终于到了。接触交易以来 经历了无数的低谷期，要不是因为不服输、不信命，可能早已化作k线图中的一粒尘埃。</p></article></div><div class="subzone" data-wb-zone="trend" id="wb-trend"><div class="subzone-head"><h3>3.2 周期界定、趋势跟随与图表交易</h3><p>短中长周期划分、不猜顶底、震荡期坐山观虎斗与纯图表信号。</p></div><article class="note-card searchable" data-wb="trend"><div class="note-head"><span class="note-num">#02</span><span class="note-tag">周期与趋势</span></div><p class="article-p">接下来是否还有牛市我判断不出来，也没有那个能力判断。做投资和做交易的最主要区别就是，</p><p class="article-p">投资：是预判</p><p class="article-p">交易：是跟随</p><p class="article-p">而我只是个做交易的，那高位没跑的怎么办，等反弹，接下来一个月内大概率是会有一波日线级别的反弹，持续半个月以上那种。</p><p class="article-p">如果觉得牛市结束了，清仓跑路，反之继续拿着就好。</p></article><article class="note-card searchable" data-wb="trend"><div class="note-head"><span class="note-num">#07</span><span class="note-tag">周期与趋势</span></div><p class="article-p">我现在一般做单的状态是这样，首先观察大势，感觉行情有可能出现一波30%以上波动的机会的时候，耐心等待，只要是有可能出现转折的地方都先开进去，如果行情符合预期，就一直拿着，找合适的机会加仓（这里啰嗦一句，如果说找行情的转折点是有运气成分在里面，那么加仓就完全是一个技术活了，合适加仓，加多少。都特别要谨慎，没有把握的地方宁愿不加。因为加错很容易影响心态。）如果行情没有按预期走，就止损，对冲或者止盈出局，等待下一次机会。这样做有一个弊端，就是经常有可能盈利五个点甚至十个点的单子拿到成本价出局，有时候忙活一个月不断的坐过山车，止损。但是，只要做对一波行情，就会盈利很多。</p><p class="article-p">小资金想要做大，我认为最好的方法也是这样，拿能亏得起的钱，耐心等待盈亏比最大的机会，最少1:10以上。现在高杠杆的交易所那么多，直接开个四十倍五十倍进去，爆仓止损。错了等下一次。做对了就盈利加仓，只要能抓住一波行情，本金最少能翻十几二十倍。而不是频繁撸短线，这样只会让你的格局越来越小，眼里只能看到几个点的波动。</p></article><article class="note-card searchable" data-wb="trend"><div class="note-head"><span class="note-num">#17</span><span class="note-tag">周期与趋势</span></div><p class="article-p">我猜你们很多人应该都在摸顶空，这个我在19年4000-14000已经经历过了。多头趋势行情中摸顶空和空头趋势行情中抄底多，这是交易的大忌，不要和趋势作对，道理谁都懂，但是没有经历惨痛的教训是改不了的。光这一点，我交的学费应该最少有两百万。</p></article><article class="note-card searchable" data-wb="trend"><div class="note-head"><span class="note-num">#24</span><span class="note-tag">周期与趋势</span></div><p class="article-p">“结硬寨，打呆仗”做合约何尝不是如此呢</p></article><article class="note-card searchable" data-wb="trend"><div class="note-head"><span class="note-num">#25</span><span class="note-tag">周期与趋势</span></div><p class="article-p">我自己对短线、中线、长线的周期定义分别是短线1-7天，中线1-3个月，长线6-12个月。其它周期就是超短线，中短线中长线，超长线。</p><p class="article-p">这里说明一下，方便以后行情大家更容易理解，要不然总有人误解。</p></article><article class="note-card searchable" data-wb="trend"><div class="note-head"><span class="note-num">#26</span><span class="note-tag">周期与趋势</span></div><p class="article-p">其实横盘震荡的时候就像是掰手腕，如果你不擅长做震荡行情，那就当个吃瓜群众，坐山观虎斗。你 可以呐喊助威，拍手鼓掌，但是别上手。</p><p class="article-p">直到等到胜负已分的那一刻立马杀进去乘胜追击。</p></article><article class="note-card searchable" data-wb="trend"><div class="note-head"><span class="note-num">#29</span><span class="note-tag">周期与趋势</span></div><p class="article-p">我记得以前经常有人问我对BTC的基本面消息面怎么看，我说不关 注那些，只看k线图，有部分人觉得有点无语。我去年销声匿迹了大半年，一直在反复复盘总结大幅回撤的原因，其中有很重要的一点就是喜欢跟大部分人一样YY行情。</p><p class="article-p">就像年初的那波走势，如果不 是坚信图表我也不会在9000+因技术面出现转折的信号而全仓位做空。</p><p class="article-p">&quot;要相信自己的眼睛，而不要相信自己的脑筋，被脑筋所动的眼睛充满了成见&quot;。</p><p class="article-p">我觉得这是做交易需要学习的非常重要的一课。</p><p class="article-p">要相信你的眼睛，而不要相信你的脑筋，更不要让你的脑筋动了你的眼睛。被脑筋所动的眼睛充满 了成见，而所有的成见，都对应着把你引向那最终陷阱的诱饵。</p></article></div><div class="subzone" data-wb-zone="risk" id="wb-risk"><div class="subzone-head"><h3>3.3 杠杆倍数、仓位控制与复利爆发</h3><p>决定杠杆倍数的 5 大变量、盈利提现与四个一千万的复利轨迹。</p></div><article class="note-card searchable" data-wb="risk"><div class="note-head"><span class="note-num">#10</span><span class="note-tag">杠杆与复利</span></div><p class="article-p">总结一下最近的战绩吧，从七月下旬开始的这波行情到现在盈利2.5倍左右，大概130万U。主要利润还是来自BTC，遗憾的是当时十分看好的ETH因为各种原因被洗下车，所以总体操作一般吧，不是特别满意。</p><p class="article-p">目前币coin实盘总收益率榜排第一，盈利榜第四。</p><p class="article-p">合约帝实盘收益额榜排第四。再接再厉！</p></article><article class="note-card searchable" data-wb="risk"><div class="note-head"><span class="note-num">#11</span><span class="note-tag">杠杆与复利</span></div><p class="article-p">好多人私信问我一般开多少倍杠杆，下面来说一下。</p><p class="article-p">开多少倍杠杆要取决于一下几个条件：</p><p class="article-p">1.你的风险偏好2.所开的合约币种3.合约的资金大小4.你是在做单利还是复利5.判断行情的大小</p><p class="article-p">所以你们直接问我开多少倍杠杆，是没有任何意义的。如果你风险偏好高，小资金图高收益，等一个确定性较高的机会根据止损位杠杆能拉多高拉多高，你不这样做怎么赚第一桶金。</p><p class="article-p">单利和复利的区别，如果你是做单利，杠杆也可以一直保持一定的倍数。但如果是复利，随着你的资金体量上升，杠杆肯定是要降低的，提高容错率，要不然一次大失误就得推倒重来。</p><p class="article-p">还有一点我认为比较重要的，就是遇到大的行情，要敢于重仓操作，因为大行情可遇不可求，只要抓住一波你的资金体量可能就会提高一个级别。</p><p class="article-p">一些熟悉我的老粉丝们应该知道我的实盘这波收益是从1万复利做起来的，第一笔交易就是20倍杠杆做多BTC半个月的时间滚仓到十几万，然后杠杆就逐渐降了下来，资金在几十万的时候一般不超过10倍。做到两三百万的时候，杠杆一般不会超过五倍。目前的资金体量我可能一般行情也就开个三倍左右。（主要指BTC）</p><p class="article-p">以上是我成长过程中的一些心得体会，供大家参考。</p></article><article class="note-card searchable" data-wb="risk"><div class="note-head"><span class="note-num">#20</span><span class="note-tag">杠杆与复利</span></div><p class="article-p">一条人人都知道的消息价值为零</p><p class="article-p">我在刚开始学交易时仅仅只是把技术分析的基础知识了解后，就再没有看过相关书籍了，因为看多了反而有可能让自己走火入魔。</p><p class="article-p">如果把技术分析比做外功，那么心态就是所谓的内功了，祖师爷的《股票大作手回忆录》就是上乘的内功秘籍。金老爷子的武侠小说中往往那些内功深厚之人仅凭一招半式就能轻松打败那些只会花拳 绣腿的渣渣。回到大家所熟悉的领域，肥宅老师只看形态，tony老师一根均线走天下，就是这样简单的一招半式。他们能在这个24 * 365交易的市场活这么久并取得卓越的成绩，哪个不是有良好的心态和强大的自控力。</p><p class="article-p">再说说关于赛道的问题，我觉得在投机领域，加密货币和股市等传统交易市场相比，就相当于线下 生意比电商，传统媒体比自媒体，传统金融比互联网金融的区别。时过境迁，新兴行业才更值得我们年轻人去拥抱，跟一群60后，70后的老油条去拼搏厮杀显然胜率要低很多。</p></article><article class="note-card searchable" data-wb="risk"><div class="note-head"><span class="note-num">#21</span><span class="note-tag">杠杆与复利</span></div><p class="article-p">关于复利，我用自己亲身经历来讲一下</p><p class="article-p">第一个一千万用时最长，也最痛苦，交易系统不断的重塑、打磨，耗时一年半第二个一千万用了三个月第三个一千万只用了40天第四个一千万仅仅用了5天</p><p class="article-p">75%资金都是在最近半年时间赚的，我现在算是真正理解了巴菲特老头子讲的复利的威力了</p></article></div><div class="subzone" data-wb-zone="journey" id="wb-journey"><div class="subzone-head"><h3>3.4 从负债翻身到实盘百倍：历程与书单</h3><p>1 万元重新起步、拒绝带单、年度总结与《股票大作手回忆录》精读。</p></div><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#09</span><span class="note-tag">历程与书单</span></div><p class="article-p">我发微博主要目的是为了记录一下自己的交易历程，现在回头看有些观点觉得傻憨憨似的，其实我从专注做交易到现在满打满算不到两年时间，之前虽然也在玩，但对技术分析基本上是一张白纸，什么均线，macd，kdj也仅仅是有所耳闻，但完全不懂。中途遇到的每一个坑也基本上都是自己爬出来的。</p><p class="article-p">那这近两年时间我都干了什么，其实只是傻傻的做了一件事，就是长时间的盯盘，复盘，总结。一般没有什么事除了吃饭睡觉就是抱着K线在啃，平均每天按八小时算，近两年时间也有五千小时了。就算是一本天书这么坚持下去也能有所领悟吧。所以我基本上可以这么说，从19年开始到现在的K线走势图，基本上随便截取哪一段30F以上连续几天的走势图，我都能猜中大概是哪一段时间，当时的市场情况以及前后大概都怎么走。</p><p class="article-p">交易没有捷径，哪怕别人手把手指导你。就像上学时老师一字一句的交给你，也需要大量的练习才能慢慢转化为自己的东西。</p></article><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#12</span><span class="note-tag">历程与书单</span></div><p class="article-p">最近一段时间没怎么发微博，主要是忙着在老家省会看房子。普通农村家庭，父母本来觉得得揣着一辈子辛辛苦苦攒的三五十万再加上我再凑点能付个首付就很开心了，没想到当售楼部销售问付款方式的时候我一说全款，父母都惊呆了，当时的表情实在令我难以忘怀。他们一辈子都呆在农村，所处的环境里能在省会付个首付就很不错了，愣是没听过全款的，所以事后一直担心我是不是抢银行了（指非法所得）。因为他们一直到现在都以为我在北京上班，主要收入来源于工资，我只好把这几年的经历大概的讲了一下，听完后语重心长的问我在最难的时候负债五六十万，不绝望吗，是怎么过来的。我笑了笑，什么都没说，也不能说，毕竟年纪再大在父母面前也是一个脆弱的孩子。</p><p class="article-p">每次从老家回来，都会让我做交易变得很谨慎，因为随便一个小波动，都可能是他们一辈子的积蓄。</p></article><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#13</span><span class="note-tag">历程与书单</span></div><p class="article-p">好多人反应以前转载的这篇文章链接失效了，当时我为了方便阅读保存到了本地，现在给你们重新发一下。看到好多人私信和评论都开口就问看盘技巧，其实我一直认为最重要的是心态，就是本文所讲的内容。</p><p class="article-p">我认为三分技术，六分心态，还有一分运气。都做好了这个市场就是你的ATM</p></article><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#14</span><span class="note-tag">历程与书单</span></div><p class="article-p">生活中的一个好朋友，从侧面得知我炒币赚了不少钱之后，三番五次的跟我说想让我带他玩，最后实在没办法我把它拉到电脑前打开btc的k线图，从13年开始每次大幅下跌和黑天鹅事件都讲了一遍，他听完还是决定要玩。我还能怎么办？</p><p class="article-p">现实生活中极少有人知道我在炒币，就算朋友知道后有兴趣的我都强烈不建议他们去接触，因为这个市场是最反人性的一个行业，实在是见过太多不幸的案例了，大部分行业一般是越努力越幸运，但这里往往是越努力越悲剧。</p></article><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#15</span><span class="note-tag">历程与书单</span></div><p class="article-p">自从我无意中说了自己是负债五六十万翻身的事情后，每天都会有类似经历的人找我诉苦，寻求心理安慰，看完都很心酸。</p><p class="article-p">做交易要时刻保持八十分以上的心态，这样才能尽量不被情绪所干扰，只有经历过的人才知道每个月顶着还贷的压力做交易有多难，我当时是切断了所有的退路，真的是不成功便成仁。但凡我去打工的收入能抵得上还贷也不会走全职交易这条路。</p><p class="article-p">就当幸存者偏差看待我的经历好了，真心觉得你如果足够优秀并努力，拿出破釜沉舟的决心做其他很多行业也会同样优秀。就像我前段时间转发的那条微博所说的一样“原来在现实生活就赚不到几个钱，凭什么再从几千万人同时在线的真人版吃鸡里会赢，一个办公室五个人都赢不下来，怎么赢几千万人？</p><p class="article-p">你们总问我当时是怎么熬过来的，这里贴一张图，这是当时我刚接触合约时在@币圈作手蓝起的QQ群里他说过的一句话，一直激励我熬到现在，至今仍不胜感激。（那个群早解散了）</p><p class="article-p">“只要中途没有退缩，放弃，坚决不怂，一定能看到会当临绝顶的时刻”</p></article><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#16</span><span class="note-tag">历程与书单</span></div><p class="article-p">天天一堆人问开单技巧的，问卷系统的。我提过好多次每个人交易系统的建立是和性格息息相关的，先不说适不适合你。我走过的每一步是经历惨痛的教训花费几十万甚至几百万学费总结的经验，我没有义务无常分享。。。这种伸手穿衣，张口吃饭的人我不会有任何回复。微博的点点滴滴加起来我觉得已经分享的够多了。靠天靠地靠父母靠朋友，都不如靠自己。</p></article><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#22</span><span class="note-tag">历程与书单</span></div><p class="article-p">2021年的第一条微博，总算闲下来有时间写一下，总结一下2020年吧</p><p class="article-p">“脱胎换骨，苦尽甘来”这八个字来概括我觉得比较贴切，去年是我一生中变化最大的一年，资金从年初的50w左右做到了5000w左右，年化收益达到了100倍。交易方面经过几年时间的沉淀，也算是磨合出一套相对比较稳定盈利的系统。另外不得不说一下心态的变化，年初把负债结清后如释重负，所以不再想着抓住市场的每一个波动，才真正理解了交易最重要的是耐心等待，知行合一。</p><p class="article-p">希望接下来的这一年稳稳当当，不骄不躁，重心追求收益率过渡到稳健上来，保住胜利果实，达到小目标即可。</p></article><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#23</span><span class="note-tag">历程与书单</span></div><p class="article-p">私信实在是太多负债炒币的人诉苦了，以前少的时候我还能回的过来，现在真的没精力回复了。</p><p class="article-p">这里给一些中肯的建议吧，那就是只拿很小的一部分资金去玩，不断的试错总结，只要你本领修炼到家，百万千万都不是不可能。那么小资金可以多小呢，下面以我的个人经历大概讲一下吧</p><p class="article-p">15-18年底是我的交易空窗期，基本上不懂任何交易技巧，期间起起伏伏，也就是把我的心性锻炼的更有韧性一点。真正学习交易是在18年底BTC跌到三千多刀才开始的，因为原先仅有的大几十万现货被我第一次玩合约就一把爆光了，从此幡然醒悟。恢复了一段时间后，东拼西凑拿着账户爆仓完仅剩的200u左右开始相对有策略的交易，记得刚开始BTC合约只能开三五十张，就这样大概半个月左右时候最高做到26000u，幸好中途因为要还信用卡提现两万人民币，剩余资金最后因扛单全部爆完，止损也从此深入骨髓。</p><p class="article-p">后面又冷静了一段时间后，把之前提现的又充了一万人民币进来，然后一直做到现在，虽然历经坎坷，但是我之后也再没爆过仓了，也没再充过一分钱，一直在陆续提现。如果说BTC14000刀算牛熊分界线的话，我前2000W都是在熊市3000-14000刀这个区间赚的，交易系统也是在这个过程中不断打磨出来的。</p><p class="article-p">所以说，想赚大钱，最最重要的是你功夫是否修炼到家，是否经常盈利提现，不在本金几何，不惧牛熊。</p><p class="article-p">（本来这部分经历是想着以后目标完成后写到交易经历里面的，但是类似经历的苦难同胞们实在太多了，希望对你们有所启发）</p></article><article class="note-card searchable" data-wb="journey"><div class="note-head"><span class="note-num">#28</span><span class="note-tag">历程与书单</span></div><p class="article-p">不断的有粉丝私信问我推荐交易相关的书籍，我是真的没读过几本，认真看过只有《股票大作手回忆录》和《缠论》</p><p class="article-p">但是读过缠论的你们没发现这个跟天书差不多吗？</p><p class="article-p">我也不知道有没有领悟到精髓，反复看的真的只有股票大作手回忆录这本书，就是我微博置顶的这个作者。我交易系统的大部分知识都是一些简单的基础通过实战总结出来的经验，这个不是多看几本书就能学会的，如果这么简单的话 那些学霸拿出高考的决心个个出来都是交易高手。而且个人觉得技术分析的书可以看，但是不要陷的太深。大道至简</p></article></div>
+      </section>
+
+      <!-- 分区四：50 条粉丝实战高频问答（5 大主题精分） -->
+      <section class="zone" id="sec-qa">
+        <div class="zone-meta"><span class="badge-ok">分区四 · 本人亲答 Q&amp;A</span><span>共 50 组高频问答 · 按五大实战维度分区</span></div>
+        <h2 class="zone-title">四、50 条粉丝实战高频问答精编</h2>
+        <p class="zone-lead">涵盖杠杆调节、委托止损、三角收敛、浮盈拿单、大幅回撤自救与小资金滚仓等一线实战追问。</p>
+        <div class="pill-bar"><button class="pill-btn active" data-group="qa" data-filter="all">全部 50 问</button><button class="pill-btn" data-group="qa" data-filter="risk">仓位杠杆与风控 (12)</button><button class="pill-btn" data-group="qa" data-filter="tech">周期形态与进出场 (13)</button><button class="pill-btn" data-group="qa" data-filter="mindset">心态回撤与拿单 (9)</button><button class="pill-btn" data-group="qa" data-filter="growth">滚仓与资金突破 (5)</button><button class="pill-btn" data-group="qa" data-filter="life">经历日常与书单 (11)</button></div>
+        <div class="subzone" data-qa-zone="risk" id="qa-risk"><div class="subzone-head"><h3>4.1 仓位管理、杠杆调节与止损风控</h3></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q06</span>你在100万之前都做什么品种，多少倍杠杆</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>BTC 10-20倍</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q08</span>现货和合约比例怎么分配比较合适呢？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>看你的能力，能力强可以多配置合约，能力弱尽量玩现货</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q10</span>怎样控制利润回撤？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>涨多了适当降低仓位</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q13</span>猴哥，能传授一下加仓的技术吗？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>我也做不好</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q16</span>百万以后开单有什么要注意的</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>降低杠杆</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q20</span>开仓盈利后，减少保证金是不是对后续的趋势盈利没有影响吧？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>这个不好说，如果你减少以后一不小心被强平了呢？</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q21</span>比特皇老师，向您请教止损的问题，市价止损能下的单子数量有限，那大仓位该怎么委托止损，极端情况下，交易所宕机，不能触发止损又怎么办？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>仓位大了之后一般都是手动止损，交易所这个事情不太好避免，我的办法是降低杠杆，保证安全边际</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q22</span>特别想猴哥讲讲，当时爆仓后那么少资金是做短线吗？杠杆平均多少？如果杠杆大又如何控制的风险？还有我一直在琢磨避实击虚在交易操作上怎么理解？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>两三天的波段交易，杠杆的话是20倍，高杠杆很难控制风险，所以最后爆仓了</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q24</span>4万的时候开了一个空单眼看着要赚钱了，又涨了上去，我应该出掉，还是再抗一会儿呢？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>不要让盈利的单子亏损</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q25</span>请问下，杠杆对冲，最需要注意啥？今天有看到有人对冲对空仓自动平了</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>合约对冲最好是全仓保证金模式</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q28</span>咋样持仓降杠杆呢，是加保证金吗？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>做对方向，杠杆就降低了</p></div></div></div><div class="qa-card searchable" data-qa="risk"><div class="blk-q"><span class="q-tag">Q40</span>大佬开单后止损设的多少，另外在单子有盈利后，是如何调整止损的？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>有一定盈利后不要让盈利变为亏损，大幅盈利可设回撤一半为止盈</p></div></div></div></div><div class="subzone" data-qa-zone="tech" id="qa-tech"><div class="subzone-head"><h3>4.2 交易周期、K线形态与右侧进出场</h3></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q01</span>哥，200u开始从头到尾只玩比特币吗？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>主要玩比特币</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q02</span>现在BTC和ETH部署思路是怎样？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>各一半</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q03</span>大佬，你基本按哪个时间级别操作的？周线，日线，还是4h？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>具体到操作还是要精准一点，小时K</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q14</span>请问对这波牛市走势的推演和看法，包括未来牛市周期和幅度，谢谢大佬</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>我一边都是边走边看的</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q17</span>猴哥主要关注哪些币，理由呢？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>前十的币种，让自己对市场有个全面点的认识</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q23</span>猴哥会等三角收敛了再选择进场吗？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>不一定</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q33</span>请问猴哥最常用的交易指标是那些？或者说哪个指标是您最关注的？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>形态</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q35</span>右侧交易的核心是什么，追涨杀跌吗？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>追涨杀跌不是核心，是表象</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q36</span>猴哥，周线和月线倾斜度太高，但是各机构又在磨刀霍霍，感情这里还会有大回调修复技术指标吗？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>该回调的时候还是会回调</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q37</span>做多怎么判断阶段顶部，保障利润回撤最低</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>顶部没有那么容易判断，别倒金字塔加仓</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q41</span>皇总！您说预判重要还是策略重要</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>策略重要</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q47</span>怎么提高合约胜率？被来来回回止损插针太难受了</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>提高胜率也不一定能赚钱</p></div></div></div><div class="qa-card searchable" data-qa="tech"><div class="blk-q"><span class="q-tag">Q50</span>比如1-7天，是指持单1-7天，还是说观察近1-7天走势</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>一个是短线交易，一个是短线分析</p></div></div></div></div><div class="subzone" data-qa-zone="mindset" id="qa-mindset"><div class="subzone-head"><h3>4.3 心态打磨、拿住浮盈与回撤修复</h3></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q15</span>如何做到趋势分析，做大你这么厉害的心态呢？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>亏的多了，亏的久了就进化了</p></div></div></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q19</span>老哥心态是怎么锻炼的</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>经历的多了</p></div></div></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q29</span>比特皇老师，每天浮躁的拿不住单子，经常跑短线，请问怎么克制</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>不是克制，是你的交易策略有问题</p></div></div></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q30</span>请问比特皇在大幅回撤后是如何调整自己的状态的？做了什么？望回复。谢谢</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>保住本金，停止操作休息几天</p></div></div></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q34</span>怎样拿住长线单，还恐慌</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>看得懂行情，有足够的定力，承受得了回撤</p></div></div></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q39</span>心态控制方面有什么好的建议吗？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>仓位会影响心态</p></div></div></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q42</span>大佬，我想请教一下怎样可以拿得住浮盈的单子？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>我也经常拿不住</p><p>拿不拿得住定力是一方面，更重要的是你对行情的判断</p></div></div></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q44</span>资金做到三百万以上变得畏手畏脚，总感觉技术不成熟，不想利润回撤，又怕错过百年一遇大行情，该怎么办？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>现货持有，合约等最合适的机会</p></div></div></div><div class="qa-card searchable" data-qa="mindset"><div class="blk-q"><span class="q-tag">Q48</span>猴哥，没有工作，全职交易，压力大吗？尤其是你负债还没翻身的时候，怎么扛过来的。专职做交易，每天盯盘如何克服频繁交易的陷阱呢？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>怎么扛过来的我之前有提到过，在资金做到五百万以前压力还是蛮大的，后面就好多了。交易有一个很重的能力是知错就改，如果频繁交易使你亏钱，你一直改不了的话就说明不合适</p></div></div></div></div><div class="subzone" data-qa-zone="growth" id="qa-growth"><div class="subzone-head"><h3>4.4 小资金滚仓、曲线成长与格局突破</h3></div><div class="qa-card searchable" data-qa="growth"><div class="blk-q"><span class="q-tag">Q31</span>猴哥的资金曲线为什么能做到这么漂亮</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>其实也不算漂亮，中途回撤大的时候也有百分之七八十</p></div></div></div><div class="qa-card searchable" data-qa="growth"><div class="blk-q"><span class="q-tag">Q32</span>推荐几本书，滚仓大法思路</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>我没怎么讲过滚仓，也不太建议滚仓</p></div></div></div><div class="qa-card searchable" data-qa="growth"><div class="blk-q"><span class="q-tag">Q43</span>有没有想过做到多少钱离开这个市场</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>这个还没想好</p></div></div></div><div class="qa-card searchable" data-qa="growth"><div class="blk-q"><span class="q-tag">Q45</span>我皇，麻烦问一下，每次用几万块干到50w附近，一有回撤，就想着提现，然后再用几万重复，想和您一样，挑战更高级别可有什么建议？盼回复</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>你这样也挺好，先驾驭更大一个级别的资金量，慢慢的来</p></div></div></div><div class="qa-card searchable" data-qa="growth"><div class="blk-q"><span class="q-tag">Q49</span>请问你1万做到几千万，说的功夫修炼是否到家，最重要的一条感悟是什么？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>趋势具有稳定性</p></div></div></div></div><div class="subzone" data-qa-zone="life" id="qa-life"><div class="subzone-head"><h3>4.5 个人经历、交易日常与推荐书单</h3></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q04</span>大江大河的杨寻就是高负债高杠杆玩家</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>白手起家的好多人都是高杠杆玩家</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q05</span>怎么知道比特币的，怎样入场的</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>13年看新闻第一次听说，17年被孙割忽悠进场的</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q07</span>大佬，缺司机吗，我开车还行</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>我一般不出门</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q09</span>皇，请问您有没有想过退出币圈，去做其他的呢？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>暂时还没有，可能会减少币圈资产配比</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q11</span>猴哥做股票吗？有没有未来比较推荐的行业？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>我不做股票</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q12</span>对《大江大河2》有啥评价</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>知识改变命运</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q18</span>猴哥，没有行情的时候一般都干嘛</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>健身，读书，发呆</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q26</span>平时都是怎么度过的？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>吃饭睡觉打豆豆</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q27</span>请问大佬有没有推荐的书？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>股票大作手回忆录</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q38</span>猴哥，你来北京的时候做什么工作的？怎么接触到的大饼？是什么让你有勇气直接辞职专职炒币了？（等你出书来不及了，就想听你的故事）</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>以前从事游戏美术方面工作，我不是因为炒币辞职的，之前有过一段创业经历，只是失败后就一直没上过班了</p></div></div></div><div class="qa-card searchable" data-qa="life"><div class="blk-q"><span class="q-tag">Q46</span>老哥 日常的一天是如何度过的？</div><div class="blk-a"><span class="a-tag">比特皇答</span><div class="a-body"><p>一般没什么事情睡到自然醒，然后看看盘，吃饭，健身，读书，发呆什么的</p></div></div></div></div>
+      </section>
+
+      <!-- 分区五：71 页原始微博截图高清画廊 -->
+      <section class="zone" id="sec-gallery">
+        <div class="zone-meta"><span class="badge-ok">分区五 · 原始微博截图原件</span><span>共 71 页 · 100% 零第三方水印 · 支持高清灯箱翻页</span></div>
+        <h2 class="zone-title">五、71 页原始微博高清长图原件画廊</h2>
+        <p class="zone-lead">直接从 <code>bithuang-weibo-screenshots.pdf</code> 无损拆页导出，保留 2019–2021 年比特皇微博正文与评论区原貌。为保证首屏加载速度默认按每 12 页分页浏览，<strong>点击任意截图即可打开高清大图并支持键盘 ← / → 翻页。</strong></p>
+        <div class="pill-bar"><button class="pill-btn active" data-group="gal" data-filter="b0">第 1–12 页</button><button class="pill-btn" data-group="gal" data-filter="b1">第 13–24 页</button><button class="pill-btn" data-group="gal" data-filter="b2">第 25–36 页</button><button class="pill-btn" data-group="gal" data-filter="b3">第 37–48 页</button><button class="pill-btn" data-group="gal" data-filter="b4">第 49–60 页</button><button class="pill-btn" data-group="gal" data-filter="b5">第 61–71 页</button><button class="pill-btn" data-group="gal" data-filter="all">全部 71 页</button></div>
+        <div class="gal-grid" id="galGrid"><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p01.jpg" alt="比特皇原始微博截图 · 第 01 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 01 / 71 页（零水印原件）" data-gal-idx="0"></div><figcaption><span>第 01 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p02.jpg" alt="比特皇原始微博截图 · 第 02 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 02 / 71 页（零水印原件）" data-gal-idx="1"></div><figcaption><span>第 02 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p03.jpg" alt="比特皇原始微博截图 · 第 03 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 03 / 71 页（零水印原件）" data-gal-idx="2"></div><figcaption><span>第 03 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p04.jpg" alt="比特皇原始微博截图 · 第 04 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 04 / 71 页（零水印原件）" data-gal-idx="3"></div><figcaption><span>第 04 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p05.jpg" alt="比特皇原始微博截图 · 第 05 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 05 / 71 页（零水印原件）" data-gal-idx="4"></div><figcaption><span>第 05 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p06.jpg" alt="比特皇原始微博截图 · 第 06 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 06 / 71 页（零水印原件）" data-gal-idx="5"></div><figcaption><span>第 06 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p07.jpg" alt="比特皇原始微博截图 · 第 07 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 07 / 71 页（零水印原件）" data-gal-idx="6"></div><figcaption><span>第 07 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p08.jpg" alt="比特皇原始微博截图 · 第 08 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 08 / 71 页（零水印原件）" data-gal-idx="7"></div><figcaption><span>第 08 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p09.jpg" alt="比特皇原始微博截图 · 第 09 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 09 / 71 页（零水印原件）" data-gal-idx="8"></div><figcaption><span>第 09 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p10.jpg" alt="比特皇原始微博截图 · 第 10 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 10 / 71 页（零水印原件）" data-gal-idx="9"></div><figcaption><span>第 10 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p11.jpg" alt="比特皇原始微博截图 · 第 11 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 11 / 71 页（零水印原件）" data-gal-idx="10"></div><figcaption><span>第 11 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card" data-gal="b0"><div class="gal-thumb-wrap"><img src="images/weibo/p12.jpg" alt="比特皇原始微博截图 · 第 12 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 12 / 71 页（零水印原件）" data-gal-idx="11"></div><figcaption><span>第 12 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p13.jpg" alt="比特皇原始微博截图 · 第 13 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 13 / 71 页（零水印原件）" data-gal-idx="12"></div><figcaption><span>第 13 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p14.jpg" alt="比特皇原始微博截图 · 第 14 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 14 / 71 页（零水印原件）" data-gal-idx="13"></div><figcaption><span>第 14 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p15.jpg" alt="比特皇原始微博截图 · 第 15 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 15 / 71 页（零水印原件）" data-gal-idx="14"></div><figcaption><span>第 15 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p16.jpg" alt="比特皇原始微博截图 · 第 16 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 16 / 71 页（零水印原件）" data-gal-idx="15"></div><figcaption><span>第 16 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p17.jpg" alt="比特皇原始微博截图 · 第 17 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 17 / 71 页（零水印原件）" data-gal-idx="16"></div><figcaption><span>第 17 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p18.jpg" alt="比特皇原始微博截图 · 第 18 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 18 / 71 页（零水印原件）" data-gal-idx="17"></div><figcaption><span>第 18 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p19.jpg" alt="比特皇原始微博截图 · 第 19 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 19 / 71 页（零水印原件）" data-gal-idx="18"></div><figcaption><span>第 19 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p20.jpg" alt="比特皇原始微博截图 · 第 20 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 20 / 71 页（零水印原件）" data-gal-idx="19"></div><figcaption><span>第 20 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p21.jpg" alt="比特皇原始微博截图 · 第 21 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 21 / 71 页（零水印原件）" data-gal-idx="20"></div><figcaption><span>第 21 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p22.jpg" alt="比特皇原始微博截图 · 第 22 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 22 / 71 页（零水印原件）" data-gal-idx="21"></div><figcaption><span>第 22 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p23.jpg" alt="比特皇原始微博截图 · 第 23 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 23 / 71 页（零水印原件）" data-gal-idx="22"></div><figcaption><span>第 23 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b1"><div class="gal-thumb-wrap"><img src="images/weibo/p24.jpg" alt="比特皇原始微博截图 · 第 24 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 24 / 71 页（零水印原件）" data-gal-idx="23"></div><figcaption><span>第 24 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p25.jpg" alt="比特皇原始微博截图 · 第 25 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 25 / 71 页（零水印原件）" data-gal-idx="24"></div><figcaption><span>第 25 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p26.jpg" alt="比特皇原始微博截图 · 第 26 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 26 / 71 页（零水印原件）" data-gal-idx="25"></div><figcaption><span>第 26 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p27.jpg" alt="比特皇原始微博截图 · 第 27 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 27 / 71 页（零水印原件）" data-gal-idx="26"></div><figcaption><span>第 27 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p28.jpg" alt="比特皇原始微博截图 · 第 28 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 28 / 71 页（零水印原件）" data-gal-idx="27"></div><figcaption><span>第 28 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p29.jpg" alt="比特皇原始微博截图 · 第 29 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 29 / 71 页（零水印原件）" data-gal-idx="28"></div><figcaption><span>第 29 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p30.jpg" alt="比特皇原始微博截图 · 第 30 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 30 / 71 页（零水印原件）" data-gal-idx="29"></div><figcaption><span>第 30 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p31.jpg" alt="比特皇原始微博截图 · 第 31 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 31 / 71 页（零水印原件）" data-gal-idx="30"></div><figcaption><span>第 31 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p32.jpg" alt="比特皇原始微博截图 · 第 32 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 32 / 71 页（零水印原件）" data-gal-idx="31"></div><figcaption><span>第 32 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p33.jpg" alt="比特皇原始微博截图 · 第 33 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 33 / 71 页（零水印原件）" data-gal-idx="32"></div><figcaption><span>第 33 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p34.jpg" alt="比特皇原始微博截图 · 第 34 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 34 / 71 页（零水印原件）" data-gal-idx="33"></div><figcaption><span>第 34 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p35.jpg" alt="比特皇原始微博截图 · 第 35 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 35 / 71 页（零水印原件）" data-gal-idx="34"></div><figcaption><span>第 35 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b2"><div class="gal-thumb-wrap"><img src="images/weibo/p36.jpg" alt="比特皇原始微博截图 · 第 36 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 36 / 71 页（零水印原件）" data-gal-idx="35"></div><figcaption><span>第 36 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p37.jpg" alt="比特皇原始微博截图 · 第 37 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 37 / 71 页（零水印原件）" data-gal-idx="36"></div><figcaption><span>第 37 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p38.jpg" alt="比特皇原始微博截图 · 第 38 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 38 / 71 页（零水印原件）" data-gal-idx="37"></div><figcaption><span>第 38 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p39.jpg" alt="比特皇原始微博截图 · 第 39 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 39 / 71 页（零水印原件）" data-gal-idx="38"></div><figcaption><span>第 39 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p40.jpg" alt="比特皇原始微博截图 · 第 40 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 40 / 71 页（零水印原件）" data-gal-idx="39"></div><figcaption><span>第 40 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p41.jpg" alt="比特皇原始微博截图 · 第 41 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 41 / 71 页（零水印原件）" data-gal-idx="40"></div><figcaption><span>第 41 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p42.jpg" alt="比特皇原始微博截图 · 第 42 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 42 / 71 页（零水印原件）" data-gal-idx="41"></div><figcaption><span>第 42 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p43.jpg" alt="比特皇原始微博截图 · 第 43 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 43 / 71 页（零水印原件）" data-gal-idx="42"></div><figcaption><span>第 43 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p44.jpg" alt="比特皇原始微博截图 · 第 44 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 44 / 71 页（零水印原件）" data-gal-idx="43"></div><figcaption><span>第 44 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p45.jpg" alt="比特皇原始微博截图 · 第 45 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 45 / 71 页（零水印原件）" data-gal-idx="44"></div><figcaption><span>第 45 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p46.jpg" alt="比特皇原始微博截图 · 第 46 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 46 / 71 页（零水印原件）" data-gal-idx="45"></div><figcaption><span>第 46 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p47.jpg" alt="比特皇原始微博截图 · 第 47 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 47 / 71 页（零水印原件）" data-gal-idx="46"></div><figcaption><span>第 47 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b3"><div class="gal-thumb-wrap"><img src="images/weibo/p48.jpg" alt="比特皇原始微博截图 · 第 48 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 48 / 71 页（零水印原件）" data-gal-idx="47"></div><figcaption><span>第 48 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p49.jpg" alt="比特皇原始微博截图 · 第 49 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 49 / 71 页（零水印原件）" data-gal-idx="48"></div><figcaption><span>第 49 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p50.jpg" alt="比特皇原始微博截图 · 第 50 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 50 / 71 页（零水印原件）" data-gal-idx="49"></div><figcaption><span>第 50 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p51.jpg" alt="比特皇原始微博截图 · 第 51 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 51 / 71 页（零水印原件）" data-gal-idx="50"></div><figcaption><span>第 51 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p52.jpg" alt="比特皇原始微博截图 · 第 52 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 52 / 71 页（零水印原件）" data-gal-idx="51"></div><figcaption><span>第 52 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p53.jpg" alt="比特皇原始微博截图 · 第 53 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 53 / 71 页（零水印原件）" data-gal-idx="52"></div><figcaption><span>第 53 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p54.jpg" alt="比特皇原始微博截图 · 第 54 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 54 / 71 页（零水印原件）" data-gal-idx="53"></div><figcaption><span>第 54 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p55.jpg" alt="比特皇原始微博截图 · 第 55 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 55 / 71 页（零水印原件）" data-gal-idx="54"></div><figcaption><span>第 55 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p56.jpg" alt="比特皇原始微博截图 · 第 56 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 56 / 71 页（零水印原件）" data-gal-idx="55"></div><figcaption><span>第 56 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p57.jpg" alt="比特皇原始微博截图 · 第 57 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 57 / 71 页（零水印原件）" data-gal-idx="56"></div><figcaption><span>第 57 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p58.jpg" alt="比特皇原始微博截图 · 第 58 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 58 / 71 页（零水印原件）" data-gal-idx="57"></div><figcaption><span>第 58 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p59.jpg" alt="比特皇原始微博截图 · 第 59 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 59 / 71 页（零水印原件）" data-gal-idx="58"></div><figcaption><span>第 59 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b4"><div class="gal-thumb-wrap"><img src="images/weibo/p60.jpg" alt="比特皇原始微博截图 · 第 60 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 60 / 71 页（零水印原件）" data-gal-idx="59"></div><figcaption><span>第 60 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p61.jpg" alt="比特皇原始微博截图 · 第 61 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 61 / 71 页（零水印原件）" data-gal-idx="60"></div><figcaption><span>第 61 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p62.jpg" alt="比特皇原始微博截图 · 第 62 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 62 / 71 页（零水印原件）" data-gal-idx="61"></div><figcaption><span>第 62 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p63.jpg" alt="比特皇原始微博截图 · 第 63 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 63 / 71 页（零水印原件）" data-gal-idx="62"></div><figcaption><span>第 63 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p64.jpg" alt="比特皇原始微博截图 · 第 64 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 64 / 71 页（零水印原件）" data-gal-idx="63"></div><figcaption><span>第 64 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p65.jpg" alt="比特皇原始微博截图 · 第 65 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 65 / 71 页（零水印原件）" data-gal-idx="64"></div><figcaption><span>第 65 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p66.jpg" alt="比特皇原始微博截图 · 第 66 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 66 / 71 页（零水印原件）" data-gal-idx="65"></div><figcaption><span>第 66 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p67.jpg" alt="比特皇原始微博截图 · 第 67 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 67 / 71 页（零水印原件）" data-gal-idx="66"></div><figcaption><span>第 67 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p68.jpg" alt="比特皇原始微博截图 · 第 68 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 68 / 71 页（零水印原件）" data-gal-idx="67"></div><figcaption><span>第 68 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p69.jpg" alt="比特皇原始微博截图 · 第 69 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 69 / 71 页（零水印原件）" data-gal-idx="68"></div><figcaption><span>第 69 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p70.jpg" alt="比特皇原始微博截图 · 第 70 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 70 / 71 页（零水印原件）" data-gal-idx="69"></div><figcaption><span>第 70 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure><figure class="gal-card is-hidden" data-gal="b5"><div class="gal-thumb-wrap"><img src="images/weibo/p71.jpg" alt="比特皇原始微博截图 · 第 71 / 71 页（零水印原件）" loading="lazy" class="zoomable" data-caption="比特皇原始微博截图 · 第 71 / 71 页（零水印原件）" data-gal-idx="70"></div><figcaption><span>第 71 页</span><span class="gal-zoom">放大阅读</span></figcaption></figure></div>
+      </section>
+
+      <!-- 分区六：PDF 与结构化数据下载 -->
+      <section class="zone" id="sec-downloads">
+        <div class="zone-meta"><span class="badge-amber">分区六 · 原件归档下载</span><span>PDF 逐页核验零水印 · 附完整 Markdown 与 JSON 语料</span></div>
+        <h2 class="zone-title">六、无水印原件 PDF 与数据湖下载</h2>
+        <div class="dl-row">
+          <div>
+            <div class="dl-name">1. 比特皇微博原始截图集（71 页零水印完整原件）</div>
+            <div class="dl-meta">PDF · 48.31 MB · 2019–2021 微博正文与评论区原始长图，无任何公众号/站点水印</div>
+          </div>
+          <a class="dl-btn" href="bithuang-weibo-screenshots.pdf" target="_blank" rel="noopener">打开 / 下载 PDF</a>
+        </div>
+        <div class="dl-row">
+          <div>
+            <div class="dl-name">2. 2019.08 金色财经《大咖零距离》专访原稿（5 页图文）</div>
+            <div class="dl-meta">PDF · 0.58 MB · 《半年 85 倍的收益是这样炼成的》完整图文直播记录</div>
+          </div>
+          <a class="dl-btn" href="bithuang-interview-2019.pdf" target="_blank" rel="noopener">打开 / 下载 PDF</a>
+        </div>
+        <div class="dl-row">
+          <div>
+            <div class="dl-name">3. 本人微博问答与专访精校全文（Markdown / JSON）</div>
+            <div class="dl-meta">纯文本约 10,889 中文字 · 适合直接喂给本地知识库或 AI Agent</div>
+          </div>
+          <a class="dl-btn" href="data/01_%E6%AF%94%E7%89%B9%E7%9A%87_%E6%9C%AC%E4%BA%BA%E5%BE%AE%E5%8D%9A%E9%97%AE%E7%AD%94%E4%B8%8E%E4%B8%93%E8%AE%BF%E5%85%A8%E9%9B%86.md" target="_blank" rel="noopener">下载 Markdown</a>
+        </div>
+      </section>
+
+      <!-- 分区七：社区复盘物理隔离区 -->
+      <section id="sec-community">
+        <details class="comm-box">
+          <summary>⚠️ 隔离参考区：社区复盘与「十笔交易」手法梳理（约 8,832 字，点击展开）</summary>
+          <div class="comm-warn">
+            <strong>来源边界声明：</strong>以下内容系第三方社区整理者根据历史 K 线与传闻整理的交易复盘与手法推测，<strong>并非比特皇本人原始发帖或交易所交割单</strong>，已与上方本人一手原文做物理隔离，仅供交叉参考。
+          </div>
+          <div class="comm-item"><h3>1. 确认趋势</h3><blockquote class="blk-lead">确认趋势：基本面（市场热点）和技术面结合定方向。</blockquote>
+<p class="article-p">比特皇的7笔盈利交易中，有6笔都有极其明显的市场热点，而有5笔都跟比特币的减半有关，因此得出第一个结论：比特币市场中，如果想通过做多挣钱，请耐心等待跟减半相关的热点出现。如果没有市场热点的推动，行情的波动性和持久性都会弱很多，因此耐心等待市场热点的出现是获取大利润的必要条件。这也就意味着，在没有热点的行情中，请务必捂紧口袋，保住本金，等到大行情出现的那一天。</p>
+<p class="article-p">另外我们可以发现，比特皇第5笔交易是唯一的一笔在多头趋势中亏损的交易，而在其他几笔交易中，多头趋势都无一例外的让比特皇大赚特赚，为什么这一次比特皇判断错误呢？因为这次上涨是在全球对金融市场的极度悲观下完成的，纵使强如比特皇，也难免会受整体市场情绪的影响。这里我们得出第二个结论：在比特币减半的大前提下，如果出现了情绪极度恐慌、散户全面做空、多头大量爆仓的情况，则是多头入场的绝佳机会。反之空头同理。</p>
+<p class="article-p">综上所述，比特币减半几乎是普通散户唯一能了解到的、确定性极高的赚钱机会。</p>
+<p class="article-p">如果说基本面可以判断市场行情的大方向，技术面则可以告诉我们行情开后的时间。由于每个技术指标都有其适用性和局限性，加之比特皇公开的信息又极其有限，所以我们不必纠结比特皇是不是用了特别牛逼的技术指标。我相信不管他用什么指标，都有其局限性和概率性，无法做到百发百中。作为交易员，我们一定要认识到，单靠对交易指标的深度追求是无法盈利的。</p>
+<p class="article-p">在判断多头行情是否开始时参考的技术指标。简单一句话，如果4小时级别，价格连续三次有效突破boll上轨并站稳，则大概率多头趋势开后。以下为比特皇其中5次盈利交易多头行情开始前的4小时K线图：</p></div><div class="comm-item"><h3>2. 寻找入场位置</h3><p class="article-p">关于入场位置的选择，网上的文章一大堆，但比特皇从未公布过自己使用的入场位置的参考指标，不过还是那句话，每个技术指标都有其适用性和局限性，我们只需用好一个即可。首先，明确选择入场位置的基本原则：支撑位做多、压力位做空。常见判断支撑和压力的指标很多，比如均线、布林、黄金分割线、前高前低等。而作者最常使用的是boll线，入场位置也很简单，多头趋势中，4小时boll下轨支撑入场；空头趋势中，4小时上轨压力入场。有人会问，如果行情强势，4小时级别不回调怎么办？难道白白踏空吗？作者的选择是分批建仓，假设我打算最多建仓10000u, 上涨突破时买入30%，下跌回调时买入70%。这样就保证既不会踏空，也能在回调时买入，不至于恐慌割肉。</p>
+<p class="article-p">但记住一点，无论是方向的判断、还是入场位置的选择，都是概率性事件，不可能做到100%正确，因此在做错时就需要及时止损</p></div><div class="comm-item"><h3>3. 设置止盈止损</h3><p class="article-p">止盈止损可以说是决定能否盈利的关键，在若干笔交易中，我们要做到总盈利大于总亏损。要实现这一点其实并不难，做到以下几点即可：</p>
+<p class="article-p">① 每次止损≤总资金的5%;</p>
+<p class="article-p">② 每次盈利&gt;总资金的5%;</p>
+<p class="article-p">③ 总交易胜率&gt;50%</p>
+<p class="article-p">满足以上要求（盈亏比大于1且胜率大于50%）,即可实现盈利，当然也可以高盈亏比低胜率、或低盈亏比高胜率。Anyway, 只要保证总盈利为正即可，总盈利= 初始本金×（平均盈利×胜率-平均亏损×败率）。在比特皇的交易系统中，预期有30%的波动才会出手，因此比特皇的盈亏比会非常高，这是比特皇逆天收益的根本原因之一。然而很多人在实战中容易盈利时见好就收，亏损时硬着头皮死扛，而且明知这样不对，但就是控制不住。这便是人性的弱点，贪婪和恐惧需要靠资金管理加以控制。</p></div><div class="comm-item"><h3>4. 资金管理</h3><p class="article-p">很多大佬经常说要轻仓交易，到底怎样算轻仓？这里给一个标准，每次交易可承受亏损最大金额为总资金的5%，大于5%算重仓，小于5%算轻仓。每个人心理承受能力不一样、交易水平不一样，标准可自行决定，这里只是给新手一个操作性强的标准。</p>
+<p class="article-p">关于单利和复利。很多人会困惑，每次交易按照单利模式还是复利模式，如果是单利，风险小，但盈利增长会比较慢；如果是复利，风险大，但盈利增长会比较快。这里给出一个简单粗暴的资金管理策略：30天内所有交易为单利模式，每满30天复利一次。这样既能控制风险，又能享受高收益。</p></div><div class="comm-item"><h3>5. 交易总结</h3><p class="article-p">1、用亏得起的钱交易，不怕亏钱，方能盈利；</p>
+<p class="article-p">2、“基本面+技术分析”两者结合定方向，有基本面的加持，趋势方能走的更稳；</p>
+<p class="article-p">3、只做日线级别趋势行情（波动&gt;30%）,不做日内短线，不做震荡行情，也不傻傻屯币；</p>
+<p class="article-p">4、震荡行情中依然坚守趋势策略，并严格止损，耐心等待趋势到来；</p>
+<p class="article-p">5、做错方向，绝不扛单，做错不可怕，归零最可怕；</p>
+<p class="article-p">6、相对于做空，比特皇更喜欢做多；</p>
+<p class="article-p">7、在趋势行情中，比特皇会耐心等待，选择具有优势价格的位置入场。以下是对比特皇交易中问题的反思：</p>
+<p class="article-p">如此完美的交易记录，能有什么问题呢？我想来想去，只有一个，就是杠杆倍数较高，也就是比特皇，换做一般散户心理根本无法承受。在第1笔和第3笔交易中，比特皇分别用了20倍和5倍以上的杠杆，虽然两次多头趋势的确定性极高，但如果跟预期不一致，或者仅入场位置不合适，一个大回调就能让人归零。不过很幸运，比特皇两次都押对了。但对于普通散户，建议还是低倍杠杆慢慢复利，高倍梭哈的操作具有偶然性，不可复制。原因如下，一是普通散户不具备比特皇对趋势的判断能力和耐心等待入场位置的能力，容易做错，二是高倍梭哈容易上瘾，普通散户无自控力，总有一次会归零，即便是比特皇也只有两次高倍，然后就转为低倍，控制力极强，如果比特皇次次都高倍梭哈，估计早都归零了。</p></div><div class="comm-item"><h3>6. 交易难在逆人性</h3><p class="article-p">蜀道之难，难于上青天。交易之难，难于逆人性。</p>
+<p class="article-p">为什么大家来到这个市场无论最后成功与否，交学费都是必经之路，主要难在克服人性。想想我们一生中有多少决策是感性思维主导的，与生俱来的“贪嗔痴”，这些才是导致亏损的主要源头，因为绝大部分人一生中从来没有对克服人性这项技能有过系统性的训练。</p>
+<p class="article-p">人性的弱点容易给交易带来的弊端，高买低卖；不止损；频繁做短线；害怕回撤；畏首畏尾；人云亦云；幻想一夜暴富；涨多了恐高，跌多了死扛。</p>
+<p class="article-p">逆人性训练的结果，低买高卖；止损认错；抓大趋势；忍受回撤；杀伐果断；独立思考；与时间做朋友；</p>
+<p class="article-p">别人贪婪时我恐惧，别人恐惧时我贪婪；顺势而为，耐的住寂寞，守得住繁华。而这里面的每一点都需要大量的非刻意的训练才能有所改变，非刻意说白了就是交学费。</p>
+<p class="article-p">另外接触过一些优秀的交易员共有的一个特点就是情绪稳定，我不知道这是被动训练的结果还是本身的性格特征。</p>
+<p class="article-p">以上我对交易中受人性影响的一些心得体会，好多我也做不好，在努力克服。</p></div><div class="comm-item"><h3>7. 修炼内功</h3><p class="article-p">私信实在是太多负债炒币的人诉苦了，以前少的时候我还能回的过来，现在真的没精力回复了。</p>
+<p class="article-p">这里给一些中肯的建议吧，那就是只拿很小的一部分资金去玩，不断的试错总结，只要你本领修炼到家，百万千万都不是不可能。那么小资金可以多小呢，下面以我的个人经历大概讲一下吧15-18年底是我的交易空窗期，基本上不懂任何交易技巧，期间起起伏伏，也就是把我的心性锻炼的更有韧性一点。真正学习交易是在18年底BTC跌到三千多刀才开始的，因为原先仅有的大几十万现货被我第一次玩合约就一把爆光了，从此幡然醒悟。恢复了一段时间后，东拼西凑拿着账户爆仓完仅剩的200U左右开始相对有策略的交易，记得刚开始BTC合约只能开三五十张，就这样大概半个月左右时间最高做到26000U, 幸好中途因为要还信用卡提现两万人民币，剩余资金最后因扛单全部爆完，止损也从此深入骨髓。</p>
+<p class="article-p">后面又冷静了一段时间后，把之前提现的又充了一万人民币进来，然后一直做到现在，虽然历经坎坷，但是我之后也再也没爆过仓了，也没再充过一分钱，一直在陆续提现。如果说BTC14000刀算牛熊分界线的话，我前2000W都是在熊市3000-14000刀这个区间赚的，交易系统也是在这个过程中不断打磨出来的。</p>
+<p class="article-p">所以说，想赚大钱，最最重要的是你功夫是否修炼到家，是否经常盈利提现，不在本金几何，不惧牛熊。</p>
+<p class="article-p">（本来这部分经历是想着以后目标完成后写到交易经历里面的，但是类似经历的苦难同胞们实在太多了，希望对你们有所后发）</p></div><div class="comm-item"><h3>8. 脱胎换骨，苦尽甘来</h3><p class="article-p">2021年的第一条微博，总算闲下来有时间写一下，总结一下2020年吧“脱胎换骨，苦尽甘来”这八个字来概括我觉得比较贴切，去年是我一生中变化最大的一年，资金从年初的50W左右做到5000W左右，年化收益达到了100倍。交易方面经过几年时间的沉淀，也算是磨合出一套相对比较稳定盈利的系统。另外不得不说一下心态的变化，年初把负债结清后如释重负，所以不再想着抓住市场的每一个波动，才真正理解了交易最重要的是耐心等待，知行合一。</p>
+<p class="article-p">希望接下来的这一年稳稳当当，不骄不躁，重心从追求收益率过渡到稳健上来，保住胜利果实，达到小目标即可。</p></div><div class="comm-item"><h3>9. 合约不是赌博</h3><p class="article-p">上条微博关于玩合约是不是赌博的问题，看评论大家基本上讲的差不多了，我来说下我的看法。对我个人而言于不是赌博，应该算是中高风险的投机，最起码比起重资产创业来讲要靠谱的多，因为绝大多数风险都是可以预见的。这里前提条件是提前冷静客观的分析做出决策，并严格止损。当然如果对于小白而言就是赌博，不用幻想。</p>
+<p class="article-p">同样是赚钱，交易相比其他行业的优势就是反馈快，缺点是这里更容易暴露人性的弱点。</p></div><div class="comm-item"><h3>10. 慢就是快</h3><p class="article-p">在比特币突破历史新高2万刀之际，来讲一下大家耳熟能详的“龟兔赛跑的故事”为什么提到这个故事，因为我觉得和做交易挺像的，据我的了解大部分人来到这个市场只是想当一只兔子，也就是说赚快钱，所以这里一直都是流星多，恒星少。但是我觉得做交易不是比谁跑的快，更不是百米冲刺，而是一场艰难的马拉松，比拼的不是速度，是耐力，是谁能活到最后。我们来看乌龟有什么特点，跑的慢，有韧性，坚毅，稳扎稳打，遇到危险先缩头，当然最重要的是活得久。</p>
+<p class="article-p">所以在交易市场，我更愿意当一只王八，无视兔子跑的有多快，只做好自己。</p>
+<p class="article-p">这个故事给我最重要的一个后发就是慢就是快</p></div><div class="comm-item"><h3>11. 破釜沉舟的决心</h3><p class="article-p">自从我无意中说了自己是负债五六十万翻身的事情后，每天都会有类似经历的人找我诉苦，寻求心理安慰，看完都很心酸。</p>
+<p class="article-p">做交易要时刻保持八十分以上的心态，这样才能尽量不被情绪所干扰，只有经历过的人才知道每个月顶着还贷的压力做交易有多难，我当时是切断了所有的退路，真的是不成功便成仁。但凡我去打工的收入能抵得上还贷也不会走全职交易这条路。</p>
+<p class="article-p">就当幸存者偏差看待我的经历好了，真心觉得你如果足够优秀并努力，拿出破釜沉舟的决心做其他很多行业也会同样优秀。就像我前段时间转发的那条微博说的一样“原来在现实生活就赚不到几个钱，凭什么再几千万人同时在线的真人版吃鸡里会赢，一个办公室五个人都赢不下来，怎么赢几千万人？”</p>
+<p class="article-p">你们总问我当时是怎么熬过来的，这里贴一张图，这是当时我刚接触合约时在@ 币圈作手蓝起的QQ群里他说过的一句话，一直激励我熬到现在，至今仍不胜感激。 （那个群早解散了）</p></div><div class="comm-item"><h3>12. 苦尽甘来</h3><p class="article-p">最近一段时间没怎么发博，主要是忙着在老家省会看房子。普通农村家庭，父母本来觉得揣着一辈子辛辛苦苦攒的三五十万再加上我再凑点能付个首付就很开心了，没想到当售楼部销售问付款方式的时候我一说全款，父母都惊呆了，当时的表情实在令我难以忘怀。他们一辈子都呆在农村，所处的环境里能在省会付个首付就很不错了，愣是没听过全款的，所以事后一直担心我是不是抢银行了（指非法所得）。因为他们一直到现在都以为我在北京上班，主要收入来源于工资，我只好把这几年的经历大概的讲了一下，听完后语重心长的问我在最难的时候负债五六十万，不绝望吗，是怎么过来的。我笑了笑，什么都没说，也不能说，毕竟年纪再大在父母面前也是一个脆弱的孩子。</p>
+<p class="article-p">每次从老家回来，都会让我做交易变的很谨慎，因为随便一个小波动，都可能是他们一辈子的积蓄。</p></div><div class="comm-item"><h3>13. 不信命</h3><p class="article-p">“我命由我不由天”，当时看电影的时候莫名的被这句话触动了，等了大半年终于到了。接触交易以来经历了无数的低谷期，要不是因为不服输，不信命，可能早已化作k线图中的一粒尘埃。</p></div><div class="comm-item"><h3>14. 十年一梦</h3><p class="article-p">最近读了十年一梦，发现像一面镜子，心路历程有点太像了。很认同书中这句话，“学好交易技术和知识，一两年可能就够了，但是投机者要培养出一个稳定良好的心态，在修养上达到高瞻远曙，超凡脱俗，即使花上十年功夫，也不算多。“我觉得交易就是一场修行，尤其是在期货交易中能否取得一定的成绩跟一个人的性格关联很大，比如易冲动、不理性、胆小懦弱、不善于学习总结、没主见等性格特征的人是不太适合做交易或者说很难取得好成绩的。相反，那些做交易比较成功的人一定是善于思考，被磨平了棱角的人。</p>
+<p class="article-p">肥从市场中获取更多的利润。但是，因为害怕到手的一点利润得而复失，虽然这笔交易还没有完成，我却早已失去了耐心，不愿意继续等待利润自然而然的增长。我想尽快把这点微薄的赢利拿到手，再去寻找下一次交易机会。心态上的浮躁使我坐不下来，不断地从一个市场跳到另一个市场，似乎只有这样做才能摆脱困境，才会心安理得。我的行为就像狗熊掰棒子，掰一个，扔一个，瞎忙一场，结果什么也没有得到。</p>
+<p class="article-p">同时，交易损失带来的精神压力，也使我的自信心严重不足，恐惧、害怕、焦虑等消极的因素开始动摇我的交易信念，使我对自己的交易技术和市场预测、判断能力产生了怀疑。即使在胶合板上我的操作已经有了浮动赢利，因为害怕市场的意外变化，我不敢再勇敢地坚持自己的观点。</p>
+<p class="article-p">总之，我不能再以一种超然的心胸、冷峻的目光、恬淡的态度，面对市场价格的波动，审视自己的操作过程，有人说，期货交易的技术和知识，学一两年时间可能就够了，但是，投机者要培养出一个稳定、良好的心态，在修养和境界上达到高瞻远瞩、超凡脱俗，即使花上十年工夫，也不算多。此言善矣！</p>
+<p class="article-p">期货交易最富魅力、最吸引人的重要原因就是它巨大的杠杆效应。以小搏大，投入一笔很小的资金就能控制价值巨大的商品、外汇或者其他金融资产。这些资产的价格稍有风吹草动，就可能使你的投资取得巨大的回报，或者血本无归。</p>
+<p class="article-p">有位哲人说过：只要有百分之三百的暴利诱惑，就有人愿意冒杀头的危险。</p>
+<p class="article-p">期货市场是现代经济不可缺少的重要组成部分，期货交易是一项合理</p></div><div class="comm-item"><h3>15. 股票大作手回忆录</h3><p class="article-p">不断的有粉丝私信问我推荐交易相关的书籍，我是真的没读过几本，认真看过只有股票大作手回忆录和缠论，但是读过缠论的你们没发现这个跟天书差不多吗，我也不知道有没有领悟到精髓，反复看的真的只有股票大作手回忆录这本书，就是我微博置顶的这个作者。我交易系统的大部分知识都是一些简单的基础通过实战总结出来的经验，这个不是多看几本书就能学会的，如果这么简单的话那些学霸拿出高考的决心个个出来都是交易高手。而且个人觉得技术分析的书可以看，但是不要陷的太深。大道至简</p></div><div class="comm-item"><h3>16. 要相信自己的眼睛</h3><p class="article-p">下面的配图是从缠论里做的笔记，我记得以前经常有人问我对btc的基本面消息面怎么看，我说不关注那些，只看k线图，有部分人觉得有点无语。我去年销声匿迹了大半年，一直在反复复盘总结大幅回撤的原因，其中有很重要的一点就是喜欢跟大部分人一样YY行情。就像年初的那波走势，如果不是坚信图表我也不会在9000+因技术面出现转折的信号而全仓位做空。“要相信自己的眼睛，而不要相信自己的脑筋，被脑筋所动的眼睛充满了成见”。我觉得这是做交易需要学习的非常重要的一课。</p></div><div class="comm-item"><h3>17. 不要预测</h3><p class="article-p">我自己在交易过程中遇到一个比较大的坑，就是总喜欢主观的预测行情走势。明知道是不对的，但就是改不掉。（因为有时候预测对了利润会非常丰厚，缺点是预测错了利润回撤比较严重）而且还很贪，喜欢鱼头吃到鱼尾，骨头都不想落下。人性太难克服了。</p></div><div class="comm-item"><h3>18. 扬长避短</h3><p class="article-p">bch和bsv的中长线多单我都出掉了，现货也都换了大饼，目前只持有okb和btc。因为主流的走势实在是看不懂了，就拿最强势的bch来讲，都迟迟站不上120日线，主流技术面来讲确实走的很难看了。</p>
+<p class="article-p">另外这波回撤挺严重的，需要好好反思一下，其实我的利润主要都是做btc合约贡献的，玩主流合约一路走来一直在亏钱，踩过了好多坑，依然还是做不好同时玩主流和大饼合约，这个难度对我而言就像同时一手画圆，一手画方的概念。既然克服不了，以后还是扬长避短吧。看不懂的不碰，不熟悉的不碰。希望每次学费都不会白交。</p></div><div class="comm-item"><h3>19. 交易需要大量的练习</h3><p class="article-p">我发微博主要目的是为了记录一下自己的交易历程，现在回头看有些观点觉得傻憨憨似的，其实我从专注做交易到现在满打满算不到两年时间，之前虽然也在玩，但对技术分析基本上是一张白纸，什么均线、macd、kdj也仅仅是有所耳闻，但完全不懂。中途遇到的每一个坑也基本上都是自己爬出来的。</p>
+<p class="article-p">那这近两年时间我都干了什么，其实只是傻傻的做了一件事，就是长时间的盯盘、复盘、总结。一般没什么事除了吃饭睡觉就是抱着K线在啃，平均每天按八小时算，近两年时间也有五千小时了。就算是一本天书这么坚持下去也能有所领悟吧。所以我基本上可以这么说，从19年开始到现在的K线走势图，基本上随便截取哪一段30F以上连续几天的走势图，我都能猜中大概是哪一段时间，当时的市场情况以及前后大概都怎么走。交易没有捷径，哪怕别人手把手指导你。就像上学时老师一字一句的交给你，也需要大量的练习才能慢慢转化成自己的东西。</p></div><div class="comm-item"><h3>20. 关于复利</h3><p class="article-p">关于复利，我用自己亲身经历来讲一下</p>
+<p class="article-p">第一个一千万用时最长，也最痛苦，交易系统不断的重塑、打磨，耗时一年半。第二个一千万用了三个月</p>
+<p class="article-p">第三个一千万只用了40天</p>
+<p class="article-p">第四个一千万仅仅用了5天</p>
+<p class="article-p">75%资金都是在最近半年时间赚的，我现在算是真正理解了巴菲特老头子讲的复利的威力了。</p></div><div class="comm-item"><h3>21. 放弃震荡，做突破</h3><p class="article-p">其实横盘震荡的时候就像是掰手腕，如果你不擅长做震荡行情，那就当个吃瓜群众，坐山观虎斗。你可以呐喊助威，拍手鼓掌，但是别上手。直到等到胜负已分的那一刻立马杀进去乘胜追击。</p></div><div class="comm-item"><h3>22. 操作手法及盈利数据</h3><p class="article-p">实盘初始时间：2019年2月15日</p>
+<p class="article-p">实盘初始本金：约5000U（收益额/收益率）</p>
+<p class="article-p">下面会将比特皇主要盈利和亏损交易进行整理，因数据隐私，无法具体到每笔交易数据，且实盘软件的“总收益率”和“累计收益”数据经常相互矛盾、无法匹配，其客服也无法解释，因此数据统计以“累计收益”为准。即便如此，我们仍可通过已有信息获取很多结论。首先，比特皇是一名趋势交易者，每一次完整的入场到出场经常以周甚至月来计算。因此整理起来并不复杂，作者将比特皇的交易数据分为10笔，每一笔交易数据如下：</p>
+<p class="article-p">第一笔：</p>
+<p class="article-p">日期：2019年2月15日~2019年6月27日基本面：LTC减半、交易所IEO操作手法推测：全仓15~20倍做多，浮盈加仓</p>
+<p class="article-p">盈利数据：单边上涨市，比特币从4000涨到12000（约）,价格涨幅200%，此时资金累积收益率4285%，累计收益额214277美元；</p>
+<p class="article-p">第二笔：</p>
+<p class="article-p">日期：2019年6月27日~2019年12月18日基本面：xi大大喊单、政府发文严禁投机操作手法推测：趋势行情操作手法，在震荡行情中不断止损盈利数据：宽幅震荡市，比特币从12000跌到7000（约）,价格跌幅-42%%，本次资金收益率-44%，收益额-96427美元。此时资金累积收益率2357%，累计收益额117850美元；(注：图中显示收益额为217654美元，但经多组数据推算，此处数据偏离正常值过大，故不采纳)</p>
+<p class="article-p">第三笔</p>
+<p class="article-p">日期：2020年1月2日~2020年2月13日基本面：减半预期炒作操作手法推测：全仓5倍左右做多，浮盈加仓，加其他减半币仓位盈利数据：单边上涨市，BTC从7000涨到10000（约）,价格涨幅45%，本次资金收益率491%，收益额605486美元。此时资金累积收益率12044%，累计收益额723336美元；</p>
+<p class="article-p">第四笔：</p>
+<p class="article-p">日期：2020年2月14日~2020年3月13日基本面：全球疫情、美国连续熔断、bi圈312操作手法推测：全仓1倍左右做空，浮盈加仓盈利数据：单边下跌市，btc从10000跌到5000（约）,价格跌幅-50%，本次资金收益率49%，收益额357595美元。此时资金累积收益率17194%，累计收益额1080931美元；</p>
+<p class="article-p">第五笔：</p>
+<p class="article-p">日期：2020年3月13日~2020年5月9日基本面：btc减半牛市预期操作手法推测：因趋势判断错误，全程轻仓做空或套保，因严格止损，且现货涨幅弥补了一部分亏损，小幅回撤盈利数据：单边上涨市，btc从5000涨到10000（约）,价格涨幅100%，本次资金收益率-8%，收益额-82839美元。此时资金累积收益率17337%，累计收益额998092美元；</p>
+<p class="article-p">第六笔：</p>
+<p class="article-p">日期：2020年5月10日~2020年7月19日基本面：无操作手法推测：趋势行情操作手法，在震荡行情中不断止损盈利数据：窄幅震荡市，btc从10000跌到9100（约）,价格跌幅-9%，本次资金收益率-9%，收益额-94755美元。此时资金累积收益率15524%，累计收益额903337美元；</p>
+<p class="article-p">第七笔：</p>
+<p class="article-p">日期：2020年7月20日~2020年8月17日基本面：机构入场、灰度解锁盘操作手法推测：全仓2倍左右做多，浮盈加仓盈利数据：单边上涨市，btc从9100涨到12400（约）,价格涨幅36%，本次资金收益率113%，收益额1021675美元。此时资金累积收益率35335%，累计收益额1925012美元；</p>
+<p class="article-p">第八笔：</p>
+<p class="article-p">日期：2020年8月18日~2020年9月9日基本面：无操作手法推测：全仓1倍左右做空，未加仓盈利数据：单边下跌市，btc从12000跌到10000（约）,价格跌幅-17%，本次资金收益率16%，收益额303575美元。此时资金累积收益率40941%，累计收益额2228587美元；</p>
+<p class="article-p">第九笔：</p>
+<p class="article-p">日期：2020年10月8日~2021年4月14日基本面：btc减半后牛市操作手法推测：全仓1倍左右做多，浮盈加仓盈利数据：单边上涨市，btc从11000涨到63000（约）,价格涨幅473%，本次资金收益率379%，收益额8473340美元。此时资金累积收益率203672%，累计收益额10701927美元；</p>
+<p class="article-p">第十笔：</p>
+<p class="article-p">日期：2021年7月20日~2021年11月10日基本面：btc走双顶牛操作手法推测：全仓1倍左右做多，浮盈加仓盈利数据：单边上涨市，btc从30000涨到69000（约）,价格涨幅130%，本次资金收益率157%，收益额16821949美元。此时资金累积收益率524922%，累计收益额27523876美元。</p>
+<p class="article-p">累计收益计算公式如下：</p>
+<p class="article-p">5,000x(1+4285%)x(1-44%)x(1+491%)x(1+49%)x(1-8%)x(1-9%) x(1+113%)x(1+16%)x(1+379%)x(1+157%)-5,000~2752万美元</p>
+<p class="article-p">十笔交易中，数据整理如下：</p>
+<p class="article-p">①7笔盈利，3笔亏损，胜率70%;平均盈利3971128美元，平均亏损91340美元，盈亏比43倍。</p>
+<p class="article-p">②8次趋势行情中，7笔盈利，1次亏损：2次震荡行情中，全部亏损。</p>
+<p class="article-p">③6次上涨行情中，平均收益率902%;2次下跌行情中，平均收益率33%. 以上数据假设前提：</p>
+<p class="article-p">1、3年内从未提现，一直复利增长（3年来肯定有提现，老粉都知道皇哥为父为己置办房产的故事，因此实际开仓杠杆倍数只会更高）</p>
+<p class="article-p">2、比特皇只做btc, 基本不碰山寨币</p>
+<p class="article-p">3、杠杆倍数以U本位合约计算</p></div><div class="comm-item"><h3>23. 开多少倍杠杆</h3><p class="article-p">好多人私信问我一般开多少倍杠杆，下面来说一下。</p>
+<p class="article-p">开多少倍杠杆要取决于以下几个条件：</p>
+<p class="article-p">1.你的风险偏好</p>
+<p class="article-p">2.所开的合约币种</p>
+<p class="article-p">3.合约的资金大小</p>
+<p class="article-p">4.你是在做单利还是复利</p>
+<p class="article-p">5.判断行情的大小。</p>
+<p class="article-p">所以你们直接问我开多少倍杠杆，是没有任何意义的。如果你风险偏好高，小资金图高收益，等一个确定性较高的机会根据止损位杠杆能拉多高拉多高，你不这样做怎么赚第一桶金。单利和复利的区别，如果你是做单利，杠杆也可以一直保持一定的倍数。但如果是复利，随着你的资金体量上升，杠杆肯定是要降低的，提高容错率，要不然一次大失误就得推到重来。</p>
+<p class="article-p">还有一点我认为比较重要的，就是遇到大的行情，要敢于重仓操作，因为大行情可遇不可求，只要抓住一波你的资金体量可能就会提高一个级别。</p>
+<p class="article-p">一些熟悉我的老粉们应该知道我实盘这波收益是从1万复利做起来的，第一笔交易就是20倍杠杆做多BTC半个月的时间滚仓到十几万，然后杠杆就逐渐降了下来，资金在几十万的时候一般不超过10倍。做到两三百万的时候，杠杆一般不会超过五倍。目前的资金量我可能一般行情也就开个三倍左右。 （主要指BTC）</p>
+<p class="article-p">以上是我成长过程中的一些心得体会，供大家参考</p></div><div class="comm-item"><h3>24. 不要和趋势做对</h3><p class="article-p">我猜你们很多人应该都在摸顶空，这个我在19年4000-14000已经经历过了。多头趋势行情中摸顶空和空头趋势行情中抄底多，这是交易的大忌，不要和趋势做对，道理谁都懂，但是没有经历惨痛的教训是改不了的。光这一点，我交的学费应该最少有两百万。</p></div><div class="comm-item"><h3>25. 震荡行情的特征和操作原则</h3><p class="article-p">观察图1中ABC下跌的斜率和成交量，得到的信息是下跌势能逐渐放缓，成交量逐渐减少，像筑底的形态。最近这几天做合约的朋友应该能感受到C段下跌震的吐血的感觉，有点像带点下降趋势的震荡行情。震荡行情是指股价或指数在某一价格区间内反复震荡盘整的股市行情，表现出上下两难、蓄势待变的市场特性。</p></div><div class="comm-item"><h3>26. 特征</h3><p class="article-p">震荡行情的多空双方处于势均力敌的状态下，股价在一定范围内持续上下波动，没有明显的涨势和跌势的水平趋势。</p></div><div class="comm-item"><h3>27. 原则</h3><p class="article-p">忌追涨忌杀跌及时获利了结敢于抄底减少持股时间减少持股品种降低盈利预期</p></div><div class="comm-item"><h3>28. 等待30%以上的机会</h3><p class="article-p">我现在一般做单的状态是这样的，首先观察大势，感觉行情有可能出现一波30%以上波动的机会的时候，耐心等待，只要是有可能出现转折的地方都先开进去，如果行情符合预期，就一直拿着，找合适的机会加仓（这里啰嗦一句，如果说找行情的转折点是有运气成分在里面，那么加仓就完全是一个技术活了，何时加仓，加多少。都特别要谨慎，没有把握的地方宁愿不加。因为加错很容易影响心态。）如果行情没有按预期走，就止损对冲或者止盈出局，等待下一次机会。这样做有一个弊端，就是经常有可能盈利五个点甚至十个点的单子拿到成本价出局，有时候忙活一个月不断的在坐过山车，止损。但是，只要做对一波行情，就会盈利很多很多。小资金想做大，我认为最好的方法也是这样的，拿能亏得起的钱，耐心等待盈亏比最大的机会，最少1:10以上。现在高杠杆的交易所那么多，直接开个四十倍五十倍进去，爆仓止损。错了等下一次。做对了就盈利加仓，只要能抓住一波行情，本金最少能翻十几二十倍。而不是频繁撸短线，这样只会让你的格局越来越小，眼里只能看到几个点的波动。</p></div><div class="comm-item"><h3>29. 一条人人都知道的消息价值为零</h3><p class="article-p">我在刚开始学交易时仅仅只是把技术分析的基础知识了解后就再没有看过相关书籍了，因为看多了反而有可能让自己走火入魔。如果把技术分析比做外功，那么心态就是所谓的内功了，祖师爷的《股票大作手回忆录》就是上乘的内功秘籍。金老爷子的武侠小说中往往那些内功深厚之人仅凭一招半式就能轻松打败那些只会花拳绣腿的渣渣。</p>
+<p class="article-p">回到大家所熟悉的领域，肥宅老师只看形态，tony老师一根均线走天下，就是这样简单的一招半式。他们能在这个24*365交易的市场活这么久并取得卓越的成绩，哪个不是有良好的心态和强大的自控力。再说说关于赛道的问题，我觉得在投机领域，加密货币和股市等传统交易市场相比，就相当于线下生意比电商，传统媒体比自媒体，传统金融比互联网金融的区别。时过境迁，新兴行业才更值得我们年轻人去拥抱，跟一群60后，70后的老油条去拼搏厮杀显然胜率要低很多。</p></div>
+        </details>
+      </section>
+
+      <footer>
+        以上档案由 Trader-Archives 独立清洗核验（零水印 · 本人原图与社区复盘物理隔离）。历史收益均出自公开自述与媒体专访，非投资建议，请 DYOR。
+      </footer>
+    </main>
+  </div>
+
+  <!-- Fullscreen Lightbox Modal -->
+  <div class="lb-mask" id="lightbox" role="dialog" aria-modal="true" aria-label="原图预览">
+    <div class="lb-bar">
+      <div class="lb-cap" id="lbCap">原图预览</div>
+      <div class="lb-actions">
+        <button class="lb-btn" id="lbPrev" type="button">← 上一张</button>
+        <button class="lb-btn" id="lbNext" type="button">下一张 →</button>
+        <button class="lb-btn lb-close" id="lbClose" type="button">关闭 (ESC)</button>
+      </div>
+    </div>
+    <img class="lb-img" id="lbImg" src="" alt="原图放大预览">
+  </div>
+
+  <script>
+    (function() {
+      // 1. Reading progress bar
+      const bar = document.getElementById('pbar');
+      window.addEventListener('scroll', () => {
+        const h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = h > 0 ? Math.min(100, (window.scrollY / h) * 100) + '%' : '0%';
+      }, { passive: true });
+
+      // 2. Thematic filter tabs (wb / qa / gal)
+      document.querySelectorAll('.pill-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const grp = btn.dataset.group;
+          const flt = btn.dataset.filter;
+          document.querySelectorAll('.pill-btn[data-group="' + grp + '"]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          if (grp === 'wb') {
+            document.querySelectorAll('[data-wb-zone]').forEach(z => {
+              z.classList.toggle('is-hidden', flt !== 'all' && z.dataset.wbZone !== flt);
+            });
+          } else if (grp === 'qa') {
+            document.querySelectorAll('[data-qa-zone]').forEach(z => {
+              z.classList.toggle('is-hidden', flt !== 'all' && z.dataset.qaZone !== flt);
+            });
+          } else if (grp === 'gal') {
+            document.querySelectorAll('[data-gal]').forEach(c => {
+              c.classList.toggle('is-hidden', flt !== 'all' && c.dataset.gal !== flt);
+            });
+          }
+        });
+      });
+
+      // 3. Live keyword search across 29 Weibo notes & 50 Q&As
+      const sInput = document.getElementById('searchInput');
+      const sStatus = document.getElementById('searchStatus');
+      sInput.addEventListener('input', () => {
+        const q = sInput.value.trim().toLowerCase();
+        const items = document.querySelectorAll('.searchable');
+        if (!q) {
+          items.forEach(el => el.classList.remove('is-hidden'));
+          sStatus.style.display = 'none';
+          return;
+        }
+        // Show all zones while searching
+        document.querySelectorAll('[data-wb-zone], [data-qa-zone]').forEach(z => z.classList.remove('is-hidden'));
+        let hits = 0;
+        items.forEach(el => {
+          const ok = el.textContent.toLowerCase().includes(q);
+          el.classList.toggle('is-hidden', !ok);
+          if (ok) hits++;
+        });
+        sStatus.textContent = '共命中 ' + hits + ' 条心法/问答';
+        sStatus.style.display = 'block';
+      });
+
+      // 4. Fullscreen Lightbox with keyboard navigation
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lbImg');
+      const lbCap = document.getElementById('lbCap');
+      const lbPrev = document.getElementById('lbPrev');
+      const lbNext = document.getElementById('lbNext');
+      const lbClose = document.getElementById('lbClose');
+      const zoomables = Array.from(document.querySelectorAll('img.zoomable'));
+      let curIdx = -1;
+
+      function openAt(idx) {
+        if (idx < 0 || idx >= zoomables.length) return;
+        curIdx = idx;
+        const img = zoomables[idx];
+        lbImg.src = img.getAttribute('src');
+        lbCap.textContent = img.dataset.caption || img.alt || '原图预览';
+        lb.classList.add('open');
+        lb.scrollTop = 0;
+        document.body.style.overflow = 'hidden';
+      }
+      function closeLb() {
+        lb.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+      zoomables.forEach((img, idx) => {
+        img.addEventListener('click', () => openAt(idx));
+      });
+      lbPrev.addEventListener('click', () => openAt((curIdx - 1 + zoomables.length) % zoomables.length));
+      lbNext.addEventListener('click', () => openAt((curIdx + 1) % zoomables.length));
+      lbClose.addEventListener('click', closeLb);
+      lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', e => {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLb();
+        else if (e.key === 'ArrowLeft') lbPrev.click();
+        else if (e.key === 'ArrowRight') lbNext.click();
+      });
+    })();
+  </script>
+</body>
+</html>
