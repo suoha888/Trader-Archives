@@ -1519,7 +1519,7 @@ function hydrateMetaAndKpis() {
   if (mode === 'hf_clustered') { $('lbl-cluster').hidden = false; $('chk-cluster').checked = true; clusterMode = true; $('tr-search-wrap').hidden = false; }
   if ((T.symbols || []).length >= 2 && mode !== 'dual_split') $('tf-sym-btn').hidden = false;
   $('p-note').textContent = m.disclaimer || '仅作复盘学习，不构成任何投资建议。';
-  if (Array.isArray(m.footer_notes) && m.footer_notes.length) {
+  if ($('footer-note') && Array.isArray(m.footer_notes) && m.footer_notes.length) {
     $('footer-note').innerHTML = '<b>数据说明</b>' + m.footer_notes.map((s) => '<span>' + esc(s) + '</span>').join('') + '<span>布局模式：<b>' + esc(mode) + '</b></span>';
   }
 }
