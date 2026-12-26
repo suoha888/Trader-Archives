@@ -74,8 +74,16 @@ select{border:1.5px solid var(--accent);border-radius:7px;padding:3px 6px;backgr
 .focus[hidden]{display:none}
 .focus button{border:0;background:var(--yellow);color:var(--ink);width:18px;height:18px;border-radius:50%;
   cursor:pointer;font-size:11px;font-weight:800;display:grid;place-items:center}
+.live-pill{margin-left:auto;display:inline-flex;align-items:center;gap:4px;font-weight:800;font-size:11px;
+  padding:2.5px 8px;border-radius:999px;background:#DCFCE7;color:#065F46;
+  border:1.5px solid #86EFAC;white-space:nowrap;flex:0 0 auto}
+.live-pill[hidden]{display:none}
+.live-pill.warn{background:#FEF3C7;color:#92400E;border-color:#FCD34D}
+.live-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:#10B981;animation:pdot 1.4s ease-in-out infinite}
+.live-pill.warn::before{background:#D97706}
 .clock{margin-left:auto;font-weight:800;font-size:13px;background:#fff;
   border:1.5px solid var(--accent);border-radius:7px;padding:3px 9px;flex:0 0 auto}
+.live-pill:not([hidden]) + .clock{margin-left:4px}
 
 /* ===== 主体 ===== */
 .layout{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 438px;

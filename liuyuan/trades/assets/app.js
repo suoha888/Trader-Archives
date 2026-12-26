@@ -273,8 +273,12 @@ function barIdxAt(key, ms) {
   return -1;
 }
 function candleAt(key, ms) {
+  const arr = (KCACHE[key] && KCACHE[key].klines && KCACHE[key].klines[bar]) || [];
+  if (!arr.length) return null;
   const m = barIdxAt(key, ms);
-  return m >= 0 ? KCACHE[key].klines[bar][m] : null;
+  if (m >= 0) return arr[m];
+  if (ms >= arr[arr.length - 1][0]) return arr[arr.length - 1];
+  return null;
 }
 function countUpTo(key, ms) {
   const arr = (KCACHE[key] && KCACHE[key].klines && KCACHE[key].klines[bar]) || [];
@@ -1106,6 +1110,7 @@ async function selectSymbol(key, keepFocus) {
   if (focusT) recomputeFocus();
   buildSeekMarks(); buildPostMarks(); if (trFilter === 'sym') { pageIdx = 0; buildTrades(); }
   render(); applyView();
+  if (liveApi) syncLiveKlines(key, bar);
 }
 
 /* ---------- Solo replay & 3-Tab panel ---------- */
@@ -1282,6 +1287,7 @@ function switchBar(targetBar) {
   buildSeekMarks(); buildPostMarks(); render(); applyView(); if (focusT) renderSoloDetail(focusT);
   requestAnimationFrame(() => { fitCharts(); applyView(); renderAllOverlays(); });
   setTimeout(() => { syncRsiRanges(); renderAllOverlays(); }, 120);
+  if (liveApi) syncLiveKlines(slotKey.a, bar);
 }
 function toggleInd(name) {
   indOn[name] = !indOn[name];
@@ -1524,6 +1530,181 @@ function hydrateMetaAndKpis() {
   }
 }
 
+/* ---------- Optional Live Incremental Sync (VPS Relay) ---------- */
+let liveApi = '', livePortfolioId = '', liveLastSyncMs = 0, liveBarsAdded = 0, livePortfolioSynced = false;
+let liveKlineTimer = null, livePortTimer = null;
+
+function resolveLiveConfig() {
+  const sp = new URLSearchParams(window.location.search);
+  const qApi = safeHttpUrl(sp.get('live_api') || '');
+  const mApi = safeHttpUrl((T && T.meta && T.meta.live_api) || '');
+  liveApi = (qApi || mApi || '').replace(/\/+$/, '');
+  const mPid = (T && T.meta && T.meta.portfolio_id) ? String(T.meta.portfolio_id) : '';
+  if (/^\d{6,24}$/.test(mPid)) livePortfolioId = mPid;
+  else {
+    const src = String((T && T.meta && (T.meta.trader_handle || T.meta.account)) || '');
+    const m = src.match(/(\d{15,24})/);
+    if (m) livePortfolioId = m[1];
+  }
+}
+
+function updateLiveBadge(ok, note) {
+  const el = $('live-badge'); if (!el || !liveApi) return;
+  el.hidden = false;
+  el.classList.toggle('warn', !ok);
+  const t = liveLastSyncMs ? fmtMD(liveLastSyncMs).slice(6) : '';
+  el.textContent = ok ? ('LIVE ' + (note || t)) : ('快照模式');
+}
+
+async function syncLiveKlines(key, tf) {
+  if (!liveApi || !key || !KCACHE[key] || !KCACHE[key].klines || !KCACHE[key].klines[tf]) return false;
+  const karr = KCACHE[key].klines[tf];
+  if (!karr.length) return false;
+  const lastTs = karr[karr.length - 1][0];
+  try {
+    const url = liveApi + '/api/klines?symbol=' + encodeURIComponent(key) + '&bar=' + encodeURIComponent(tf) + '&after=' + encodeURIComponent(lastTs);
+    const resp = await fetch(url, { cache: 'no-store' });
+    if (!resp.ok) { updateLiveBadge(false); return false; }
+    const d = await resp.json();
+    const newK = d.klines || [], newV = d.volumes || [];
+    if (!newK.length) { liveLastSyncMs = d.ts_ms || Date.now(); updateLiveBadge(true); return true; }
+
+    const varr = (KCACHE[key].volumes && KCACHE[key].volumes[tf]) ? KCACHE[key].volumes[tf] : null;
+    const idxByTs = new Map();
+    for (let i = Math.max(0, karr.length - 32); i < karr.length; i++) idxByTs.set(karr[i][0], i);
+    let added = 0, updated = false;
+    for (let i = 0; i < newK.length; i++) {
+      const row = newK[i], ts = row[0], vol = newV[i] != null ? newV[i] : 0;
+      if (idxByTs.has(ts)) {
+        const j = idxByTs.get(ts);
+        if (karr[j][4] !== row[4] || karr[j][2] !== row[2] || karr[j][3] !== row[3]) updated = true;
+        karr[j] = row;
+        if (varr && j < varr.length) varr[j] = vol;
+      } else if (ts > karr[karr.length - 1][0]) {
+        karr.push(row);
+        if (varr) varr.push(vol);
+        idxByTs.set(ts, karr.length - 1);
+        added++;
+      }
+    }
+    liveLastSyncMs = d.ts_ms || Date.now();
+    liveBarsAdded += added;
+    if (added > 0 || updated) {
+      prepSymbolLWC(key);
+      const wasAtEnd = timeline.length > 0 && idx >= timeline.length - 2;
+      const anchorKey = (L && L.timeline_anchor && KCACHE[L.timeline_anchor]) ? L.timeline_anchor : slotKey.a;
+      if (tf === bar && (key === anchorKey || key === slotKey.a)) {
+        if (key === anchorKey) {
+          timeline = KCACHE[anchorKey].klines[bar].map((r) => r[0]);
+          buildEquitySeries();
+        }
+        if (wasAtEnd && view === 'all' && !focusT) {
+          idx = timeline.length - 1;
+          anchorMs = timeline[idx];
+        }
+        dataKey = '';
+        render();
+        if (added > 0 && view === 'all' && !focusT) applyView();
+      }
+    }
+    updateLiveBadge(true);
+    return true;
+  } catch (e) {
+    updateLiveBadge(false);
+    return false;
+  }
+}
+
+async function syncLivePortfolio() {
+  if (!liveApi || !livePortfolioId) return false;
+  try {
+    const resp = await fetch(liveApi + '/api/portfolio?id=' + encodeURIComponent(livePortfolioId), { cache: 'no-store' });
+    if (!resp.ok) return false;
+    const d = await resp.json();
+    const det = d.detail || {}, perf = d.performance || {};
+    let changed = false;
+    if (det.marginBalance != null) { T.meta.account_margin = det.marginBalance; T.meta.official_equity = det.marginBalance; changed = true; }
+    if (det.copyAum != null) { T.meta.aum = det.copyAum; changed = true; }
+    if (det.copierPnl != null) { T.meta.copier_pnl = det.copierPnl; changed = true; }
+    if (perf.cum_pnl != null) { T.meta.official_cum_pnl = perf.cum_pnl; changed = true; }
+
+    // Merge any newly closed or updated positions keyed by pid OR (key|side|open_ts)
+    const byPid = new Map(), bySig = new Map();
+    for (const t of T.trades) {
+      if (t.pid) byPid.set(String(t.pid), t);
+      bySig.set(tradeKey(t) + '|' + t.side + '|' + Number(t.open_ts), t);
+    }
+    let tradesChanged = false;
+    for (const p of (d.positions || [])) {
+      const pid = String(p.id || p.positionId || '');
+      if (!p.symbol || !p.opened || p.avgCost == null) continue;
+      const symKey = String(p.symbol).toUpperCase();
+      const side = p.side === 'short' ? 'short' : 'long';
+      const sig = symKey + '|' + side + '|' + Number(p.opened);
+      const ex = (pid && byPid.get(pid)) || bySig.get(sig);
+      if (ex) {
+        if (p.closingPnl != null && Math.abs((ex.pnl || 0) - p.closingPnl) > 0.01) { ex.pnl = p.closingPnl; tradesChanged = true; }
+        if (p.closed && ex.close_ts == null) {
+          ex.close_ts = p.closed; ex.close_px = p.avgClosePrice; ex.close_conf = 'exact';
+          ex.hold_h = Math.round((p.closed - ex.open_ts) / 36000) / 100;
+          tradesChanged = true;
+        }
+        if (p.closedVolume != null) ex.closed_vol = p.closedVolume;
+      } else {
+        const nextId = T.trades.reduce((mx, x) => Math.max(mx, Number(x.id) || 0), 0) + 1;
+        const symShort = symKey.replace(/USDT$/, '');
+        const qty = Number(p.maxOpenInterest || p.closedVolume || 0);
+        const nt = {
+          id: nextId, pid, sym: symShort, key: symKey, inst: symKey + ' 永续',
+          side, lev: p.isolated ? '逐仓' : '全仓',
+          qty, closed_vol: Number(p.closedVolume || 0),
+          open_px: Number(p.avgCost), close_px: p.avgClosePrice != null ? Number(p.avgClosePrice) : null,
+          open_ts: Number(p.opened), close_ts: p.closed != null ? Number(p.closed) : null,
+          hold_h: p.closed ? Math.round((p.closed - p.opened) / 36000) / 100 : null,
+          notional: qty * Number(p.avgCost), pnl: Number(p.closingPnl || 0),
+          close_conf: p.closed ? 'exact' : 'reported', legs_status: 'none', legs: [], quotes: [], shots: [],
+        };
+        T.trades.push(nt);
+        if (pid) byPid.set(pid, nt);
+        bySig.set(sig, nt);
+        tradesChanged = true;
+      }
+    }
+    livePortfolioSynced = true;
+    liveLastSyncMs = d.ts_ms || Date.now();
+    if (changed || tradesChanged) {
+      hydrateMetaAndKpis();
+      if (tradesChanged) { buildSymbar(); buildTrades(); buildSeekMarks(); buildEquitySeries(); }
+      render();
+    }
+    updateLiveBadge(true);
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
+
+function startLiveSync() {
+  resolveLiveConfig();
+  if (!liveApi) return;
+  const anchorKey = (L && L.timeline_anchor && KCACHE[L.timeline_anchor]) ? L.timeline_anchor : slotKey.a;
+  syncLiveKlines(slotKey.a, bar);
+  if (anchorKey && anchorKey !== slotKey.a) syncLiveKlines(anchorKey, bar);
+  if (livePortfolioId) syncLivePortfolio();
+  if (liveKlineTimer) clearInterval(liveKlineTimer);
+  liveKlineTimer = setInterval(() => {
+    if (document.hidden || view !== 'all' || focusT) return;
+    syncLiveKlines(slotKey.a, bar);
+  }, 10000);
+  if (livePortTimer) clearInterval(livePortTimer);
+  if (livePortfolioId) {
+    livePortTimer = setInterval(() => {
+      if (document.hidden) return;
+      syncLivePortfolio();
+    }, 60000);
+  }
+}
+
 async function boot() {
   const trResp = await fetch('data/trades.json');
   if (!trResp.ok) throw new Error('trades.json HTTP ' + trResp.status);
@@ -1579,10 +1760,13 @@ async function boot() {
   requestAnimationFrame(() => { fitCharts(); applyView(); renderAllOverlays(); });
   setTimeout(() => { fitCharts(); renderAllOverlays(); }, 180);
   if ((T.symbols || []).length > slots.length) setTimeout(preloadAllSymbols, 250);
+  startLiveSync();
 
   window.__kolTradeK = {
     get mode() { return mode; }, get bar() { return bar; }, get view() { return view; }, get focus() { return focus; },
     get timeline() { return timeline; }, get layout() { return L; }, toSec, fromSec, tickLabel,
+    get liveState() { return { liveApi, livePortfolioId, liveLastSyncMs, liveBarsAdded, livePortfolioSynced }; },
+    syncNow: async () => { await syncLiveKlines(slotKey.a, bar); if (livePortfolioId) await syncLivePortfolio(); },
     seekToIdx: (i) => { idx = Math.max(0, Math.min(timeline.length - 1, i)); anchorMs = timeline[idx]; render(); if (view === 'play') applyView(); },
     stop, play, jumpToTrade: (id) => { const t = T.trades.find((x) => String(x.id) === String(id)); if (t) jumpToTrade(t); },
   };
