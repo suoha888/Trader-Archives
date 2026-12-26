@@ -25,6 +25,17 @@ const LOGO = {
   ETHUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#627EEA"/><polygon fill="#fff" fill-opacity=".65" points="32,10 32,26.4 45.8,32.6"/><polygon fill="#fff" points="32,10 18.2,32.6 32,26.4"/><polygon fill="#fff" fill-opacity=".65" points="32,42.5 32,54 45.8,35.3"/><polygon fill="#fff" points="32,54 32,42.5 18.2,35.3"/><polygon fill="#fff" fill-opacity=".25" points="32,40 45.8,32.6 32,26.4"/><polygon fill="#fff" fill-opacity=".6" points="18.2,32.6 32,40 32,26.4"/></svg>',
   SOLUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#14F195"/><rect x="16" y="18" width="32" height="6" rx="3" fill="#0F172A"/><rect x="16" y="29" width="32" height="6" rx="3" fill="#0F172A"/><rect x="16" y="40" width="32" height="6" rx="3" fill="#0F172A"/></svg>',
   ZECUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#F4B728"/><circle cx="32" cy="32" r="24" fill="none" stroke="#fff" stroke-width="3.2"/><path fill="#fff" d="M29.4 13.5h5.2v5.3h9.2v4.6L28.6 40.6h15.2v5h-9.2v5.2h-5.2v-5.2h-9.2v-4.6l15.2-17.2H20.2v-5h9.2v-5.3z"/></svg>',
+  CLUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#1E293B"/><path fill="#F59E0B" d="M32 13c0 0-14 16.5-14 26.2a14 14 0 0 0 28 0C46 29.5 32 13 32 13z"/><path fill="#FEF3C7" fill-opacity=".75" d="M26.5 38.5a6.5 6.5 0 0 0 5.5 6.4 9 9 0 0 1-5.5-6.4z"/></svg>',
+  SNDKUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#E11D48"/><rect x="19" y="16" width="26" height="32" rx="4" fill="#fff"/><path fill="#E11D48" d="M24 22h16v4H24zm0 8h16v4H24zm0 8h10v4H24z"/></svg>',
+  SKHYNIXUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#EA580C"/><path fill="#fff" d="M18 22h28v20H18z" fill-opacity=".18"/><path stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" d="M22 25h20M22 32h20M22 39h20M26 16v6M38 16v6M26 42v6M38 42v6"/></svg>',
+  MUUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#0284C7"/><ellipse cx="32" cy="32" rx="20" ry="10" transform="rotate(-24 32 32)" fill="none" stroke="#fff" stroke-width="3.2"/><circle cx="32" cy="32" r="5" fill="#fff"/></svg>',
+  MINIMAXUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#7C3AED"/><path fill="#fff" d="M16 42V22h6l10 12 10-12h6v20h-6V31l-10 11-10-11v11z"/></svg>',
+  ANTUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#D97757"/><path fill="#fff" d="M35.8 18h5.4l10.2 28h-5.6l-2.2-6.4H33.5l-2.1 6.4h-5.6L35.8 18zm1.1 16.8h5.2l-2.6-8.2-2.6 8.2zM22.2 18h5.2L17.6 46h-5.4L22.2 18z"/></svg>',
+  NVDAUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#76B900"/><path fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" d="M16 32c5-10 17-12 27-6-4 10-14 14-24 10 4-6 11-8 18-5"/></svg>',
+  SOXLUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#2563EB"/><rect x="20" y="20" width="24" height="24" rx="4" fill="none" stroke="#fff" stroke-width="3.5"/><rect x="27" y="27" width="10" height="10" rx="2" fill="#FDE047"/></svg>',
+  SPCXUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#0F172A"/><path fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" d="M18 44Q34 22 50 18"/><path fill="#fff" d="M22 22l18 22h-6L16 22z"/></svg>',
+  HYPEUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#0D9488"/><path fill="#fff" d="M18 32c0-7 5-12 10-12 6 0 7 6 12 6 3 0 6-2 6-6v24c0-4-3-6-6-6-5 0-6 6-12 6-5 0-10-5-10-12z"/></svg>',
+  TRUMPUSDT: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#B91C1C"/><polygon fill="#FDE047" points="32,14 36.8,25.6 49.4,26.5 39.8,34.7 42.8,47 32,40.3 21.2,47 24.2,34.7 14.6,26.5 27.2,25.6"/></svg>',
 };
 
 const esc = (s) => String(s == null ? '' : s)
@@ -298,6 +309,9 @@ function calcLivePnl(t, curMs) {
   const mark = c ? c[4] : t.open_px;
   const lev = parseFloat(t.lev) || 1;
   let curQty = t.open_px > 0 ? (tradeNotional(t) / t.open_px) : 0;
+  if (t.close_ts == null && !t.is_open && Number(t.closed_vol || 0) > 0 && Number(t.qty || 0) > Number(t.closed_vol || 0)) {
+    curQty = Number(t.qty) - Number(t.closed_vol);
+  }
   let avgPx = t.open_px, partRealized = 0;
   if (t.legs_status === 'complete' && t.legs && t.legs.length) {
     let q = 0, cost = 0, real = 0;
@@ -446,15 +460,22 @@ function buildEquitySeries() {
   const n = timeline.length;
   const initCap = (L.equity_mode === 'account_balance' && T.meta.init_capital) ? Number(T.meta.init_capital) : 0;
   const lock = new Array(n), up = new Array(n), eq = new Array(n), closes = [];
-  const tInfo = T.trades.map((t) => ({ t, key: tradeKey(t), oc: snap(t.open_ts), cc: t.close_ts != null ? snap(t.close_ts) : Infinity, pnl: tradePnl(t) }));
+  const tInfo = T.trades.map((t) => {
+    const partialReal = (t.close_ts == null && !t.is_open && tradePnl(t) !== 0);
+    const lastLegTs = (partialReal && t.legs && t.legs.length) ? snap(t.legs[t.legs.length - 1].ts) : null;
+    return { t, key: tradeKey(t), oc: snap(t.open_ts), cc: t.close_ts != null ? snap(t.close_ts) : Infinity, partialReal, partTs: lastLegTs || (n ? timeline[n - 1] : Infinity), pnl: tradePnl(t) };
+  });
   let real = 0, mx = initCap || 1, mn = initCap || 0;
   for (let i = 0; i < n; i++) {
     const ms = timeline[i];
     let floating = 0;
     for (const it of tInfo) {
       if (it.cc === ms) { real += it.pnl; closes.push({ i, v: initCap + real }); }
-      else if (it.oc <= ms && ms < it.cc && KCACHE[it.key]) {
-        floating += calcLivePnl(it.t, ms).upnl;
+      else {
+        if (it.partialReal && it.partTs === ms) { real += it.pnl; closes.push({ i, v: initCap + real }); }
+        if (it.oc <= ms && ms < it.cc && KCACHE[it.key]) {
+          floating += calcLivePnl(it.t, ms).upnl;
+        }
       }
     }
     lock[i] = initCap + real;
@@ -761,7 +782,7 @@ function renderAiLayer(sl) {
     leftTagYs.push(zMid);
     const zw = Math.min(280, String(z.label).length * 9 + 22);
     placedC.push({ x: 8 + zw / 2, y: zMid, w: zw, h: 22 });
-    h += '<div class="ai-zone ' + esc(z.type || 'flip') + '" style="top:' + top.toFixed(1) + 'px;height:' + zH.toFixed(1) + 'px"><span class="ai-ztag">' + esc(z.label) + '</span></div>';
+    h += '<div class="ai-zone ' + esc(z.type || z.kind || 'flip') + '" style="top:' + top.toFixed(1) + 'px;height:' + zH.toFixed(1) + 'px"><span class="ai-ztag">' + esc(z.label) + '</span></div>';
   }
   const soloPlay = !!(focusT && view === 'play');
   const curMs = timeline[idx];
@@ -788,7 +809,8 @@ function renderAiLayer(sl) {
     let ax = null, ay = null;
     try { ax = c.timeScale().timeToCoordinate(toSec(snap(co.ts))); ay = s.priceToCoordinate(co.px); } catch (e) {}
     if (ax == null || ay == null || !isFinite(ax) || !isFinite(ay) || ax < 10 || ax > W - 10 || ay < 6 || ay > maxY) continue;
-    const bw = Math.min(250, String(co.txt).length * 9 + 24), bh = 24;
+    const coTxt = co.txt != null ? co.txt : (co.text || '');
+    const bw = Math.min(250, String(coTxt).length * 9 + 24), bh = 24;
     let lx = Math.max(bw / 2 + 8, Math.min(W - bw / 2 - 8, ax + (co.dx || 0)));
     let ly = Math.max(16, Math.min(maxY - bh / 2 - 4, ay + (co.dy || (co.pos === 'above' ? -36 : 36))));
     const collides = (tx, ty) => placedC.some((p) => Math.abs(p.x - tx) < (p.w + bw) * 0.48 && Math.abs(p.y - ty) < ((p.h || bh) + bh) * 0.5 + 3);
@@ -802,7 +824,7 @@ function renderAiLayer(sl) {
     placedC.push({ x: lx, y: ly, w: bw, h: bh });
     const stroke = co.tone === 'down' ? '#D9383A' : (co.tone === 'up' ? '#0A8F5B' : (co.tone === 'info' ? '#2563EB' : '#D97706'));
     svgLines += '<line x1="' + ax.toFixed(1) + '" y1="' + ay.toFixed(1) + '" x2="' + lx.toFixed(1) + '" y2="' + ly.toFixed(1) + '" stroke="' + stroke + '" stroke-width="1.3" stroke-dasharray="3 2" opacity="0.85"/><circle cx="' + ax.toFixed(1) + '" cy="' + ay.toFixed(1) + '" r="3.6" fill="' + stroke + '" stroke="#fff" stroke-width="1.5"/>';
-    h += '<div class="ai-callout ' + esc(co.tone || 'warn') + '" style="left:' + lx.toFixed(1) + 'px;top:' + ly.toFixed(1) + 'px">' + esc(co.txt) + '</div>';
+    h += '<div class="ai-callout ' + esc(co.tone || 'warn') + '" style="left:' + lx.toFixed(1) + 'px;top:' + ly.toFixed(1) + 'px">' + esc(coTxt) + '</div>';
   }
   if (svgLines) h = '<svg class="ai-svg" viewBox="0 0 ' + W + ' ' + H + '">' + svgLines + '</svg>' + h;
   box.innerHTML = h;
@@ -884,8 +906,13 @@ function render() {
   const actives = [];
   for (const t of T.trades) {
     const oc = snap(t.open_ts), cc = t.close_ts != null ? snap(t.close_ts) : Infinity;
+    const isPartialReal = (t.close_ts == null && !t.is_open && tradePnl(t) !== 0);
+    const partTs = (isPartialReal && t.legs && t.legs.length) ? snap(t.legs[t.legs.length - 1].ts) : (timeline.length ? timeline[timeline.length - 1] : Infinity);
     if (cc <= curMs) { realized += tradePnl(t); closedCount++; if (tradePnl(t) > 0) winCount++; }
-    else if (oc <= curMs) actives.push(t);
+    else {
+      if (isPartialReal && partTs <= curMs) { realized += tradePnl(t); closedCount++; if (tradePnl(t) > 0) winCount++; }
+      if (oc <= curMs) actives.push(t);
+    }
   }
   let upnl = 0;
   for (const t of actives) {
@@ -982,12 +1009,26 @@ function applyView() {
     const c = charts[sl]; if (!c) continue;
     try {
       if (view === 'all') {
+        const k = slotKey[sl];
+        const sArr = (LWC_CACHE[k] && LWC_CACHE[k].klines && LWC_CACHE[k].klines[bar]) || [];
         if (focus) {
           c.timeScale().applyOptions({ rightOffset: 4 });
-          c.timeScale().setVisibleLogicalRange({ from: focus.zoomFrom, to: focus.zoomTo + (focus.zoomTo >= timeline.length - 1 ? 6 : 2) });
-        } else if (L.default_view_window === 'recent_window' && timeline.length > Math.floor(w / MIN_BAR_PX)) {
+          if (sArr.length && timeline.length) {
+            const msA = timeline[Math.max(0, Math.min(timeline.length - 1, focus.zoomFrom))];
+            const msB = timeline[Math.max(0, Math.min(timeline.length - 1, focus.zoomTo))];
+            const secA = toSec(msA), secB = toSec(msB);
+            let iA = sArr.findIndex((x) => x.time >= secA);
+            if (iA < 0) iA = 0;
+            let iB = sArr.length - 1;
+            for (let j = sArr.length - 1; j >= 0; j--) { if (sArr[j].time <= secB) { iB = j; break; } }
+            if (iB < iA) iB = Math.min(sArr.length - 1, iA + 20);
+            c.timeScale().setVisibleLogicalRange({ from: iA, to: iB + (iB >= sArr.length - 1 ? 6 : 2) });
+          } else {
+            c.timeScale().setVisibleLogicalRange({ from: focus.zoomFrom, to: focus.zoomTo + (focus.zoomTo >= timeline.length - 1 ? 6 : 2) });
+          }
+        } else if (L.default_view_window === 'recent_window' && sArr.length > Math.floor(w / MIN_BAR_PX)) {
           const maxB = Math.floor(w / MIN_BAR_PX);
-          c.timeScale().setVisibleLogicalRange({ from: Math.max(0, timeline.length - maxB), to: timeline.length - 1 });
+          c.timeScale().setVisibleLogicalRange({ from: Math.max(0, sArr.length - maxB), to: sArr.length - 1 });
         } else {
           c.timeScale().applyOptions({ rightOffset: 0 });
           c.timeScale().fitContent();
@@ -1107,9 +1148,9 @@ function renderSoloDetail(t) {
     body = '<div class="ai-card"><div class="ai-toprow"><span class="ai-setup">' + esc(rev.setup_tag) + '</span>' + barHint + '</div>' +
       '<div class="ai-recap">' +
       '<div class="ai-rc"><label>仓位</label><b>' + esc(tradeSym(t)) + ' ' + (t.side === 'short' ? '空' : '多') + ' ' + esc(t.lev || '') + '</b></div>' +
-      '<div class="ai-rc"><label>净盈亏 / 回报</label><b class="' + (pnl >= 0 ? 'up' : 'down') + '">' + fmtSig(pnl) + ' (' + fmtPct(roi) + ')</b></div>' +
+      '<div class="ai-rc"><label>净盈亏 / 回报</label><b class="' + (t.is_open && pnl === 0 ? '' : (pnl >= 0 ? 'up' : 'down')) + '">' + (t.is_open && pnl === 0 ? '在场(未实现)' : (fmtSig(pnl) + ' (' + fmtPct(roi) + ')')) + '</b></div>' +
       '<div class="ai-rc"><label>入场</label><b>' + fmtMD(t.open_ts) + ' @' + fmtPx(t.open_px) + '</b></div>' +
-      '<div class="ai-rc"><label>出场' + (t.close_conf ? ' (' + esc(CONF[t.close_conf] || t.close_conf) + ')' : '') + '</label><b>' + (t.close_ts != null ? fmtMD(t.close_ts) + ' @' + fmtPx(t.close_px) : '待考') + '</b></div></div>' +
+      '<div class="ai-rc"><label>出场' + (t.close_conf ? ' (' + esc(CONF[t.close_conf] || t.close_conf) + ')' : '') + '</label><b>' + (t.close_ts != null ? fmtMD(t.close_ts) + ' @' + fmtPx(t.close_px) : (t.is_open ? '未平仓(在场)' : '部分平仓(仍留仓)')) + '</b></div></div>' +
       '<div class="ai-sec"><div class="ai-sec-t">开仓依据</div><ul class="ai-ul">' + (rev.entry_points || []).map((x) => '<li>' + safeRich(x) + '</li>').join('') + '</ul></div>' +
       '<div class="ai-sec"><div class="ai-sec-t">止盈 / 防守参考</div><ul class="ai-ul">' + (rev.exit_sl || []).map((x) => '<li>' + safeRich(x) + '</li>').join('') + '</ul></div>' +
       '<div class="ai-sec"><div class="ai-sec-t">背景与宏观</div><div class="ai-macro">' + esc(rev.macro) + '</div></div>' +
@@ -1189,7 +1230,16 @@ function updateSoloBarState(curMs) {
   if (phase !== soloLastPhase) { soloLastPhase = phase; renderSoloDetail(t); }
   if (!pnlEl) return;
   const pnl = tradePnl(t), roi = tradeRoiPct(t);
-  if (!soloPlay) { pnlEl.className = 'solo-pnl ' + (pnl >= 0 ? 'up' : 'down'); pnlEl.innerHTML = '<span class="k">盈亏</span><b>' + fmtSig(pnl) + '</b><span class="p">' + fmtPct(roi) + '</span>'; }
+  if (!soloPlay) {
+    if (t.is_open && pnl === 0) {
+      const lv = calcLivePnl(t, timeline[timeline.length - 1] || curMs);
+      pnlEl.className = 'solo-pnl ' + (lv.upnl >= 0 ? 'up' : 'down');
+      pnlEl.innerHTML = '<span class="k">估算浮盈</span><b>' + fmtSig(lv.upnl) + '</b><span class="p">在场(推断)</span>';
+    } else {
+      pnlEl.className = 'solo-pnl ' + (pnl >= 0 ? 'up' : 'down');
+      pnlEl.innerHTML = '<span class="k">盈亏</span><b>' + fmtSig(pnl) + '</b><span class="p">' + fmtPct(roi) + '</span>';
+    }
+  }
   else if (curMs < oc) { pnlEl.className = 'solo-pnl pre'; pnlEl.innerHTML = '<span class="k">开仓铺垫</span><b class="pre">距开仓 ' + Math.max(1, focus.openIdx - idx) + ' 根</b>'; }
   else if (curMs < cc) { const lv = calcLivePnl(t, curMs); pnlEl.className = 'solo-pnl ' + (lv.upnl >= 0 ? 'up' : 'down'); pnlEl.innerHTML = '<span class="k">实时浮盈</span><b>' + fmtSig(lv.upnl) + '</b><span class="p">' + fmtPct(lv.roi) + '</span>'; }
   else { pnlEl.className = 'solo-pnl ' + (pnl >= 0 ? 'up' : 'down'); pnlEl.innerHTML = '<span class="k">已落袋</span><b>' + fmtSig(pnl) + '</b><span class="p">' + fmtPct(roi) + '</span>'; }
@@ -1300,14 +1350,16 @@ function buildTrades() {
   pageIdx = Math.max(0, Math.min(pageIdx, totalPages - 1));
   const slice = pageSize > 0 ? filtered.slice(pageIdx * pageSize, (pageIdx + 1) * pageSize) : filtered;
   $('trades').innerHTML = slice.map((t) => {
-    const p = tradePnl(t), w = p >= 0, roi = tradeRoiPct(t);
+    const p = tradePnl(t), isOpenUnsettled = !!(t.is_open && t.close_ts == null && p === 0), w = p >= 0, roi = tradeRoiPct(t);
     const qb = (t.quotes && t.quotes.length) ? '<span class="tbadge">💬' + t.quotes.length + '</span>' : '';
     const lb = (t.legs && t.legs.length >= 2) ? '<span class="tbadge leg">腿' + t.legs.length + '</span>' : '';
     const cb = t.close_conf ? '<span class="conf ' + esc(t.close_conf) + '">' + esc(CONF[t.close_conf] || t.close_conf) + '</span>' : '';
-    return '<div class="tr ' + (w ? 'win' : 'lose') + (focusT && focusT.id === t.id ? ' active' : '') + '" data-id="' + esc(t.id) + '">' +
+    const endTxt = t.close_ts != null ? fmtMD(t.close_ts) : (t.is_open ? '在场' : '留仓');
+    const valHtml = isOpenUnsettled ? '<b style="color:var(--accent)">在场(推断)</b><small>未平仓</small>' : ('<b>' + fmtSig(p) + '</b><small>' + fmtPct(roi) + '</small>');
+    return '<div class="tr ' + (isOpenUnsettled ? '' : (w ? 'win' : 'lose')) + (focusT && focusT.id === t.id ? ' active' : '') + '" data-id="' + esc(t.id) + '">' +
       '<div class="n">' + esc(t.id) + '</div><div class="m"><div class="l1"><span>' + esc(tradeSym(t)) + ' ' + (t.side === 'short' ? '空' : '多') + ' ' + esc(t.lev || '') + '</span>' + cb + qb + lb + '</div>' +
-      '<span class="l2">' + fmtMD(t.open_ts) + ' → ' + (t.close_ts != null ? fmtMD(t.close_ts) : '待考') + ' · ' + tradeHoldH(t) + 'h</span></div>' +
-      '<div class="v"><b>' + fmtSig(p) + '</b><small>' + fmtPct(roi) + '</small></div></div>';
+      '<span class="l2">' + fmtMD(t.open_ts) + ' → ' + endTxt + ' · ' + (t.close_ts != null ? (tradeHoldH(t) + 'h') : '进行中') + '</span></div>' +
+      '<div class="v">' + valHtml + '</div></div>';
   }).join('') || '<div class="sd-empty">无匹配交易</div>';
   $('trades').querySelectorAll('.tr').forEach((el) => {
     el.onclick = () => { const t = T.trades.find((x) => String(x.id) === el.dataset.id); if (t) jumpToTrade(t); };
@@ -1369,8 +1421,8 @@ function bindTips() {
         const t = m.t, p = tradePnl(t);
         if (m.leg && m.lg) return '<b>#' + esc(t.id) + ' 逐腿</b> ' + esc(tradeSym(t)) + '<br>' + fmtMD(m.lg.ts) + ' ' + esc(m.lg.action || '') + ' @' + fmtPx(m.lg.px);
         return '<b>#' + esc(t.id) + ' ' + esc(tradeSym(t)) + ' ' + (t.side === 'short' ? '空' : '多') + ' ' + esc(t.lev || '') + '</b><br>' +
-          '开：' + fmtMD(t.open_ts) + ' @' + fmtPx(t.open_px) + '<br>平：' + (t.close_ts != null ? fmtMD(t.close_ts) + ' @' + fmtPx(t.close_px) : '待考') +
-          '<br>盈亏：<span class="' + (p >= 0 ? 'pos' : 'neg') + '">' + fmtSig(p) + '</span>';
+          '开：' + fmtMD(t.open_ts) + ' @' + fmtPx(t.open_px) + '<br>平：' + (t.close_ts != null ? fmtMD(t.close_ts) + ' @' + fmtPx(t.close_px) : (t.is_open ? '未平仓(在场)' : '部分平仓(仍留仓)')) +
+          '<br>盈亏：' + (t.is_open && p === 0 ? '<span>在场(未实现)</span>' : ('<span class="' + (p >= 0 ? 'pos' : 'neg') + '">' + fmtSig(p) + '</span>'));
       });
       const vb = volAt(slotKey[sl], ms);
       tip.innerHTML = blocks.join('<hr>') + (vb ? '<hr><i>当根成交额 ' + fmtVolUSDT(vb.v) + '（' + vb.r.toFixed(2) + '× 均量）</i>' : '');
@@ -1421,7 +1473,7 @@ function bindControls() {
 function hydrateMetaAndKpis() {
   const m = T.meta || {};
   $('page-title').textContent = m.title || '实盘 K 线复盘站';
-  $('page-sub').textContent = m.subtitle || (T.trades.length + ' 笔实盘复盘 · OKX 四周期 K 线');
+  $('page-sub').textContent = m.subtitle || (T.trades.length + ' 笔实盘复盘 · 四周期 K 线');
   if (m.archive_url) $('nav-archive').href = safeHttpUrl(m.archive_url) || m.archive_url;
   if (m.hub_url) $('nav-hub').href = safeHttpUrl(m.hub_url) || m.hub_url;
   if (m.author_name) $('author-txt').textContent = m.author_name;
@@ -1432,8 +1484,9 @@ function hydrateMetaAndKpis() {
   if (m.has_author_avatar) {
     const img = $('author-logo'); img.src = 'assets/author.jpg'; img.hidden = false;
   }
-  const pnls = T.trades.map(tradePnl), total = pnls.reduce((a, b) => a + b, 0);
-  const wins = pnls.filter((x) => x > 0).length, wr = T.trades.length ? (wins / T.trades.length * 100).toFixed(2) + '%' : '—';
+  const settledTrades = T.trades.filter((t) => !(t.is_open && t.close_ts == null && tradePnl(t) === 0));
+  const pnls = settledTrades.map(tradePnl), total = pnls.reduce((a, b) => a + b, 0);
+  const wins = pnls.filter((x) => x > 0).length, wr = m.official_win_rate != null ? m.official_win_rate : (settledTrades.length ? (wins / settledTrades.length * 100).toFixed(2) + '%' : '—');
   const sorted = pnls.slice().sort((a, b) => b - a);
   const kpis = [];
   if (L.equity_mode === 'account_balance' && m.init_capital) {

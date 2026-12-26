@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>鎏渊 · 币安公域实盘带单数据档案 &amp; 19 笔原生 K 线复盘 — Trader-Archives</title>
+  <meta name="description" content="鎏渊（Binance Portfolio 5108371059752839168）币安公域合约带单公开数据档案：183 天 $4,000 起步、累计提现 $290 万、365D 净收益 +$277.9 万、全仓手工 LIMIT 长线波段、9 品种币安原生四周期 K 线复盘，并透明披露 09-19 救急补仓 $35 万、90D 最大回撤 90.47% 与圣诞周 -$96.6 万回吐。">
+  <meta property="og:title" content="鎏渊 · 币安公域实盘带单数据档案 — Trader-Archives">
+  <meta property="og:description" content="9 品种 Crypto+TradFi 币安原生 K 线 · 16 笔主力长线波段 + 3 笔在场委托反推 · 全账本与回撤风险透明留档。">
+  <meta property="og:type" content="article">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="192x192" href="../images/favicon.png?v=suoha">
+  <link rel="shortcut icon" href="../favicon.ico?v=suoha">
+  <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png?v=suoha">
+  <style>
+    :root {
+      --bg-page: #FAF8F3;
+      --bg-page-deep: #F3EFE4;
+      --bg-paper: #FDFBF7;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F3EFE6;
+      --bg-amber-soft: #FEF7E6;
+      --border-main: #EAE2D2;
+      --border-light: #F2ECE0;
+      --border-amber: #D97706;
+      --text-main: #1A1A1A;
+      --text-heading: #111827;
+      --text-sub: #4B5563;
+      --text-muted: #78716C;
+      --brand-amber: #B45309;
+      --brand-amber-hover: #92400E;
+      --brand-amber-light: #FEF3C7;
+      --up: #077A4D;
+      --down: #B62B2D;
+      --shadow-paper: 0 6px 28px rgba(31, 27, 22, 0.055);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: linear-gradient(90deg, #92400E, #B45309, #D97706);
+      color: #FFFFFF;
+      box-shadow: 0 2px 10px rgba(31, 27, 22, 0.12);
+    }
+    .top-bar-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .top-back {
+      color: #FEF3C7;
+      text-decoration: none;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .top-back:hover { color: #FFFFFF; text-decoration: underline; }
+    .top-title {
+      color: rgba(255, 255, 255, 0.94);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .top-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: #FEF3C7;
+      border: 1px solid #FDE68A;
+      color: #92400E;
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 800;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .top-cta:hover { background: #FFFFFF; color: #78350F; }
+
+    .page-wrap {
+      width: 100%;
+      max-width: 1020px;
+      margin: 26px auto 48px;
+      padding: 0 16px;
+      flex: 1;
+    }
+    .sheet {
+      background: var(--bg-paper);
+      border: 1px solid var(--border-main);
+      border-radius: 16px;
+      padding: 34px 38px 38px;
+      box-shadow: var(--shadow-paper);
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-bottom: 22px;
+      border-bottom: 2px solid var(--border-amber);
+      flex-wrap: wrap;
+    }
+    .hero-left {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-width: 0;
+      flex: 1;
+    }
+    .hero-avatar {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 0 0 2px var(--brand-amber), 0 4px 12px rgba(31, 27, 22, 0.12);
+      flex-shrink: 0;
+      background: #EAE2D2;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand-amber);
+      background: var(--brand-amber-light);
+      border: 1px solid rgba(180, 83, 9, 0.25);
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-family: "Noto Serif SC", serif;
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--text-heading);
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+    .hero-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      word-break: break-all;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 13px 22px;
+      border-radius: 10px;
+      background: var(--brand-amber);
+      color: #FFFFFF;
+      font-size: 14.5px;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(180, 83, 9, 0.24);
+      transition: all 0.2s ease;
+    }
+    .btn-primary:hover {
+      background: var(--brand-amber-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(180, 83, 9, 0.32);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: var(--bg-page-deep);
+      color: var(--text-sub);
+      border: 1px solid var(--border-main);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .btn-secondary:hover { background: #EAE2D2; color: var(--text-heading); }
+
+    .notice-box {
+      margin: 20px 0 0;
+      padding: 13px 16px;
+      border-radius: 0 10px 10px 0;
+      font-size: 13.5px;
+      line-height: 1.7;
+    }
+    .notice-info {
+      background: #FFFDF5;
+      border: 1px solid #EAE2D2;
+      border-left: 4px solid var(--brand-amber);
+      color: #44403C;
+    }
+    .notice-risk {
+      margin-top: 12px;
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      border-left: 4px solid #DC2626;
+      color: #7F1D1D;
+    }
+
+    h2 {
+      font-family: "Noto Serif SC", serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text-heading);
+      border-left: 5px solid var(--border-amber);
+      padding-left: 12px;
+      margin: 30px 0 14px;
+      line-height: 1.35;
+    }
+    .sec-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: -8px 0 12px 17px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .kpi {
+      background: #FFFFFF;
+      border: 1px solid var(--border-main);
+      border-radius: 12px;
+      padding: 14px 12px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(31, 27, 22, 0.03);
+    }
+    .kpi-val {
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--text-heading);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+    }
+    .kpi-val.up { color: var(--up); }
+    .kpi-val.down { color: var(--down); }
+    .kpi-val.amber { color: var(--brand-amber); }
+    .kpi-lbl {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sub);
+      margin-top: 4px;
+    }
+    .kpi-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .tbl-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border-main);
+      border-radius: 12px;
+      background: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(31, 27, 22, 0.03);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+    th {
+      background: #F7F2E7;
+      color: var(--text-heading);
+      font-weight: 700;
+      text-align: left;
+      padding: 9.5px 11px;
+      border-bottom: 1.5px solid #E5DAC4;
+      white-space: nowrap;
+    }
+    th.num, td.num { text-align: right; }
+    td {
+      padding: 8px 11px;
+      border-bottom: 1px solid #F1EBDD;
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: #FFFDF7; }
+    .up { color: var(--up); font-weight: 700; }
+    .down { color: var(--down); font-weight: 700; }
+    .pill {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--bg-page-deep);
+      color: var(--text-sub);
+      border: 1px solid var(--border-main);
+    }
+    .pill-tradfi { background: #FEF3C7; color: #92400E; border-color: #FCD34D; }
+    .pill-short { background: #FEE2E2; color: #991B1B; border-color: #FCA5A5; }
+    .pill-long { background: #D1FAE5; color: #065F46; border-color: #6EE7B7; }
+    .pill-open { background: #FFEDD5; color: #9A3412; border-color: #FDBA74; }
+
+    .formula-bar {
+      background: linear-gradient(135deg, #FFFDF5 0%, #FEF3C7 100%);
+      border: 1px solid #E5B95C;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #78350F;
+      text-align: center;
+      margin-bottom: 12px;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.65;
+    }
+
+    .fact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .fact-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-main);
+      border-radius: 12px;
+      padding: 15px 17px;
+      font-size: 13.5px;
+      line-height: 1.7;
+    }
+    .fact-card h3 {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin-bottom: 6px;
+    }
+    .fact-card ul {
+      padding-left: 18px;
+      color: var(--text-sub);
+    }
+    .fact-card li { margin: 4px 0; }
+
+    .profile-kv {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .pkv {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 12.5px;
+    }
+    .pkv span { display: block; color: var(--text-muted); font-size: 11px; }
+    .pkv b { color: var(--text-heading); font-weight: 700; }
+
+    .private-box {
+      background: #FFFDF7;
+      border: 1px dashed #D9B97E;
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .private-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .private-head b { font-size: 14.5px; color: var(--text-heading); }
+    .private-note { font-size: 12.5px; color: var(--text-sub); margin-top: 8px; }
+
+    .bottom-cta {
+      margin-top: 32px;
+      padding: 24px 26px;
+      background: linear-gradient(135deg, #FFFDF5 0%, #FEF3C7 100%);
+      border: 1.5px solid #E5B95C;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .bottom-cta-txt h3 {
+      font-family: "Noto Serif SC", serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin-bottom: 4px;
+    }
+    .bottom-cta-txt p { font-size: 13.5px; color: #544D42; }
+    .cta-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    .editor-foot {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-main);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .editor-foot-left { display: flex; align-items: center; gap: 10px; }
+    .editor-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--border-amber);
+    }
+    .editor-foot a { color: var(--brand-amber); font-weight: 700; text-decoration: none; }
+    .editor-foot a:hover { text-decoration: underline; }
+
+    @media (max-width: 780px) {
+      .sheet { padding: 22px 16px 26px; }
+      .hero { flex-direction: column; align-items: stretch; gap: 14px; }
+      .hero .btn-primary { width: 100%; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .fact-grid { grid-template-columns: 1fr; }
+      .profile-kv { grid-template-columns: repeat(2, 1fr); }
+      h1 { font-size: 22px; }
+      .top-title { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a href="../" class="top-back">← 返回 Trader-Archives 总站</a>
+      <span class="top-title">鎏渊 · 币安公域实盘带单数据档案</span>
+      <a href="trades/" class="top-cta">📈 进入 19 笔 K 线复盘</a>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <article class="sheet">
+      <section class="hero">
+        <div class="hero-left">
+          <img src="trades/assets/avatar.jpg" alt="鎏渊头像" class="hero-avatar">
+          <div>
+            <span class="eyebrow">📊 实盘带单档案 · 币安原生 K 线 · 快照 2026-12-26</span>
+            <h1>鎏渊（币安公域合约带单）</h1>
+            <div class="hero-sub">Portfolio ID: 5108371059752839168 · 2026-06-26 开号 → 12-26（运行 183 天）</div>
+          </div>
+        </div>
+        <a href="trades/" class="btn-primary">📈 进入 19 笔原生 K 线复盘</a>
+      </section>
+
+      <div class="notice-box notice-info">
+        <strong>档案口径说明：</strong>「鎏渊」在币安公域带单页简介仅为「<em>💯🤔</em>」，无系统公开语录。本档案全部 K 线与业绩数据均取自<strong>币安免登录公开接口（bapi + 币安原生 Futures 四周期 K 线）</strong>，且<strong>严格仅统计公域带单号</strong>（关联独立私域号因无公开逐笔记录，仅放于文末背景参考卡片，绝不混入统计）。
+      </div>
+
+      <div class="notice-box notice-risk">
+        <strong>⚠ 高杠杆与巨幅回撤客观披露：</strong>公域账户采用<strong>全仓 14×–74× 高杠杆、超长线持仓（中位 59.7 天）</strong>；历史上 <strong>09-19~21 曾从现货账户紧急补仓 $35.0 万保证金</strong>，<strong>90D 官方最大回撤高达 90.47%</strong>（11-05 单日回吐 -$80.6 万），且 <strong>2026-12-22 → 12-26 圣诞周仅 4 天净值由 ~$121 万回撤至 $24.05 万（-$96.6 万 / -80.1%）</strong>，同步隐藏实时持仓（<code>positionShow: false</code>）并曾关闭过 6 个历史带单项目。仅作交易行为与风控复盘，绝非投资或跟单建议。
+      </div>
+
+      <h2>一、公域核心带单规模与盈亏总览</h2>
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-val up">+$2.78M</div>
+          <div class="kpi-lbl">365D 官方累计净收益</div>
+          <div class="kpi-sub">+$2,779,314 · 收益率 +69,483%</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val amber">$2.90M</div>
+          <div class="kpi-lbl">累计已提现落袋</div>
+          <div class="kpi-sub">37 笔提现 · 初始入金 $4,000</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">$360,000</div>
+          <div class="kpi-lbl">中途外部补仓保证金</div>
+          <div class="kpi-sub">8 笔补仓 · 含 09-19~21 救急 $35 万</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">$240,505</div>
+          <div class="kpi-lbl">当前带单自有保证金</div>
+          <div class="kpi-sub">跟单 AUM $1.02M · 600/600 满员</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val up">+$979,925</div>
+          <div class="kpi-lbl">跟单者累计总盈亏</div>
+          <div class="kpi-sub">7D 回吐 -$509,347 · 2,774 人次</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val">183 天</div>
+          <div class="kpi-lbl">公域开号运行天数</div>
+          <div class="kpi-sub">15 笔已平仓中位持仓 59.7 天</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val up">75.0%</div>
+          <div class="kpi-lbl">16 笔主力仓位胜率</div>
+          <div class="kpi-sub">12W/4L · 盈亏比 3.27（官方 17/24）</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val down">90.47%</div>
+          <div class="kpi-lbl">90D 官方最大回撤</div>
+          <div class="kpi-sub">7D -74.95% · 历史关号 6 个</div>
+        </div>
+      </div>
+
+      <div class="profile-kv">
+        <div class="pkv"><span>项目状态 / 勋章</span><b>ACTIVE · PUBLIC · MASTER (90D #1)</b></div>
+        <div class="pkv"><span>分润比例 / 锁定期</span><b>15% 分润 · 0 天锁定期</b></div>
+        <div class="pkv"><span>累计手续费返佣</span><b>$3,671.31（纯 LIMIT 吃返佣极低）</b></div>
+        <div class="pkv"><span>官方风险标签</span><b>High leverage · TradFi · Top Performer</b></div>
+        <div class="pkv"><span>最低定比跟单 / 夏普</span><b>$200 · Sharpe 1.92</b></div>
+        <div class="pkv"><span>收藏 / 模拟跟单人数</span><b>13,170 收藏 · 22,588 模拟</b></div>
+      </div>
+
+      <h2>二、账本恒等核验与 46 笔出入金关键节点</h2>
+      <div class="formula-bar">
+        初始 $4,000.00 + 8 笔补仓 $360,000.48 + 180D 净收益 $2,775,568.10 − 37 笔提现 $2,900,000.00 = $239,568.58 ≈ 当前保证金 $240,505.03（差 $936.46）
+      </div>
+      <p class="sec-note">注：全量 46 笔划转均已落盘（1 笔初始入金 + 8 笔补仓 + 37 笔提现）；下表按阶段汇总资金进出关键转折，避免把 $4,000 初始本金误读为“全程零补仓”。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>阶段时间 (UTC+8)</th>
+              <th>事件摘要</th>
+              <th class="num">笔数</th>
+              <th class="num">方向 / 净额 (USDT)</th>
+              <th>背景意义</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>2026-06-26 10:30</td><td><span class="pill pill-long">初始开户入金</span></td><td class="num">1</td><td class="num up">+$4,000.00</td><td>公域号初始资金，365D 官方 ROI 分母</td></tr>
+            <tr><td>2026-07-14 ~ 09-15</td><td><span class="pill pill-tradfi">第一波密集提现</span></td><td class="num">26</td><td class="num">-$1,000,000.00</td><td style="white-space:normal;min-width:220px;">ETH 多 / SKHYNIX 空等早期胜单暴赚后先落袋 $100 万（含 08-17 进出 $1 万）</td></tr>
+            <tr><td>2026-09-19 ~ 09-21</td><td><span class="pill pill-short">连续 7 笔紧急补仓</span></td><td class="num">7</td><td class="num up">+$350,000.48</td><td>连续 7 次 × $5 万回血救急保证金（09-21 当日补 6 笔），避免全仓强平</td></tr>
+            <tr><td>2026-11-13 ~ 12-05</td><td><span class="pill pill-tradfi">第二波暴利提现</span></td><td class="num">10</td><td class="num">-$1,850,000.00</td><td>BTC / ETH 做空狂赚期间密集落袋，12-05 单日提走 $90 万</td></tr>
+            <tr><td>2026-12-15 14:48</td><td><span class="pill pill-tradfi">最近一次提现</span></td><td class="num">1</td><td class="num">-$50,000.00</td><td>累计提现达整 $2,900,000.00；12-22 后账户净值遭遇 -$96.6 万回吐</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>三、官方分周期业绩表现（7D / 30D / 90D / 180D / 365D）</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>周期</th>
+              <th class="num">收益率 (ROI)</th>
+              <th class="num">带单员净收益</th>
+              <th class="num">跟单者盈亏</th>
+              <th class="num">最大回撤 (MDD)</th>
+              <th class="num">官方胜率 (胜/总)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><b>7D</b></td><td class="num down">-74.95%</td><td class="num down">-$728,525.90</td><td class="num down">-$509,347.35</td><td class="num down">79.87%</td><td class="num">55.56% (5/9)</td></tr>
+            <tr><td><b>30D</b></td><td class="num up">+146.71%</td><td class="num up">+$1,096,280.33</td><td class="num up">+$209,976.17</td><td class="num">34.39%</td><td class="num">63.64% (7/11)</td></tr>
+            <tr><td><b>90D</b></td><td class="num up">+847.12%</td><td class="num up">+$1,917,122.81</td><td class="num up">+$922,463.44</td><td class="num down">90.47%</td><td class="num">56.25% (9/16)</td></tr>
+            <tr><td><b>180D</b></td><td class="num up">+35,830.50%</td><td class="num up">+$2,775,568.10</td><td class="num up">+$979,925.41</td><td class="num down">60.28%</td><td class="num">70.83% (17/24)</td></tr>
+            <tr><td><b>365D</b></td><td class="num up">+69,482.86%</td><td class="num up">+$2,779,314.48</td><td class="num up">+$979,925.41</td><td class="num down">60.28%</td><td class="num">70.83% (17/24)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>四、16 笔主力历史仓位与 3 笔在场委托敞口明细</h2>
+      <p class="sec-note">16 笔官方仓位合计净盈亏 <b>+$2,916,518.11</b>（12 胜 4 负，盈亏比 <b>3.27</b>）：其中空单 5 笔赚 <b>+$2,327,244（79.8%）</b>，Crypto 5 笔赚 <b>+$2,357,635（80.8%）</b>，仅 <code>#7 BTC 空</code> 一单即贡献 <b>+$1,452,208（49.8%）</b>。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>品种</th>
+              <th>方向 / 杠杆</th>
+              <th>开仓时间</th>
+              <th>平仓时间 / 状态</th>
+              <th class="num">开仓均价</th>
+              <th class="num">平仓均价</th>
+              <th class="num">持仓天数</th>
+              <th class="num">净盈亏 (USDT)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>#1</td><td><b>ETH</b></td><td><span class="pill pill-long">多 74×</span></td><td>06-26 11:03</td><td>09-11 21:52</td><td class="num">1,730.26</td><td class="num">2,226.39</td><td class="num">77.5d</td><td class="num up">+$220,357</td></tr>
+            <tr><td>#2</td><td><b>SKHYNIX</b></td><td><span class="pill pill-short">空 19×</span></td><td>07-09 15:59</td><td>09-07 08:04</td><td class="num">1,391.06</td><td class="num">1,148.97</td><td class="num">59.7d</td><td class="num up">+$189,967</td></tr>
+            <tr><td>#3</td><td><b>SNDK</b> <span class="pill pill-tradfi">1:8</span></td><td><span class="pill pill-long">多 19×</span></td><td>07-28 21:30</td><td>11-20 09:12</td><td class="num">145.89</td><td class="num">124.60</td><td class="num">114.5d</td><td class="num down">-$238,857</td></tr>
+            <tr><td>#4</td><td><b>CL</b></td><td><span class="pill pill-long">多 24×</span></td><td>07-29 00:33</td><td>09-21 18:30</td><td class="num">88.19</td><td class="num">94.81</td><td class="num">54.7d</td><td class="num up">+$578,616</td></tr>
+            <tr><td>#5</td><td><b>SKHYNIX</b></td><td><span class="pill pill-long">多 19×</span></td><td>07-29 11:24</td><td>11-05 08:26</td><td class="num">1,014.08</td><td class="num">1,009.44</td><td class="num">98.9d</td><td class="num down">-$23,487</td></tr>
+            <tr><td>#6</td><td><b>MU</b></td><td><span class="pill pill-long">多 14×</span></td><td>08-18 16:02</td><td>12-25 17:25</td><td class="num">759.35</td><td class="num">760.73</td><td class="num">129.1d</td><td class="num down">-$13,953</td></tr>
+            <tr><td><b>#7</b></td><td><b>BTC</b></td><td><span class="pill pill-short">空 49×</span></td><td>08-21 08:14</td><td>12-25 18:35</td><td class="num">67,615.17</td><td class="num">59,939.78</td><td class="num">126.4d</td><td class="num up">+$1,452,208</td></tr>
+            <tr><td>#8</td><td><b>ETH</b></td><td><span class="pill pill-short">空 74×</span></td><td>08-24 16:00</td><td>11-05 09:52</td><td class="num">2,513.78</td><td class="num">2,413.94</td><td class="num">72.7d</td><td class="num up">+$97,039</td></tr>
+            <tr><td>#9</td><td><b>ZEC</b></td><td><span class="pill pill-short">空 19×</span></td><td>09-06 09:03</td><td>12-25 15:51</td><td class="num">1,000.22</td><td class="num">951.09</td><td class="num">110.3d</td><td class="num up">+$136,144</td></tr>
+            <tr><td>#10</td><td><b>CL</b></td><td><span class="pill pill-long">多 24×</span></td><td>09-28 16:22</td><td>11-05 08:13</td><td class="num">92.98</td><td class="num">89.00</td><td class="num">37.7d</td><td class="num down">-$54,655</td></tr>
+            <tr><td>#11</td><td><b>ETH</b></td><td><span class="pill pill-short">空 44×</span></td><td>11-11 23:35</td><td><span class="pill pill-open">部分平仓(留250)</span></td><td class="num">1,666.05</td><td class="num">1,522.99</td><td class="num">在场</td><td class="num up">+$451,887</td></tr>
+            <tr><td>#12</td><td><b>SNDK</b></td><td><span class="pill pill-long">多 19×</span></td><td>11-20 09:45</td><td>12-07 22:38</td><td class="num">87.29</td><td class="num">89.00</td><td class="num">17.5d</td><td class="num up">+$18,518</td></tr>
+            <tr><td>#13</td><td><b>SKHYNIX</b></td><td><span class="pill pill-long">多 19×</span></td><td>11-20 23:36</td><td>11-25 15:26</td><td class="num">763.60</td><td class="num">766.00</td><td class="num">4.7d</td><td class="num up">+$1,073</td></tr>
+            <tr><td>#14</td><td><b>SNDK</b></td><td><span class="pill pill-long">多 19×</span></td><td>12-08 22:25</td><td>12-10 09:55</td><td class="num">88.67</td><td class="num">90.50</td><td class="num">1.5d</td><td class="num up">+$10,911</td></tr>
+            <tr><td>#15</td><td><b>SKHYNIX</b></td><td><span class="pill pill-long">多 14×</span></td><td>12-11 09:46</td><td>12-25 13:47</td><td class="num">871.50</td><td class="num">877.63</td><td class="num">14.2d</td><td class="num up">+$3,260</td></tr>
+            <tr><td>#16</td><td><b>MINIMAX</b></td><td><span class="pill pill-long">多 19×</span></td><td>12-14 16:36</td><td>12-25 16:51</td><td class="num">26.73</td><td class="num">32.57</td><td class="num">11.0d</td><td class="num up">+$87,491</td></tr>
+            <tr><td>#17</td><td><b>CL</b></td><td><span class="pill pill-open">多 · 反推在场</span></td><td>11-13 10:46</td><td><span class="pill pill-open">19 笔 LIMIT 未平</span></td><td class="num">83.47</td><td class="num">—</td><td class="num">在场</td><td class="num">名义 $1.68M</td></tr>
+            <tr><td>#18</td><td><b>SNDK</b></td><td><span class="pill pill-open">多 · 反推在场</span></td><td>12-10 21:31</td><td><span class="pill pill-open">5 笔 LIMIT 未平</span></td><td class="num">85.11</td><td class="num">—</td><td class="num">在场</td><td class="num">名义 $936K</td></tr>
+            <tr><td>#19</td><td><b>ANT</b></td><td><span class="pill pill-open">空 · 反推在场</span></td><td>12-15 22:27</td><td><span class="pill pill-open">7 笔 LIMIT 未平</span></td><td class="num">147.75</td><td class="num">—</td><td class="num">在场</td><td class="num">名义 $1.18M</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>五、实证风格剖析（非马丁）与数据透明边界</h2>
+      <div class="fact-grid">
+        <div class="fact-card">
+          <h3>🔍 纯手工 LIMIT 宏观长波段（与「爽翻天」完全相反）</h3>
+          <ul>
+            <li><b>96.4% 限价挂单</b>：近 60 天 196 笔委托中 189 笔为 <code>LIMIT</code>（145 笔开/加仓 100% 为 LIMIT），平均费率仅 0.85 bps（1,193 笔零手续费成交）。</li>
+            <li><b>等份网格，非马丁倍投</b>：逆势加仓相邻手数比中位数严格为 <b>1.00×</b>（59 次在 0.9×–1.1× 区间），且挂单价位充满人工豹子号偏好（<code>81444 / 74444 / 66666 / 63333 / 59111 / 56666 / 888 / 666</code>）。</li>
+            <li><b>核心利润公式</b>：大级别方向押中 + 全仓高杠杆长拿（中位 59.7 天），在 #7 BTC 空（37 条滚动做 T 腿）与 #11 ETH 空上反复止盈回补滚雪球。</li>
+            <li><b>致命弱点</b>：不设硬止损，逆势硬扛；一旦遭遇极端单边或圣诞周多标的同步反转，全仓浮亏会在数日内吞噬 75%–90% 账户净值。</li>
+          </ul>
+        </div>
+        <div class="fact-card">
+          <h3>📌 数据边界与 16 vs 24 笔差异核实</h3>
+          <ul>
+            <li><b>为什么历史仓位返回 16 笔、而官方 180D 显示 24 单？</b>交叉核验同期多位带单员证实：币安公开 <code>position-history</code> 仅保留近 <b>~120 天</b>已平仓记录。精确账目为：<b>24 单（17W/7L）= 16 笔返回记录（12W/4L）+ 3 笔当前未平仓反推敞口（#17 CL / #18 SNDK / #19 ANT，未实现故计 0 胜 3 非胜）+ 5 笔超 120 天窗口的 7–8 月早期胜单</b>。</li>
+            <li><b>币安原生四周期 K 线</b>：全部 9 品种直连币安 Futures 公开接口（含真实 USDT 成交额与 320 根预热），与交割价格 100% 同所同源；<code>SNDK</code> 按币安本所 2026-11-20 10:45 复牌节点 1:8 拆股精确前复权。</li>
+            <li><b>委托时间窗</b>：<code>order-history</code>（196 条）与 <code>trade-history</code>（5,082 条）保留近 60 天（2026-10-27 起），已 100% 匹配挂入对应仓位；更早开仓仅含仓位级均价。</li>
+            <li><b>实时持仓盲区</b>：<code>positionShow: false</code>，无法直接读取交易所实时浮盈与强平价。</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>六、关联独立私域带单概览（仅作背景参考）</h2>
+      <div class="private-box">
+        <div class="private-head">
+          <b>私域 Portfolio ID: 5289608959515124481 · 非同步独立操作（syncSetting: false）</b>
+          <span class="pill pill-open">无公开逐笔明细 · 不计入本页 K 线与统计</span>
+        </div>
+        <div class="profile-kv">
+          <div class="pkv"><span>开号时间 / 运行天数</span><b>2026-10-29（58 天）· 398/400 人</b></div>
+          <div class="pkv"><span>跟单规模 / 自有保证金</span><b>Copy AUM $1.40M · 自有 $158,752</b></div>
+          <div class="pkv"><span>180D 收益 / 最大回撤</span><b>+$87,834 (+175.7%) · MDD 87.30%</b></div>
+          <div class="pkv"><span>7D 收益 / 跟单者 7D 盈亏</span><b class="down">-$264,000 (-62.0%) · 跟单 -$1.15M</b></div>
+          <div class="pkv"><span>分润比例 / 累计返佣</span><b>19% 分润 · 返佣 $8,861.46</b></div>
+          <div class="pkv"><span>历史关闭带单 / 胜率</span><b>关闭 5 个 · 16/29 (55.17%)</b></div>
+        </div>
+        <p class="private-note">提示：公私域合计跟单规模（Copy AUM）约 <b>$2.42M</b>（总 AUM 约 <b>$2.82M</b>），但私域仅暴露概览与收益曲线，缺乏公开委托与仓位历史，故本档案与交互复盘站严格锚定可 100% 审计的公域账号。</p>
+      </div>
+
+      <section class="bottom-cta">
+        <div class="bottom-cta-txt">
+          <h3>打开 19 笔币安原生四周期 K 线交互复盘站</h3>
+          <p>支持 9 品种横向切换、自动导播、VOL/EMA/RSI、19 笔全覆盖裸K与仓位推演、196 条 LIMIT 逐腿标记及无剧透单笔演练。</p>
+        </div>
+        <div class="cta-btns">
+          <a href="trades/" class="btn-primary">📈 立即进入 K 线复盘 (trades/)</a>
+          <a href="../" class="btn-secondary">← 返回总站</a>
+        </div>
+      </section>
+
+      <footer class="editor-foot">
+        <div class="editor-foot-left">
+          <img src="trades/assets/author.jpg" alt="梭哈.AI" class="editor-avatar">
+          <span>整理维护：<a href="https://x.com/SUOHA_AI" target="_blank" rel="noopener noreferrer">梭哈.AI (@SUOHA_AI) ↗</a> · 公开数据归档，非投资建议，请 DYOR</span>
+        </div>
+        <span>数据快照：2026-12-26 · Binance Public API</span>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>

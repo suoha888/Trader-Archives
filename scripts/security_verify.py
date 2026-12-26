@@ -24,7 +24,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 FROZEN_SLUGS = {"thankucrypto", "laoemo"}
-STATIC_NO_AI_SLUGS = {"shuangfantian", "bithuang", "feizhai", "bitlanglang"}
+STATIC_NO_AI_SLUGS = {"shuangfantian", "liuyuan", "bithuang", "feizhai", "bitlanglang"}
 
 SECRET_PATTERNS = [
     ("Atria Key (atr_)", re.compile(r"atr_[A-Za-z0-9_-]{12,}")),

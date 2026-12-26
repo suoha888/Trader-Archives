@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>鎏渊「币安公域带单」16 笔长线波段 + 3 笔在场委托复盘 — Trader-Archives</title>
+<meta name="description" content="9 品种币安原生 K 线 · 2026-06-26→12-26 (183天) · $4K 起步→提现 $290 万 · 全仓 14×–74× · ⚠ 90D 回撤 90.47% / 7D 回撤 -75%">
+<link rel="icon" type="image/png" sizes="192x192" href="../../images/favicon.png?v=suoha">
+<link rel="shortcut icon" href="../../favicon.ico?v=suoha">
+<link rel="apple-touch-icon" sizes="180x180" href="../../images/apple-touch-icon.png?v=suoha">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-left">
+    <div class="topnav">
+      <a class="navpill" id="nav-archive" href="../" title="返回档案页">← 档案</a>
+      <a class="navpill" id="nav-hub" href="../../" title="返回总站">总站</a>
+    </div>
+    <div class="brand">
+      <img class="logo" id="trader-logo" alt="交易员头像" hidden>
+      <div class="brand-txt">
+        <h1 id="page-title">实盘 K 线复盘站</h1>
+        <p id="page-sub">加载数据中…</p>
+      </div>
+    </div>
+  </div>
+  <div class="topstats" id="topstats"></div>
+  <div class="authorbox" id="authorbox">
+    <span class="author-label">网站作者：</span>
+    <a class="author" id="author-link" href="https://x.com/SUOHA_AI" target="_blank" rel="noopener noreferrer">
+      <img class="author-av" id="author-logo" alt="作者头像" hidden>
+      <span class="author-txt" id="author-txt">梭哈.AI @SUOHA_AI</span>
+    </a>
+  </div>
+</header>
+
+<div class="toolbar">
+  <button id="btn-play" class="btn primary">▶ 播放</button>
+  <button id="btn-reset" class="btn" title="回到起点并取消聚焦">↺ 重置</button>
+  <span class="vsep"></span>
+  <div class="grp"><label>周期</label>
+    <div class="seg" id="seg-bar">
+      <button class="barbtn" data-bar="15m">15分</button>
+      <button class="barbtn" data-bar="30m">30分</button>
+      <button class="barbtn on" data-bar="1H">1小时</button>
+      <button class="barbtn" data-bar="4H">4小时</button>
+    </div>
+  </div>
+  <div class="grp"><label>速度</label>
+    <select id="sel-speed">
+      <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+      <option value="4" selected>4</option><option value="5">5</option><option value="6">6</option>
+      <option value="7">7</option><option value="8">8</option><option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+  </div>
+  <span class="vsep"></span>
+  <div class="grp"><label>视野</label>
+    <div class="seg view" id="seg-view">
+      <button class="viewbtn on" data-view="all">▦ 全景</button>
+      <button class="viewbtn" data-view="play">▶ 实时播放</button>
+    </div>
+  </div>
+  <span class="vsep"></span>
+  <label class="snd" id="lbl-autosym" hidden title="全局播放时，在下一笔开仓前自动切到对应品种"><input type="checkbox" id="chk-autosym" checked> 🎬 导播</label>
+  <label class="snd" id="lbl-cluster" hidden title="按时间桶聚合高频密集买卖点，防止标牌重叠"><input type="checkbox" id="chk-cluster"> 聚簇</label>
+  <label class="snd" id="lbl-legs" hidden title="在全景图上显示建仓/加减仓逐腿（单笔回溯时始终显示）"><input type="checkbox" id="chk-legs"> 逐腿</label>
+  <label class="snd" title="买卖 / 盈亏音效"><input type="checkbox" id="chk-sound" checked> 🔊 音效</label>
+  <span class="vsep"></span>
+  <div class="grp"><label>图层</label>
+    <div class="seg ind-grp" id="ind-grp">
+      <button class="indbtn on" data-ind="vol" title="真实 USDT 成交额副图">VOL</button>
+      <button class="indbtn" data-ind="ema" title="EMA 20 / 60 / 200 均线（历史预热）">EMA</button>
+      <button class="indbtn" data-ind="rsi" title="Wilder RSI(14) 副图（70/30 线）">RSI</button>
+      <button class="indbtn on" data-ind="quotes" id="btn-ind-quotes" hidden title="叠加交易员原话气泡">💬 喊单</button>
+    </div>
+  </div>
+  <div class="focus" id="focus" hidden>
+    <span id="focus-txt">聚焦</span><button id="focus-x" title="取消聚焦">✕</button>
+  </div>
+  <div class="clock" id="clock">—</div>
+</div>
+
+<main class="layout" id="main-layout">
+  <section class="left" id="left-pane">
+    <div class="legend">
+      <span class="lg"><i class="chip b">B</i>买·开多/平空</span>
+      <span class="lg"><i class="chip s">S</i>卖·开空/平多</span>
+      <span class="lg"><i class="chip b hollow">B</i>空心=平</span>
+      <span class="lg" id="lg-leg" hidden><i class="chip leg">腿</i>逐腿</span>
+      <span class="lg" id="lg-qt" hidden><i class="chip qt">💬</i>喊单</span>
+      <span class="lg"><i class="ln"></i>成本线</span>
+      <span class="lg"><i class="tagp">浮盈</i>浮盈</span>
+      <span class="modehint" id="modehint"></span>
+      <button class="mini" id="btn-shots" hidden>📷 截图</button>
+      <button class="mini" id="btn-fit" title="恢复全览">⤢ 全览</button>
+    </div>
+
+    <div class="symbar-wrap" id="symbar-wrap" hidden>
+      <input type="text" id="sym-search" class="sym-search" placeholder="搜品种…" hidden>
+      <div class="symbar" id="symbar"></div>
+    </div>
+
+    <div class="densebar" id="dense" hidden></div>
+    <div class="solobar" id="solobar" hidden></div>
+
+    <!-- 主图 A（单图模式唯一图 / 双图模式上方图） -->
+    <div class="chartbox grow chart-a" id="chartbox-a">
+      <div class="chart-head">
+        <span class="coin" id="coin-a"></span>
+        <span class="sym" id="sym-a">—</span>
+        <span class="bar-tag" id="bar-label-a">1H</span>
+        <span class="pos-badge" id="badge-a">空仓</span>
+        <span class="ind-read" id="a-ind"></span>
+        <span class="px"><small id="a-px-lbl">最新</small><span id="a-px">—</span><small class="vol-hd" id="a-vol"></small></span>
+      </div>
+      <div class="chartwrap">
+        <div id="chart-a" class="chart"></div>
+        <div class="ov" id="ov-a">
+          <div class="lv" id="ai-a"></div>
+          <div class="lv" id="nw-a"></div>
+          <div class="lv" id="pl-a"></div>
+          <div class="lv" id="qt-a"></div>
+          <div class="lv" id="mk-a"></div>
+        </div>
+        <div class="tip" id="tip-a"></div>
+        <div class="wm">X：@SUOHA_AI</div>
+        <div class="loading-mask" id="chart-loading" hidden>加载品种 K 线中…</div>
+      </div>
+      <div class="rsiwrap" id="rsi-wrap-a" hidden>
+        <div id="rsi-a" class="rsichart"></div>
+        <span class="rsi-lbl" id="rsi-lbl-a">RSI(14)</span>
+      </div>
+    </div>
+
+    <!-- 副图 B（仅 dual_split 模式显示） -->
+    <div class="chartbox grow chart-b" id="chartbox-b" hidden>
+      <div class="chart-head">
+        <span class="coin" id="coin-b"></span>
+        <span class="sym" id="sym-b">—</span>
+        <span class="bar-tag" id="bar-label-b">1H</span>
+        <span class="pos-badge" id="badge-b">空仓</span>
+        <span class="ind-read" id="b-ind"></span>
+        <span class="px"><small id="b-px-lbl">最新</small><span id="b-px">—</span><small class="vol-hd" id="b-vol"></small></span>
+      </div>
+      <div class="chartwrap">
+        <div id="chart-b" class="chart"></div>
+        <div class="ov" id="ov-b">
+          <div class="lv" id="ai-b"></div>
+          <div class="lv" id="nw-b"></div>
+          <div class="lv" id="pl-b"></div>
+          <div class="lv" id="qt-b"></div>
+          <div class="lv" id="mk-b"></div>
+        </div>
+        <div class="tip" id="tip-b"></div>
+        <div class="wm">X：@SUOHA_AI</div>
+      </div>
+      <div class="rsiwrap" id="rsi-wrap-b" hidden>
+        <div id="rsi-b" class="rsichart"></div>
+        <span class="rsi-lbl" id="rsi-lbl-b">RSI(14)</span>
+      </div>
+    </div>
+
+    <div class="seek">
+      <input type="range" id="seek" min="0" max="100" value="0">
+      <div class="seek-marks" id="seek-marks"></div>
+      <div class="post-strip" id="post-strip" hidden title="原话情绪轴（绿=看多 · 红=看空 · 灰=中性）">
+        <span class="ps-lbl">喊单情绪</span>
+        <div class="ps-track" id="post-marks"></div>
+      </div>
+    </div>
+
+    <div class="acct">
+      <div class="acct-head">
+        <span class="sym" id="acct-title">账户权益走势</span>
+        <span class="acct-tag" id="acct-tag">已实现净额</span>
+        <span class="acct-sub" id="acct-sub">峰值 — · 最大回撤 —</span>
+        <span class="live" id="live-dot">●</span>
+        <span class="acct-time" id="p-time">—</span>
+      </div>
+      <div class="acct-body">
+        <div class="acct-nums">
+          <div class="big">
+            <label id="acct-big-lbl">累计动态盈亏</label>
+            <b id="p-equity">$0</b>
+          </div>
+          <div class="rows">
+            <div class="kv"><label>累计已实现</label><b id="p-realized" class="up">$0</b></div>
+            <div class="kv"><label>在场总浮盈</label><b id="p-upnl">$0</b></div>
+            <div class="kv"><label>已平仓</label><b id="p-count">0 / 0</b></div>
+            <div class="kv"><label>阶段胜率</label><b id="p-wr">—</b></div>
+            <div class="kv" id="kv-wd" hidden><label>累计提现</label><b id="p-wd">$0</b></div>
+            <div class="kv" id="kv-posts" hidden><label>已发喊单</label><b id="p-posts">0 / 0</b></div>
+          </div>
+          <div class="prog"><div class="prog-bar"><i id="p-prog"></i></div></div>
+          <div class="prog-note" id="p-note"></div>
+        </div>
+        <div class="acct-curve"><div id="chart-eq" class="chart"></div>
+          <div class="wm wm-eq">X：@SUOHA_AI</div></div>
+      </div>
+    </div>
+
+    <div class="flash" id="flash"></div>
+  </section>
+
+  <aside class="right" id="right-pane">
+    <div class="panel solodetail" id="solodetail" hidden></div>
+
+    <div class="panel pos">
+      <div class="panel-title">当前持仓<span class="hint" id="pos-count">0 个在场</span></div>
+      <div id="pos-empty" class="pos-empty">空仓</div>
+      <div id="pos-body" style="display:none"><div id="pos-list"></div></div>
+    </div>
+
+    <div class="panel grow">
+      <div class="panel-title">
+        <span id="tr-title">交易明细</span>
+        <div class="tr-filter" id="tr-filter">
+          <button class="tfbtn on" data-f="all">全部</button>
+          <button class="tfbtn" data-f="sym" id="tf-sym-btn" hidden>当前品种</button>
+          <button class="tfbtn" data-f="win">盈利</button>
+          <button class="tfbtn" data-f="lose">亏损</button>
+          <button class="tfbtn" data-f="quoted" id="tf-qt-btn" hidden>有喊单</button>
+        </div>
+      </div>
+      <div class="tr-search-wrap" id="tr-search-wrap" hidden>
+        <input type="text" id="tr-search" class="tr-search" placeholder="搜 #单号 / 品种 / 日期…">
+      </div>
+      <div class="trades" id="trades"></div>
+      <div class="tr-pager" id="tr-pager" hidden>
+        <button class="pg-btn" id="pg-prev">← 上页</button>
+        <span id="pg-info">1 / 1</span>
+        <button class="pg-btn" id="pg-next">下页 →</button>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<div class="modal" id="shot-modal" hidden>
+  <div class="modal-box">
+    <div class="modal-head">
+      <b id="modal-title">📷 实盘截图证据</b>
+      <button class="solo-x" id="modal-close">✕ 关闭</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<footer class="note" id="footer-note">
+  <b>数据说明</b>
+  <span>北京时间 UTC+8</span>
+  <span>均价为仓位级均价</span>
+</footer>
+
+<script src="assets/lib/lightweight-charts.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
