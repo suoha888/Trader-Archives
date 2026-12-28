@@ -1542,7 +1542,7 @@ function hydrateMetaAndKpis() {
 
 /* ---------- Optional Live Incremental Sync (Strict Allowlisted HTTPS Relay Only) ---------- */
 const ALLOWED_LIVE_API_ORIGINS = new Set([
-  'https://binance-copytrade-live.vercel.app',
+  'https://live.suohaai.top',
 ]);
 const LIVE_FETCH_TIMEOUT_MS = 8000;
 const MAX_LIVE_MERGE_ITEMS = 250;
