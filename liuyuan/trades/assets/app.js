@@ -44,7 +44,17 @@ const esc = (s) => String(s == null ? '' : s)
 
 const safeHttpUrl = (u) => {
   const s = String(u || '').trim();
-  return /^https?:\/\//i.test(s) ? s : '';
+  if (!/^https?:\/\//i.test(s)) return '';
+  try {
+    const parsed = new URL(s);
+    const h = (parsed.hostname || '').toLowerCase();
+    if (!h || /^\d{1,3}(?:\.\d{1,3}){3}$/.test(h) || h.includes('xn--') || h.startsWith('[')) return '';
+    if (parsed.port && parsed.port !== '80' && parsed.port !== '443') return '';
+    if (/\.(?:exe|apk|msi|bat|cmd|scr|ps1|vbs|crx)$/i.test(parsed.pathname || '')) return '';
+    return s;
+  } catch (e) {
+    return '';
+  }
 };
 
 const safeRich = (s) => esc(s)
@@ -1530,15 +1540,42 @@ function hydrateMetaAndKpis() {
   }
 }
 
-/* ---------- Optional Live Incremental Sync (VPS Relay) ---------- */
+/* ---------- Optional Live Incremental Sync (Strict Allowlisted HTTPS Relay Only) ---------- */
+const ALLOWED_LIVE_API_ORIGINS = new Set([
+  'https://binance-copytrade-live.vercel.app',
+]);
+const LIVE_FETCH_TIMEOUT_MS = 8000;
+const MAX_LIVE_MERGE_ITEMS = 250;
 let liveApi = '', livePortfolioId = '', liveLastSyncMs = 0, liveBarsAdded = 0, livePortfolioSynced = false;
 let liveKlineTimer = null, livePortTimer = null;
 
+function resolveAllowedLiveOrigin(rawUrl) {
+  const s = safeHttpUrl(rawUrl || '');
+  if (!s) return '';
+  try {
+    const parsed = new URL(s);
+    if (parsed.protocol !== 'https:' || !ALLOWED_LIVE_API_ORIGINS.has(parsed.origin)) return '';
+    return parsed.origin;
+  } catch (e) {
+    return '';
+  }
+}
+
+async function fetchLiveJson(url) {
+  const ctrl = new AbortController();
+  const tid = setTimeout(() => ctrl.abort(), LIVE_FETCH_TIMEOUT_MS);
+  try {
+    const resp = await fetch(url, { cache: 'no-store', credentials: 'omit', signal: ctrl.signal });
+    if (!resp.ok) return null;
+    return await resp.json();
+  } finally {
+    clearTimeout(tid);
+  }
+}
+
 function resolveLiveConfig() {
-  const sp = new URLSearchParams(window.location.search);
-  const qApi = safeHttpUrl(sp.get('live_api') || '');
-  const mApi = safeHttpUrl((T && T.meta && T.meta.live_api) || '');
-  liveApi = (qApi || mApi || '').replace(/\/+$/, '');
+  // Security: never accept ?live_api= from URL query parameters (prevents remote data poisoning).
+  liveApi = resolveAllowedLiveOrigin((T && T.meta && T.meta.live_api) || '');
   const mPid = (T && T.meta && T.meta.portfolio_id) ? String(T.meta.portfolio_id) : '';
   if (/^\d{6,24}$/.test(mPid)) livePortfolioId = mPid;
   else {
@@ -1563,18 +1600,24 @@ async function syncLiveKlines(key, tf) {
   const lastTs = karr[karr.length - 1][0];
   try {
     const url = liveApi + '/api/klines?symbol=' + encodeURIComponent(key) + '&bar=' + encodeURIComponent(tf) + '&after=' + encodeURIComponent(lastTs);
-    const resp = await fetch(url, { cache: 'no-store' });
-    if (!resp.ok) { updateLiveBadge(false); return false; }
-    const d = await resp.json();
-    const newK = d.klines || [], newV = d.volumes || [];
-    if (!newK.length) { liveLastSyncMs = d.ts_ms || Date.now(); updateLiveBadge(true); return true; }
+    const d = await fetchLiveJson(url);
+    if (!d || typeof d !== 'object') { updateLiveBadge(false); return false; }
+    const newK = Array.isArray(d.klines) ? d.klines.slice(0, MAX_LIVE_MERGE_ITEMS) : [];
+    const newV = Array.isArray(d.volumes) ? d.volumes : [];
+    if (!newK.length) { liveLastSyncMs = Number.isFinite(Number(d.ts_ms)) ? Number(d.ts_ms) : Date.now(); updateLiveBadge(true); return true; }
 
     const varr = (KCACHE[key].volumes && KCACHE[key].volumes[tf]) ? KCACHE[key].volumes[tf] : null;
     const idxByTs = new Map();
     for (let i = Math.max(0, karr.length - 32); i < karr.length; i++) idxByTs.set(karr[i][0], i);
     let added = 0, updated = false;
     for (let i = 0; i < newK.length; i++) {
-      const row = newK[i], ts = row[0], vol = newV[i] != null ? newV[i] : 0;
+      const rawRow = newK[i];
+      if (!Array.isArray(rawRow) || rawRow.length < 5) continue;
+      const row = [Number(rawRow[0]), Number(rawRow[1]), Number(rawRow[2]), Number(rawRow[3]), Number(rawRow[4])];
+      if (!row.every((n) => Number.isFinite(n) && n >= 0) || row[0] <= 0) continue;
+      const ts = row[0];
+      const volNum = Number(newV[i]);
+      const vol = Number.isFinite(volNum) && volNum >= 0 ? volNum : 0;
       if (idxByTs.has(ts)) {
         const j = idxByTs.get(ts);
         if (karr[j][4] !== row[4] || karr[j][2] !== row[2] || karr[j][3] !== row[3]) updated = true;
@@ -1587,7 +1630,7 @@ async function syncLiveKlines(key, tf) {
         added++;
       }
     }
-    liveLastSyncMs = d.ts_ms || Date.now();
+    liveLastSyncMs = Number.isFinite(Number(d.ts_ms)) ? Number(d.ts_ms) : Date.now();
     liveBarsAdded += added;
     if (added > 0 || updated) {
       prepSymbolLWC(key);
@@ -1618,15 +1661,14 @@ async function syncLiveKlines(key, tf) {
 async function syncLivePortfolio() {
   if (!liveApi || !livePortfolioId) return false;
   try {
-    const resp = await fetch(liveApi + '/api/portfolio?id=' + encodeURIComponent(livePortfolioId), { cache: 'no-store' });
-    if (!resp.ok) return false;
-    const d = await resp.json();
+    const d = await fetchLiveJson(liveApi + '/api/portfolio?id=' + encodeURIComponent(livePortfolioId));
+    if (!d || typeof d !== 'object') return false;
     const det = d.detail || {}, perf = d.performance || {};
     let changed = false;
-    if (det.marginBalance != null) { T.meta.account_margin = det.marginBalance; T.meta.official_equity = det.marginBalance; changed = true; }
-    if (det.copyAum != null) { T.meta.aum = det.copyAum; changed = true; }
-    if (det.copierPnl != null) { T.meta.copier_pnl = det.copierPnl; changed = true; }
-    if (perf.cum_pnl != null) { T.meta.official_cum_pnl = perf.cum_pnl; changed = true; }
+    if (Number.isFinite(Number(det.marginBalance))) { T.meta.account_margin = Number(det.marginBalance); T.meta.official_equity = Number(det.marginBalance); changed = true; }
+    if (Number.isFinite(Number(det.copyAum))) { T.meta.aum = Number(det.copyAum); changed = true; }
+    if (Number.isFinite(Number(det.copierPnl))) { T.meta.copier_pnl = Number(det.copierPnl); changed = true; }
+    if (Number.isFinite(Number(perf.cum_pnl))) { T.meta.official_cum_pnl = Number(perf.cum_pnl); changed = true; }
 
     // Merge any newly closed or updated positions keyed by pid OR (key|side|open_ts)
     const byPid = new Map(), bySig = new Map();
@@ -1635,34 +1677,43 @@ async function syncLivePortfolio() {
       bySig.set(tradeKey(t) + '|' + t.side + '|' + Number(t.open_ts), t);
     }
     let tradesChanged = false;
-    for (const p of (d.positions || [])) {
-      const pid = String(p.id || p.positionId || '');
-      if (!p.symbol || !p.opened || p.avgCost == null) continue;
-      const symKey = String(p.symbol).toUpperCase();
-      const side = p.side === 'short' ? 'short' : 'long';
-      const sig = symKey + '|' + side + '|' + Number(p.opened);
+    const rawPositions = Array.isArray(d.positions) ? d.positions.slice(0, MAX_LIVE_MERGE_ITEMS) : [];
+    for (const p of rawPositions) {
+      if (!p || typeof p !== 'object') continue;
+      const pid = String(p.id || p.positionId || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
+      const symClean = String(p.symbol || '').toUpperCase();
+      const openedNum = Number(p.opened), avgCostNum = Number(p.avgCost);
+      if (!/^[A-Z0-9]{2,24}$/.test(symClean) || !Number.isFinite(openedNum) || openedNum <= 0 || !Number.isFinite(avgCostNum) || avgCostNum <= 0) continue;
+      const symKey = symClean;
+      const side = String(p.side || '').toLowerCase() === 'short' ? 'short' : 'long';
+      const sig = symKey + '|' + side + '|' + openedNum;
       const ex = (pid && byPid.get(pid)) || bySig.get(sig);
+      const closingPnlNum = p.closingPnl != null ? Number(p.closingPnl) : null;
+      const closedNum = p.closed != null ? Number(p.closed) : null;
+      const avgCloseNum = p.avgClosePrice != null ? Number(p.avgClosePrice) : null;
+      const closedVolNum = p.closedVolume != null ? Number(p.closedVolume) : null;
       if (ex) {
-        if (p.closingPnl != null && Math.abs((ex.pnl || 0) - p.closingPnl) > 0.01) { ex.pnl = p.closingPnl; tradesChanged = true; }
-        if (p.closed && ex.close_ts == null) {
-          ex.close_ts = p.closed; ex.close_px = p.avgClosePrice; ex.close_conf = 'exact';
-          ex.hold_h = Math.round((p.closed - ex.open_ts) / 36000) / 100;
+        if (closingPnlNum != null && Number.isFinite(closingPnlNum) && Math.abs((ex.pnl || 0) - closingPnlNum) > 0.01) { ex.pnl = closingPnlNum; tradesChanged = true; }
+        if (closedNum && Number.isFinite(closedNum) && ex.close_ts == null) {
+          ex.close_ts = closedNum; ex.close_px = Number.isFinite(avgCloseNum) ? avgCloseNum : ex.close_px; ex.close_conf = 'exact';
+          ex.hold_h = Math.round((closedNum - ex.open_ts) / 36000) / 100;
           tradesChanged = true;
         }
-        if (p.closedVolume != null) ex.closed_vol = p.closedVolume;
+        if (closedVolNum != null && Number.isFinite(closedVolNum)) ex.closed_vol = closedVolNum;
       } else {
         const nextId = T.trades.reduce((mx, x) => Math.max(mx, Number(x.id) || 0), 0) + 1;
         const symShort = symKey.replace(/USDT$/, '');
-        const qty = Number(p.maxOpenInterest || p.closedVolume || 0);
+        const qtyRaw = Number(p.maxOpenInterest || p.closedVolume || 0);
+        const qty = Number.isFinite(qtyRaw) && qtyRaw >= 0 ? qtyRaw : 0;
         const nt = {
           id: nextId, pid, sym: symShort, key: symKey, inst: symKey + ' 永续',
           side, lev: p.isolated ? '逐仓' : '全仓',
-          qty, closed_vol: Number(p.closedVolume || 0),
-          open_px: Number(p.avgCost), close_px: p.avgClosePrice != null ? Number(p.avgClosePrice) : null,
-          open_ts: Number(p.opened), close_ts: p.closed != null ? Number(p.closed) : null,
-          hold_h: p.closed ? Math.round((p.closed - p.opened) / 36000) / 100 : null,
-          notional: qty * Number(p.avgCost), pnl: Number(p.closingPnl || 0),
-          close_conf: p.closed ? 'exact' : 'reported', legs_status: 'none', legs: [], quotes: [], shots: [],
+          qty, closed_vol: Number.isFinite(closedVolNum) && closedVolNum >= 0 ? closedVolNum : 0,
+          open_px: avgCostNum, close_px: Number.isFinite(avgCloseNum) ? avgCloseNum : null,
+          open_ts: openedNum, close_ts: Number.isFinite(closedNum) ? closedNum : null,
+          hold_h: (Number.isFinite(closedNum) && closedNum > 0) ? Math.round((closedNum - openedNum) / 36000) / 100 : null,
+          notional: qty * avgCostNum, pnl: Number.isFinite(closingPnlNum) ? closingPnlNum : 0,
+          close_conf: (Number.isFinite(closedNum) && closedNum > 0) ? 'exact' : 'reported', legs_status: 'none', legs: [], quotes: [], shots: [],
         };
         T.trades.push(nt);
         if (pid) byPid.set(pid, nt);
@@ -1671,7 +1722,7 @@ async function syncLivePortfolio() {
       }
     }
     livePortfolioSynced = true;
-    liveLastSyncMs = d.ts_ms || Date.now();
+    liveLastSyncMs = Number.isFinite(Number(d.ts_ms)) ? Number(d.ts_ms) : Date.now();
     if (changed || tradesChanged) {
       hydrateMetaAndKpis();
       if (tradesChanged) { buildSymbar(); buildTrades(); buildSeekMarks(); buildEquitySeries(); }

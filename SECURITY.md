@@ -15,15 +15,17 @@ If you discover a security vulnerability, exposed secret, XSS vector, or abuse i
 
 ## Security Controls Enforced in CI
 
-Every pull request and push to `main` runs `.github/workflows/security-audit.yml` (`scripts/security_verify.py`), enforcing:
+Every pull request, push to `main`, and automated data-refresh workflow runs `.github/workflows/security-audit.yml` (`scripts/security_verify.py`), enforcing:
 
-- Zero leaked secrets (`atr_*`, `sk-*`, `AIza*`, `ghp_`/`gho_`/`github_pat_`, JWT `eyJhbGci*`, PEM private keys) across all public HTML, JSON, CSV, and Markdown files;
-- Strict `<meta http-equiv="Content-Security-Policy">` and `<meta name="referrer" content="strict-origin-when-cross-origin">` headers;
-- DOM XSS defenses (`escHtml` single-quote escaping, `safeHttpUrl()` protocol allowlisting, `data-*` event delegation without inline `onclick` string interpolation, full `\u003c`/`\u003e`/`\u0026`/`\u2028`/`\u2029` inline JSON escaping, numeric coercion on `roleOrder` and `cached.ragCount`);
-- Indirect RAG Prompt Injection isolation (`<untrusted_archive_excerpts>` delimiters + server-side prompt guard & SHA-256 prompt allowlist);
+- Zero leaked secrets (`atr_*`, `sk-*`, `AIza*`, `ghp_`/`gho_`/`github_pat_`, `vcp_`/`vck_`, JWT `eyJhbGci*`, PEM private keys) across all public HTML, JS, CSS, JSON, CSV, and Markdown files;
+- Malware / Safe-Browsing / Phishing URL hygiene across all non-frozen public datasets and pages (blocks raw public IPv4 download links, `:8888/down/` Baota binary links, direct executable `.exe`/`.apk`/`.msi`/`.bat`/`.scr`/`.ps1`/`.crx` URLs, and Punycode `xn--` homograph domains);
+- Recursive ALL-HTML strict `<meta http-equiv="Content-Security-Policy">` (including `upgrade-insecure-requests`, locked `img-src 'self' data:`, `form-action 'none'`, `object-src 'none'`, `base-uri 'self'`, and cryptographic `'sha256-...'` / zero-`'unsafe-inline'` `script-src` on root hub, pure-static subsites, and all `*/trades/` replay apps) and `<meta name="referrer" content="strict-origin-when-cross-origin">`;
+- Remote Data Poisoning elimination (`?live_api=` URL query-parameter overrides banned; `ALLOWED_LIVE_API_ORIGINS` compile-time HTTPS allowlist + strict numeric schema narrowing on live trade/K-line sync);
+- DOM XSS & UGC external-link isolation (`escHtml` single-quote escaping, anti-phishing `safeHttpUrl()` blocking raw-IP/Punycode/odd-ports/executables, `rel="noopener noreferrer nofollow ugc"` on archived third-party links, `data-*` event delegation, full `\u003c`/`\u003e`/`\u0026`/`\u2028`/`\u2029` inline JSON escaping);
+- Indirect RAG Prompt Injection isolation (`<untrusted_archive_excerpts>` delimiters + server-side `SERVER_SECURITY_GUARD`, `Sec-Fetch-Site` validation, output-side malicious URL scrubbing, & 100% zero-drift SHA-256 `systemPrompt` verification across all 23 AI subsites);
 - CWE-1236 CSV spreadsheet formula neutralization across public CSV datasets;
-- Repository security baseline files (`SECURITY.md`, `.gitleaks.toml`, `.github/CODEOWNERS`, BOM-free `.gitignore`);
-- Full `rel="noopener noreferrer"` on external `target="_blank"` links and JavaScript `vm.Script` syntax verification.
+- Repository & CI supply-chain baseline files (`SECURITY.md`, `.gitleaks.toml`, `.gitattributes`, `.github/CODEOWNERS`, BOM-free `.gitignore`, and 40-char Commit SHA pinning + mandatory pre-push `security_verify.py` gates across ALL `.github/workflows/*.yml`);
+- Full `rel="noopener noreferrer"` on external `target="_blank"` links and Node.js `vm.Script` syntax verification across all HTML and JS bundles.
 
 ## Historical Key Rotation & Git History Remediation Playbook
 

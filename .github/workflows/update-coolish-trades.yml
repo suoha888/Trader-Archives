@@ -25,8 +25,16 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "20"
+
       - name: Refresh Hyperliquid public data
         run: python scripts/update_coolish_hl.py --only-if-material
+
+      - name: Enforce security & anti-poisoning regression gate before push
+        run: python scripts/security_verify.py
 
       - name: Commit & push if changed
         run: |

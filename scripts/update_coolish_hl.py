@@ -15,6 +15,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
+import re
 import sys
 import time
 import urllib.request
@@ -23,6 +25,39 @@ from pathlib import Path
 
 HL_USER = "0xdae4df7207feb3b350e4284c8efe5f7dac37f637"
 HL_INFO_URL = "https://api.hyperliquid.xyz/info"
+MAX_RESPONSE_BYTES = 10 * 1024 * 1024
+_SAFE_TOKEN_RE = re.compile(r"^[A-Za-z0-9_.:/ -]{0,64}$")
+
+
+def _safe_float(val, default: float = 0.0) -> float:
+    try:
+        num = float(val)
+    except (TypeError, ValueError):
+        return default
+    return num if math.isfinite(num) else default
+
+
+def _safe_label(val, max_len: int = 48) -> str:
+    s = str(val or "").strip()[:max_len]
+    return s if _SAFE_TOKEN_RE.fullmatch(s) else re.sub(r"[^A-Za-z0-9_.:/ -]", "", s)
+
+
+def _sanitize_open_order(o: dict) -> dict | None:
+    if not isinstance(o, dict):
+        return None
+    coin = _safe_label(o.get("coin"), 20)
+    if not coin:
+        return None
+    return {
+        "coin": coin,
+        "oid": int(o.get("oid") or 0),
+        "side": "B" if str(o.get("side") or "") == "B" else "A",
+        "limitPx": round(_safe_float(o.get("limitPx")), 6),
+        "sz": round(_safe_float(o.get("sz")), 8),
+        "origSz": round(_safe_float(o.get("origSz") or o.get("sz")), 8),
+        "timestamp": int(o.get("timestamp") or 0),
+        "reduceOnly": bool(o.get("reduceOnly", False)),
+    }
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 HL_DIR = REPO_ROOT / "coolish" / "trades" / "data" / "hyperliquid"
@@ -32,6 +67,8 @@ MANIFEST_PATH = REPO_ROOT / "coolish" / "trades" / "data" / "manifest.json"
 
 
 def hl_post(payload: dict, retries: int = 3, timeout: int = 25):
+    if not HL_INFO_URL.startswith("https://api.hyperliquid.xyz/"):
+        raise ValueError(f"Disallowed Hyperliquid endpoint: {HL_INFO_URL}")
     data = json.dumps(payload).encode("utf-8")
     for attempt in range(retries):
         req = urllib.request.Request(
@@ -41,7 +78,10 @@ def hl_post(payload: dict, retries: int = 3, timeout: int = 25):
         )
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return json.loads(resp.read().decode("utf-8"))
+                raw = resp.read(MAX_RESPONSE_BYTES + 1)
+                if len(raw) > MAX_RESPONSE_BYTES:
+                    raise ValueError(f"Upstream Hyperliquid payload exceeded {MAX_RESPONSE_BYTES} bytes")
+                return json.loads(raw.decode("utf-8"))
         except Exception:
             if attempt == retries - 1:
                 raise
@@ -195,13 +235,13 @@ def main() -> int:
             "tid": tid,
             "oid": int(f["oid"]),
             "time": int(f["time"]),
-            "side": side,
-            "px": float(f["px"]),
-            "sz": sz,
-            "closedPnl": float(f.get("closedPnl") or 0.0),
-            "fee": float(f.get("fee") or 0.0),
+            "side": "B" if side == "B" else "A",
+            "px": _safe_float(f["px"]),
+            "sz": _safe_float(sz),
+            "closedPnl": _safe_float(f.get("closedPnl") or 0.0),
+            "fee": _safe_float(f.get("fee") or 0.0),
             "crossed": bool(f.get("crossed")),
-            "dir": str(f.get("dir") or ""),
+            "dir": _safe_label(f.get("dir"), 32),
             "posAfter": pos_after,
         }
     merged_fills = sorted(fills_by_tid.values(), key=lambda x: (x["time"], x["tid"]))
@@ -218,8 +258,8 @@ def main() -> int:
     ledger_map = {(int(x["time"]), str(x["type"]), round(float(x["usdc"]), 6)): x for x in existing_ledger}
     for item in new_ledger_raw:
         d = item.get("delta") or {}
-        typ = str(d.get("type") or "")
-        usdc = float(d.get("usdc") or 0.0)
+        typ = _safe_label(d.get("type"), 32)
+        usdc = _safe_float(d.get("usdc") or 0.0)
         if typ:
             k = (int(item["time"]), typ, round(usdc, 6))
             ledger_map[k] = {"time": int(item["time"]), "type": typ, "usdc": usdc}
@@ -306,10 +346,13 @@ def main() -> int:
     if args.dry_run:
         return 0
 
+    sanitized_open_orders = [
+        clean_o for clean_o in (_sanitize_open_order(o) for o in (open_orders or [])) if clean_o is not None
+    ]
     live_payload = {
         "updatedAt": now_iso,
         "summary": new_summary,
-        "openOrders": open_orders or [],
+        "openOrders": sanitized_open_orders,
         "recentFills": merged_fills[-30:],
     }
 
