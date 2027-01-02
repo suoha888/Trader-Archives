@@ -2,8 +2,8 @@
 
 ## Scope & Architecture
 
-`Trader-Archives` is a public static archive hosted on GitHub Pages (`https://suoha888.github.io/Trader-Archives/`).
-All KOL subsites are read-only static HTML/JSON/CSV archives; AI Q&A traffic is proxied through a dedicated Vercel Edge Function (`https://trader-archives-ai-gateway.vercel.app/api/chat`) so that zero upstream API keys are ever shipped to the browser.
+`Trader-Archives` is a public static archive served over hardened HTTPS on its dedicated origin (`https://archives.suohaai.top/`), with the legacy GitHub Pages URL (`https://suoha888.github.io/Trader-Archives/`) transparently redirecting all routes and anchors to the dedicated origin.
+All KOL subsites are read-only static HTML/JSON/CSV archives; AI Q&A and live market traffic are proxied through a dedicated, self-hosted, concurrency-bounded gateway (`https://live.suohaai.top/api/chat`) so that zero upstream API keys are ever shipped to the browser.
 
 ## Reporting a Vulnerability
 

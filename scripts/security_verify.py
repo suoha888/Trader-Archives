@@ -34,7 +34,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 GATEWAY_CHAT_JS = REPO_ROOT.parent / "05_AI_Mentor_Gateway_Vercel" / "api" / "chat.js"
 FROZEN_SLUGS = {"thankucrypto", "laoemo"}
 STATIC_NO_AI_SLUGS = {"shuangfantian", "liuyuan", "btcxingchen", "bithuang", "feizhai", "bitlanglang"}
-CANONICAL_AI_GATEWAY = "https://trader-archives-ai-gateway.vercel.app/api/chat"
+CANONICAL_AI_GATEWAY = "https://live.suohaai.top/api/chat"
 
 # Pages that have zero inline event handlers and MUST enforce script-src without 'unsafe-inline'
 ZERO_UNSAFE_INLINE_HTML = {
@@ -270,8 +270,8 @@ def check_all_html_files(errors: list[str]) -> None:
                     errors.append(f"{rel} cached.ragCount not coerced to Number")
                 if "<untrusted_archive_excerpts>" not in txt:
                     errors.append(f"{rel} missing <untrusted_archive_excerpts> prompt boundary")
-                if "suoha-archives-ai-gateway.vercel.app" in txt:
-                    errors.append(f"{rel} uses legacy split gateway suoha-archives-ai-gateway.vercel.app; must use {CANONICAL_AI_GATEWAY}")
+                if "trader-archives-ai-gateway.vercel.app" in txt or "suoha-archives-ai-gateway.vercel.app" in txt:
+                    errors.append(f"{rel} uses legacy vercel.app AI gateway; must use {CANONICAL_AI_GATEWAY}")
                 if CANONICAL_AI_GATEWAY not in txt:
                     errors.append(f"{rel} missing canonical AI gateway {CANONICAL_AI_GATEWAY}")
 

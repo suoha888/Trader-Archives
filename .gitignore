@@ -20,3 +20,4 @@ analyze_kol_profiles.py
 audit_all_subsites.py
 full_audit_results.json
 print_audit_table.py
+_pages_redirect_dist/
