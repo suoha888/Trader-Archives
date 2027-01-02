@@ -33,7 +33,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 GATEWAY_CHAT_JS = REPO_ROOT.parent / "05_AI_Mentor_Gateway_Vercel" / "api" / "chat.js"
 FROZEN_SLUGS = {"thankucrypto", "laoemo"}
-STATIC_NO_AI_SLUGS = {"shuangfantian", "liuyuan", "bithuang", "feizhai", "bitlanglang"}
+STATIC_NO_AI_SLUGS = {"shuangfantian", "liuyuan", "btcxingchen", "bithuang", "feizhai", "bitlanglang"}
 CANONICAL_AI_GATEWAY = "https://trader-archives-ai-gateway.vercel.app/api/chat"
 
 # Pages that have zero inline event handlers and MUST enforce script-src without 'unsafe-inline'
@@ -41,9 +41,11 @@ ZERO_UNSAFE_INLINE_HTML = {
     "index.html",
     "bithuang/index.html",
     "bitlanglang/index.html",
+    "btcxingchen/index.html",
     "feizhai/index.html",
     "liuyuan/index.html",
     "shuangfantian/index.html",
+    "btcxingchen/trades/index.html",
     "coolish/trades/index.html",
     "liuyuan/trades/index.html",
     "shuangfantian/trades/index.html",
